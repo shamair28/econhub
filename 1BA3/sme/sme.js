@@ -1,5 +1,6 @@
 /* COMM 1BA3 — SME Prep hub engine.
    Week content lives in week1.js … week9.js (no Week 6: reading week), each calling SME.addWeek({...}).
+   Past papers (a2paper.js, a3paper.js) call SME.addPaper({...}) and render at #/a2, #/a3.
    Routes (hash): #/  ·  #/w1  ·  #/w1/cards  ·  #/w1/quiz  ·  #/w1/practice          */
 (function () {
   'use strict';
@@ -52,8 +53,18 @@
       id: 'a2', short: 'A#2', name: 'Assignment #2', stakes: '10% of your grade',
       when: 'Outline: Week 10 (Nov 9–13)',
       qs: [['w5', 'Decision Making'], ['w5', 'Communication'], ['w7', 'Groups, Teams &amp; Groupthink'], ['w8', 'Culture &amp; Socialization'], ['w9', 'Leadership (path–goal)']]
+    },
+    {
+      /* topics from Kassaye's announcement. A third entry (chapter label) = no SME week page covers it yet,
+         so the row shows the label and links the past paper instead of a week page. */
+      id: 'a3', short: 'A#3', name: 'Assignment #3', stakes: '10% of your grade',
+      when: 'Outline: Wed Dec 2',
+      note: 'There are no SME week pages for Ch 12–14 yet. Prep from the <b>2024 Assignment #3</b> below, which covered these same five topics in the same order.',
+      qs: [['w9', 'Power, Politics &amp; Ethics', 'Ch 12'], ['w10', 'Conflict &amp; Conflict Management', 'Ch 13'], ['w10', 'Stress &amp; Stress Management', 'Ch 13'], ['w11', 'Organizational Structure', 'Ch 14'], ['w11', 'Environment, Structure &amp; Strategy', 'Ch 14']]
     }
   ];
+  /* a question slot's week only counts as "your week" when an SME week page covers it */
+  const slotWeek = e => (e && !e[2] && byId[e[0]]) ? e[0] : null;
 
   /* ── state ── */
   let known = store.get('known', {});
@@ -62,7 +73,7 @@
   function setKnown(id, v) { if (v) known[id] = 1; else delete known[id]; store.set('known', known); }
   function checkables(w) { const out = []; w.sections.forEach(s => s.items.forEach(it => { if (it.t !== 'note') out.push(it); })); return out; }
   function progress(w) { const c = checkables(w); const k = c.filter(it => isKnown(it.id)).length; return { k, n: c.length, pct: c.length ? Math.round(100 * k / c.length) : 0 }; }
-  function myWeeks() { const s = new Set(); ASSIGNMENTS.forEach(a => { const q = claims[a.id]; if (q != null && a.qs[q]) s.add(a.qs[q][0]); }); return s; }
+  function myWeeks() { const s = new Set(); ASSIGNMENTS.forEach(a => { const q = claims[a.id]; const w = q != null && slotWeek(a.qs[q]); if (w) s.add(w); }); return s; }
 
   /* ── theme ── */
   function applyTheme(t) { document.documentElement.setAttribute('data-theme', t); const b = $('#themeBtn'); if (b) b.textContent = t === 'dark' ? '☀ Light' : '☾ Dark'; }
@@ -165,12 +176,15 @@
         <h3>${a.name}</h3>
         <div class="sub">${a.stakes} · ${a.when}</div>
         ${a.basis ? `<div class="note info" style="margin:10px 0 4px"><span class="nt">Expected map</span>${a.basis}</div>` : ''}
-        ${PAPERS[a.id] ? `<a class="paper-link" href="#/${a.id}">📝 Last year’s ${a.name} with model answers <span aria-hidden="true">→</span></a>` : ''}
-        ${a.qs.map(([wid, topic], i) => {
+        ${a.note ? `<div class="note info" style="margin:10px 0 4px"><span class="nt">How to prep</span>${a.note}</div>` : ''}
+        ${PAPERS[a.id] ? `<a class="paper-link" href="#/${a.id}">📝 ${PAPERS[a.id].title} with model answers <span aria-hidden="true">→</span></a>` : ''}
+        ${a.qs.map(([wid, topic, ch], i) => {
           const w = byId[wid]; const isMine = claims[a.id] === i;
+          const sub = `Week ${w ? w.num : wid.slice(1)} · ${ch || (w ? w.chapterLine : '')}`;
+          const href = ch ? (PAPERS[a.id] ? `#/${a.id}` : '') : `#/${wid}`;
           return `<div class="qrow ${isMine ? 'mine' : ''}" style="--wk:var(--${wid})">
             <span class="qn">Q${i + 1}</span>
-            <a class="qt" href="#/${wid}" style="color:var(--text)">${topic}<small>Week ${w.num} · ${w.chapterLine}</small></a>
+            ${href ? `<a class="qt" href="${href}" style="color:var(--text)">${topic}<small>${sub}</small></a>` : `<span class="qt">${topic}<small>${sub}</small></span>`}
             <button class="claim" data-a="${a.id}" data-q="${i}" aria-pressed="${isMine}">${isMine ? '✓ Selected' : 'Select'}</button>
           </div>`;
         }).join('')}
@@ -200,7 +214,7 @@
           <div class="facts">
             <div class="fact"><div class="k">Format</div><div class="v">5 questions × 10 marks</div></div>
             <div class="fact"><div class="k">Time</div><div class="v">50 min · closed book</div></div>
-            <div class="fact"><div class="k">Assignments #1 · #2</div><div class="v">10% each · Weeks 1–4 · 5–9</div></div>
+            <div class="fact"><div class="k">Assignments #1 · #2 · #3</div><div class="v">10% each · Ch 1–6 · 7–11 · 12–14</div></div>
             <div class="fact"><div class="k">Group</div><div class="v">Same 5 all term</div></div>
           </div>
         </div>
@@ -253,7 +267,7 @@
       e.preventDefault();
       const a = b.dataset.a, q = +b.dataset.q;
       if (claims[a] === q) { delete claims[a]; toast('Selection cleared'); }
-      else { claims[a] = q; const w = byId[ASSIGNMENTS.find(x => x.id === a).qs[q][0]]; toast(`Selected Q${q + 1}: you're the Week ${w.num} SME`); }
+      else { claims[a] = q; const e = ASSIGNMENTS.find(x => x.id === a).qs[q]; toast(e[2] ? `Selected Q${q + 1}: you're the ${e[2]} SME` : `Selected Q${q + 1}: you're the Week ${byId[e[0]].num} SME`); }
       store.set('claims', claims); renderLanding();
     }));
   }
@@ -307,7 +321,7 @@
     document.title = `Week ${w.num} · ${w.title} · SME Prep`;
     const pr = progress(w);
     const slots = [];
-    ASSIGNMENTS.forEach(a => a.qs.forEach(([wid], i) => { if (wid === w.id) slots.push(`${a.short} Q${i + 1}`); }));
+    ASSIGNMENTS.forEach(a => a.qs.forEach((e, i) => { if (slotWeek(e) === w.id) slots.push(`${a.short} Q${i + 1}`); }));
     const nCards = buildDeck(w).length;
     const tabs = [['study', 'Study', checkables(w).length], ['cards', 'Flashcards', nCards], ['quiz', 'Self-Quiz', w.quiz.length], ['practice', 'Answer Practice', w.prompts.length]];
 
@@ -656,9 +670,9 @@
     const modes = [['questions', 'Questions only'], ['summary', 'Summary answers'], ['full', 'Full model answers']];
     app().innerHTML = `
       <section class="hero paper-hero">
-        <div class="eyebrow">COMM 1BA3 · ${a ? a.name : 'Assignment'} · past paper</div>
+        <div class="eyebrow">COMM 1BA3 · ${a ? a.name : 'Assignment'} · ${pp.kind || 'past paper'}</div>
         <h1>${pp.title}: <span class="grad">questions &amp; model answers</span></h1>
-        <p class="lede">${pp.source} Every part shows its marks. <b>Summary answers</b> hit each mark in as few words as possible, with each bullet’s weight in brackets. <b>Full model answers</b> show the complete reasoning. Notes marked <b>13th ed.</b> flag where the current textbook changes or adds to the answer.</p>
+        <p class="lede">${pp.source} Every part shows its marks. <b>Summary answers</b> hit each mark in as few words as possible, with each bullet’s weight in brackets. <b>Full model answers</b> show the complete reasoning. ${pp.lede || 'Notes marked <b>13th ed.</b> flag where the current textbook changes or adds to the answer.'}</p>
         <div class="hero-meta">
           <span class="chip">${pp.questions.length} questions · ${total} marks</span>
           <span class="chip">50 min · closed book · ~10 min per question</span>
@@ -674,7 +688,7 @@
           return `<article class="card pq" id="q${q.n}" style="--wk:var(--${q.week})">
             <header class="pq-head">
               <span class="pq-n">Q${q.n}</span>
-              <div><h2>${q.topic}</h2><a class="pq-wk" href="#/${q.week}">Week ${w ? w.num : q.week.slice(1)}${w ? ' · ' + w.chapterLine : ''} · study page →</a></div>
+              <div><h2>${q.topic}</h2>${q.wkLabel ? `<span class="pq-wk">${q.wkLabel}</span>` : `<a class="pq-wk" href="#/${q.week}">Week ${w ? w.num : q.week.slice(1)}${w ? ' · ' + w.chapterLine : ''} · study page →</a>`}</div>
               <span class="pq-total">${q.parts.reduce((u, x) => u + x.marks, 0)} marks</span>
             </header>
             ${q.sheet ? `<div class="pq-sheet"><span class="pq-sheet-k">Question ${q.n} as printed</span><p>${q.sheet}</p></div>` : (q.setup ? `<p class="pq-setup">${q.setup}</p>` : '')}
@@ -684,6 +698,8 @@
                 <div class="pp-q"><span class="pp-l">${cont ? '' : '(' + x.l + ')'}</span><div class="pp-qt">${x.q}</div><span class="pp-m">${fmtM(x.marks)}</span></div>
                 ${mode === 'questions' ? '' : `<div class="pp-a ${mode}">${mode === 'full' ? x.full : x.short}</div>`}
                 ${mode !== 'questions' && x.ed13 ? `<div class="note ed13"><span class="nt">13th ed.</span>${x.ed13}</div>` : ''}
+                ${mode !== 'questions' && x.lec ? `<div class="note lec"><span class="nt">Lecture</span>${x.lec}</div>` : ''}
+                ${mode !== 'questions' && x.trap ? `<div class="note trap"><span class="nt">Watch out</span>${x.trap}</div>` : ''}
               </section>`;
             }).join('')}
           </article>`;
