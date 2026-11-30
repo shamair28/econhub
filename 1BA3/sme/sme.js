@@ -1,5 +1,6 @@
 /* COMM 1BA3 — SME Prep hub engine.
-   Week content lives in week1.js … week9.js (no Week 6: reading week), each calling SME.addWeek({...}).
+   Week content lives in week1.js … week11.js (no Week 6: reading week; week9b.js = Ch 12, num '9B' + ord 9.5),
+   each calling SME.addWeek({...}).
    Past papers (a2paper.js, a3paper.js) call SME.addPaper({...}) and render at #/a2, #/a3.
    Routes (hash): #/  ·  #/w1  ·  #/w1/cards  ·  #/w1/quiz  ·  #/w1/practice          */
 (function () {
@@ -31,7 +32,7 @@
         it.id = id;
       }));
       WEEKS.push(w); byId[w.id] = w;
-      WEEKS.sort((a, b) => a.num - b.num);
+      WEEKS.sort((a, b) => (a.ord || a.num) - (b.ord || b.num)); // ord lets a "9B" week sort after Week 9
     },
     addPaper(p) { PAPERS[p.id] = p; }
   };
@@ -55,12 +56,12 @@
       qs: [['w5', 'Decision Making'], ['w5', 'Communication'], ['w7', 'Groups, Teams &amp; Groupthink'], ['w8', 'Culture &amp; Socialization'], ['w9', 'Leadership (path–goal)']]
     },
     {
-      /* topics from Kassaye's announcement. A third entry (chapter label) = no SME week page covers it yet,
-         so the row shows the label and links the past paper instead of a week page. */
+      /* topics from Kassaye's announcement. (A qs entry may carry a third element, a chapter label, when no
+         SME week page covers the topic: the row then shows the label and links the past paper instead.) */
       id: 'a3', short: 'A#3', name: 'Assignment #3', stakes: '10% of your grade',
       when: 'Outline: Wed Dec 2',
-      note: 'There are no SME week pages for Ch 12–14 yet. Prep from the <b>2024 Assignment #3</b> below, which covered these same five topics in the same order.',
-      qs: [['w9', 'Power, Politics &amp; Ethics', 'Ch 12'], ['w10', 'Conflict &amp; Conflict Management', 'Ch 13'], ['w10', 'Stress &amp; Stress Management', 'Ch 13'], ['w11', 'Organizational Structure', 'Ch 14'], ['w11', 'Environment, Structure &amp; Strategy', 'Ch 14']]
+      note: 'Study your week page first, then test yourself on the <b>2024 Assignment #3</b> below, which covered these same five topics in the same order.',
+      qs: [['w9b', 'Power, Politics &amp; Ethics'], ['w10', 'Conflict &amp; Conflict Management'], ['w10', 'Stress &amp; Stress Management'], ['w11', 'Organizational Structure'], ['w11', 'Environment, Structure &amp; Strategy']]
     }
   ];
   /* a question slot's week only counts as "your week" when an SME week page covers it */
@@ -196,8 +197,8 @@
         <h1>Become the <span class="grad">Subject Matter Expert</span> for your week.</h1>
         <p class="lede">Each group member owns one question topic. You won't see the question ahead of time, so this page gives you everything for your week in one place: key definitions, models, lists with memory aids, exam traps, a self-quiz and timed answer practice. You don't need to jump between chapter pages.</p>
         <div class="hero-meta">
-          <span class="chip">Johns &amp; Saks · Ch 1–11</span>
-          <span class="chip">Lecture slides Weeks 1–9 folded in</span>
+          <span class="chip">Johns &amp; Saks · Ch 1–14</span>
+          <span class="chip">Lecture slides Weeks 1–11 folded in</span>
           <span class="chip">Progress saves on this device</span>
         </div>
       </section>
@@ -256,6 +257,7 @@
         <div class="note info"><span class="nt">Where Chapter 5 lives</span>The outline starts Chapter 5 ("Intro to Motivation") in Week 3, but the Week 3 lecture deck covered Chapter 3 only, the Week 4 deck taught Chapter 5 (adding Herzberg's two-factor theory), and the assignment labels Week 3 "Perception" and Week 4 "Motivation." So all of Chapter 5's motivation theory (§5.1, 5.3–5.6) is on the <a href="#/w4">Week 4 page</a>. The one exception is <b>§5.2 abilities</b> (cognitive ability and EI), which was a Week 2 reading and is on the <a href="#/w2">Week 2 page</a>.</div>
         <div class="note info"><span class="nt">Week 4 also includes Learning (Ch 2, §2.4–2.8)</span>The outline pairs the second half of Chapter 2 (operant learning, reinforcement, social cognitive theory) with Chapter 6 under "Motivation cont." It's on the Week 4 page in its own section. A Motivation question could ask you to reinforce behaviour just as easily as to redesign a job.</div>
         <div class="note info"><span class="nt">Week 5 covers only half of Chapter 11</span>Week 5 taught Chapter 10 and <b>§11.1–11.5</b> of Chapter 11 (individual decision making). §11.6–11.7 (group decision making, groupthink, improving decisions) are scheduled for Week 7 with Chapter 7. Both halves count for Assignment #2. For the exams, Chapter 10 and §11.1–11.5 are <b>midterm</b> material and §11.6–11.7 is <b>final-exam</b> material.</div>
+        <div class="note info"><span class="nt">Week 9 is two pages</span>Week 9 taught two chapters. <a href="#/w9">Week 9</a> is <b>Leadership (Ch 9)</b>, which is on Assignment #2. <a href="#/w9b">Week 9B</a> is <b>Power, Politics &amp; Ethics (Ch 12)</b>, which is on Assignment #3. Weeks 10 and 11 each carry two Assignment #3 questions (conflict and stress; structure and environment), so each page suggests a split.</div>
         <div class="note tip"><span class="nt">Two people on one week? Split the depth</span>Practice Q1/Q2 are both Week 1, Q3/Q4 are both Week 2, and Assignment #1 Q4/Q5 are both Week 4. Each week page suggests a split so the two SMEs cover everything between them, while each still reads the other half.</div>
       </div>
 

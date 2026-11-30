@@ -12,7 +12,7 @@ SME.addPaper({
   questions: [
 
     /* ───────────────────────── Q1 · POWER, POLITICS & ETHICS ───────────────────────── */
-    { n: 1, week: 'w9', wkLabel: 'Week 9B · Ch 12', topic: 'Power, Politics &amp; Ethics',
+    { n: 1, week: 'w9b', topic: 'Power, Politics &amp; Ethics',
       sheet: 'Utilizing all you have learned in 1BA3 on Power, Politics and Influence, answer the following:<br>a) Describe four influence tactics and explain how each may be related to one (or more) of the five bases of power (.50X4=2marks)<br>b) Describe and explain two strategies that people can use to obtain power (2.5 marks)<br>c) What are strategic contingencies? (.50marks) and how might an organizational subunit use strategic contingencies to become more powerful? (.50X4=2marks)<br>d) Discuss three causes of unethical behaviour in the workplace and provide an example of each (3marks).',
       parts: [
         { l: 'a', marks: 2,
@@ -109,7 +109,7 @@ SME.addPaper({
       ] },
 
     /* ───────────────────────── Q2 · CONFLICT ───────────────────────── */
-    { n: 2, week: 'w10', wkLabel: 'Week 10 · Ch 13', topic: 'Conflict &amp; Conflict Management',
+    { n: 2, week: 'w10', topic: 'Conflict &amp; Conflict Management',
       sheet: 'You have been hired by a client organization to assist them in understanding and making recommendations with regard to conflict within the company. In your final presentation to the company, what would you say based on all the following conflict-related components?<br>a) Definition of conflict (0.50 marks) including explanation of the four levels (0.25x4=1 mark)<br>b) Explanation of the traditional view versus contemporary view of conflict (1.0x2=2 marks)<br>c) Describe, with examples, five causes of conflict (0.50X5=2.50 marks)<br>d) Identify, with examples, the three types of conflict (0.50X3=1.50 marks)<br>e) Describe, with examples, five ways of managing interpersonal conflict (0.50X5=2.50 marks)',
       parts: [
         { l: 'a', marks: 0.5,
@@ -212,7 +212,7 @@ SME.addPaper({
       ] },
 
     /* ───────────────────────── Q3 · STRESS ───────────────────────── */
-    { n: 3, week: 'w10', wkLabel: 'Week 10 · Ch 13', topic: 'Stress &amp; Stress Management',
+    { n: 3, week: 'w10', topic: 'Stress &amp; Stress Management',
       sheet: 'Assume you have been hired to provide counseling to a group of employees experiencing stress. Identify the content of what you would review with these employees utilizing the following outline:<br>a) Explanation of the D<sup>p</sup>&gt;R<sup>p</sup>=S<sup>d</sup> equation (1mark)<br>b) Describe the types of organizational and non-work-related stressors (0.25X6=1.50 marks)<br>c) Identification of the three categories of stress reactions with two examples for each (.5X3=1.5marks)<br>d) Explanation of how personality can affect stress (.5 marks) and discuss three specific personality variables that are known to affect stress (.5X3=1.5marks)<br>e) List and define three coaching questions you would ask related to imbalance that would aid your understanding and diagnosing of stress with employees (.5X3=1.5 marks).<br>f) Describe methods of reducing or coping with stress (.5X5=2.5 marks)',
       parts: [
         { l: 'a', marks: 1,
@@ -325,7 +325,7 @@ SME.addPaper({
       ] },
 
     /* ───────────────────────── Q4 · ORGANIZATIONAL STRUCTURE ───────────────────────── */
-    { n: 4, week: 'w11', wkLabel: 'Week 11 · Ch 14', topic: 'Organizational Structure',
+    { n: 4, week: 'w11', topic: 'Organizational Structure',
       sheet: 'A fellow student from another program overhears you explaining the importance of Organizational Structure based on what you have learned in your Commerce 1BA3 course.<br>a) How would you define Organizational Structure? (0.5 marks).<br>b) What six structural elements would you identify, with examples for each, that you know are essential to have in place for effective organizational functioning? (1X6=6 marks)<br>c) How would you explain the difference between a Mechanistic versus Organic Structure utilizing the language of the structural elements discussed in part b) above? (2 marks). What’s the main liability of a mechanistic structure? (0.5 marks).<br>d) What two examples of Contemporary Structures would you provide? (.5X2=1mark)',
       parts: [
         { l: 'a', marks: 0.5,
@@ -412,7 +412,7 @@ SME.addPaper({
       ] },
 
     /* ───────────────────────── Q5 · ENVIRONMENT, STRUCTURE & STRATEGY ───────────────────────── */
-    { n: 5, week: 'w11', wkLabel: 'Week 11 · Ch 14', topic: 'Environment, Structure &amp; Strategy',
+    { n: 5, week: 'w11', topic: 'Environment, Structure &amp; Strategy',
       sheet: 'You have been hired by a client organization to help them better understand the impact of its environment on organizational Structure and Strategy. All the following must be addressed:<br>a) Explain Resource Dependency Theory and the “Principal of Loose Coupling” as they relate to the organization and its environment (2 marks).<br>b) Choose and briefly discuss six sources of external dependence potentially affecting your client organization (.5X6=3 marks).<br>c) Discuss in detail the framework for assessing environmental uncertainty according to Duncan. Be sure to cover all four cells/quadrants described in his model including related structural elements for each quadrant (.5X4=2 marks)<br>d) Identify and discuss the three categories of Strategies for Managing Environmental Dependencies, with two examples for each as discussed in class (3 marks).',
       parts: [
         { l: 'a', marks: 2,

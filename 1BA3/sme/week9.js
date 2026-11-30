@@ -1,9 +1,9 @@
-/* Week 9 — Leadership (Ch 9, 13th ed.). Ch 12 (Power, Politics & Ethics) is the week's other chapter but is not on Assignment #2. */
+/* Week 9 — Leadership (Ch 9, 13th ed.). Ch 12 (Power, Politics & Ethics), the week's other chapter, has its own page: week9b.js. */
 SME.addWeek({
   id: 'w9', num: 9, title: 'Leadership', dates: 'Nov 2 – Nov 6',
   chapterLine: 'Ch 9',
   chapters: [
-    { c: 'Ch 9', t: 'Leadership', s: '§9.1–9.10', note: 'Ch 12 (Power, Politics & Ethics) is also taught in Week 9 but is not on Assignment #2, so it is left out of this page' },
+    { c: 'Ch 9', t: 'Leadership', s: '§9.1–9.10', note: 'Ch 12 (Power, Politics & Ethics) is also taught in Week 9; it is on Assignment #3 and has its own Week 9B page' },
     { c: 'Slides', t: 'Week 9A (29 slides, Ch 9 only)', s: 'formal vs informal · leaders vs managers · slide 8 map · Fiedler · path–goal · Vroom–Jago · slide lists · Leadership Effectiveness Equation (L1 + L2 + GM + S)' }
   ],
   sources: ['Textbook Ch 9, §9.1–9.10 (13th ed.)', 'Week 9A deck (29 slides)', 'Lesson page /1BA3/ch9 (the fact-checked source for this page)'],
@@ -44,7 +44,7 @@ SME.addWeek({
             { name: 'Contingent · Behaviour', items: ['<b>House’s path–goal</b>', '<b>Vroom–Jago</b> participation model'] }
           ],
           after: 'LMX, the positive styles, gender and culture are <b>not</b> on the slide’s grid. The grid is lecture framing; the text does not draw it. “Innate” is the slide’s simplification: the text says some traits (e.g. conscientiousness) can rise after people become leaders.' },
-        { t: 'note', tone: 'info', title: 'Chapter 12 is left out of this page', body: 'Week 9 also covers <b>Ch 12 (Power, Politics and Ethics)</b>. It is not on Assignment #2 and has no lesson page yet, so it is not covered here. A few lecture touches (slide 7’s “personal sources of power”) point to it; leave those for Ch 12.' }
+        { t: 'note', tone: 'info', title: 'Chapter 12 has its own page', body: 'Week 9 also covers <b>Ch 12 (Power, Politics and Ethics)</b>. It is on Assignment #3, not #2, so it lives on the <a href="#/w9b">Week 9B page</a>. Lecture touches here such as slide 7’s “personal sources of power” (referent and expert power) are explained there.' }
       ]
     },
     /* ─────────────── TRAITS ─────────────── */
