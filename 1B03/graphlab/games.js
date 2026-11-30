@@ -27,9 +27,9 @@
     front: { name: 'Front Page Game (Mang)', A: ['Politics', 'Business'], B: ['Politics', 'Business'], who: ['Newspaper A', 'Newspaper B'],
       pay: [[[50, 50], [100, 70]], [[70, 100], [35, 35]]], unit: 'thousands of readers',
       story: 'Dr. Mang’s Lesson 10.3: two local papers choose the front-page story. More readers prefer politics, but two papers running the same story split those readers. No dominant strategies.' },
-    price: { name: 'Pricing (Hubbard)', A: ['$14.99', '$9.99'], B: ['$14.99', '$9.99'], who: ['Apple', 'Spotify'],
-      pay: [[[10, 10], [5, 15]], [[15, 5], [7.5, 7.5]]], unit: '$ millions profit per month',
-      story: 'Hubbard Figure 12.3: Apple and Spotify each charge $14.99 or $9.99 a month for music streaming. The undercutter steals customers.' },
+    price: { name: 'Pricing (Hubbard)', A: ['$19.99', '$15.99'], B: ['$19.99', '$15.99'], who: ['Max', 'Netflix'],
+      pay: [[[100, 100], [50, 150]], [[150, 50], [75, 75]]], unit: '$ millions profit per month',
+      story: 'Hubbard Figure 12.3: Max and Netflix each charge $19.99 or $15.99 a month for streaming. The undercutter steals customers.' },
     expand: { name: 'One player dominant', A: ['Expand', 'Hold'], B: ['Expand', 'Hold'], who: ['Firm A', 'Firm B'],
       pay: [[[4, 3], [7, 2]], [[3, 5], [6, 6]]], unit: '$ millions profit',
       story: 'Firm A has a dominant strategy; Firm B does not. B can still predict A’s move (a conjecture) and best-respond to it.' }
@@ -103,24 +103,24 @@
     render();
   };
 
-  /* ── repeated game (Hubbard's Apple–Spotify payoffs) ── */
+  /* ── repeated game (Hubbard's Netflix–Max payoffs) ── */
   labs.repeated = function (host) {
     const card = el('div', { class: 'gl-lab' });
     card.append(el('div', { class: 'gl-lab-head', html: '<h3>Repeated pricing game: can cooperation survive?</h3><span class="gl-tag">Unit 10</span>' }));
     host.append(card);
-    const P = GAMES.price.pay; /* 0 = cooperate ($14.99), 1 = undercut ($9.99) */
+    const P = GAMES.price.pay; /* 0 = cooperate ($19.99), 1 = undercut ($15.99) */
     const STRATS = {
-      tft: ['Tit-for-tat', 'Start at $14.99; then copy the rival’s last move', (me, them) => them.length ? them[them.length - 1] : 0],
-      grim: ['Grim trigger', '$14.99 until the rival cuts once, then $9.99 forever', (me, them) => them.includes(1) ? 1 : 0],
-      coop: ['Always $14.99', 'Never undercut', () => 0],
-      cheat: ['Always $9.99', 'Undercut every round', () => 1],
+      tft: ['Tit-for-tat', 'Start at $19.99; then copy the rival’s last move', (me, them) => them.length ? them[them.length - 1] : 0],
+      grim: ['Grim trigger', '$19.99 until the rival cuts once, then $15.99 forever', (me, them) => them.includes(1) ? 1 : 0],
+      coop: ['Always $19.99', 'Never undercut', () => 0],
+      cheat: ['Always $15.99', 'Undercut every round', () => 1],
       rand: ['Random', 'Flip a coin each round', () => Math.random() < .5 ? 0 : 1]
     };
     let mine = 'tft', theirs = 'cheat';
     const g = el('div', { class: 'gl-grid2' }); card.append(g);
     const left = el('div', { class: 'gl-side' }), right = el('div', { class: 'gl-side' }); g.append(left, right);
-    const c1 = GL.ctrl(left, 'Your strategy (Apple)'); GL.seg(c1, Object.keys(STRATS).map(k => [k, STRATS[k][0]]), mine, v => { mine = v; run(); });
-    const c2 = GL.ctrl(left, 'Rival’s strategy (Spotify)'); GL.seg(c2, Object.keys(STRATS).map(k => [k, STRATS[k][0]]), theirs, v => { theirs = v; run(); });
+    const c1 = GL.ctrl(left, 'Your strategy (Netflix)'); GL.seg(c1, Object.keys(STRATS).map(k => [k, STRATS[k][0]]), mine, v => { mine = v; run(); });
+    const c2 = GL.ctrl(left, 'Rival’s strategy (Max)'); GL.seg(c2, Object.keys(STRATS).map(k => [k, STRATS[k][0]]), theirs, v => { theirs = v; run(); });
     const again = el('button', { type: 'button', class: 'gl-btn', text: '↻ Replay 10 months' }); again.onclick = run;
     left.append(again);
     const rows = el('div'); right.append(rows);
@@ -131,33 +131,33 @@
       const pa = a.map((x, i) => P[x][b[i]][0]), pb = a.map((x, i) => P[x][b[i]][1]);
       const sum = v => v.reduce((s, x) => s + x, 0);
       rows.innerHTML = '';
-      const mk = (lab, arr, pay) => { rows.append(el('div', { class: 'gl-key', html: `<b>${lab}</b>` })); const r = el('div', { class: 'gl-rounds' }); arr.forEach((x, i) => r.append(el('div', { class: 'gl-round ' + (x ? 'x' : 'c'), title: x ? '$9.99' : '$14.99', text: (x ? 'L ' : 'H ') + fmt(pay[i], 1) }))); rows.append(r); };
+      const mk = (lab, arr, pay) => { rows.append(el('div', { class: 'gl-key', html: `<b>${lab}</b>` })); const r = el('div', { class: 'gl-rounds' }); arr.forEach((x, i) => r.append(el('div', { class: 'gl-round ' + (x ? 'x' : 'c'), title: x ? '$15.99' : '$19.99', text: (x ? 'L ' : 'H ') + fmt(pay[i], 0) }))); rows.append(r); };
       mk('You — ' + STRATS[mine][1], a, pa); mk('Rival — ' + STRATS[theirs][1], b, pb);
-      rows.append(el('p', { class: 'gl-key', text: 'H = $14.99 (cooperate), L = $9.99 (undercut); numbers are that month’s profit in $ millions.' }));
-      ro.set([['Your total profit (10 months)', '$' + fmt(sum(pa), 1) + 'M', true], ['Rival’s total profit', '$' + fmt(sum(pb), 1) + 'M'], ['Both always $14.99 (collusion)', '$100M each'], ['Both always $9.99 (one-shot Nash)', '$75M each']]);
+      rows.append(el('p', { class: 'gl-key', text: 'H = $19.99 (cooperate), L = $15.99 (undercut); numbers are that month’s profit in $ millions.' }));
+      ro.set([['Your total profit (10 months)', '$' + fmt(sum(pa), 0) + 'M', true], ['Rival’s total profit', '$' + fmt(sum(pb), 0) + 'M'], ['Both always $19.99 (collusion)', '$1,000M each'], ['Both always $15.99 (one-shot Nash)', '$750M each']]);
       const both = sum(pa) + sum(pb);
-      st.set(both >= 185 ? 'ok' : both <= 160 ? 'bad' : 'warn', both >= 185 ? 'Cooperation held: both kept the high price and earned close to the collusive profit.<small>In a repeated game, undercutting today invites retaliation tomorrow. Tit-for-tat (Hubbard) is easy to read, quick to punish and quick to forgive — Mang’s “signalling and updating” in action.</small>'
-        : both <= 160 ? 'A price war: both end up near the one-shot Nash outcome.<small>Against “always $9.99”, the best you can do is match it (punishment), which is what tit-for-tat and grim trigger do after month 1.</small>'
+      st.set(both >= 1850 ? 'ok' : both <= 1600 ? 'bad' : 'warn', both >= 1850 ? 'Cooperation held: both kept the high price and earned close to the collusive profit.<small>In a repeated game, undercutting today invites retaliation tomorrow. Tit-for-tat (Hubbard) is easy to read, quick to punish and quick to forgive — Mang’s “signalling and updating” in action.</small>'
+        : both <= 1600 ? 'A price war: both end up near the one-shot Nash outcome.<small>Against “always $15.99”, the best you can do is match it (punishment), which is what tit-for-tat and grim trigger do after month 1.</small>'
           : 'Mixed results: some months of cooperation, some of punishment.<small>Try tit-for-tat against tit-for-tat or grim trigger.</small>');
     }
     run();
   };
 
-  /* ── sequential game (Hubbard Figure 12.7: Apple and Dell) ── */
+  /* ── sequential game (Hubbard Figure 12.7: Samsung and Apple) ── */
   labs.sequential = function (host) {
     const card = el('div', { class: 'gl-lab' });
-    card.append(el('div', { class: 'gl-lab-head', html: '<h3>Sequential game: should Apple deter Dell?</h3><span class="gl-tag">Unit 10 · Textbook</span>' }));
+    card.append(el('div', { class: 'gl-lab-head', html: '<h3>Sequential game: should Samsung deter Apple?</h3><span class="gl-tag">Unit 10 · Textbook</span>' }));
     host.append(card);
-    /* payoffs = rates of return (Apple, Dell); Dell's "stay out" = the 15% it can earn elsewhere */
+    /* payoffs = rates of return (Samsung, Apple); Apple's "stay out" = the 15% it can earn elsewhere */
     const VERS = {
       deter: { name: 'Hubbard’s numbers', pay: { HE: [16, 16], HS: [30, 15], LE: [5, 5], LS: [20, 15] } },
-      nodeter: { name: 'What if $800 earns Apple only 14%?', pay: { HE: [16, 16], HS: [30, 15], LE: [5, 5], LS: [14, 15] } }
+      nodeter: { name: 'Solved Problem 12.3 numbers', pay: { HE: [10, 10], HS: [20, 15], LE: [24, 24], LS: [45, 15] } }
     };
-    const LAB = { H: 'Charge $1,000', L: 'Charge $800' };
+    const LAB = { H: 'Charge $1,800', L: 'Charge $1,500' };
     let ver = 'deter', choice = {}, step = 0;
     const top = el('div', { class: 'gl-ctrl' }); card.append(top);
     GL.seg(top, Object.keys(VERS).map(k => [k, VERS[k].name]), ver, v => { ver = v; choice = {}; step = 0; render(); });
-    top.append(el('p', { style: 'margin:8px 0 0;font-size:14px', html: '<b>Apple</b> prices its new laptop first ($1,000, or $800 to deter entry); <b>Dell</b> sees the price and decides to enter or stay out. Payoffs are rates of return <b>(Apple, Dell)</b>; each firm needs <b>15%</b> to break even, so Dell’s “stay out” is the 15% it can earn elsewhere. Solve by <b>backward induction</b>: start at the end.' }));
+    top.append(el('p', { style: 'margin:8px 0 0;font-size:14px', html: '<b>Samsung</b> prices its new foldable phone first ($1,800 or $1,500); <b>Apple</b> sees the price and decides to enter or stay out. Payoffs are rates of return <b>(Samsung, Apple)</b>; each firm needs <b>15%</b> to break even, so Apple’s “stay out” is the 15% it can earn elsewhere. Solve by <b>backward induction</b>: start at the end.' }));
     const g = el('div', { class: 'gl-grid2', style: 'margin-top:12px' }); card.append(g);
     const left = el('div'), right = el('div', { class: 'gl-side' }); g.append(left, right);
     const st = GL.status(right);
@@ -165,7 +165,7 @@
     right.append(reset);
     function render() {
       const P = VERS[ver].pay;
-      const W = 560, H = 330;
+      const W = 590, H = 330;
       const svg = GL.sv('svg', { viewBox: `0 0 ${W} ${H}`, class: 'gl-tree' });
       const nodes = { root: [70, 165], H: [270, 85], L: [270, 245] };
       const leaves = { HE: [470, 40], HS: [470, 130], LE: [470, 200], LS: [470, 290] };
@@ -183,23 +183,23 @@
       edge(nodes.H, leaves.HE, 'Enter', 'HE', pick2('H', 'HE')); edge(nodes.H, leaves.HS, 'Stay out', 'HS', pick2('H', 'HS'));
       edge(nodes.L, leaves.LE, 'Enter', 'LE', pick2('L', 'LE')); edge(nodes.L, leaves.LS, 'Stay out', 'LS', pick2('L', 'LS'));
       const node = (p, lab) => { svg.append(GL.sv('circle', { cx: p[0], cy: p[1], r: 9, fill: 'var(--acc)' })); const t = GL.sv('text', { x: p[0], y: p[1] + 28, 'text-anchor': 'middle' }); t.textContent = lab; svg.append(t); };
-      node(nodes.root, 'Apple'); node(nodes.H, 'Dell'); node(nodes.L, 'Dell');
+      node(nodes.root, 'Samsung'); node(nodes.H, 'Apple'); node(nodes.L, 'Apple');
       Object.keys(leaves).forEach(k => {
         const [x, y] = leaves[k]; const g2 = GL.sv('g', { class: 'pay' });
         const t = GL.sv('text', { x: x + 12, y: y + 5 }); t.textContent = `(${P[k][0]}%, ${P[k][1]}%${k[1] === 'S' ? '*' : ''})`;
         if (choice.H === k || choice.L === k) t.setAttribute('style', 'text-decoration:underline');
         g2.append(t); svg.append(g2);
       });
-      left.innerHTML = ''; left.append(svg, el('p', { class: 'gl-key', text: '* Dell stays out and earns its 15% elsewhere.' }));
+      left.innerHTML = ''; left.append(svg, el('p', { class: 'gl-key', text: '* Apple stays out and earns its 15% elsewhere.' }));
       const word = k => k[1] === 'E' ? 'enters' : 'stays out';
-      if (step === 0) st.set('', '<b>Step 1 (the end of the game):</b> click the branch <b>Dell</b> would choose after a <em>$1,000</em> price, then after an <em>$800</em> price. Dell compares the <em>second</em> number.');
+      if (step === 0) st.set('', '<b>Step 1 (the end of the game):</b> click the branch <b>Apple</b> would choose after a <em>$1,800</em> price, then after a <em>$1,500</em> price. Apple compares the <em>second</em> number.');
       else if (step === 1) {
         const ok = choice.H === best2.H && choice.L === best2.L;
-        st.set(ok ? 'ok' : 'warn', `${ok ? 'Right.' : 'Not quite — the green branches show Dell’s best replies.'} After $1,000 Dell <b>${word(best2.H)}</b> (${P[best2.H][1]}% vs ${P[best2.H === 'HE' ? 'HS' : 'HE'][1]}%); after $800 it <b>${word(best2.L)}</b>.<br><b>Step 2:</b> now click Apple’s best price, knowing those replies (compare the <em>first</em> numbers on the green branches).`);
+        st.set(ok ? 'ok' : 'warn', `${ok ? 'Right.' : 'Not quite — the green branches show Apple’s best replies.'} After $1,800 Apple <b>${word(best2.H)}</b> (${P[best2.H][1]}% vs ${P[best2.H === 'HE' ? 'HS' : 'HE'][1]}%); after $1,500 it <b>${word(best2.L)}</b>.<br><b>Step 2:</b> now click Samsung’s best price, knowing those replies (compare the <em>first</em> numbers on the green branches).`);
       } else {
         const ok = choice.root === best1;
         const r = P[best2[best1]];
-        st.set(ok ? 'ok' : 'warn', `${ok ? 'Right.' : 'Not quite.'} Apple compares ${P[best2.H][0]}% ($1,000 → Dell ${word(best2.H)}) with ${P[best2.L][0]}% ($800 → Dell ${word(best2.L)}) and charges <b>${best1 === 'H' ? '$1,000' : '$800'}</b>. Equilibrium: (${r[0]}%, ${r[1]}%).<small>${ver === 'deter' ? 'Apple’s dream outcome (30%) was never available: at $1,000 Dell always enters. A low price deters entry and that is worth it.' : 'Now keeping the price low earns Apple less than sharing the market at $1,000, so it accepts entry — Hubbard’s “Is deterring entry always a good idea?”'}</small>`);
+        st.set(ok ? 'ok' : 'warn', `${ok ? 'Right.' : 'Not quite.'} Samsung compares ${P[best2.H][0]}% ($1,800 → Apple ${word(best2.H)}) with ${P[best2.L][0]}% ($1,500 → Apple ${word(best2.L)}) and charges <b>${best1 === 'H' ? '$1,800' : '$1,500'}</b>. Equilibrium: (${r[0]}%, ${r[1]}%).<small>${ver === 'deter' ? 'Samsung’s dream outcome (30%) was never available: at $1,800 Apple always enters. A low price deters entry and that is worth it.' : 'Here the <em>high</em> price would deter Apple, but the low price grows the market so much that sharing it (24%) beats having it alone at $1,800 (20%). Hubbard’s “Is deterring entry always a good idea?” — no.'}</small>`);
       }
     }
     render();

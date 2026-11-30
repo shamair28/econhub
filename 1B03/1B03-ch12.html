@@ -23,6 +23,23 @@
   .payoff .br { display: inline-block; padding: 0 6px; border: 2px solid var(--acc); border-radius: 999px; }
   .payoff .pa { color: var(--info); } .payoff .pb { color: var(--danger); }
   .payoff caption { caption-side: bottom; font-size: 12.5px; color: var(--muted); padding-top: 4px; }
+  /* decision trees: inline SVG on tokens */
+  .gtree { display: block; width: 100%; max-width: 690px; height: auto; margin: 8px auto 2px; font-family: var(--font); }
+  .gtree text { fill: var(--text); font-size: 14px; font-weight: 600; }
+  .gtree { --gt-bg: var(--bg); }
+  .example .gtree { --gt-bg: var(--surface); }
+  .gtree .elab { fill: var(--text-2); font-size: 13px; font-weight: 750; paint-order: stroke; stroke: var(--gt-bg); stroke-width: 5px; stroke-linejoin: round; }
+  .page .table-wrap table.payoff th[rowspan] { vertical-align: middle; }
+  .gtree .edge { stroke: var(--border-strong); stroke-width: 2.2; }
+  .gtree .edge.cut { stroke-dasharray: 6 5; opacity: .6; }
+  .gtree .edge.best { stroke: var(--ok); stroke-width: 2.6; }
+  .gtree .edge.eq { stroke: var(--ok); stroke-width: 5; }
+  .gtree .gnode rect { fill: color-mix(in srgb, var(--acc) 14%, var(--surface)); stroke: var(--acc); stroke-width: 2; }
+  .gtree .gnode text { font-weight: 800; }
+  .gtree .gleaf rect { fill: var(--surface-2); stroke: var(--border); stroke-width: 1.5; }
+  .gtree .gleaf.eq rect { fill: color-mix(in srgb, var(--ok) 12%, var(--surface)); stroke: var(--ok); stroke-width: 2.5; }
+  .gtree .gleaf text { font-family: var(--mono); font-size: 13.5px; }
+  .answer-box .table-wrap table.payoff td { min-width: 120px; }
 </style>
 </head>
 <body class="lesson theme-sky" data-course="1B03" data-chapter="12">
@@ -34,7 +51,7 @@
   <header class="lesson-hero">
   <div class="course-tag">ECON 1B03 &nbsp;·&nbsp; Introductory Microeconomics</div>
   <h1 class="lesson-title">Chapter 12: Oligopoly: Firms in Less Competitive Markets</h1>
-  <p class="subtitle">Hubbard, O’Brien, Serletis &amp; Childs — Chapter 12 · Lecture Unit 10: Oligopoly (Lessons 10.1–10.4) · Week 10, Nov 16–20 | Estimated study time: ~3 hours</p>
+  <p class="subtitle">Hubbard, O’Brien, Serletis &amp; Childs — Chapter 12 · Lecture Unit 10: Oligopoly (Lessons 10.1–10.4) · Week 10, Nov 16–20 | Estimated study time: ~4½ hours</p>
   </header>
   <div class="objectives-box">
     <strong>Learning Objectives</strong>
@@ -43,9 +60,11 @@
       <li>Explain the four barriers to entry on Dr. Mang’s slides and why economies of scale relative to market demand decide how many firms an industry can hold</li>
       <li>Find an oligopolist’s profit-maximizing q and P (MR = MC), its markup, and its profit or loss, and explain why profits can last</li>
       <li>Explain mutual interdependence and use game-theory terms: conjecture, strategy, best response, dominant strategy, Nash equilibrium, dominant strategy equilibrium</li>
-      <li>Solve a payoff matrix by circling best responses, recognize a prisoner’s dilemma, and solve games with two Nash equilibria</li>
-      <li>Explain collusion and cartels and why they break down; describe how repeated games and price leadership change incentives</li>
-      <li>Solve a sequential game by backward induction and list the five competitive forces (Textbook)</li>
+      <li>Solve a payoff matrix by circling best responses, recognize a prisoner’s dilemma, and solve games with one-sided dominance or two Nash equilibria (including chicken)</li>
+      <li>Explain collusion and cartels and why they break down, including OPEC’s unequal members</li>
+      <li>Explain how repeated games, price-matching guarantees and price leadership let firms escape the dilemma (implicit collusion)</li>
+      <li>Solve sequential games by backward induction: entry deterrence (and when it isn’t worth it) and bargaining with credible and non-credible threats</li>
+      <li>Classify any game by pattern, and list the five competitive forces (Textbook)</li>
       <li>Describe oligopoly’s welfare effects: a bigger markup and deadweight loss than monopolistic competition, lasting profits and inequality, and Schumpeter’s innovation argument</li>
     </ul>
   </div>
@@ -56,12 +75,17 @@
       <li><a href="#sec2">Barriers to Entry</a></li>
       <li><a href="#sec3">Profit Maximization in an Oligopoly</a></li>
       <li><a href="#sec4">Strategic Behaviour and Game Theory</a></li>
-      <li><a href="#sec5">The Advertising Game: a Prisoner’s Dilemma</a></li>
+      <li><a href="#sec5">The Prisoner’s Dilemma: Advertising and Pricing Games</a></li>
       <li><a href="#sec6">Collusion and Cartels</a></li>
-      <li><a href="#sec7">Games Without Dominant Strategies</a></li>
-      <li><a href="#sec8">Sequential Games and the Five Competitive Forces</a></li>
-      <li><a href="#sec9">Welfare Effects of Oligopoly</a></li>
+      <li><a href="#sec7">Escaping the Dilemma: Repeated Games, Price Matching and Price Leadership</a></li>
+      <li><a href="#sec8">Games Without Dominant Strategies</a></li>
+      <li><a href="#sec9">Sequential Games: Deterring Entry</a></li>
+      <li><a href="#sec10">Sequential Games: Bargaining and Credible Threats</a></li>
+      <li><a href="#sec11">Game Types at a Glance: a Solving Checklist</a></li>
+      <li><a href="#sec12">The Five Competitive Forces</a></li>
+      <li><a href="#sec13">Welfare Effects of Oligopoly</a></li>
       <li><a href="#practice">Practice Problems</a></li>
+      <li><a href="#textbook">Textbook Problems, Worked</a></li>
       <li><a href="#summary">Chapter Summary</a></li>
     </ol>
   </nav>
@@ -116,8 +140,8 @@ have C₄ = 40%, but HHI = 10 × 10² = 1,000 (unconcentrated).</pre>
     </div>
     <div class="callout insight">
       <strong>Lesson map and sources</strong>
-      <strong>Lesson 10.1</strong> (oligopoly and profit maximization) → Sections 1–3 · <strong>Lesson 10.2</strong> (strategic behaviour) → Sections 4–5 · <strong>Lesson 10.3</strong> (game theory and firm behaviour) → Sections 6–7 · <strong>Lesson 10.4</strong> (welfare effects) → Section 9. Section 8 (sequential games, five forces) is textbook-only.<br><br>
-      Dr. Mang’s slides supply the barriers list, the Advertising and Front Page games, the game-theory vocabulary (including <em>conjecture</em> and <em>dominant strategy equilibrium</em>), the HHI bands and the innovation argument. Hubbard adds the Apple–Spotify pricing game, repeated games, price leadership, OPEC, the Apple–Dell entry game and the five competitive forces. Practise finding equilibria on the <a href="/1B03/graphs#oligopoly">Graph Lab’s Unit 10 matrices</a>.
+      <strong>Lesson 10.1</strong> (oligopoly and profit maximization) → Sections 1–3 · <strong>Lesson 10.2</strong> (strategic behaviour) → Sections 4–5 · <strong>Lesson 10.3</strong> (game theory and firm behaviour) → Sections 6–8 · <strong>Lesson 10.4</strong> (welfare effects) → Section 13. Sections 9–10 (sequential games) and 12 (five forces) are textbook-only; Section 11 pulls every game type together.<br><br>
+      Dr. Mang’s slides supply the barriers list, the Advertising and Front Page games, the game-theory vocabulary (including <em>conjecture</em> and <em>dominant strategy equilibrium</em>), the HHI bands and the innovation argument. Hubbard (current 5th Canadian eText) adds the Netflix–Max pricing game, repeated games and price matching (Domino’s–Pizza Hut), price leadership, OPEC, the Samsung–Apple entry game, Dell–TruImage bargaining and the five competitive forces. Every Chapter 12 homework problem is worked at the end of the page. Practise finding equilibria on the <a href="/1B03/graphs#oligopoly">Graph Lab’s Unit 10 matrices</a>.
     </div>
   </section>
 
@@ -191,23 +215,40 @@ Rival exits: d' = 180 − q → MR = 180 − 2q = 30 + q → q = 50, P = $130
     <div class="rule-card r1">
       <div class="rule-head">Mutual interdependence</div>
       <p>In an oligopoly a firm’s profit depends not just on its own decisions but also on the decisions of its rivals. <strong>When making any business decision, an oligopolist must consider how its rivals will react.</strong> Oligopolists behave more strategically than monopolistically competitive firms. <strong>Game theory</strong> is the tool economists use to predict the actions of agents in these situations.</p>
+      <p class="rule-example"><strong>Textbook:</strong> game theory is the study of how people decide when reaching their goals depends on what others do. It was developed in the 1940s by John von Neumann and Oskar Morgenstern. That’s why economists call oligopoly analysis “game theory” (Review Q 2.2): a firm’s payoff depends on its rivals’ moves, exactly like a player’s in chess or poker.</p>
     </div>
-    <h3>Game-theory vocabulary (Slides)</h3>
+    <h3>Every game has three parts (Textbook)</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Part</th><th>In a board game</th><th>In an oligopoly</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Rules</strong></td><td>Which moves are allowed</td><td>Laws (collusion is illegal) plus things the firm can’t change in the short run, like its production function</td></tr>
+        <tr><td><strong>Strategies</strong></td><td>The plans players use to win</td><td>A <strong>business strategy</strong>: the actions a firm takes to reach a goal, like a price, an ad budget or an output level</td></tr>
+        <tr><td><strong>Payoffs</strong></td><td>Who wins and by how much</td><td>The <strong>profit</strong> each firm earns from the combination of strategies everyone chose</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Game-theory vocabulary</h3>
     <div class="table-wrap"><table>
       <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
       <tbody>
-        <tr><td><strong>Conjecture</strong></td><td>An assumption one player makes about the behaviour of a competitor.</td></tr>
+        <tr><td><strong>Conjecture</strong> (Slides)</td><td>An assumption one player makes about the behaviour of a competitor.</td></tr>
         <tr><td><strong>Strategy</strong></td><td>A choice made from a selection of possible actions.</td></tr>
-        <tr><td><strong>Best response</strong></td><td>The choice that maximizes profit given an assumption about what the competitor will do.</td></tr>
+        <tr><td><strong>Best response</strong> (Slides)</td><td>The choice that maximizes profit given an assumption about what the competitor will do.</td></tr>
         <tr><td><strong>Dominant strategy</strong></td><td>A choice that maximizes profit regardless of what competitors do (the best response to <em>every</em> scenario).</td></tr>
-        <tr><td><strong>Nash equilibrium</strong></td><td>Both players choose a best response: each is satisfied with its own choice after seeing the opponent’s.</td></tr>
-        <tr><td><strong>Dominant strategy equilibrium</strong></td><td>Both players play a dominant strategy. Dominant strategies don’t always exist, so this outcome doesn’t occur in every game.</td></tr>
+        <tr><td><strong>Nash equilibrium</strong></td><td>Both players choose a best response: each is satisfied with its own choice after seeing the opponent’s. Textbook: each firm picks its best strategy given the strategies the others chose, so no one can gain by changing alone. Named after John Nash.</td></tr>
+        <tr><td><strong>Dominant strategy equilibrium</strong> (Slides)</td><td>Both players play a dominant strategy. Dominant strategies don’t always exist, so this outcome doesn’t occur in every game.</td></tr>
         <tr><td><strong>Payoff matrix</strong> (Textbook)</td><td>A table showing each firm’s payoff from every combination of strategies.</td></tr>
+        <tr><td><strong>Cooperative equilibrium</strong> (Textbook)</td><td>Players cooperate to increase their <em>mutual</em> payoff (both charge the high price).</td></tr>
+        <tr><td><strong>Noncooperative equilibrium</strong> (Textbook)</td><td>Each player pursues its own self-interest (both undercut).</td></tr>
+        <tr><td><strong>Collusion</strong> / <strong>cartel</strong></td><td>Collusion: an agreement among firms to charge the same price or otherwise not compete. Cartel: a group of firms that collude by agreeing to <strong>restrict output</strong> to raise prices and profits.</td></tr>
+        <tr><td><strong>Explicit vs implicit collusion</strong> (Textbook)</td><td>Explicit: the firms actually communicate and agree (illegal). Implicit: no agreement, but signals such as price leadership or price-matching promises keep prices high (a legal grey area).</td></tr>
+        <tr><td><strong>Price leadership</strong> (Textbook)</td><td>One firm announces a price change and the others match it.</td></tr>
+        <tr><td><strong>Sequential game · decision tree</strong> (Textbook)</td><td>One firm moves first and the other responds; drawn as a tree of decision nodes and solved backward.</td></tr>
+        <tr><td><strong>Subgame-perfect equilibrium</strong> (Textbook)</td><td>A Nash equilibrium in which no player could do better by changing its decision at <em>any</em> decision node. It throws out equilibria that rest on threats that aren’t credible (Section 10).</td></tr>
       </tbody>
     </table></div>
     <div class="callout warning">
       <strong>Vocabulary Trap — every dominant strategy equilibrium is a Nash equilibrium, not the other way round</strong>
-      A dominant strategy is a best response to <em>everything</em>, so if both play one, both are best-responding: Nash. But a Nash equilibrium only needs each player to best-respond to what the other <em>actually</em> does. The Front Page game (Section 7) has two Nash equilibria and no dominant strategies at all.
+      A dominant strategy is a best response to <em>everything</em>, so if both play one, both are best-responding: Nash. But a Nash equilibrium only needs each player to best-respond to what the other <em>actually</em> does. The Front Page game (Section 8) has two Nash equilibria and no dominant strategies at all.
     </div>
     <div class="callout tip">
       <strong>Memory Aid — the circle method</strong>
@@ -219,19 +260,23 @@ Rival exits: d' = 180 − q → MR = 180 − 2q = 30 + q → q = 50, P = $130
       </ol>
       Self-test: in a 2 × 2 game, how many circles do you draw in total? (Four: two for each player, one per rival choice, unless there’s a tie.)
     </div>
+    <div class="callout warning">
+      <strong>Reading Hubbard’s matrices — which number is whose?</strong>
+      The textbook splits each cell diagonally: the <strong>column</strong> firm’s payoff sits in the upper (orange) triangle and the <strong>row</strong> firm’s in the lower (grey) one. On this page every cell lists both firms by name, row player first. On a test, label each number before you circle anything: most wrong answers on payoff matrices come from comparing the wrong player’s payoffs.
+    </div>
   </section>
 
   <section id="sec5">
     <div class="section-number">Section 5</div>
-    <h2>The Advertising Game: a Prisoner’s Dilemma</h2>
-    <p>Two duopolists each choose a <strong>Low</strong> or <strong>High</strong> advertising budget. If they choose the same budget, they split the market evenly. If one goes High and the other Low, the High spender gets most of the customers. Profits in $ millions (A’s first, B’s second):</p>
+    <h2>The Prisoner’s Dilemma: Advertising and Pricing Games</h2>
+    <p>Two duopolists each choose a <strong>Low</strong> or <strong>High</strong> advertising budget. If they choose the same budget, they split the market evenly. If one goes High and the other Low, the High spender gets most of the customers. Profits in $ millions:</p>
     <div class="table-wrap"><table class="payoff">
-      <tr><th></th><th></th><th colspan="2" class="pb">Firm B</th></tr>
-      <tr><th></th><th></th><th class="pb">Low budget</th><th class="pb">High budget</th></tr>
-      <tr><th class="pa" rowspan="2">Firm A</th><th class="pa">Low budget</th><td><span class="pa">A: $10m</span> · <span class="pb">B: $10m</span></td><td><span class="pa">A: $5m</span> · <span class="pb br">B: $12m</span></td></tr>
-      <tr><th class="pa">High budget</th><td><span class="pa br">A: $12m</span> · <span class="pb">B: $5m</span></td><td class="ne"><span class="pa br">A: $7m</span> · <span class="pb br">B: $7m</span></td></tr>
-      <caption>Dr. Mang’s Advertising Game (Lesson 10.2). Circles = best responses; green = Nash equilibrium.</caption>
-    </table></div>
+<tr><th></th><th></th><th colspan="2" class="pb">Firm B</th></tr>
+<tr><th></th><th></th><th class="pb">Low budget</th><th class="pb">High budget</th></tr>
+<tr><th class="pa" rowspan="2">Firm A</th><th class="pa">Low budget</th><td><span class="pa">A: $10m</span> · <span class="pb">B: $10m</span></td><td><span class="pa">A: $5m</span> · <span class="pb br">B: $12m</span></td></tr>
+<tr><th class="pa">High budget</th><td><span class="pa br">A: $12m</span> · <span class="pb">B: $5m</span></td><td class="ne"><span class="pa br">A: $7m</span> · <span class="pb br">B: $7m</span></td></tr>
+<caption>Dr. Mang’s Advertising Game (Lesson 10.2). Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
     <div class="example">
       <div class="example-label">Worked Example 3 — Solving the Advertising Game</div>
       <blockquote>Find each firm’s best responses, any dominant strategies, and the equilibrium.</blockquote>
@@ -253,13 +298,57 @@ But (Low, Low) would give $10m each: both are worse off.</pre>
     <div class="rule-card r3">
       <div class="rule-head">Prisoner’s dilemma (Textbook)</div>
       <p>A game where pursuing dominant strategies results in <strong>noncooperation that leaves everyone worse off</strong>. The outcome is a <strong>noncooperative equilibrium</strong>; the better outcome where the players cooperate to increase their mutual payoff is a <strong>cooperative equilibrium</strong>.</p>
-      <p class="rule-example">Hubbard’s version (Figure 12.3): Apple and Spotify each charge $14.99 or $9.99 for streaming. Both at $14.99 → $10m each; one undercuts → $15m for the undercutter, $5m for the other; both at $9.99 → $7.5m each. Charging $9.99 is dominant for both, so they end up at $7.5m instead of $10m.</p>
+      <p class="rule-example">The name comes from two suspects questioned in separate rooms. Each is offered a lighter sentence for confessing and testifying against the other. Confessing is each one’s dominant strategy, so both confess and both serve time, though they’d have gone free (or nearly) by both staying silent. Textbook Problem 2.5 has you build this matrix.</p>
+    </div>
+    <h3>Hubbard’s pricing game: Netflix vs Max</h3>
+    <p>The current eText’s duopoly: Netflix and Max (Warner Bros. Discovery) are the only two streaming services, and each charges $19.99 or $15.99 a month. Profits in $ millions per month:</p>
+    <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Netflix</th></tr>
+<tr><th></th><th></th><th class="pb">$19.99</th><th class="pb">$15.99</th></tr>
+<tr><th class="pa" rowspan="2">Max</th><th class="pa">$19.99</th><td><span class="pa">Max: $100m</span> · <span class="pb">Netflix: $100m</span></td><td><span class="pa">Max: $50m</span> · <span class="pb br">Netflix: $150m</span></td></tr>
+<tr><th class="pa">$15.99</th><td><span class="pa br">Max: $150m</span> · <span class="pb">Netflix: $50m</span></td><td class="ne"><span class="pa br">Max: $75m</span> · <span class="pb br">Netflix: $75m</span></td></tr>
+<caption>Hubbard Figure 12.3 (current eText): monthly streaming profit. Max picks the row, Netflix the column. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
+    <div class="example">
+      <div class="example-label">Worked Example 4 — Netflix vs Max (Hubbard Figure 12.3)</div>
+      <blockquote>Does either firm have a dominant strategy? What is the Nash equilibrium, and is it a prisoner’s dilemma?</blockquote>
+      <pre>Netflix (compare Netflix’s payoffs across each row):
+  if Max charges $19.99: $15.99 → 150  vs  $19.99 → 100   → $15.99
+  if Max charges $15.99: $15.99 →  75  vs  $19.99 →  50   → $15.99
+  → $15.99 is Netflix’s dominant strategy; Max’s is the same
+
+Nash equilibrium: both charge $15.99 → $75m each (noncooperative)
+Both at $19.99 would pay $100m each (cooperative, but not an equilibrium)
+→ dominant strategies leave both worse off: a prisoner’s dilemma</pre>
+    </div>
+    <div class="callout danger">
+      <strong>Don’t Let This Happen to You — it isn’t fear (Textbook)</strong>
+      It’s tempting to say each firm charges $15.99 <em>because it’s afraid</em> the other will undercut it. Wrong reason. Even if Netflix <em>knew for certain</em> that Max would charge $19.99, Netflix would still charge $15.99: $150m beats $100m. That is what “dominant” means: best <em>whatever</em> the rival does. So assuming the other player will cooperate doesn’t make the dilemma go away (Textbook Problem 2.7); it makes cheating even more tempting.
+    </div>
+    <div class="example">
+      <div class="example-label">Worked Example 5 — Big-budget series (Hubbard Solved Problem 12.2)</div>
+      <blockquote>Original series like <em>Stranger Things</em> cost over $10 million an episode. Both services talk about making fewer, cheaper series, but each keeps spending. Using the hypothetical profits below ($m per month), will each firm keep its high-cost series? Is there a Nash equilibrium?</blockquote>
+      <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Netflix</th></tr>
+<tr><th></th><th></th><th class="pb">Reduce series</th><th class="pb">Maintain series</th></tr>
+<tr><th class="pa" rowspan="2">Max</th><th class="pa">Reduce series</th><td><span class="pa">Max: $70m</span> · <span class="pb">Netflix: $70m</span></td><td><span class="pa">Max: $40m</span> · <span class="pb br">Netflix: $90m</span></td></tr>
+<tr><th class="pa">Maintain series</th><td><span class="pa br">Max: $90m</span> · <span class="pb">Netflix: $40m</span></td><td class="ne"><span class="pa br">Max: $50m</span> · <span class="pb br">Netflix: $50m</span></td></tr>
+<caption>Hubbard Solved Problem 12.2: big-budget original series. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
+      <pre>Netflix: if Max reduces  → maintain 90 vs reduce 70 → maintain
+         if Max maintains → maintain 50 vs reduce 40 → maintain
+→ maintaining is dominant for Netflix, and (by symmetry) for Max
+
+Nash equilibrium: both maintain → $50m each
+Both reduce would give $70m each → another prisoner’s dilemma</pre>
+      <p>Same structure as Mang’s Advertising Game: spending that mostly steals rivals’ customers. Textbook Problem 2.8 (Coca-Cola vs PepsiCo advertising) is this game with new numbers.</p>
     </div>
     <div class="callout tip">
       <strong>Memory Aid — spotting a prisoner’s dilemma: “Both dominant, both sorry”</strong>
       Both players have a dominant strategy, <em>and</em> the cell they land in is worse for both than another cell.
       <ul class="body-list">
-        <li><strong>Trap:</strong> a game with a dominant strategy isn’t automatically a prisoner’s dilemma. The equilibrium must leave both players worse off than some other outcome.</li>
+        <li><strong>Trap:</strong> a game with a dominant strategy isn’t automatically a prisoner’s dilemma. The equilibrium must leave both players worse off than some other outcome (OPEC in Section 6 has two dominant strategies and isn’t one).</li>
+        <li><strong>Pattern:</strong> in every prisoner’s dilemma the payoffs rank <strong>T</strong>emptation &gt; <strong>R</strong>eward &gt; <strong>P</strong>unishment &gt; <strong>S</strong>ucker (Netflix: 150 &gt; 100 &gt; 75 &gt; 50). “<strong>T-R-P-S</strong>: Tempted, Rewarded, Punished, Suckered.”</li>
       </ul>
       Self-test: why can’t the two firms simply agree to stay Low? (That’s collusion: illegal, and each still gains by cheating. See Section 6.)
     </div>
@@ -271,7 +360,7 @@ But (Low, Low) would give $10m each: both are worse off.</pre>
     <p>The firms would clearly prefer not to compete: keep prices high and don’t undercut to steal customers, keep advertising low, pay low wages and don’t bid for each other’s workers.</p>
     <div class="rule-card r1">
       <div class="rule-head">Collusion and cartels (Slides, Lesson 10.3)</div>
-      <p>When firms coordinate their actions to raise prices above the competitive level or cut costs below the competitive level, it’s <strong>collusion</strong>. Firms participating are a <strong>trust</strong> or a <strong>cartel</strong>. Collusion is <strong>illegal</strong> in developed countries because it harms consumers, workers or both. Antitrust laws have been enforced since the late 19th century (Canada’s first, 1889, is the oldest in the Western world — see Ch. 13).</p>
+      <p>When firms coordinate their actions to raise prices above the competitive level or cut costs below the competitive level, it’s <strong>collusion</strong>. Firms participating are a <strong>trust</strong> or a <strong>cartel</strong>. Collusion is <strong>illegal</strong> in developed countries because it harms consumers, workers or both. Antitrust laws have been enforced since the late 19th century (Canada’s first, 1889, is the oldest in the Western world — see Ch. 13). Textbook: governments can fine colluding firms and jail the managers involved.</p>
     </div>
     <div class="rule-card r3">
       <div class="rule-head">Why collusion doesn’t work</div>
@@ -281,36 +370,105 @@ But (Low, Low) would give $10m each: both are worse off.</pre>
         <li><strong>Confession brings lesser penalties</strong>, so individual managers or employees have an incentive to report the cartel to competition authorities. <strong>Whistleblower legislation</strong> protects employees who report illegal activity.</li>
       </ul>
     </div>
-    <h3>How firms escape the dilemma legally (Textbook)</h3>
-    <ul class="body-list">
-      <li><strong>Repeated games.</strong> Most business “games” are played over and over. Cheating today invites <strong>retaliation</strong> tomorrow, so the losses from not cooperating are bigger than in a one-shot game. Hubbard’s pizza example: Domino’s and Pizza Hut choosing $12 or $10 every day. A simple retaliation strategy is <strong>tit-for-tat</strong>: cooperate first, then copy whatever the rival did last round. Mang’s version: in a repeated game, players can <strong>learn</strong> from their opponent’s actions and <strong>send signals</strong> through their own.</li>
-      <li><strong>Price leadership</strong> (implicit collusion): one firm announces a price change and the others match it (GM, Ford and Chrysler in the 1970s). No explicit agreement, so it’s harder to prosecute.</li>
-      <li><strong>Price-matching guarantees</strong> (Unit 11, Lesson 11.3): if every rival promises to match any lower price, undercutting wins no customers, so high prices become stable.</li>
-    </ul>
-    <div class="callout insight">
-      <strong>OPEC: a cartel that keeps cracking (Textbook)</strong>
-      OPEC members agree on production quotas to keep oil prices high, but each member gains by quietly producing more than its quota. When too many cheat, prices fall. Members with very different sizes and reserves (Saudi Arabia vs smaller producers) find it especially hard to agree. That’s why oil prices swing so much.
-    </div>
     <div class="callout tip">
       <strong>Memory Aid — cartels crack because of “CFW”</strong>
       <strong>C</strong>heat (each firm’s best response) · <strong>F</strong>irst to leave wins · <strong>W</strong>histleblowers get lighter penalties.
       Self-test: in the Advertising Game, if both firms agree to go Low, what is A’s payoff from secretly going High? ($12m instead of $10m: the incentive to cheat.)
     </div>
+    <h3>OPEC: a cartel with unequal members (Textbook)</h3>
+    <p>OPEC’s members (13 in 2023) own over 75% of the world’s proven oil reserves but produce only about 40% of each year’s oil. They meet and set <strong>quotas</strong> to hold output below the competitive level. OPEC pushed prices up sharply in the mid-1970s and early 1980s (under $3 a barrel in 1972, over $39 by 1980), but it has struggled to keep them there: members exceed their quotas, and fracking has raised Canadian and US output. Hubbard’s simplified two-member version:</p>
+    <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Nigeria</th></tr>
+<tr><th></th><th></th><th class="pb">Low output</th><th class="pb">High output</th></tr>
+<tr><th class="pa" rowspan="2">Saudi Arabia</th><th class="pa">Low output</th><td><span class="pa br">Saudi: $100m</span> · <span class="pb">Nigeria: $10m</span></td><td class="ne"><span class="pa br">Saudi: $75m</span> · <span class="pb br">Nigeria: $15m</span></td></tr>
+<tr><th class="pa">High output</th><td><span class="pa">Saudi: $80m</span> · <span class="pb">Nigeria: $7m</span></td><td><span class="pa">Saudi: $60m</span> · <span class="pb br">Nigeria: $10m</span></td></tr>
+<caption>Hubbard Figure 12.6: OPEC with unequal members. Low output = keep to the quota; daily profit. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
+    <div class="example">
+      <div class="example-label">Worked Example 6 — Saudi Arabia and Nigeria (Hubbard Figure 12.6)</div>
+      <blockquote>Find each country’s dominant strategy and the equilibrium. Why does OPEC “sort of” work?</blockquote>
+      <pre>Saudi Arabia (compare down each column):
+  if Nigeria Low:  Low 100 vs High 80 → Low
+  if Nigeria High: Low  75 vs High 60 → Low   → Low is DOMINANT
+Nigeria (compare across each row):
+  if Saudi Low:  High 15 vs Low 10 → High
+  if Saudi High: High 10 vs Low  7 → High    → High is DOMINANT
+
+Equilibrium: Saudi Arabia keeps its quota, Nigeria produces flat out
+  → (Low, High) = $75m, $15m</pre>
+      <p>Saudi Arabia is so big that its own output moves the world price, so restricting output pays <em>even if others cheat</em>. Nigeria’s output barely moves the price, so it free-rides on Saudi restraint. Both have dominant strategies, but they aren’t the “both sorry” kind: this is <strong>not</strong> a prisoner’s dilemma. Because the game is repeated, Saudi Arabia occasionally floods the market on purpose to punish quota-breakers.</p>
+    </div>
+    <div class="callout insight">
+      <strong>Why members with different sizes struggle to agree</strong>
+      A cartel works only if every member restricts output, but the gain from restricting is concentrated on the largest producer. Small members gain from the high price without paying for it. Textbook Problem 2.17 (the Ghana–Ivory Coast cocoa cartel) asks the same question: if one member cuts output, should the other cut too or expand?
+    </div>
   </section>
 
   <section id="sec7">
     <div class="section-number">Section 7</div>
-    <h2>Games Without Dominant Strategies</h2>
-    <p>Two local newspapers decide each day whether their front-page story is about <strong>Politics</strong> or <strong>Business</strong>. More readers prefer politics. Readers in thousands (A’s first, B’s second):</p>
-    <div class="table-wrap"><table class="payoff">
-      <tr><th></th><th></th><th colspan="2" class="pb">Newspaper B</th></tr>
-      <tr><th></th><th></th><th class="pb">Politics</th><th class="pb">Business</th></tr>
-      <tr><th class="pa" rowspan="2">Newspaper A</th><th class="pa">Politics</th><td><span class="pa">A: 50</span> · <span class="pb">B: 50</span></td><td class="ne"><span class="pa br">A: 100</span> · <span class="pb br">B: 70</span></td></tr>
-      <tr><th class="pa">Business</th><td class="ne"><span class="pa br">A: 70</span> · <span class="pb br">B: 100</span></td><td><span class="pa">A: 35</span> · <span class="pb">B: 35</span></td></tr>
-      <caption>Dr. Mang’s Front Page Game (Lesson 10.3). Two Nash equilibria (green).</caption>
-    </table></div>
+    <h2>Escaping the Dilemma: Repeated Games, Price Matching and Price Leadership</h2>
+    <p>The one-shot prisoner’s dilemma predicts cooperation always fails, yet firms often avoid price wars. The textbook’s explanation: most business games are <strong>repeated</strong>. In a <strong>repeated game</strong> the losses from not cooperating pile up every period, and players can <strong>retaliate</strong> against a rival that doesn’t cooperate. That gives firms a much stronger incentive to cooperate (Mang: players <strong>learn</strong> from their opponent’s actions and <strong>signal</strong> through their own).</p>
     <div class="example">
-      <div class="example-label">Worked Example 4 — The Front Page Game</div>
+      <div class="example-label">Worked Example 7 — Domino’s vs Pizza Hut (Hubbard Figure 12.4)</div>
+      <blockquote>The only two pizza places in a small town each charge $12 or $10 for a large pepperoni, every day. (a) Solve the one-day game. (b) Both then advertise that they will match any competitor’s price. Solve the new game.</blockquote>
+      <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Pizza Hut</th></tr>
+<tr><th></th><th></th><th class="pb">$12</th><th class="pb">$10</th></tr>
+<tr><th class="pa" rowspan="2">Domino’s</th><th class="pa">$12</th><td><span class="pa">D: $500</span> · <span class="pb">PH: $500</span></td><td><span class="pa">D: $250</span> · <span class="pb br">PH: $750</span></td></tr>
+<tr><th class="pa">$10</th><td><span class="pa br">D: $750</span> · <span class="pb">PH: $250</span></td><td class="ne"><span class="pa br">D: $350</span> · <span class="pb br">PH: $350</span></td></tr>
+<caption>Panel (a): no price-matching offer. Daily profit. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
+      <pre>(a) Each firm: if rival $12 → $10 (750 &gt; 500); if rival $10 → $10 (350 &gt; 250)
+    → $10 is dominant for both; equilibrium ($10, $10) = $350 a day each
+    → a prisoner’s dilemma: $150 a day less than ($12, $12)
+    Over a year that’s 150 × 365 ≈ $55,000 each. Big losses → big incentive to cooperate.</pre>
+      <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Pizza Hut</th></tr>
+<tr><th></th><th></th><th class="pb">$12</th><th class="pb">$10</th></tr>
+<tr><th class="pa" rowspan="2">Domino’s</th><th class="pa">$12</th><td class="ne"><span class="pa br">D: $500</span> · <span class="pb br">PH: $500</span></td><td><span class="pa br">D: $350</span> · <span class="pb">PH: $350</span></td></tr>
+<tr><th class="pa">$10</th><td><span class="pa">D: $350</span> · <span class="pb br">PH: $350</span></td><td class="ne"><span class="pa br">D: $350</span> · <span class="pb br">PH: $350</span></td></tr>
+<caption>Panel (b): both advertise “we match any competitor’s price”. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
+      <pre>(b) Undercutting can no longer steal customers: a $10 price is matched
+    automatically, so any cell with a $10 in it pays $350 each.
+    Each firm: if rival $12 → $12 (500 &gt; 350); if rival $10 → a tie (350 = 350)
+    → $12 is never worse and sometimes better: weakly dominant
+    Equilibrium (Hubbard): ($12, $12) = $500 a day each</pre>
+      <p class="footer-note">Strictly, ($10, $10) is also marked green: at that cell neither firm gains by moving alone, because a lone price rise still earns only $350. But each firm loses nothing by raising its price, and both gain if both do, so Hubbard (and any test) treats ($12, $12) as the outcome.</p>
+    </div>
+    <div class="callout warning">
+      <strong>Vocabulary Trap — price-matching guarantees sound pro-consumer but can raise prices</strong>
+      A “we’ll match any lower price” ad is a <strong>signal</strong> and an <strong>enforcement mechanism</strong>: it promises automatic retaliation, so undercutting is pointless. Each firm stops cutting and both keep the high price. Game theory says these ads can <strong>hurt</strong> consumers by allowing <strong>implicit collusion</strong>. No meeting, no agreement, so it’s legal. Textbook Problems 2.11 (Best Buy) and 2.12 (Walmart) test exactly this.
+    </div>
+    <div class="rule-card r2">
+      <div class="rule-head">Price leadership: implicit collusion (Textbook)</div>
+      <p>One firm announces a price change and the others match it. GM did this each fall through the 1970s, with Ford and Chrysler following; some construction firms do it when bidding on government projects (sometimes sliding into <em>illegal</em> explicit collusion: taking turns winning contracts at prearranged prices).</p>
+      <p class="rule-example"><strong>Price leadership in the beer market (Apply the Concept):</strong> Anheuser-Busch InBev announces prices each late summer and MillerCoors usually matches. A study of 2001–2011 found industry profits 17% above the competitive level in 2007 and 22% above after the 2008 Miller–Coors merger. Consumers lost more surplus than producers gained (154% and 170% of the producer gain): the difference is <strong>deadweight loss</strong>. Price leadership is usually legal unless the leader coerces the others or there’s evidence of an agreement. Regulators also find it hard to tell from independent firms responding to the same cost shock (Problem 2.16).</p>
+    </div>
+    <div class="callout insight">
+      <strong>Retaliation strategies (not in Hubbard’s current eText)</strong>
+      Two classic repeated-game strategies you can try in the <a href="/1B03/graphs#oligopoly">Graph Lab’s repeated pricing game</a>: <strong>tit-for-tat</strong> (cooperate first, then copy whatever the rival did last round) and <strong>grim trigger</strong> (cooperate until the rival cheats once, then never cooperate again). Both make cheating unprofitable when the game goes on long enough. Cooperation unravels when the game has a <strong>known end</strong>, or when the <strong>players keep changing</strong>, so no one is around to be punished. Textbook Problem 2.10 (the WWI Christmas Truce, and why officers rotated troops) is about exactly that.
+    </div>
+    <div class="callout tip">
+      <strong>Memory Aid — three legal ways out of the dilemma: “Repeat, Match, Follow”</strong>
+      <strong>Repeat</strong> the game (retaliation becomes possible) · <strong>Match</strong> rivals’ prices (undercutting gains nothing) · <strong>Follow</strong> the leader (price leadership). All three are <em>implicit</em> collusion; agreeing out loud is explicit collusion and illegal.
+      Self-test: in a Walmart store, the manager’s assistant proposes cutting the PlayStation 5 from $490 to $440 to steal Best Buy’s customers. What does game theory say? (Rivals retaliate, everyone ends up at $440 with lower profit; in a repeated game, keep $490: Hubbard’s “Economics in Your Life”.)
+    </div>
+  </section>
+
+  <section id="sec8">
+    <div class="section-number">Section 8</div>
+    <h2>Games Without Dominant Strategies</h2>
+    <p>Two local newspapers decide each day whether their front-page story is about <strong>Politics</strong> or <strong>Business</strong>. More readers prefer politics. Readers in thousands:</p>
+    <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Newspaper B</th></tr>
+<tr><th></th><th></th><th class="pb">Politics</th><th class="pb">Business</th></tr>
+<tr><th class="pa" rowspan="2">Newspaper A</th><th class="pa">Politics</th><td><span class="pa">A: 50</span> · <span class="pb">B: 50</span></td><td class="ne"><span class="pa br">A: 100</span> · <span class="pb br">B: 70</span></td></tr>
+<tr><th class="pa">Business</th><td class="ne"><span class="pa br">A: 70</span> · <span class="pb br">B: 100</span></td><td><span class="pa">A: 35</span> · <span class="pb">B: 35</span></td></tr>
+<caption>Dr. Mang’s Front Page Game (Lesson 10.3), readers in 000s. Two Nash equilibria. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
+    <div class="example">
+      <div class="example-label">Worked Example 8 — The Front Page Game</div>
       <blockquote>Find each paper’s best responses. Does either have a dominant strategy? Find every Nash equilibrium.</blockquote>
       <pre>Newspaper A:
   if B runs Politics: Business (70) beats Politics (50) → Business
@@ -328,61 +486,224 @@ Cells with both payoffs circled:
       <strong>Signalling and updating (Slides)</strong>
       Played only once, a game without dominant strategies gives no chance to learn what your opponent will do. Repeated, players can <strong>learn</strong> from each other’s actions and <strong>signal</strong> through their own (a paper that runs politics every day signals “that’s our beat”). Rational players use all the information available.
     </div>
+    <h3>One player dominant, one not</h3>
+    <p>A game can also be lopsided: one player has a dominant strategy and the other doesn’t. Then the second player can <strong>predict</strong> the first player’s move (a safe conjecture, since a dominant strategy is played no matter what) and best-respond to it. Textbook Problem 2.15 (Microsoft vs Apple) and the changed OPEC game in Problem 3.7 work this way.</p>
+    <h3>The game of chicken</h3>
+    <p>Two drivers speed toward each other. Whoever swerves is the “chicken”; if neither swerves, they crash. Like the Front Page game there are <strong>two Nash equilibria</strong> (one swerves, the other doesn’t) and no dominant strategy, but here the clash is a disaster for both. Business version: two firms in a price war (Problem 3.5: Sony and Microsoft pricing their consoles at $499), each hoping the other will back down first.</p>
+    <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Driver B</th></tr>
+<tr><th></th><th></th><th class="pb">Swerve</th><th class="pb">Straight</th></tr>
+<tr><th class="pa" rowspan="2">Driver A</th><th class="pa">Swerve</th><td><span class="pa">A: 0</span> · <span class="pb">B: 0</span></td><td class="ne"><span class="pa br">A: −1</span> · <span class="pb br">B: 1</span></td></tr>
+<tr><th class="pa">Straight</th><td class="ne"><span class="pa br">A: 1</span> · <span class="pb br">B: −1</span></td><td><span class="pa">A: −10</span> · <span class="pb">B: −10</span></td></tr>
+<caption>A game of chicken (illustrative payoffs). Two Nash equilibria, and the worst cell is the one where nobody backs down. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>
+    <div class="callout tip">
+      <strong>Memory Aid — no dominant strategy? “Predict, then pick”</strong>
+      If the rival has a dominant strategy, <strong>predict</strong> it and <strong>pick</strong> your best response. If neither has one, circle everything: there may be two equilibria (Front Page, chicken), and history, signals or who moves first decides which one happens.
+    </div>
   </section>
 
-  <section id="sec8">
-    <div class="section-number">Section 8</div>
-    <h2>Sequential Games and the Five Competitive Forces</h2>
-    <p>Textbook only (Hubbard 12.3–12.4). So far both players moved at the same time. In a <strong>sequential game</strong> one firm moves first and the other responds. We draw it as a <strong>decision tree</strong> and solve it <strong>backward</strong>: work out the last mover’s best choice at each node first, then the first mover chooses knowing those responses.</p>
+  <section id="sec9">
+    <div class="section-number">Section 9</div>
+    <h2>Sequential Games: Deterring Entry</h2>
+    <p>Textbook only (Hubbard 12.3). So far both players moved at the same time. In a <strong>sequential game</strong> one firm moves first and the other responds after seeing that move. We draw it as a <strong>decision tree</strong>: boxes are <strong>decision nodes</strong> (who chooses), arrows are the choices, and the <strong>terminal nodes</strong> at the right show the payoffs. Solve it <strong>backward</strong>: find the last mover’s best choice at each of its nodes first, then let the first mover choose knowing those replies.</p>
     <div class="example">
-      <div class="example-label">Worked Example 5 — Apple Deters Dell (Hubbard Figure 12.7)</div>
-      <blockquote>Apple is launching a thin, light laptop and picks a price ($1,000 or $800). Dell then decides whether to enter. Each firm needs a 15% return to break even. Rates of return: $1,000 + Dell enters → 16% each; $1,000 + no entry → Apple 30%; $800 + Dell enters → 5% each; $800 + no entry → Apple 20%.</blockquote>
-      <pre>Step 1 — Dell (the last mover):
-  after $1,000: enter → 16% &gt; 15% needed → ENTER
-  after $800:   enter → 5%  &lt; 15% needed → STAY OUT
+      <div class="example-label">Worked Example 9 — Samsung’s foldable phone (Hubbard Figure 12.7)</div>
+      <blockquote>Samsung brings out a foldable smartphone before Apple and must price it at $1,800 or $1,500. Apple then decides whether to enter. Each firm needs a 15% return on its investment to break even. Rates of return: $1,800 + Apple enters → 16% each; $1,800 alone → Samsung 30%; $1,500 + Apple enters → 5% each; $1,500 alone → Samsung 20%.</blockquote>
+      <figure>
+        <svg class="gtree" viewBox="0 0 690 300" role="img" aria-label="Decision tree. Samsung charges 1,800 or 1,500 dollars; Apple then enters or stays out. After 1,800 Apple enters (16 percent each); after 1,500 Apple stays out and Samsung earns 20 percent. Equilibrium path: 1,500 dollars, Apple stays out.">
+<line class="edge cut" x1="110" y1="150" x2="218" y2="78"/>
+<text class="elab" x="164" y="91" text-anchor="middle">$1,800</text>
+<line class="edge best" x1="322" y1="78" x2="452" y2="36"/>
+<text class="elab" x="387" y="44" text-anchor="middle">Enter</text>
+<line class="edge cut" x1="322" y1="78" x2="452" y2="120"/>
+<text class="elab" x="387" y="130" text-anchor="middle">Don’t enter</text>
+<line class="edge eq" x1="110" y1="150" x2="218" y2="222"/>
+<text class="elab" x="164" y="219" text-anchor="middle">$1,500</text>
+<line class="edge cut" x1="322" y1="222" x2="452" y2="180"/>
+<text class="elab" x="387" y="188" text-anchor="middle">Enter</text>
+<line class="edge eq" x1="322" y1="222" x2="452" y2="264"/>
+<text class="elab" x="387" y="274" text-anchor="middle">Don’t enter</text>
+<g class="gnode"><rect x="12" y="133" width="100" height="34" rx="9"/><text x="62" y="155" text-anchor="middle">Samsung</text></g>
+<g class="gnode"><rect x="220" y="61" width="100" height="34" rx="9"/><text x="270" y="83" text-anchor="middle">Apple</text></g>
+<g class="gnode"><rect x="220" y="205" width="100" height="34" rx="9"/><text x="270" y="227" text-anchor="middle">Apple</text></g>
+<g class="gleaf"><rect x="452" y="12" width="228" height="48" rx="9"/><text x="464" y="32">Samsung 16%</text><text x="464" y="51">Apple 16%</text></g>
+<g class="gleaf"><rect x="452" y="96" width="228" height="48" rx="9"/><text x="464" y="116">Samsung 30%</text><text x="464" y="135">Apple –</text></g>
+<g class="gleaf"><rect x="452" y="156" width="228" height="48" rx="9"/><text x="464" y="176">Samsung 5%</text><text x="464" y="195">Apple 5%</text></g>
+<g class="gleaf eq"><rect x="452" y="240" width="228" height="48" rx="9"/><text x="464" y="260">Samsung 20%</text><text x="464" y="279">Apple –</text></g>
+</svg>
+        <p class="caption">Figure 3: Solve from the end. Apple enters after $1,800 (16% beats the 15% it needs) but not after $1,500 (5% is a loss), so Samsung compares 16% with 20% and charges $1,500 to deter entry.</p>
+      </figure>
+      <p class="caption">Thick green = the equilibrium path. Thin green = the follower’s best reply at a node that isn’t reached. Dashed = a choice no rational player makes. The follower’s “Don’t enter” is compared with the 15% it needs to break even.</p>
+      <pre>Step 1 — Apple (the last mover):
+  after $1,800: enter → 16% &gt; 15% needed → ENTER
+  after $1,500: enter →  5% &lt; 15% needed → STAY OUT
 
-Step 2 — Apple, knowing Dell’s replies:
-  $1,000 → Dell enters → Apple earns 16%
-  $800   → Dell stays out → Apple earns 20%
-→ Apple charges $800 and deters entry (20% &gt; 16%)</pre>
+Step 2 — Samsung, knowing Apple’s replies:
+  $1,800 → Apple enters    → Samsung earns 16%
+  $1,500 → Apple stays out → Samsung earns 20%
+→ Samsung charges $1,500 and deters entry (20% &gt; 16%)</pre>
+      <p>Samsung’s dream outcome (30%: high price, no rival) is <strong>not reachable</strong>: Apple would never stay out at $1,800. (In reality Samsung priced the Fold high, betting its features would hold up if Apple entered: the model leaves out everything except price.)</p>
     </div>
-    <figure>
-      <img src="data:image/png;base64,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" alt="Decision tree. Apple chooses to charge 1,000 or 800 dollars. After 1,000, Dell chooses enter (Apple 16 percent, Dell 16 percent) or don't enter (Apple 30 percent). After 800, Dell chooses enter (Apple 5 percent, Dell 5 percent) or don't enter (Apple 20 percent). Thick green arrows show the equilibrium path: Apple charges 800 and Dell does not enter, while Dell would enter after a 1,000 price">
-      <p class="caption">Figure 3: Solve from the end. Dell would enter after $1,000 but not after $800, so Apple’s best move is $800 (20% beats 16%). Apple’s dream outcome (30%) isn’t available: Dell would never stay out at $1,000.</p>
-    </figure>
-    <p><strong>Is deterring entry always a good idea?</strong> No: if Apple’s return from the low price were below 16%, it would do better charging $1,000 and sharing the market. Hubbard applies the same tree logic to <strong>bargaining</strong>, e.g., a small software firm negotiating with Dell over a royalty.</p>
-    <div class="rule-card r2">
-      <div class="rule-head">The five competitive forces model (Textbook)</div>
-      <p>The number of competitors isn’t the only thing that matters. Michael Porter’s model says five forces determine the level of competition and profit in an industry:</p>
+    <div class="example">
+      <div class="example-label">Worked Example 10 — Is deterring entry always a good idea? (Hubbard Solved Problem 12.3)</div>
+      <blockquote>Same players and the same 15% break-even, new returns: $1,800 + Apple enters → 10% each; $1,800 alone → Samsung 20%; $1,500 + Apple enters → 24% each; $1,500 alone → Samsung 45%.</blockquote>
+      <figure>
+        <svg class="gtree" viewBox="0 0 690 300" role="img" aria-label="Solved Problem 12.3 tree. After 1,800 Apple stays out (10 percent is below 15) and Samsung earns 20 percent; after 1,500 Apple enters and both earn 24 percent. Equilibrium path: 1,500 dollars, Apple enters.">
+<line class="edge cut" x1="110" y1="150" x2="218" y2="78"/>
+<text class="elab" x="164" y="91" text-anchor="middle">$1,800</text>
+<line class="edge cut" x1="322" y1="78" x2="452" y2="36"/>
+<text class="elab" x="387" y="44" text-anchor="middle">Enter</text>
+<line class="edge best" x1="322" y1="78" x2="452" y2="120"/>
+<text class="elab" x="387" y="130" text-anchor="middle">Don’t enter</text>
+<line class="edge eq" x1="110" y1="150" x2="218" y2="222"/>
+<text class="elab" x="164" y="219" text-anchor="middle">$1,500</text>
+<line class="edge eq" x1="322" y1="222" x2="452" y2="180"/>
+<text class="elab" x="387" y="188" text-anchor="middle">Enter</text>
+<line class="edge cut" x1="322" y1="222" x2="452" y2="264"/>
+<text class="elab" x="387" y="274" text-anchor="middle">Don’t enter</text>
+<g class="gnode"><rect x="12" y="133" width="100" height="34" rx="9"/><text x="62" y="155" text-anchor="middle">Samsung</text></g>
+<g class="gnode"><rect x="220" y="61" width="100" height="34" rx="9"/><text x="270" y="83" text-anchor="middle">Apple</text></g>
+<g class="gnode"><rect x="220" y="205" width="100" height="34" rx="9"/><text x="270" y="227" text-anchor="middle">Apple</text></g>
+<g class="gleaf"><rect x="452" y="12" width="228" height="48" rx="9"/><text x="464" y="32">Samsung 10%</text><text x="464" y="51">Apple 10%</text></g>
+<g class="gleaf"><rect x="452" y="96" width="228" height="48" rx="9"/><text x="464" y="116">Samsung 20%</text><text x="464" y="135">Apple –</text></g>
+<g class="gleaf eq"><rect x="452" y="156" width="228" height="48" rx="9"/><text x="464" y="176">Samsung 24%</text><text x="464" y="195">Apple 24%</text></g>
+<g class="gleaf"><rect x="452" y="240" width="228" height="48" rx="9"/><text x="464" y="260">Samsung 45%</text><text x="464" y="279">Apple –</text></g>
+</svg>
+        <p class="caption">Figure 4: Here the <em>high</em> price deters entry, but Samsung doesn’t want to: the low price grows the whole market so much that sharing it (24%) beats having it alone at $1,800 (20%).</p>
+      </figure>
+      <pre>Apple: after $1,800 → enter 10% &lt; 15% → STAY OUT
+       after $1,500 → enter 24% &gt; 15% → ENTER
+Samsung: $1,800 → 20%   vs   $1,500 → 24%   → charge $1,500, accept entry</pre>
+      <p><strong>Lesson:</strong> deterrence is a strategy like any other. It’s worth it only when its payoff beats the alternatives. Textbook Problem 3.4 (McDonald’s and Burger King in Bradford) adds a twist: the answer changes with the break-even rate of return.</p>
+    </div>
+    <div class="callout tip">
+      <strong>Memory Aid — backward induction: “Last first, then look back”</strong>
       <ol class="step-list">
-        <li><strong>Competition from existing firms</strong></li>
-        <li><strong>The threat from potential entrants</strong></li>
-        <li><strong>Competition from substitute goods or services</strong></li>
-        <li><strong>The bargaining power of buyers</strong></li>
-        <li><strong>The bargaining power of suppliers</strong></li>
+        <li><strong>Last mover first:</strong> at each of its nodes, cross out the branch it won’t pick (compare <em>its</em> payoff only; “stay out” means its break-even return).</li>
+        <li><strong>Look back:</strong> the first mover compares only the outcomes that survived.</li>
+        <li><strong>Trace the path</strong> from the root: that’s the equilibrium.</li>
       </ol>
+      Trap: never pick the first mover’s biggest number on the whole tree. It’s usually on a branch the follower would never allow.
+    </div>
+  </section>
+
+  <section id="sec10">
+    <div class="section-number">Section 10</div>
+    <h2>Sequential Games: Bargaining and Credible Threats</h2>
+    <p>Firms bargain constantly, especially with suppliers. Hubbard’s example: <strong>TruImage</strong>, a small software firm, earns $2 million a year selling its image software online. <strong>Dell</strong> wants to install it on every new computer and offers either $30 or $20 per copy. TruImage then accepts or rejects (rejecting keeps its $2m; Dell gets nothing extra).</p>
+    <figure>
+      <svg class="gtree" viewBox="0 0 690 300" role="img" aria-label="Bargaining tree. Dell offers 30 or 20 dollars per copy; TruImage accepts or rejects. TruImage accepts either offer (5 over 2, 3 over 2), so Dell offers 20 dollars and earns 15 million. Equilibrium path: offer 20, accept.">
+<line class="edge cut" x1="110" y1="150" x2="218" y2="78"/>
+<text class="elab" x="164" y="84" text-anchor="middle">Offer $30</text>
+<line class="edge best" x1="322" y1="78" x2="452" y2="36"/>
+<text class="elab" x="387" y="42" text-anchor="middle">Accept</text>
+<line class="edge cut" x1="322" y1="78" x2="452" y2="120"/>
+<text class="elab" x="387" y="124" text-anchor="middle">Reject</text>
+<line class="edge eq" x1="110" y1="150" x2="218" y2="222"/>
+<text class="elab" x="164" y="226" text-anchor="middle">Offer $20</text>
+<line class="edge eq" x1="322" y1="222" x2="452" y2="180"/>
+<text class="elab" x="387" y="186" text-anchor="middle">Accept</text>
+<line class="edge cut" x1="322" y1="222" x2="452" y2="264"/>
+<text class="elab" x="387" y="268" text-anchor="middle">Reject</text>
+<g class="gnode"><rect x="12" y="133" width="100" height="34" rx="9"/><text x="62" y="155" text-anchor="middle">Dell</text></g>
+<g class="gnode"><rect x="220" y="61" width="100" height="34" rx="9"/><text x="270" y="83" text-anchor="middle">TruImage</text></g>
+<g class="gnode"><rect x="220" y="205" width="100" height="34" rx="9"/><text x="270" y="227" text-anchor="middle">TruImage</text></g>
+<g class="gleaf"><rect x="452" y="12" width="228" height="48" rx="9"/><text x="464" y="32">Dell $10m</text><text x="464" y="51">TruImage $5m</text></g>
+<g class="gleaf"><rect x="452" y="96" width="228" height="48" rx="9"/><text x="464" y="116">Dell $0</text><text x="464" y="135">TruImage $2m</text></g>
+<g class="gleaf eq"><rect x="452" y="156" width="228" height="48" rx="9"/><text x="464" y="176">Dell $15m</text><text x="464" y="195">TruImage $3m</text></g>
+<g class="gleaf"><rect x="452" y="240" width="228" height="48" rx="9"/><text x="464" y="260">Dell $0</text><text x="464" y="279">TruImage $2m</text></g>
+</svg>
+      <p class="caption">Figure 5 (Hubbard Figure 12.8): TruImage accepts either offer, because $5m and $3m both beat the $2m it keeps by saying no. So Dell offers $20 and gains $15m instead of $10m.</p>
+    </figure>
+    <div class="rule-card r1">
+      <div class="rule-head">Credible and non-credible threats</div>
+      <p>TruImage might announce: <em>“We will reject $20 a copy.”</em> If Dell believed it, Dell would offer $30 (its $10m beats $0), and that pair of choices <strong>is</strong> a Nash equilibrium. But the threat isn’t <strong>credible</strong>: once $20 is actually on the table, rejecting would cut TruImage’s profit from $3m to $2m. A rational TruImage would accept, so Dell should ignore the threat.</p>
+      <p class="rule-example"><strong>Subgame-perfect equilibrium:</strong> a Nash equilibrium in which no player can gain by changing its decision at <em>any</em> node. Here: Dell offers $20, TruImage accepts (Dell $15m, TruImage $3m). Backward induction always finds it, and sequential games like this usually have just one.</p>
+    </div>
+    <div class="callout warning">
+      <strong>Vocabulary Trap — “Nash” ≠ “subgame-perfect”</strong>
+      ($30 offer, “reject $20”) is a Nash equilibrium <em>only if Dell believes the threat</em>. Subgame perfection asks the extra question: would the player really carry it out when the moment comes? If following through would cost the player money, the threat is empty. Textbook Problem 3.6 changes one payoff so the threat <em>becomes</em> credible: try it.
+    </div>
+    <h3>Simultaneous vs sequential: does moving first matter?</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th></th><th>Simultaneous game</th><th>Sequential game</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Who knows what</strong></td><td>Each player chooses without seeing the rival’s choice</td><td>The follower sees the leader’s move before choosing</td></tr>
+        <tr><td><strong>Drawn as</strong></td><td>Payoff matrix</td><td>Decision tree</td></tr>
+        <tr><td><strong>Solved by</strong></td><td>Circling best responses (Mang’s circle method)</td><td>Backward induction (last mover first)</td></tr>
+        <tr><td><strong>Equilibrium</strong></td><td>Nash equilibrium (possibly several)</td><td>Subgame-perfect equilibrium (usually one)</td></tr>
+        <tr><td><strong>Order matters?</strong></td><td colspan="2">Only if the first mover’s commitment changes the follower’s reply. If the leader has a dominant strategy and the follower’s best response to it is the same either way, the outcome is identical (Problem 3.7). With two equilibria, moving first lets a player <strong>pick</strong> its favourite (in the Front Page game, the paper that commits first to Politics gets 100). Problem 3.5 asks what Microsoft gained by announcing its console price before Sony.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="sec11">
+    <div class="section-number">Section 11</div>
+    <h2>Game Types at a Glance: a Solving Checklist</h2>
+    <p>Every game question on a test is one of a handful of patterns. Identify the pattern and the answer follows.</p>
+    <div class="table-wrap"><table class="summary-table">
+      <thead><tr><th>Pattern</th><th>How to recognize it</th><th>Outcome</th><th>Examples on this page</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Prisoner’s dilemma</strong></td><td>Both have a dominant strategy; the equilibrium is worse for both than another cell (T &gt; R &gt; P &gt; S)</td><td>Noncooperative equilibrium; collusion would pay but is unstable</td><td>Advertising Game, Netflix–Max, series spending, pizza (a), Coke–Pepsi, airlines, prisoners</td></tr>
+        <tr><td><strong>Both dominant, not a dilemma</strong></td><td>Both have dominant strategies, but no other cell is better for <em>both</em></td><td>Dominant strategy equilibrium; no regrets</td><td>OPEC (Saudi Low, Nigeria High), pizza with price matching (b)</td></tr>
+        <tr><td><strong>One-sided dominance</strong></td><td>Only one player has a dominant strategy</td><td>The other predicts it and best-responds: one Nash equilibrium</td><td>Microsoft–Apple (Problem 2.15), changed OPEC (Problem 3.7)</td></tr>
+        <tr><td><strong>Coordination / two equilibria</strong></td><td>No dominant strategies; best responses flip with the rival’s choice</td><td>Two Nash equilibria; signals, history or moving first pick one</td><td>Front Page, radio formats, chicken</td></tr>
+        <tr><td><strong>Entry deterrence</strong></td><td>Incumbent moves first (price, capacity); entrant enters or stays out</td><td>Backward induction; deter only if it pays more than sharing</td><td>Samsung–Apple, Solved Problem 12.3, McDonald’s–Burger King</td></tr>
+        <tr><td><strong>Bargaining</strong></td><td>One side offers, the other accepts or rejects</td><td>Subgame-perfect: threats that cost the threatener are ignored</td><td>Dell–TruImage</td></tr>
+      </tbody>
+    </table></div>
+    <div class="callout tip">
+      <strong>Memory Aid — the four questions, in order: “Who? When? Dominant? Dilemma?”</strong>
+      <ol class="step-list">
+        <li><strong>Who</strong> gets which number? Label each payoff by player before doing anything.</li>
+        <li><strong>When</strong> do they move? Same time → matrix and circles. One after the other → tree and backward induction.</li>
+        <li><strong>Dominant?</strong> Check each player: same circled row (or column) whatever the rival does?</li>
+        <li><strong>Dilemma?</strong> Is there a cell both players prefer to the equilibrium? Yes → prisoner’s dilemma: say why collusion is tempting and why it breaks down (or how repetition saves it).</li>
+      </ol>
+      Self-test: a game where both firms’ best response is always “High” and (High, High) is the best cell for both. Prisoner’s dilemma? (No: the equilibrium is already the best outcome for both.)
+    </div>
+  </section>
+
+  <section id="sec12">
+    <div class="section-number">Section 12</div>
+    <h2>The Five Competitive Forces</h2>
+    <p>Textbook only (Hubbard 12.4). The number of competitors isn’t the only thing that sets the level of competition. Michael Porter of Harvard Business School argues that five forces determine how competitive an industry is, and therefore how much profit its firms can earn:</p>
+    <div class="rule-card r2">
+      <div class="rule-head">The five competitive forces model</div>
+      <ol class="step-list">
+        <li><strong>Competition from existing firms</strong> — even one rival can keep a price near the competitive level: ETS charged $60 for the SAT, which competes with the $60 ACT, but $220 for the GRE, which has no competitor. Competition through ads, service or warranties also raises costs.</li>
+        <li><strong>The threat from potential entrants</strong> — firms give up profit to deter entry (Samsung’s low price; Spotify held $9.99 hoping to keep Apple out — Apple entered anyway).</li>
+        <li><strong>Competition from substitute goods or services</strong> — film cameras lost to digital cameras, then digital cameras (120 million sold in 2010) lost to smartphone cameras (under 8 million by 2023).</li>
+        <li><strong>The bargaining power of buyers</strong> — carmakers push down tire prices; Walmart pressured suppliers like Procter &amp; Gamble for price cuts.</li>
+        <li><strong>The bargaining power of suppliers</strong> — napkin suppliers to McDonald’s have none; Technicolor, the only supplier of colour film cameras in the 1930s–40s, had a lot. Power changes over time: Microsoft started as a small supplier to IBM and became dominant.</li>
+      </ol>
+    </div>
+    <div class="callout insight">
+      <strong>Do large firms live forever? (Textbook)</strong>
+      No. Only 53 of the 1955 Fortune 500 were still on the list recently, and the average stay is about 16 years. Nortel, once Canada’s most valuable company, collapsed in 2009. Changing tastes and new technology (new entrants and substitutes) wear down even oligopolists’ barriers to entry: Schumpeter’s creative destruction (Section 13).
     </div>
     <div class="callout tip">
       <strong>Memory Aid — the five forces are “RESBS”: Rivals, Entrants, Substitutes, Buyers, Suppliers</strong>
-      Picture the firm in the middle: rivals beside it, entrants at the door, substitutes across the street, buyers on one side and suppliers on the other. Each can push its profit down.
+      Picture the firm in the middle: rivals beside it, entrants at the door, substitutes across the street, buyers on one side and suppliers on the other. Each can push its profit down. The strength of each force <strong>changes over time</strong> (Review Q 4.2).
       Self-test: a dominant ride-share app raises fees until drivers switch to a rival app. Which force pushed back? (Bargaining power of suppliers: the drivers supply the rides.)
     </div>
     <aside class="resources-box">
       <strong>Further Practice &amp; Reading</strong>
       <ul>
         <li><a href="https://openstax.org/books/principles-microeconomics-3e/pages/10-2-oligopoly" target="_blank" rel="noopener"><span class="src">OpenStax</span> — 10.2 Oligopoly</a><span class="note"> — Collusion, cartels and the prisoner’s dilemma with a duopoly payoff matrix</span></li>
-        <li><a href="/1B03/graphs#oligopoly"><span class="src">Graph Lab</span> — Unit 10</a><span class="note"> — Circle best responses in Mang’s Advertising and Front Page games, run a repeated price war, and solve the Apple–Dell tree</span></li>
+        <li><a href="/1B03/graphs#oligopoly"><span class="src">Graph Lab</span> — Unit 10</a><span class="note"> — Circle best responses in Mang’s and Hubbard’s games, run a repeated price war, and solve the Samsung–Apple entry tree</span></li>
       </ul>
     </aside>
   </section>
 
-  <section id="sec9">
-    <div class="section-number">Section 9</div>
+  <section id="sec13">
+    <div class="section-number">Section 13</div>
     <h2>Welfare Effects of Oligopoly</h2>
     <p>Lesson 10.4. From Unit 5: the availability of substitutes is a main determinant of the price elasticity of demand. Fewer competitors → fewer substitutes → <strong>less elastic demand</strong> → a bigger price markup → a <strong>larger deadweight loss</strong>. Consumers are worse off. The deadweight loss in an oligopoly is larger than in monopolistic competition. Oligopolies can also earn <strong>excess economic profits in the long run</strong>, because barriers to entry keep competitors out.</p>
     <figure>
       <img src="data:image/png;base64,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" alt="Two panels with the same MC and ATC. Left, monopolistic competition in the long run: a flat demand curve tangent to ATC, zero profit, a small dark deadweight-loss triangle, markup 18 dollars. Right, oligopoly: a steeper demand curve, a green long-run profit rectangle of 600 dollars between price and ATC, and a larger deadweight-loss triangle, markup 40 dollars">
-      <p class="caption">Figure 4: Less elastic demand means a bigger markup and a bigger deadweight loss (Mang slides 49–50), and with barriers to entry the oligopolist keeps its profit in the long run.</p>
+      <p class="caption">Figure 6: Less elastic demand means a bigger markup and a bigger deadweight loss (Mang slides 49–50), and with barriers to entry the oligopolist keeps its profit in the long run.</p>
     </figure>
     <div class="rule-card r3">
       <div class="rule-head">Oligopoly and inequality (Slides)</div>
@@ -411,7 +732,7 @@ Step 2 — Apple, knowing Dell’s replies:
   <section id="practice">
     <div class="section-number">Practice</div>
     <h2>Practice Problems</h2>
-    <p>Problem 1 is an oligopoly graph from equations, Problem 2 concentration measures (with a Unit 11 link), Problems 3–4 payoff matrices, and Problem 5 a sequential game. More matrices with new numbers every time: <a href="/1B03/graphs#oligopoly">Graph Lab Unit 10 drills</a>.</p>
+    <p>Problem 1 is an oligopoly graph from equations, Problem 2 concentration measures (with a Unit 11 link), Problems 3–4 payoff matrices, and Problem 5 a sequential game. Every textbook homework problem is worked in the <a href="#textbook">next section</a>. More matrices with new numbers every time: <a href="/1B03/graphs#oligopoly">Graph Lab Unit 10 drills</a>.</p>
     <div class="practice-grid">
       <div class="problem">
         <div class="problem-num">Problem 1 — An Airline Route</div>
@@ -482,6 +803,407 @@ Step 2 — Apple, knowing Dell’s replies:
     </div>
   </section>
 
+  <section id="textbook">
+    <div class="section-number">Textbook</div>
+    <h2>Textbook Problems, Worked (Hubbard Ch 12)</h2>
+    <p>Every Week 10 homework question from Dr. Mang’s schedule, plus every other game-theory problem in the chapter (LO 12.2–12.3). <strong>Assigned</strong> = on the schedule; <strong>★</strong> = reviewed in the Week 11 tutorial (Activity 9: Games and Information). Each stem is a short restatement with the textbook’s numbers; the full wording (and the news quotes) is in your eText, Chapter Summary and Problems, p. 393. Try each one before opening the answer.</p>
+    <div class="callout insight">
+      <strong>Not shown here</strong>
+      LO 12.1 Problems 1.4, 1.7–1.9, 1.11–1.12 and LO 12.4 Problems 4.3–4.7 aren’t assigned and aren’t game theory; they’re discussion questions about news articles, best done from the eText. Review Q 1.3 (a government barrier: patents, licences, trade barriers; governments erect them to reward innovation or protect the public) is covered in Section 2.
+    </div>
+    <h3>LO 12.1 — Oligopoly and barriers to entry</h3>
+    <div class="practice-grid">
+      <div class="problem">
+        <div class="problem-num">Review Q 1.1 · Assigned — What is an oligopoly?</div>
+        <p>Define an oligopoly and give three Canadian examples.</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            An <strong>oligopoly</strong> is a market structure in which a <strong>small number of interdependent firms</strong> compete, protected by barriers to entry. Canadian examples: <strong>banking</strong> (the Big Five), <strong>wireless</strong> (Rogers, Bell, Telus), <strong>airlines</strong> (Air Canada, WestJet), <strong>grocery retailing</strong> (Loblaw, Sobeys, Metro), <strong>railways</strong> (CN, CPKC).
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Review Q 1.2 · Assigned — Barriers and streaming video</div>
+        <p>How do barriers to entry affect how competitive an industry is? Why are some industries, such as streaming video, dominated by only a few firms?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            Barriers keep new firms out, so the industry has <strong>fewer firms</strong>, competition is weaker, and economic profits can <strong>last</strong> instead of being competed away. The most important reason for a few dominant firms is <strong>economies of scale</strong>: streaming has huge fixed costs (original series, licensing, servers), so average cost keeps falling over a very large output and only a few firms can be big enough to be low-cost.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 1.5 · Assigned — US beef and poultry</div>
+        <p>The four largest US meat companies control about 85% of beef and 54% of poultry production. (a) Why do these four-firm concentration ratios imply the industries are oligopolies? (b) Briefly describe the three types of barriers to entry. (c) Which one helps explain why beef and poultry are oligopolies?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a) Hubbard’s rule of thumb: a four-firm concentration ratio <strong>above 40%</strong> indicates an oligopoly. 85% and 54% are both well above it.<br><br>(b) <strong>Economies of scale</strong> (LRAC falls as output rises, so big firms have a cost edge), <strong>ownership of a key input</strong>, and <strong>government barriers</strong> (patents, licences, trade barriers).<br><br>(c) <strong>Economies of scale</strong>: large slaughtering and processing plants have high fixed costs and low average cost only at very large volumes, so a few huge firms can serve the market most cheaply.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 1.6 · Assigned — Getting bigger for economies of scale</div>
+        <p>A consultant says firms are trying to get bigger to capture economies of scale. (a) What are economies of scale? (b) What does a firm gain by reaching them before its rivals? (c) If you open a new restaurant in Ottawa, can you use economies of scale as a barrier to entry so it stays profitable in the long run?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a) <strong>Economies of scale</strong> exist when a firm’s <strong>long-run average cost falls</strong> as it increases output.<br><br>(b) Lower average cost than its rivals: it can charge less and still profit, take market share, survive price wars, and make entry unattractive (a newcomer starting small would face higher costs).<br><br>(c) <strong>No.</strong> In restaurants, economies of scale run out at a small output (MES is tiny relative to market demand), so new restaurants can open at about the same average cost as yours. Entry keeps coming and competes away long-run profit (monopolistic competition, Ch 11).
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 1.10 ★ · Assigned — Little Auto vs Big Auto</div>
+        <p>Two carmakers’ ATC curves: <strong>Little Auto’s</strong> is flat until 1,500 cars and then rises. <strong>Big Auto’s</strong> falls until 5,000 cars, stays flat to 10,000, then rises. The two curves cross at 1,000 cars (Big Auto is costlier below 1,000, cheaper above). Which kind of firm would make up the market when the market demand curve hits the quantity axis (a) below 1,000 cars, (b) between 1,000 and 10,000 cars, (c) above 10,000 cars?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a) <strong>Firms like Little Auto.</strong> At quantities under 1,000, Little Auto’s ATC is lower; a Big Auto–type firm could never grow big enough to get its cost advantage.<br><br>(b) <strong>Firms like Big Auto</strong>, and only one or a few of them. Above 1,000 cars Big Auto’s ATC is lower, so it undercuts Little Auto; but with MES at 5,000 and demand under 10,000, the market has room for at most one or two efficient firms: a monopoly or tight oligopoly.<br><br>(c) <strong>Firms like Big Auto</strong>, but now several fit (each needs only 5,000–10,000 cars to be at minimum cost), so the market is more competitive. The rule: <em>MES relative to market demand</em> decides how many firms survive.
+          </div>
+        </details>
+      </div>
+    </div>
+    <h3>LO 12.2 — Game theory and oligopoly</h3>
+    <div class="practice-grid">
+      <div class="problem">
+        <div class="problem-num">Review Q 2.1 · Assigned — Six definitions</div>
+        <p>Briefly define: game theory · cooperative equilibrium · noncooperative equilibrium · dominant strategy · Nash equilibrium · price leadership.</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Game theory:</strong> the study of how people decide when reaching their goals depends on their interactions with others (for firms: when each firm’s profit depends on its rivals’ choices).<br><strong>Cooperative equilibrium:</strong> players cooperate to increase their mutual payoff.<br><strong>Noncooperative equilibrium:</strong> each player pursues its own self-interest.<br><strong>Dominant strategy:</strong> the best strategy for a firm no matter what strategies the others choose.<br><strong>Nash equilibrium:</strong> each firm chooses its best strategy given the strategies the others chose, so no one gains by changing alone.<br><strong>Price leadership:</strong> one firm announces a price change and the rest of the industry matches it (implicit collusion).
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Review Q 2.2 — Why “game” theory?</div>
+        <p>Why do economists call the method for analyzing oligopolies game theory?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            Because oligopolists are like players in a game: there are <strong>rules</strong> (laws, technology), <strong>strategies</strong> (prices, output, ads) and <strong>payoffs</strong> (profits), and each firm’s payoff depends on the strategies its rivals pick. That interdependence is exactly what games like chess or poker have.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Review Q 2.3 — Explicit vs implicit collusion</div>
+        <p>What is the difference between explicit and implicit collusion? Give an example of each. What is a cartel?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Explicit collusion:</strong> firms actually communicate and agree on prices or output; illegal. Examples: OPEC’s quotas; Canada’s bread price-fixing scheme (2001–2015). <strong>Implicit collusion:</strong> no agreement; firms signal and follow so prices stay high. Examples: GM–Ford–Chrysler price leadership; matching-price guarantees. A <strong>cartel</strong> is a group of firms that collude by agreeing to <strong>restrict output</strong> to raise prices and profits.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Review Q 2.4 · Assigned — Prisoner’s dilemma, once vs repeated</div>
+        <p>What is a prisoner’s dilemma? Is the outcome likely to differ when the game is repeated?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            A game in which pursuing <strong>dominant strategies</strong> leads to <strong>noncooperation that leaves everyone worse off</strong> than if they had cooperated. In a <strong>repeated game</strong> the outcome is more likely to be cooperative: losses from not cooperating add up each period, and players can <strong>retaliate</strong> against cheaters (e.g., by matching price cuts), so cheating today costs tomorrow’s profit.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.5 · Assigned — Bob and Tom</div>
+        <p>Bob and Tom are arrested for burglary and held separately. Each is told: confess and testify while the other stays silent → you go free (0 years) and he gets 15; both confess → 10 years each; both stay silent → only a lesser charge sticks, 3 years each. (a) Write the payoff matrix. (b) Does Bob have a dominant strategy? (c) Does Tom? (d) What sentences do they serve, and how could they have avoided this outcome?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a)<div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Tom</th></tr>
+<tr><th></th><th></th><th class="pb">Confess</th><th class="pb">Stay silent</th></tr>
+<tr><th class="pa" rowspan="2">Bob</th><th class="pa">Confess</th><td class="ne"><span class="pa br">Bob: 10 yrs</span> · <span class="pb br">Tom: 10 yrs</span></td><td><span class="pa br">Bob: 0 yrs</span> · <span class="pb">Tom: 15 yrs</span></td></tr>
+<tr><th class="pa">Stay silent</th><td><span class="pa">Bob: 15 yrs</span> · <span class="pb br">Tom: 0 yrs</span></td><td><span class="pa">Bob: 3 yrs</span> · <span class="pb">Tom: 3 yrs</span></td></tr>
+<caption>Years in prison: smaller is better, so circle the <em>lower</em> number. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>(b) <strong>Yes: confess.</strong> If Tom confesses: 10 (confess) beats 15 (silent). If Tom stays silent: 0 beats 3.<br><br>(c) <strong>Yes: confess</strong>, by the same comparisons.<br><br>(d) Both confess and serve <strong>10 years each</strong>, though staying silent would have meant 3 each: a prisoner’s dilemma. To avoid it they’d need a way to <strong>enforce</strong> silence: a binding agreement made beforehand, a threat of retaliation later (a repeated relationship, a gang’s code), anything that makes confessing no longer pay.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.6 — The exam boycott</div>
+        <p>A professor gave an A to the top scorer and graded everyone else relative to that score. One term the whole class boycotted the exam; with no scores, everyone got an A. A newspaper called it a surprising game-theory outcome. Do you agree that game theory suggests the boycott was unlikely to work?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Partly.</strong> Each student is tempted to break ranks: writing the exam is safe (if you’re the only one who writes, you’re the top scorer), while staying out pays only if <em>everyone</em> stays out. One defector would leave the boycotters with zeros. That’s a prisoner’s-dilemma-style incentive, so game theory does predict the agreement is fragile. It held because the students made defection <strong>visible and costly</strong>: standing together in the hallway, anyone walking in would be seen and face social punishment from classmates they’d keep meeting (a repeated game). Change the payoffs and the outcome changes.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 2.7 · Assigned — Is the dilemma unrealistic?</div>
+        <p>A student argues the prisoner’s dilemma is unrealistic: each player assumes the other won’t cooperate, and if each instead assumed the other would cooperate, the dilemma would disappear. Agree?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Disagree.</strong> The dilemma doesn’t depend on what each player <em>assumes</em>. Not cooperating is a <strong>dominant strategy</strong>: it pays more whatever the other player does. If you’re sure your rival will cooperate, cheating pays even more (Netflix: $150m instead of $100m). Assuming cooperation makes defection more tempting, not less (the textbook’s “Don’t Let This Happen to You”).
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.8 ★ · Assigned — Coca-Cola vs PepsiCo advertising</div>
+        <p>Their ads mostly steal each other’s customers. Hypothetical annual profits: neither advertises → $750m each; both advertise → $500m each; only one advertises → $900m for the advertiser, $400m for the other. (a) Construct the payoff matrix. (b) Will Coca-Cola advertise? (c) Will PepsiCo? (d) Is there a Nash equilibrium?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a)<div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">PepsiCo</th></tr>
+<tr><th></th><th></th><th class="pb">Advertise</th><th class="pb">Don’t advertise</th></tr>
+<tr><th class="pa" rowspan="2">Coca-Cola</th><th class="pa">Advertise</th><td class="ne"><span class="pa br">Coke: $500m</span> · <span class="pb br">Pepsi: $500m</span></td><td><span class="pa br">Coke: $900m</span> · <span class="pb">Pepsi: $400m</span></td></tr>
+<tr><th class="pa">Don’t advertise</th><td><span class="pa">Coke: $400m</span> · <span class="pb br">Pepsi: $900m</span></td><td><span class="pa">Coke: $750m</span> · <span class="pb">Pepsi: $750m</span></td></tr>
+<caption>Annual profit. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>(b) <strong>Yes.</strong> If Pepsi advertises: 500 (advertise) beats 400. If Pepsi doesn’t: 900 beats 750. Advertising is Coke’s <strong>dominant strategy</strong>.<br><br>(c) <strong>Yes</strong>, by symmetry.<br><br>(d) <strong>Yes: both advertise</strong>, $500m each. It’s also a prisoner’s dilemma: both would earn $750m if neither advertised (same structure as Solved Problem 12.2 and Mang’s Advertising Game).
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.9 — Holmes and Balwani</div>
+        <p>Before their fraud trials, a columnist said Theranos founder Elizabeth Holmes and executive Ramesh Balwani faced a prisoner’s dilemma: stand together against prosecutors or point fingers at each other. (a) Do you agree? (b) Illustrate with a payoff matrix of hypothetical prison terms.</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a) <strong>Yes, in structure.</strong> Each could reduce their own sentence by blaming the other, whatever the other does, so blaming is dominant; if both blame, both end up worse off than if they had stood together.<br><br>(b) One possible set of numbers (any with the same ranking works):<div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Balwani</th></tr>
+<tr><th></th><th></th><th class="pb">Stand together</th><th class="pb">Blame the other</th></tr>
+<tr><th class="pa" rowspan="2">Holmes</th><th class="pa">Stand together</th><td><span class="pa">Holmes: 6 yrs</span> · <span class="pb">Balwani: 6 yrs</span></td><td><span class="pa">Holmes: 15 yrs</span> · <span class="pb br">Balwani: 2 yrs</span></td></tr>
+<tr><th class="pa">Blame the other</th><td><span class="pa br">Holmes: 2 yrs</span> · <span class="pb">Balwani: 15 yrs</span></td><td class="ne"><span class="pa br">Holmes: 10 yrs</span> · <span class="pb br">Balwani: 10 yrs</span></td></tr>
+<caption>Hypothetical sentences (smaller is better). Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>Blaming is dominant for each (2 &lt; 6 and 10 &lt; 15), so the equilibrium is mutual blame (10 years each) instead of 6 each.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.10 — The Christmas Truce of 1914</div>
+        <p>On the Western Front, British and German troops facing each other stopped shooting over Christmas 1914 and met between the trenches. Commanders disliked it and later rotated units so the same troops didn’t face each other for long. Can game theory explain the truce, and why rotation reduced future truces?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Yes.</strong> Each side faces a prisoner’s dilemma (shooting is the one-shot dominant strategy), but units facing each other day after day are in a <strong>repeated game</strong>: “we won’t shoot if you don’t” can be enforced by retaliation (tit-for-tat), so cooperation can emerge. <strong>Rotating troops</strong> turned it back into short, one-shot games with strangers: no time to build trust, no future relationship in which to punish cheating, so the cooperative equilibrium fell apart.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 2.11 — Best Buy’s price matching</div>
+        <p>Best Buy promises to match local stores’ prices and those of several online retailers (Amazon and others). Is the policy likely to lead to lower or higher prices on TVs and other products?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Probably higher</strong> (or at least not lower). The guarantee tells rivals that undercutting Best Buy won’t win its customers, because Best Buy will match automatically. That removes the payoff from price cutting, exactly like Domino’s and Pizza Hut in Figure 12.4 panel (b), so all sellers can keep prices high: implicit collusion.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 2.12 — Walmart’s selective matching</div>
+        <p>On Walmart.com, Walmart matches big online sites (Amazon, Best Buy, Target…) but not local stores, and it won’t match anyone’s price in its physical stores. Why match online rivals but not local ones, and why not in-store?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            Matching the big online sites works as a <strong>signal</strong> to the rivals it meets every day nationally (a repeated game): undercutting Walmart.com won’t win customers, and online prices are easy to check. Hundreds of local stores are costly to monitor and verify, and they aren’t the rivals Walmart needs to discipline. In-store, matching would let shoppers force price cuts on its biggest sales base at the checkout. That would turn the policy into a real price cut instead of a deterrent, and would invite price wars it can avoid.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.13 ★ · Assigned — Air Canada vs WestJet</div>
+        <p>The only two airlines on Calgary–Toronto each charge a high or low price. Earnings per flight:</p><div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">WestJet</th></tr>
+<tr><th></th><th></th><th class="pb">High price</th><th class="pb">Low price</th></tr>
+<tr><th class="pa" rowspan="2">Air Canada</th><th class="pa">High price</th><td><span class="pa">AC: $20k</span> · <span class="pb">WJ: $20k</span></td><td><span class="pa">AC: −$10k</span> · <span class="pb">WJ: $30k</span></td></tr>
+<tr><th class="pa">Low price</th><td><span class="pa">AC: $30k</span> · <span class="pb">WJ: −$10k</span></td><td><span class="pa">AC: $0k</span> · <span class="pb">WJ: $0k</span></td></tr>
+<caption>Earnings per flight, Calgary–Toronto.</caption>
+</table></div><p>(a) What (if any) is each firm’s dominant strategy? (b) Is this a prisoner’s dilemma? (c) How could repeated play change their strategies?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">WestJet</th></tr>
+<tr><th></th><th></th><th class="pb">High price</th><th class="pb">Low price</th></tr>
+<tr><th class="pa" rowspan="2">Air Canada</th><th class="pa">High price</th><td><span class="pa">AC: $20k</span> · <span class="pb">WJ: $20k</span></td><td><span class="pa">AC: −$10k</span> · <span class="pb br">WJ: $30k</span></td></tr>
+<tr><th class="pa">Low price</th><td><span class="pa br">AC: $30k</span> · <span class="pb">WJ: −$10k</span></td><td class="ne"><span class="pa br">AC: $0k</span> · <span class="pb br">WJ: $0k</span></td></tr>
+<caption>Solved. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>(a) <strong>Low price, for both.</strong> Air Canada: if WestJet goes High, Low earns $30k vs $20k; if WestJet goes Low, Low earns $0 vs −$10k. WestJet’s payoffs are symmetric.<br><br>(b) <strong>Yes.</strong> Both have dominant strategies and the equilibrium ($0 each) is worse for both than (High, High) at $20k each.<br><br>(c) They fly the route every day, so it’s a <strong>repeated game</strong>. Each can retaliate against a price cut by matching it (tit-for-tat, a price-matching promise) or follow a price leader. Undercutting then wins one day’s gain and loses every day after, so both can settle at the high price.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.14 ★ · Assigned — Chicken price-fixing and bid rigging</div>
+        <p>US buyers accused chicken producers of conspiring since 2008 to raise prices by restricting production; the Justice Department also alleged bid rigging since at least 2012. (a) Why would colluding firms agree to restrict output rather than just all charge higher prices? (b) What is bid rigging? (c) Why did it take so long to sue?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a) A higher price sticks only if quantity supplied falls; otherwise unsold output piles up and each firm is tempted to cut its price to sell it. Agreeing on <strong>output</strong> (what a cartel does) makes the market price rise “on its own”, and it’s harder for buyers and regulators to spot than identical price announcements.<br><br>(b) <strong>Bid rigging:</strong> competitors secretly agree in advance on who will win a contract and what they’ll bid (others submit deliberately high “cover” bids or take turns winning), so buyers pay more than under real competition.<br><br>(c) Collusion is <strong>secret</strong>, and higher prices can look like independent responses to market conditions (feed costs, demand). Proving an agreement needs documents, data analysis or a <strong>whistleblower</strong>, which takes years.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 2.15 — Microsoft vs Apple operating systems</div>
+        <p>Each firm charges a high or low price for its operating system. Profits ($ billions):</p><div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Apple</th></tr>
+<tr><th></th><th></th><th class="pb">High price</th><th class="pb">Low price</th></tr>
+<tr><th class="pa" rowspan="2">Microsoft</th><th class="pa">High price</th><td><span class="pa">MS: $1b</span> · <span class="pb">Apple: $6b</span></td><td><span class="pa">MS: $10b</span> · <span class="pb">Apple: $6b</span></td></tr>
+<tr><th class="pa">Low price</th><td><span class="pa">MS: $8b</span> · <span class="pb">Apple: $2b</span></td><td><span class="pa">MS: $4b</span> · <span class="pb">Apple: $3b</span></td></tr>
+<caption>Profit in $ billions.</caption>
+</table></div><p>(a) What (if any) is each firm’s dominant strategy? (b) Is there a Nash equilibrium?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Apple</th></tr>
+<tr><th></th><th></th><th class="pb">High price</th><th class="pb">Low price</th></tr>
+<tr><th class="pa" rowspan="2">Microsoft</th><th class="pa">High price</th><td><span class="pa">MS: $1b</span> · <span class="pb br">Apple: $6b</span></td><td class="ne"><span class="pa br">MS: $10b</span> · <span class="pb br">Apple: $6b</span></td></tr>
+<tr><th class="pa">Low price</th><td><span class="pa br">MS: $8b</span> · <span class="pb">Apple: $2b</span></td><td><span class="pa">MS: $4b</span> · <span class="pb br">Apple: $3b</span></td></tr>
+<caption>Solved (Apple ties when Microsoft goes High, so both of its payoffs in that row are circled). Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>(a) <strong>Microsoft: none.</strong> If Apple goes High, Low pays more (8 vs 1); if Apple goes Low, High pays more (10 vs 4). <strong>Apple: Low price</strong> (weakly): if Microsoft goes Low, Low pays more (3 vs 2); if Microsoft goes High, it’s a tie (6 vs 6). Low is never worse.<br><br>(b) <strong>Yes, one:</strong> Microsoft High, Apple Low ($10b, $6b). Microsoft predicts Apple’s Low and best-responds with High; given Microsoft’s High, Apple can’t do better than $6b. Check the rest: in every other cell someone wants to switch.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 2.16 — Toilet-tissue price hikes</div>
+        <p>The largest of four toilet-tissue makers announces a 15% price increase, blaming higher paper costs. Within three days the other three announce similar increases. Is this evidence of explicit collusion?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Not by itself.</strong> It looks like <strong>price leadership</strong> (implicit collusion), which is generally legal, and it could also be independent firms reacting to the same rise in paper costs. Explicit collusion needs evidence of an actual agreement or communication among the firms.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 2.17 — The Ghana–Ivory Coast cocoa cartel</div>
+        <p>Ghana and Ivory Coast, which grow about 65% of the world’s cocoa, formed a cartel to raise the price by $400 a ton. (a) What is the difference between a cartel and an oligopoly? (b) If Ghana cuts production to raise the price, is Ivory Coast better off increasing or decreasing its own output?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a) An <strong>oligopoly</strong> is a market structure: a few interdependent firms (or countries). A <strong>cartel</strong> is a <em>behaviour</em>: a group of them that explicitly agrees to restrict output to raise prices and profits. An oligopoly may or may not form a cartel.<br><br>(b) <strong>Increasing</strong>, for itself: it sells more at the higher price Ghana’s cut created (free-riding, like Nigeria in Figure 12.6). That incentive to cheat is why cartels are unstable.
+          </div>
+        </details>
+      </div>
+    </div>
+    <h3>LO 12.3 — Sequential games and business strategies</h3>
+    <p class="caption">In solved trees, thick green = the equilibrium path. Thin green = the follower’s best reply at a node that isn’t reached. Dashed = a choice no rational player makes. The follower’s “Don’t enter” is compared with the 15% it needs to break even.</p>
+    <div class="practice-grid">
+      <div class="problem">
+        <div class="problem-num">Review Q 3.1 & 3.2 — Sequential games and decision trees</div>
+        <p>What is a sequential game? How are decision trees used to analyze one?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            In a <strong>sequential game</strong> one player moves first and the other responds <em>after</em> seeing that move. A <strong>decision tree</strong> lays it out: decision nodes for each mover, branches for each choice, payoffs at the end. Solve it backward: work out the last mover’s best reply at each node, then the first mover picks the branch that gives it the most, given those replies.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 3.4 — McDonald’s and Burger King in Bradford</div>
+        <p>McDonald’s first chooses a large or small store in a town with no fast food; Burger King then decides whether to enter. Rates of return:</p><figure><svg class="gtree" viewBox="0 0 690 300" role="img" aria-label="Decision tree for Problem 3.4. McDonald’s builds a large or small store; Burger King enters or not. Large and enter: 16 percent each; large, no entry: McDonald’s 25 percent; small and enter: 20 percent each; small, no entry: McDonald’s 30 percent.">
+<line class="edge " x1="110" y1="150" x2="218" y2="78"/>
+<text class="elab" x="164" y="78" text-anchor="middle">Large store</text>
+<line class="edge " x1="322" y1="78" x2="452" y2="36"/>
+<text class="elab" x="387" y="44" text-anchor="middle">Enter</text>
+<line class="edge " x1="322" y1="78" x2="452" y2="120"/>
+<text class="elab" x="387" y="130" text-anchor="middle">Don’t enter</text>
+<line class="edge " x1="110" y1="150" x2="218" y2="222"/>
+<text class="elab" x="164" y="232" text-anchor="middle">Small store</text>
+<line class="edge " x1="322" y1="222" x2="452" y2="180"/>
+<text class="elab" x="387" y="188" text-anchor="middle">Enter</text>
+<line class="edge " x1="322" y1="222" x2="452" y2="264"/>
+<text class="elab" x="387" y="274" text-anchor="middle">Don’t enter</text>
+<g class="gnode"><rect x="12" y="133" width="100" height="34" rx="9"/><text x="62" y="155" text-anchor="middle">McDonald’s</text></g>
+<g class="gnode"><rect x="220" y="61" width="100" height="34" rx="9"/><text x="270" y="83" text-anchor="middle">Burger King</text></g>
+<g class="gnode"><rect x="220" y="205" width="100" height="34" rx="9"/><text x="270" y="227" text-anchor="middle">Burger King</text></g>
+<g class="gleaf"><rect x="452" y="12" width="228" height="48" rx="9"/><text x="464" y="32">McDonald’s 16%</text><text x="464" y="51">Burger King 16%</text></g>
+<g class="gleaf"><rect x="452" y="96" width="228" height="48" rx="9"/><text x="464" y="116">McDonald’s 25%</text><text x="464" y="135">Burger King –</text></g>
+<g class="gleaf"><rect x="452" y="156" width="228" height="48" rx="9"/><text x="464" y="176">McDonald’s 20%</text><text x="464" y="195">Burger King 20%</text></g>
+<g class="gleaf"><rect x="452" y="240" width="228" height="48" rx="9"/><text x="464" y="260">McDonald’s 30%</text><text x="464" y="279">Burger King –</text></g>
+</svg></figure><p>Find each firm’s optimal strategy. Does the answer depend on the rate of return owners need to break even?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>Yes, it depends on the break-even rate <em>r</em>.</strong> Burger King enters after a large store if 16% &gt; r, and after a small store if 20% &gt; r.<br><br>• <strong>r below 16%</strong> (e.g., the chapter’s 15%): Burger King enters either way, so McDonald’s compares 16% (large) with 20% (small) → <strong>small store, Burger King enters</strong> (20%, 20%).<br>• <strong>r between 16% and 20%:</strong> a large store deters entry, a small one doesn’t, so McDonald’s compares 25% with 20% → <strong>large store, Burger King stays out</strong> (25%).<br>• <strong>r above 20%:</strong> Burger King never enters, so McDonald’s picks the store with the higher solo return → <strong>small store</strong> (30%).<br><br>Same lesson as Solved Problem 12.3: deter entry only when it pays more than the alternative.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 3.5 — PlayStation 5 vs Xbox Series X</div>
+        <p>Microsoft announced a $499 price for the Xbox Series X first; Sony then priced the PlayStation 5 at $499 too, even though each PS5 cost Sony more than $499 to make (it planned to profit on games and accessories). Microsoft made a profit on each console. (a) Did Microsoft gain by announcing first? Does it matter whether it knew Sony’s cost was above $499? (b) An article called it a “game of chicken.” What is that, and why does it fit?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a) <strong>Yes, a first-mover advantage.</strong> By committing to $499 first, Microsoft set the price Sony had to meet: pricing above a near-identical rival would cost Sony sales, so it matched and took a loss on each console. If Microsoft <em>knew</em> Sony’s cost was above $499, the move was deliberate: it chose a price it could live with and Sony couldn’t, pushing the cost of the rivalry onto Sony. Without that knowledge it still gained from fixing the reference price both firms were judged by.<br><br>(b) In a <strong>game of chicken</strong> two players head toward a collision; the one who backs down loses face, but if neither backs down both suffer the worst outcome. There are two equilibria (one yields) and no dominant strategy. The console makers were each refusing to blink on price; a price war in which neither backs down hurts both.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Problem 3.6 — TruImage’s threat becomes credible</div>
+        <p>In Figure 12.8 (Dell–TruImage), suppose TruImage’s profit from accepting Dell’s $20 offer is only $1.5 million (everything else unchanged). Will Dell offer $20 or $30 per copy?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>$30.</strong> Now, after a $20 offer, TruImage compares $1.5m (accept) with $2m (reject) and <strong>rejects</strong>, so Dell would get $0. After a $30 offer TruImage accepts ($5m &gt; $2m) and Dell gets $10m. Dell offers $30. TruImage’s threat to reject $20 is now <strong>credible</strong>: carrying it out is in TruImage’s own interest.
+          </div>
+        </details>
+      </div>
+      <div class="problem" style="grid-column: 1 / -1;">
+        <div class="problem-num">Problem 3.7 — OPEC: simultaneous vs sequential</div>
+        <p>Take Figure 12.6 (Saudi Arabia rows, Nigeria columns) and change Nigeria’s profits in the row where Saudi Arabia picks Low Output: Nigeria now earns $15m with Low Output and $10m with High Output. (a) Build the new matrix assuming they choose at the same time. Is there a Nash equilibrium? (b) Draw the tree if Saudi Arabia moves first. Is there an equilibrium? (c) Compare and explain.</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            (a)<div class="table-wrap"><table class="payoff">
+<tr><th></th><th></th><th colspan="2" class="pb">Nigeria</th></tr>
+<tr><th></th><th></th><th class="pb">Low output</th><th class="pb">High output</th></tr>
+<tr><th class="pa" rowspan="2">Saudi Arabia</th><th class="pa">Low output</th><td class="ne"><span class="pa br">Saudi: $100m</span> · <span class="pb br">Nigeria: $15m</span></td><td><span class="pa br">Saudi: $75m</span> · <span class="pb">Nigeria: $10m</span></td></tr>
+<tr><th class="pa">High output</th><td><span class="pa">Saudi: $80m</span> · <span class="pb">Nigeria: $7m</span></td><td><span class="pa">Saudi: $60m</span> · <span class="pb br">Nigeria: $10m</span></td></tr>
+<caption>Figure 12.6 with Nigeria’s payoffs in the Saudi-Low row changed to 15 and 10. Circles = best responses; green = Nash equilibrium.</caption>
+</table></div>Saudi Arabia still has a dominant strategy, <strong>Low</strong> (100 &gt; 80 and 75 &gt; 60). Nigeria no longer does: Low if Saudi goes Low (15 &gt; 10), High if Saudi goes High (10 &gt; 7). Predicting Saudi’s Low, Nigeria picks Low. <strong>Nash equilibrium: (Low, Low) = $100m, $15m.</strong><br><br>(b)<figure><svg class="gtree" viewBox="0 0 690 300" role="img" aria-label="Sequential version of the changed OPEC game. Saudi Arabia chooses low or high output, then Nigeria. After Low, Nigeria picks Low (15 over 10); after High, Nigeria picks High (10 over 7). Saudi Arabia picks Low (100 over 60).">
+<line class="edge eq" x1="110" y1="150" x2="218" y2="78"/>
+<text class="elab" x="164" y="81" text-anchor="middle">Low output</text>
+<line class="edge eq" x1="322" y1="78" x2="452" y2="36"/>
+<text class="elab" x="387" y="46" text-anchor="middle">Low</text>
+<line class="edge cut" x1="322" y1="78" x2="452" y2="120"/>
+<text class="elab" x="387" y="121" text-anchor="middle">High</text>
+<line class="edge cut" x1="110" y1="150" x2="218" y2="222"/>
+<text class="elab" x="164" y="232" text-anchor="middle">High output</text>
+<line class="edge cut" x1="322" y1="222" x2="452" y2="180"/>
+<text class="elab" x="387" y="190" text-anchor="middle">Low</text>
+<line class="edge best" x1="322" y1="222" x2="452" y2="264"/>
+<text class="elab" x="387" y="265" text-anchor="middle">High</text>
+<g class="gnode"><rect x="12" y="133" width="100" height="34" rx="9"/><text x="62" y="155" text-anchor="middle">Saudi Arabia</text></g>
+<g class="gnode"><rect x="220" y="61" width="100" height="34" rx="9"/><text x="270" y="83" text-anchor="middle">Nigeria</text></g>
+<g class="gnode"><rect x="220" y="205" width="100" height="34" rx="9"/><text x="270" y="227" text-anchor="middle">Nigeria</text></g>
+<g class="gleaf eq"><rect x="452" y="12" width="228" height="48" rx="9"/><text x="464" y="32">Saudi $100m</text><text x="464" y="51">Nigeria $15m</text></g>
+<g class="gleaf"><rect x="452" y="96" width="228" height="48" rx="9"/><text x="464" y="116">Saudi $75m</text><text x="464" y="135">Nigeria $10m</text></g>
+<g class="gleaf"><rect x="452" y="156" width="228" height="48" rx="9"/><text x="464" y="176">Saudi $80m</text><text x="464" y="195">Nigeria $7m</text></g>
+<g class="gleaf"><rect x="452" y="240" width="228" height="48" rx="9"/><text x="464" y="260">Saudi $60m</text><text x="464" y="279">Nigeria $10m</text></g>
+</svg></figure>Nigeria replies Low after Low (15 &gt; 10) and High after High (10 &gt; 7); Saudi Arabia compares 100 with 60 and picks Low. <strong>Equilibrium: (Low, Low) again.</strong><br><br>(c) <strong>Same outcome.</strong> Saudi Arabia picks Low whether it moves first or not, because Low is dominant, and Nigeria’s best reply to Low is Low either way. Moving first changes nothing when the leader’s choice wouldn’t change anyway. Order matters only when committing first changes the follower’s reply in the leader’s favour.
+          </div>
+        </details>
+      </div>
+    </div>
+    <h3>LO 12.4 — The five competitive forces</h3>
+    <div class="practice-grid">
+      <div class="problem">
+        <div class="problem-num">Review Q 4.1 · Assigned — The five competitive forces</div>
+        <p>Describe the five competitive forces model.</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            Michael Porter’s model: the level of competition (and profit) in an industry is set by (1) <strong>competition from existing firms</strong>, (2) <strong>the threat from potential entrants</strong>, (3) <strong>competition from substitute goods or services</strong>, (4) <strong>the bargaining power of buyers</strong> and (5) <strong>the bargaining power of suppliers</strong>. The stronger each force, the lower prices and profits. Memory aid: RESBS.
+          </div>
+        </details>
+      </div>
+      <div class="problem">
+        <div class="problem-num">Review Q 4.2 — Do the forces stay constant?</div>
+        <p>Does the strength of each of the five forces stay the same over time?</p>
+        <details>
+          <summary>Show answer</summary>
+          <div class="answer-box">
+            <strong>No.</strong> New technology creates substitutes and entrants (smartphone cameras vs digital cameras), and bargaining power shifts (Microsoft went from a small supplier to IBM to the dominant operating-system supplier). Even big firms’ positions wear down over time.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section id="summary">
     <div class="section-number">Summary</div>
     <h2>Chapter Summary</h2>
@@ -495,10 +1217,11 @@ Step 2 — Apple, knowing Dell’s replies:
         <tr><td><strong>Profit maximization</strong></td><td>MR = MC → q<sub>OL</sub>; P from d; markup = P − MC; π = (P − ATC) × q; profit can last in the LR. Losses: wait for a rival to exit or cut ATC.</td><td>Oligopoly graph/equation questions</td></tr>
         <tr><td><strong>Mutual interdependence</strong></td><td>A firm’s profit depends on its rivals’ decisions; it must consider how rivals will react.</td><td>Why game theory is needed</td></tr>
         <tr><td><strong>Game-theory terms</strong></td><td>Conjecture, strategy, best response, dominant strategy (best regardless), Nash equilibrium (both best-respond), dominant strategy equilibrium (both play dominant).</td><td>Definition questions</td></tr>
-        <tr><td><strong>Prisoner’s dilemma</strong></td><td>Dominant strategies lead to a noncooperative equilibrium that leaves both worse off (Advertising Game: 7, 7 vs 10, 10).</td><td>Advertising, pricing games</td></tr>
-        <tr><td><strong>Collusion / cartel</strong></td><td>Coordinating to raise prices or cut costs; illegal. Breaks down: incentive to cheat, first to leave, whistleblowers. Textbook: repeated games (tit-for-tat), price leadership, OPEC.</td><td>“Why don’t they just agree?”</td></tr>
-        <tr><td><strong>No dominant strategy</strong></td><td>Front Page Game: two Nash equilibria; repeated play allows signalling and updating.</td><td>A best response that changes with the rival’s choice</td></tr>
-        <tr><td><strong>Sequential games</strong></td><td><strong>Textbook:</strong> decision tree; backward induction (last mover first). Apple charges $800 to deter Dell.</td><td>One firm moves first</td></tr>
+        <tr><td><strong>Prisoner’s dilemma</strong></td><td>Dominant strategies lead to a noncooperative equilibrium that leaves both worse off (Advertising Game: 7, 7 vs 10, 10; Netflix–Max: 75, 75 vs 100, 100). Not fear: cheating pays whatever the rival does. T &gt; R &gt; P &gt; S.</td><td>Advertising, pricing games</td></tr>
+        <tr><td><strong>Collusion / cartel</strong></td><td>Coordinating to raise prices or cut costs; illegal. Breaks down: incentive to cheat, first to leave, whistleblowers (CFW). Cartel = agree to restrict output. OPEC: Saudi Arabia (Low) and Nigeria (High) both dominant, not a dilemma.</td><td>“Why don’t they just agree?”</td></tr>
+        <tr><td><strong>Escaping the dilemma</strong></td><td><strong>Textbook:</strong> repeated games (retaliation), price-matching guarantees (Domino’s–Pizza Hut: equilibrium moves to $12), price leadership. All implicit collusion; explicit agreement is illegal.</td><td>“How do firms keep prices high legally?”</td></tr>
+        <tr><td><strong>No dominant strategy</strong></td><td>Front Page Game and chicken: two Nash equilibria; repeated play allows signalling and updating. One-sided dominance: predict the dominant player, then best-respond.</td><td>A best response that changes with the rival’s choice</td></tr>
+        <tr><td><strong>Sequential games</strong></td><td><strong>Textbook:</strong> decision tree; backward induction (last mover first). Samsung charges $1,500 to deter Apple; deter only if it beats sharing (Solved Problem 12.3). Bargaining: ignore threats that would cost the threatener (Dell–TruImage) → subgame-perfect equilibrium.</td><td>One firm moves first</td></tr>
         <tr><td><strong>Five competitive forces</strong></td><td><strong>Textbook:</strong> existing rivals, potential entrants, substitutes, buyers’ power, suppliers’ power.</td><td>Analyzing an industry’s profitability</td></tr>
         <tr><td><strong>Welfare</strong></td><td>Less elastic demand → bigger markup and DWL than monopolistic competition; LR excess profits; inequality; Schumpeter: best for innovation if firms compete (product &amp; process innovation, creative destruction).</td><td>“Are oligopolies bad?”</td></tr>
       </tbody>
@@ -517,7 +1240,9 @@ Step 2 — Apple, knowing Dell’s replies:
         <li>Define all six game-theory terms</li>
         <li>Circle best responses to find dominant strategies and every Nash equilibrium</li>
         <li>Recognize a prisoner’s dilemma and explain why cartels break down</li>
-        <li>Solve a sequential game by backward induction and list the five competitive forces</li>
+        <li>Explain how repeated games, price matching and price leadership sustain high prices</li>
+        <li>Solve a sequential game by backward induction, decide whether deterring entry pays, and spot a non-credible threat</li>
+        <li>Name the pattern of any 2 × 2 game and list the five competitive forces</li>
         <li>Explain oligopoly’s welfare costs and Schumpeter’s innovation argument</li>
       </ul>
     </div>
@@ -528,8 +1253,8 @@ Step 2 — Apple, knowing Dell’s replies:
         <li><strong>Textbook Chapter 12 — Review Questions:</strong> 1.1, 1.2, 2.1, 2.4, 4.1</li>
         <li><strong>Textbook Chapter 12 — Problems:</strong> 1.5, 1.6, 1.10*, 2.5, 2.7, 2.8*, 2.13*, 2.14*</li>
       </ul>
-      <p>* = reviewed in the Week 11 tutorial, Activity 9: Games and Information.</p>
-      <p class="footer-note">Problem numbers follow the course schedule (current edition); other printings may number them differently.</p>
+      <p>* = reviewed in the Week 11 tutorial, Activity 9: Games and Information. All of them are worked in <a href="#textbook">Textbook Problems, Worked</a>.</p>
+      <p class="footer-note">Problem numbers follow the course schedule and match the current (5th Canadian) eText.</p>
     </div>
   </section>
 

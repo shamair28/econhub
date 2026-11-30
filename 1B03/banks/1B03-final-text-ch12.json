@@ -1,0 +1,2239 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-text-ch12",
+ "course": "ECON 1B03",
+ "title": "Textbook · Ch 12 Oligopoly",
+ "description": "Chapter 12 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 10 assigned textbook question, the other game-theory problems in LO 12.2–12.3, and the chapter’s worked figures, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Written for the final-exam practice page (not built yet).",
+ "defaultSource": {
+  "label": "Textbook Homework",
+  "kind": "textbook",
+  "note": "Week 10 homework (Hubbard Ch 12). No official answer key; answers worked out from the textbook."
+ },
+ "defaultUnit": 10,
+ "groups": {
+  "ch12-1.5": {
+   "ref": "Ch 12 · Problem 1.5",
+   "title": "Beef and poultry concentration"
+  },
+  "ch12-1.6": {
+   "ref": "Ch 12 · Problem 1.6",
+   "title": "Getting bigger for economies of scale"
+  },
+  "ch12-1.10": {
+   "ref": "Ch 12 · Problem 1.10 ★",
+   "title": "Little Auto vs Big Auto"
+  },
+  "ch12-2.1": {
+   "ref": "Ch 12 · Review Q 2.1",
+   "title": "Six game-theory definitions"
+  },
+  "ch12-2.4": {
+   "ref": "Ch 12 · Review Q 2.4",
+   "title": "Prisoner’s dilemma, once vs repeated"
+  },
+  "ch12-2.5": {
+   "ref": "Ch 12 · Problem 2.5",
+   "title": "Bob and Tom"
+  },
+  "ch12-2.8": {
+   "ref": "Ch 12 · Problem 2.8 ★",
+   "title": "Coca-Cola vs PepsiCo advertising"
+  },
+  "ch12-2.13": {
+   "ref": "Ch 12 · Problem 2.13 ★",
+   "title": "Air Canada vs WestJet price war"
+  },
+  "ch12-2.14": {
+   "ref": "Ch 12 · Problem 2.14 ★",
+   "title": "Chicken price-fixing and bid rigging"
+  },
+  "ch12-2.15": {
+   "ref": "Ch 12 · Problem 2.15",
+   "title": "Microsoft vs Apple operating systems"
+  },
+  "ch12-f12.3": {
+   "ref": "Ch 12 · Figure 12.3",
+   "title": "Netflix vs Max pricing game"
+  },
+  "ch12-f12.4": {
+   "ref": "Ch 12 · Figure 12.4",
+   "title": "Price matching changes the payoff matrix"
+  },
+  "ch12-3.7": {
+   "ref": "Ch 12 · Problem 3.7",
+   "title": "OPEC: simultaneous vs sequential"
+  },
+  "ch12-3.4": {
+   "ref": "Ch 12 · Problem 3.4",
+   "title": "McDonald’s vs Burger King: does the break-even rate matter?"
+  },
+  "ch12-f12.8": {
+   "ref": "Ch 12 · Figure 12.8 / Problem 3.6",
+   "title": "Bargaining and credible threats"
+  }
+ },
+ "scenarios": {
+  "ch12-p1.5": {
+   "title": "Problem 1.5 — US beef and poultry",
+   "body": "The four largest US meat companies are estimated to control about **85%** of beef production and **54%** of poultry production (four-firm concentration ratios)."
+  },
+  "ch12-p1.10": {
+   "title": "Problem 1.10 — Little Auto vs Big Auto",
+   "body": "**Little Auto’s** ATC is flat until 1,500 cars and then rises. **Big Auto’s** ATC falls until 5,000 cars, stays flat to 10,000 cars, then rises. The curves cross at **1,000 cars**: Big Auto’s ATC is higher below 1,000 and lower above it. Where does the market demand curve hit the quantity axis?"
+  },
+  "ch12-p2.5": {
+   "title": "Problem 2.5 — Bob and Tom",
+   "body": "Bob and Tom are arrested for burglary and held in separate cells. Each is told: if you confess and testify while the other stays silent, you go free (0 years) and he serves 15 years; if both confess, each serves 10 years. Both know that if both stay silent, only a lesser charge sticks: 3 years each.",
+   "table": {
+    "caption": "Years in prison (fewer is better)",
+    "headers": [
+     "",
+     "Tom: Confess",
+     "Tom: Stay silent"
+    ],
+    "rows": [
+     [
+      "Bob: Confess",
+      "Bob 10 yrs, Tom 10 yrs",
+      "Bob 0, Tom 15 yrs"
+     ],
+     [
+      "Bob: Stay silent",
+      "Bob 15 yrs, Tom 0",
+      "Bob 3 yrs, Tom 3 yrs"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-p2.8": {
+   "title": "Problem 2.8 — Coca-Cola vs PepsiCo",
+   "body": "Their ads mostly try to capture each other’s customers. Hypothetical annual profits: neither advertises → $750m each; both advertise → $500m each; only one advertises → $900m for the advertiser and $400m for the other.",
+   "table": {
+    "caption": "Annual profit",
+    "headers": [
+     "",
+     "PepsiCo: Advertise",
+     "PepsiCo: Don’t"
+    ],
+    "rows": [
+     [
+      "Coca-Cola: Advertise",
+      "Coke $500m, Pepsi $500m",
+      "Coke $900m, Pepsi $400m"
+     ],
+     [
+      "Coca-Cola: Don’t",
+      "Coke $400m, Pepsi $900m",
+      "Coke $750m, Pepsi $750m"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-p2.13": {
+   "title": "Problem 2.13 — Air Canada vs WestJet",
+   "body": "Air Canada and WestJet are the only airlines flying Calgary–Toronto. Each charges a high or a low price. Earnings per flight:",
+   "table": {
+    "caption": "Earnings per flight",
+    "headers": [
+     "",
+     "WestJet: High",
+     "WestJet: Low"
+    ],
+    "rows": [
+     [
+      "Air Canada: High",
+      "AC $20k, WJ $20k",
+      "AC −$10k, WJ $30k"
+     ],
+     [
+      "Air Canada: Low",
+      "AC $30k, WJ −$10k",
+      "AC $0, WJ $0"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-p2.14": {
+   "title": "Problem 2.14 — Chicken price-fixing",
+   "body": "US restaurants, supermarkets and consumers accused chicken producers of conspiring from 2008 to raise prices, for example by restricting production. In 2020 the US Justice Department also accused several producers of bid rigging since at least 2012."
+  },
+  "ch12-p2.15": {
+   "title": "Problem 2.15 — Microsoft vs Apple",
+   "body": "Microsoft and Apple are the two firms selling operating systems. Each charges a high or a low price. Profits in $ billions:",
+   "table": {
+    "caption": "Profit ($ billions)",
+    "headers": [
+     "",
+     "Apple: High",
+     "Apple: Low"
+    ],
+    "rows": [
+     [
+      "Microsoft: High",
+      "MS $1b, Apple $6b",
+      "MS $10b, Apple $6b"
+     ],
+     [
+      "Microsoft: Low",
+      "MS $8b, Apple $2b",
+      "MS $4b, Apple $3b"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-f12.3": {
+   "title": "Figure 12.3 — Netflix vs Max",
+   "body": "Netflix and Max are the only streaming services. Each charges $19.99 or $15.99 a month. Monthly profit ($ millions):",
+   "table": {
+    "caption": "Monthly profit",
+    "headers": [
+     "",
+     "Netflix: $19.99",
+     "Netflix: $15.99"
+    ],
+    "rows": [
+     [
+      "Max: $19.99",
+      "Max $100m, Netflix $100m",
+      "Max $50m, Netflix $150m"
+     ],
+     [
+      "Max: $15.99",
+      "Max $150m, Netflix $50m",
+      "Max $75m, Netflix $75m"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-f12.4": {
+   "title": "Figure 12.4 — Domino’s vs Pizza Hut",
+   "body": "The only two pizza places in a small town each charge $12 or $10, every day. With no price-matching offer: both $12 → $500 a day each; one at $10 and the other at $12 → $750 for the $10 store and $250 for the other; both $10 → $350 each. Then both advertise that they will **match any competitor’s price**."
+  },
+  "ch12-f12.6": {
+   "title": "Figure 12.6 — OPEC with unequal members",
+   "body": "Low output = keep to the OPEC quota; High output = produce at capacity. Daily profit ($ millions):",
+   "table": {
+    "caption": "Daily profit",
+    "headers": [
+     "",
+     "Nigeria: Low",
+     "Nigeria: High"
+    ],
+    "rows": [
+     [
+      "Saudi Arabia: Low",
+      "Saudi $100m, Nigeria $10m",
+      "Saudi $75m, Nigeria $15m"
+     ],
+     [
+      "Saudi Arabia: High",
+      "Saudi $80m, Nigeria $7m",
+      "Saudi $60m, Nigeria $10m"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-p3.7": {
+   "title": "Problem 3.7 — OPEC, changed",
+   "body": "Start from Figure 12.6 but change Nigeria’s profits in the row where Saudi Arabia picks Low output: Nigeria now earns **$15m with Low** and **$10m with High**.",
+   "table": {
+    "caption": "Daily profit (changed)",
+    "headers": [
+     "",
+     "Nigeria: Low",
+     "Nigeria: High"
+    ],
+    "rows": [
+     [
+      "Saudi Arabia: Low",
+      "Saudi $100m, Nigeria $15m",
+      "Saudi $75m, Nigeria $10m"
+     ],
+     [
+      "Saudi Arabia: High",
+      "Saudi $80m, Nigeria $7m",
+      "Saudi $60m, Nigeria $10m"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-f12.7": {
+   "title": "Figure 12.7 — Samsung’s foldable phone",
+   "body": "Samsung prices its new foldable smartphone first ($1,800 or $1,500); Apple then decides whether to enter. Each needs a **15%** return to break even. Returns: $1,800 + Apple enters → 16% each; $1,800, no entry → Samsung 30%; $1,500 + Apple enters → 5% each; $1,500, no entry → Samsung 20%."
+  },
+  "ch12-sp12.3": {
+   "title": "Solved Problem 12.3 — Is deterring entry always a good idea?",
+   "body": "Same players, same 15% break-even. Returns: $1,800 + Apple enters → 10% each; $1,800, no entry → Samsung 20%; $1,500 + Apple enters → 24% each; $1,500, no entry → Samsung 45%."
+  },
+  "ch12-p3.4": {
+   "title": "Problem 3.4 — McDonald’s and Burger King in Bradford",
+   "body": "McDonald’s first builds a **large** or **small** store; Burger King then decides whether to enter. Returns: large + BK enters → 16% each; large, no entry → McDonald’s 25%; small + BK enters → 20% each; small, no entry → McDonald’s 30%."
+  },
+  "ch12-f12.8": {
+   "title": "Figure 12.8 — Dell and TruImage",
+   "body": "TruImage earns $2m a year selling its software online. Dell offers $30 or $20 per copy to install it on every computer; TruImage accepts or rejects. Offer $30: accept → Dell +$10m, TruImage $5m. Offer $20: accept → Dell +$15m, TruImage $3m. Reject (either offer) → Dell $0, TruImage $2m."
+  }
+ },
+ "questions": [
+  {
+   "id": "ch12-r1.1",
+   "type": "mc",
+   "unit": 10,
+   "topic": "What is an oligopoly?",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 1.1"
+   },
+   "prompt": "Which best describes an **oligopoly**?",
+   "explanation": "An oligopoly is a market structure in which a **small number of interdependent firms** compete, protected by barriers to entry (Canadian examples: banking, wireless, airlines, grocery). Many firms with differentiated products is monopolistic competition; one firm is monopoly; many price-takers is perfect competition.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A market with a small number of interdependent firms, protected by barriers to entry"
+    },
+    {
+     "id": "b",
+     "text": "A market with many firms selling differentiated products and free entry"
+    },
+    {
+     "id": "c",
+     "text": "A market with a single seller of a product with no close substitutes"
+    },
+    {
+     "id": "d",
+     "text": "A market with many price-taking firms selling identical products"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch12-r1.2",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Barriers to entry",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 1.2"
+   },
+   "prompt": "According to the textbook, what is the **most important** reason some industries, such as streaming video, are dominated by just a few firms?",
+   "explanation": "Hubbard: **economies of scale** are the most important barrier to entry. When long-run average cost keeps falling over a large output (streaming has huge fixed content and technology costs), only a few big firms can produce at low cost. Patents, key inputs and collusion matter in some industries, but they are not the main reason the textbook gives.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Patents on streaming technology"
+    },
+    {
+     "id": "b",
+     "text": "Economies of scale"
+    },
+    {
+     "id": "c",
+     "text": "Ownership of a key input"
+    },
+    {
+     "id": "d",
+     "text": "Collusion among the existing firms"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch12-p1.5a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Concentration ratios",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 1.5(a)"
+   },
+   "prompt": "Why do these four-firm concentration ratios imply that the beef and poultry industries are oligopolies?",
+   "explanation": "Most economists treat a four-firm concentration ratio **above 40%** as a sign of oligopoly. Both 85% and 54% exceed it. The ratio says nothing about the *total* number of firms or about prices, and 54% is not 100%.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Because the four largest firms account for 100% of sales"
+    },
+    {
+     "id": "b",
+     "text": "Because the industries have fewer than ten firms in total"
+    },
+    {
+     "id": "c",
+     "text": "Because both ratios are above 40%, the textbook’s rule of thumb for oligopoly"
+    },
+    {
+     "id": "d",
+     "text": "Because the four firms charge identical prices"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "group": "ch12-1.5",
+   "scenario": "ch12-p1.5"
+  },
+  {
+   "id": "ch12-p1.5b",
+   "type": "multi",
+   "unit": 10,
+   "topic": "Barriers to entry",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 1.5(b)"
+   },
+   "prompt": "Select the **three** types of barriers to entry the textbook describes.",
+   "explanation": "Hubbard’s three: **economies of scale**, **ownership of a key input**, and **government-imposed barriers** (patents, licensing, trade barriers). Dr. Mang’s slides add a fourth, operating history and brand recognition. Advertising and product differentiation are features of monopolistic competition, not one of the textbook’s three barriers.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Economies of scale"
+    },
+    {
+     "id": "b",
+     "text": "Ownership of a key input"
+    },
+    {
+     "id": "c",
+     "text": "Product differentiation through advertising"
+    },
+    {
+     "id": "d",
+     "text": "Government-imposed barriers (patents, licences, trade barriers)"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "b",
+    "d"
+   ],
+   "group": "ch12-1.5",
+   "scenario": "ch12-p1.5"
+  },
+  {
+   "id": "ch12-p1.5c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Barriers to entry",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.5(c)"
+   },
+   "prompt": "Which barrier best explains why the beef and poultry industries are oligopolies?",
+   "explanation": "**Economies of scale.** Large slaughtering and processing plants have high fixed costs and reach low average cost only at very large volumes, so a few huge firms can serve the market most cheaply. Meat companies don’t own a scarce key input, and there is no patent or licence limiting entry.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Economies of scale"
+    },
+    {
+     "id": "b",
+     "text": "Ownership of a key input"
+    },
+    {
+     "id": "c",
+     "text": "Patents"
+    },
+    {
+     "id": "d",
+     "text": "Government licensing limits"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a",
+   "group": "ch12-1.5",
+   "scenario": "ch12-p1.5"
+  },
+  {
+   "id": "ch12-p1.6a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Economies of scale",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 1.6(a)"
+   },
+   "prompt": "A consultant says companies are trying to get bigger to capture **economies of scale**. What are economies of scale?",
+   "explanation": "Economies of scale exist when a firm’s **long-run average cost falls** as it increases output. Rising total cost is normal; a falling marginal product is diminishing returns (a short-run idea); higher prices from size are market power, not cost.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Total cost rises as output rises"
+    },
+    {
+     "id": "b",
+     "text": "Long-run average cost falls as the firm increases output"
+    },
+    {
+     "id": "c",
+     "text": "Marginal product falls as more workers are hired"
+    },
+    {
+     "id": "d",
+     "text": "A large firm can charge a higher price than a small one"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b",
+   "group": "ch12-1.6"
+  },
+  {
+   "id": "ch12-p1.6c",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Economies of scale",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.6(c)"
+   },
+   "prompt": "You open a new restaurant in Ottawa. **True or false:** you can use economies of scale as a barrier to entry so that your restaurant earns a profit in the long run.",
+   "explanation": "**False.** In restaurants, economies of scale are used up at a small output: minimum efficient scale is tiny relative to market demand. New restaurants can open at about the same average cost as yours, so entry continues and competes away long-run economic profit (monopolistic competition, Ch 11).",
+   "answer": false,
+   "group": "ch12-1.6"
+  },
+  {
+   "id": "ch12-p1.10a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "MES vs market demand",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.10(a) ★"
+   },
+   "prompt": "Market demand hits the quantity axis at **fewer than 1,000 cars**. What kind of market would you expect?",
+   "explanation": "Below 1,000 cars Little Auto’s ATC is lower, and no Big Auto–type firm could ever grow large enough to reach its cost advantage. The market is made up of firms like **Little Auto**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Firms like Little Auto"
+    },
+    {
+     "id": "b",
+     "text": "One firm like Big Auto"
+    },
+    {
+     "id": "c",
+     "text": "Several firms like Big Auto"
+    },
+    {
+     "id": "d",
+     "text": "A mix: half of each"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "a",
+   "group": "ch12-1.10",
+   "scenario": "ch12-p1.10"
+  },
+  {
+   "id": "ch12-p1.10b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "MES vs market demand",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.10(b) ★"
+   },
+   "prompt": "Market demand hits the quantity axis at **more than 1,000 but fewer than 10,000 cars**. What kind of market would you expect?",
+   "explanation": "Above 1,000 cars Big Auto’s ATC is lower, so it undercuts Little Auto. With minimum efficient scale at 5,000 and demand under 10,000, there’s room for at most one or two efficient firms: the market is **dominated by firms like Big Auto**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Many firms like Little Auto"
+    },
+    {
+     "id": "b",
+     "text": "One or a few firms like Big Auto (monopoly or tight oligopoly)"
+    },
+    {
+     "id": "c",
+     "text": "Many firms like Big Auto (competitive)"
+    },
+    {
+     "id": "d",
+     "text": "Only Little Auto–type firms, because they reach minimum cost sooner"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-1.10",
+   "scenario": "ch12-p1.10"
+  },
+  {
+   "id": "ch12-p1.10c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "MES vs market demand",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.10(c) ★"
+   },
+   "prompt": "Market demand hits the quantity axis at **more than 10,000 cars**. What kind of market would you expect?",
+   "explanation": "Each Big Auto–type firm reaches minimum ATC anywhere from 5,000 to 10,000 cars, so with demand above 10,000 **several** of them fit. Still Big Auto–type firms, but more competition. Rule: minimum efficient scale relative to market demand decides how many firms survive.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Many firms like Little Auto"
+    },
+    {
+     "id": "b",
+     "text": "Exactly one firm like Big Auto"
+    },
+    {
+     "id": "c",
+     "text": "Several firms like Big Auto, so the market is more competitive"
+    },
+    {
+     "id": "d",
+     "text": "No firm can survive"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "group": "ch12-1.10",
+   "scenario": "ch12-p1.10"
+  },
+  {
+   "id": "ch12-r2.1a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game-theory vocabulary",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.1"
+   },
+   "prompt": "Which is the textbook definition of **Game theory**?",
+   "explanation": "**Game theory:** the study of how people make decisions when attaining their goals depends on their interactions with others. The other options define other terms from the same question; learn them as a set.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The study of how people make decisions when attaining their goals depends on their interactions with others"
+    },
+    {
+     "id": "b",
+     "text": "An equilibrium in which players don’t cooperate but pursue their own self-interest"
+    },
+    {
+     "id": "c",
+     "text": "A situation in which each firm chooses the best strategy, given the strategies chosen by other firms"
+    },
+    {
+     "id": "d",
+     "text": "A form of implicit collusion in which one firm announces a price change that the other firms then match"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "a",
+   "group": "ch12-2.1"
+  },
+  {
+   "id": "ch12-r2.1b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game-theory vocabulary",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.1"
+   },
+   "prompt": "Which is the textbook definition of **a cooperative equilibrium**?",
+   "explanation": "**A cooperative equilibrium:** an equilibrium in which players cooperate to increase their mutual payoff. The other options define other terms from the same question; learn them as a set.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A strategy that is the best for a firm no matter what strategies other firms use"
+    },
+    {
+     "id": "b",
+     "text": "An equilibrium in which players cooperate to increase their mutual payoff"
+    },
+    {
+     "id": "c",
+     "text": "A form of implicit collusion in which one firm announces a price change that the other firms then match"
+    },
+    {
+     "id": "d",
+     "text": "The study of how people make decisions when attaining their goals depends on their interactions with others"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-2.1"
+  },
+  {
+   "id": "ch12-r2.1c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game-theory vocabulary",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.1"
+   },
+   "prompt": "Which is the textbook definition of **a noncooperative equilibrium**?",
+   "explanation": "**A noncooperative equilibrium:** an equilibrium in which players don’t cooperate but pursue their own self-interest. The other options define other terms from the same question; learn them as a set.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A situation in which each firm chooses the best strategy, given the strategies chosen by other firms"
+    },
+    {
+     "id": "b",
+     "text": "The study of how people make decisions when attaining their goals depends on their interactions with others"
+    },
+    {
+     "id": "c",
+     "text": "An equilibrium in which players don’t cooperate but pursue their own self-interest"
+    },
+    {
+     "id": "d",
+     "text": "An equilibrium in which players cooperate to increase their mutual payoff"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "group": "ch12-2.1"
+  },
+  {
+   "id": "ch12-r2.1d",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game-theory vocabulary",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.1"
+   },
+   "prompt": "Which is the textbook definition of **a dominant strategy**?",
+   "explanation": "**A dominant strategy:** a strategy that is the best for a firm no matter what strategies other firms use. The other options define other terms from the same question; learn them as a set.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A form of implicit collusion in which one firm announces a price change that the other firms then match"
+    },
+    {
+     "id": "b",
+     "text": "An equilibrium in which players cooperate to increase their mutual payoff"
+    },
+    {
+     "id": "c",
+     "text": "An equilibrium in which players don’t cooperate but pursue their own self-interest"
+    },
+    {
+     "id": "d",
+     "text": "A strategy that is the best for a firm no matter what strategies other firms use"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "d",
+   "group": "ch12-2.1"
+  },
+  {
+   "id": "ch12-r2.1e",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game-theory vocabulary",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.1"
+   },
+   "prompt": "Which is the textbook definition of **a nash equilibrium**?",
+   "explanation": "**A Nash equilibrium:** a situation in which each firm chooses the best strategy, given the strategies chosen by other firms. The other options define other terms from the same question; learn them as a set.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A situation in which each firm chooses the best strategy, given the strategies chosen by other firms"
+    },
+    {
+     "id": "b",
+     "text": "The study of how people make decisions when attaining their goals depends on their interactions with others"
+    },
+    {
+     "id": "c",
+     "text": "An equilibrium in which players don’t cooperate but pursue their own self-interest"
+    },
+    {
+     "id": "d",
+     "text": "A strategy that is the best for a firm no matter what strategies other firms use"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "a",
+   "group": "ch12-2.1"
+  },
+  {
+   "id": "ch12-r2.1f",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game-theory vocabulary",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.1"
+   },
+   "prompt": "Which is the textbook definition of **Price leadership**?",
+   "explanation": "**Price leadership:** a form of implicit collusion in which one firm announces a price change that the other firms then match. The other options define other terms from the same question; learn them as a set.",
+   "options": [
+    {
+     "id": "a",
+     "text": "An equilibrium in which players cooperate to increase their mutual payoff"
+    },
+    {
+     "id": "b",
+     "text": "A form of implicit collusion in which one firm announces a price change that the other firms then match"
+    },
+    {
+     "id": "c",
+     "text": "A strategy that is the best for a firm no matter what strategies other firms use"
+    },
+    {
+     "id": "d",
+     "text": "A situation in which each firm chooses the best strategy, given the strategies chosen by other firms"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-2.1"
+  },
+  {
+   "id": "ch12-r2.4a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Prisoner’s dilemma",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.4"
+   },
+   "prompt": "What is a **prisoner’s dilemma**?",
+   "explanation": "A game in which pursuing **dominant strategies** results in **noncooperation that leaves everyone worse off** than if they had cooperated. A game with two Nash equilibria is a coordination game (Front Page); a game where one player moves first is sequential; and in a dilemma the equilibrium is *not* the best outcome for both.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A game with two Nash equilibria and no dominant strategies"
+    },
+    {
+     "id": "b",
+     "text": "A sequential game in which the first mover deters entry"
+    },
+    {
+     "id": "c",
+     "text": "A game in which the dominant-strategy equilibrium is the best outcome for both players"
+    },
+    {
+     "id": "d",
+     "text": "A game in which pursuing dominant strategies leads to noncooperation that leaves everyone worse off"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "d",
+   "group": "ch12-2.4"
+  },
+  {
+   "id": "ch12-r2.4b",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Repeated games",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.4"
+   },
+   "prompt": "**True or false:** when a prisoner’s dilemma game is repeated over and over, a cooperative outcome becomes more likely.",
+   "explanation": "**True.** In a repeated game the losses from not cooperating add up every period, and players can **retaliate** against a rival who cheats (e.g., by matching its price cut). Cheating today costs tomorrow’s profit, so cooperation is easier to sustain (Domino’s and Pizza Hut, Figure 12.4).",
+   "answer": true,
+   "group": "ch12-2.4"
+  },
+  {
+   "id": "ch12-p2.5b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Prisoner’s dilemma",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.5(b)"
+   },
+   "prompt": "Does Bob have a dominant strategy? If so, what is it?",
+   "explanation": "Compare Bob’s sentences down each column (fewer years is better). If Tom confesses: confess = 10 vs silent = 15 → confess. If Tom stays silent: confess = 0 vs silent = 3 → confess. **Confessing is dominant.** Staying silent would only be better if both did it, and Bob can’t control Tom.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes: confess"
+    },
+    {
+     "id": "b",
+     "text": "Yes: stay silent"
+    },
+    {
+     "id": "c",
+     "text": "No: his best choice depends on what Tom does"
+    },
+    {
+     "id": "d",
+     "text": "No: both choices give the same sentence"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "a",
+   "group": "ch12-2.5",
+   "scenario": "ch12-p2.5"
+  },
+  {
+   "id": "ch12-p2.5c",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Prisoner’s dilemma",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.5(c)"
+   },
+   "prompt": "**True or false:** Tom also has a dominant strategy, and it is to confess.",
+   "explanation": "**True.** Tom faces exactly the same comparisons as Bob: 10 < 15 if Bob confesses and 0 < 3 if Bob stays silent.",
+   "answer": true,
+   "group": "ch12-2.5",
+   "scenario": "ch12-p2.5"
+  },
+  {
+   "id": "ch12-p2.5d",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Prisoner’s dilemma",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.5(d)"
+   },
+   "prompt": "How many years in prison does **each** of them serve in equilibrium?",
+   "explanation": "Both play their dominant strategy (confess), so each serves **10 years**, though both staying silent would have meant only 3 each: a prisoner’s dilemma. To avoid it they would need a way to enforce silence (an agreement backed by future retaliation).",
+   "answer": {
+    "value": 10,
+    "tolerance": 0,
+    "display": "10 years"
+   },
+   "group": "ch12-2.5",
+   "scenario": "ch12-p2.5"
+  },
+  {
+   "id": "ch12-p2.7",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Prisoner’s dilemma",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.7"
+   },
+   "prompt": "A student argues: “The prisoner’s dilemma is unrealistic. If each player assumed the other would cooperate, the dilemma would disappear.” **True or false:** the student is right.",
+   "explanation": "**False.** Not cooperating is a **dominant strategy**: it pays more *whatever* the other player does. If you’re sure your rival will cooperate, cheating pays even more (Netflix earns $150m instead of $100m by undercutting a Max that charges $19.99). The equilibrium doesn’t rest on fear or pessimism (the textbook’s “Don’t Let This Happen to You”).",
+   "answer": false
+  },
+  {
+   "id": "ch12-p2.8b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Dominant strategy",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.8(b) ★"
+   },
+   "prompt": "If Coca-Cola wants to maximize profit, will it advertise?",
+   "explanation": "If Pepsi advertises: advertise $500m vs don’t $400m. If Pepsi doesn’t: advertise $900m vs don’t $750m. **Advertising is Coke’s dominant strategy.** It doesn’t depend on what Pepsi does, and fear has nothing to do with it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No, because $750m is the highest payoff both can share"
+    },
+    {
+     "id": "b",
+     "text": "Only if PepsiCo advertises"
+    },
+    {
+     "id": "c",
+     "text": "Yes, whatever PepsiCo does: advertising is its dominant strategy"
+    },
+    {
+     "id": "d",
+     "text": "Only if PepsiCo doesn’t advertise"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "group": "ch12-2.8",
+   "scenario": "ch12-p2.8"
+  },
+  {
+   "id": "ch12-p2.8c",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Dominant strategy",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.8(c) ★"
+   },
+   "prompt": "**True or false:** PepsiCo will also advertise.",
+   "explanation": "**True**, by symmetry: $500m > $400m and $900m > $750m.",
+   "answer": true,
+   "group": "ch12-2.8",
+   "scenario": "ch12-p2.8"
+  },
+  {
+   "id": "ch12-p2.8d",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Nash equilibrium",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.8(d) ★"
+   },
+   "prompt": "There is a Nash equilibrium. What profit (in $ millions) does **each** firm earn in it?",
+   "explanation": "Both advertise (both play their dominant strategy) → **$500m each**. It’s a prisoner’s dilemma: neither advertising would pay $750m each, but each firm would then gain by secretly advertising.",
+   "answer": {
+    "value": 500,
+    "tolerance": 0,
+    "prefix": "$",
+    "display": "$500 million"
+   },
+   "group": "ch12-2.8",
+   "scenario": "ch12-p2.8"
+  },
+  {
+   "id": "ch12-p2.13a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Dominant strategy",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.13(a) ★"
+   },
+   "prompt": "What (if any) is each firm’s dominant strategy?",
+   "explanation": "Air Canada: if WestJet goes High, Low earns $30k vs $20k; if WestJet goes Low, Low earns $0 vs −$10k. **Low is dominant**, and WestJet’s payoffs are symmetric. The high price is better only if both charge it, which neither can guarantee.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both: charge a high price"
+    },
+    {
+     "id": "b",
+     "text": "Both: charge a low price"
+    },
+    {
+     "id": "c",
+     "text": "Air Canada low, WestJet high"
+    },
+    {
+     "id": "d",
+     "text": "Neither has a dominant strategy"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-2.13",
+   "scenario": "ch12-p2.13"
+  },
+  {
+   "id": "ch12-p2.13b",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Prisoner’s dilemma",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.13(b) ★"
+   },
+   "prompt": "**True or false:** this game is a prisoner’s dilemma.",
+   "explanation": "**True.** Both have dominant strategies (Low), and the equilibrium ($0 each) is worse for both than (High, High) at $20k each: “both dominant, both sorry”.",
+   "answer": true,
+   "group": "ch12-2.13",
+   "scenario": "ch12-p2.13"
+  },
+  {
+   "id": "ch12-p2.13c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Repeated games",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.13(c) ★"
+   },
+   "prompt": "The airlines fly this route every day. How could **repeated play** change their strategies?",
+   "explanation": "In a repeated game each airline can **retaliate** against a price cut (match it, tit-for-tat, a price-matching promise) or follow a price leader. Undercutting then gains one day and loses every day after, so both can sustain the high price: implicit collusion, which is legal. Meeting to agree on prices is explicit collusion and illegal; dominant strategies in the one-shot game don’t vanish, but the long-run payoff from cheating does.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It can’t: Low is a dominant strategy, so they will always charge Low"
+    },
+    {
+     "id": "b",
+     "text": "They will meet and agree on a high price, which is legal in a repeated game"
+    },
+    {
+     "id": "c",
+     "text": "They will alternate who charges the low price each day"
+    },
+    {
+     "id": "d",
+     "text": "Each can threaten to match any price cut, so undercutting no longer pays and both can keep the high price"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "d",
+   "group": "ch12-2.13",
+   "scenario": "ch12-p2.13"
+  },
+  {
+   "id": "ch12-p2.14a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Collusion",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.14(a) ★"
+   },
+   "prompt": "Why might colluding firms agree to **restrict production** rather than simply all agree to charge higher prices?",
+   "explanation": "A higher price only sticks if the quantity supplied falls; otherwise unsold output piles up and each firm is tempted to cut its price to sell it. Restricting output (what a cartel does) makes the market price rise “on its own”, and it’s harder for buyers and regulators to spot than identical price announcements. It is still illegal, and it does raise prices.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A higher price only holds if output falls, and output cuts are harder to detect than identical price increases"
+    },
+    {
+     "id": "b",
+     "text": "Restricting production is legal, while agreeing on prices is illegal"
+    },
+    {
+     "id": "c",
+     "text": "Restricting production lowers prices, which attracts customers"
+    },
+    {
+     "id": "d",
+     "text": "Price agreements are impossible when there are more than two firms"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a",
+   "group": "ch12-2.14",
+   "scenario": "ch12-p2.14"
+  },
+  {
+   "id": "ch12-p2.14b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Collusion",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.14(b) ★"
+   },
+   "prompt": "What is **bid rigging**?",
+   "explanation": "**Bid rigging:** competitors secretly agree in advance who will win a contract and what each will bid (losers submit deliberately high “cover” bids or take turns winning), so the buyer pays more than under real competition. It’s a form of explicit collusion.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Matching a rival’s lowest price"
+    },
+    {
+     "id": "b",
+     "text": "One firm announcing a price change that others follow"
+    },
+    {
+     "id": "c",
+     "text": "Competitors secretly agreeing in advance who will win a contract and at what price"
+    },
+    {
+     "id": "d",
+     "text": "Bidding below cost to drive a rival out"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c",
+   "group": "ch12-2.14",
+   "scenario": "ch12-p2.14"
+  },
+  {
+   "id": "ch12-p2.14c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Collusion",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.14(c) ★"
+   },
+   "prompt": "Why might it have taken so long for buyers and the Justice Department to sue?",
+   "explanation": "Collusion is **secret**, and higher prices can look like independent responses to market conditions (feed costs, demand shifts). Proving an actual agreement takes documents, data analysis or a **whistleblower**, which can take years.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Because collusion is legal for its first ten years"
+    },
+    {
+     "id": "b",
+     "text": "Because collusion is secret and higher prices can look like normal responses to costs or demand, so proof takes time"
+    },
+    {
+     "id": "c",
+     "text": "Because chicken prices actually fell during those years"
+    },
+    {
+     "id": "d",
+     "text": "Because buyers benefited from the higher prices"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b",
+   "group": "ch12-2.14",
+   "scenario": "ch12-p2.14"
+  },
+  {
+   "id": "ch12-r2.3",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Explicit vs implicit collusion",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "review-question"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Review Q 2.3",
+    "kind": "textbook"
+   },
+   "prompt": "Which is an example of **implicit** (rather than explicit) collusion?",
+   "explanation": "**Price leadership** is implicit collusion: no agreement, one firm announces a price change and the others match it (GM, Ford and Chrysler through the 1970s). OPEC quotas, meetings to fix prices and bid rigging all involve actual agreements: explicit collusion.",
+   "options": [
+    {
+     "id": "a",
+     "text": "OPEC members meeting to set output quotas"
+    },
+    {
+     "id": "b",
+     "text": "Ford and Chrysler matching a price change GM announces"
+    },
+    {
+     "id": "c",
+     "text": "Bakeries agreeing by phone to raise bread prices"
+    },
+    {
+     "id": "d",
+     "text": "Construction firms agreeing in advance who wins each contract"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch12-p2.10",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Repeated games",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 2.10",
+    "kind": "textbook"
+   },
+   "prompt": "In the 1914 Christmas Truce, British and German units facing each other stopped firing. Commanders later rotated troops so the same units didn’t face each other for long, and unauthorized truces became rarer. What does game theory say?",
+   "explanation": "Units facing each other day after day are in a **repeated game**: “we won’t shoot if you don’t” can be enforced by retaliation (tit-for-tat), so cooperation can emerge from a prisoner’s dilemma. Rotation turned it back into short, one-shot games with strangers, with no future relationship in which to punish cheating, so cooperation broke down.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The truce was cooperation in a repeated game; rotation made the games short and one-shot, so cooperation couldn’t be enforced"
+    },
+    {
+     "id": "b",
+     "text": "The truce was a dominant-strategy equilibrium, and rotation changed nothing"
+    },
+    {
+     "id": "c",
+     "text": "Game theory can’t explain the truce because soldiers aren’t profit-maximizers"
+    },
+    {
+     "id": "d",
+     "text": "Rotation made the game repeated, which always ends cooperation"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch12-p2.11",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Price-matching guarantees",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 2.11",
+    "kind": "textbook"
+   },
+   "prompt": "Best Buy promises to match local stores’ prices and several online retailers’ prices. Is the policy more likely to lead to lower or higher prices?",
+   "explanation": "**Higher (or at least not lower).** The guarantee tells rivals that undercutting Best Buy won’t win its customers, because Best Buy matches automatically. That removes the payoff from price cutting, exactly like Domino’s and Pizza Hut in Figure 12.4(b): prices stay high through implicit collusion.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower, because Best Buy always charges the lowest price in town"
+    },
+    {
+     "id": "b",
+     "text": "Lower, because rivals must cut prices to compete with the guarantee"
+    },
+    {
+     "id": "c",
+     "text": "Higher, because rivals gain nothing by undercutting a store that matches automatically"
+    },
+    {
+     "id": "d",
+     "text": "No effect, because few customers ask for price matches"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c"
+  },
+  {
+   "id": "ch12-p2.15a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "One-sided dominance",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 3,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 2.15(a)",
+    "kind": "textbook"
+   },
+   "prompt": "Which statement about dominant strategies is correct?",
+   "explanation": "Microsoft: if Apple goes High, Low pays more (8 vs 1); if Apple goes Low, High pays more (10 vs 4). Its best response flips, so **Microsoft has no dominant strategy**. Apple: if Microsoft goes Low, Low pays more (3 vs 2); if Microsoft goes High, it’s a tie (6 vs 6). **Low is never worse for Apple**, so Low is its (weakly) dominant strategy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both firms’ dominant strategy is a high price"
+    },
+    {
+     "id": "b",
+     "text": "Microsoft’s dominant strategy is a high price; Apple has none"
+    },
+    {
+     "id": "c",
+     "text": "Neither firm has a dominant strategy"
+    },
+    {
+     "id": "d",
+     "text": "Microsoft has no dominant strategy; Apple’s (weakly) dominant strategy is a low price"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "d",
+   "group": "ch12-2.15",
+   "scenario": "ch12-p2.15"
+  },
+  {
+   "id": "ch12-p2.15b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Nash equilibrium",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 3,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 2.15(b)",
+    "kind": "textbook"
+   },
+   "prompt": "What is the Nash equilibrium?",
+   "explanation": "Microsoft predicts Apple’s Low and best-responds with **High** ($10b > $4b). Given Microsoft’s High, Apple can’t do better than $6b. Every other cell has a player who wants to switch: (High, High) → Microsoft moves to Low; (Low, Low) → Microsoft moves to High; (Low, High) → Apple moves to Low.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both charge a high price"
+    },
+    {
+     "id": "b",
+     "text": "Microsoft high, Apple low"
+    },
+    {
+     "id": "c",
+     "text": "Microsoft low, Apple high"
+    },
+    {
+     "id": "d",
+     "text": "Both charge a low price"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-2.15",
+   "scenario": "ch12-p2.15"
+  },
+  {
+   "id": "ch12-p2.16",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Explicit vs implicit collusion",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 2.16",
+    "kind": "textbook"
+   },
+   "prompt": "The largest of four toilet-tissue makers raises prices 15%, citing higher paper costs, and within three days the other three announce similar increases. **True or false:** this is evidence of explicit collusion.",
+   "explanation": "**False** (not by itself). It looks like **price leadership**, which is implicit collusion and generally legal, and it could just be independent firms reacting to the same increase in paper costs. Explicit collusion needs evidence of an actual agreement or communication.",
+   "answer": false
+  },
+  {
+   "id": "ch12-p2.17",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Cartels",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 2.17(b)",
+    "kind": "textbook"
+   },
+   "prompt": "Ghana and Ivory Coast (about 65% of world cocoa output) form a cartel to raise cocoa prices. If Ghana cuts its production to raise the price, what is **Ivory Coast’s** individual best move?",
+   "explanation": "**Increase its output.** Ivory Coast sells more at the higher price Ghana’s cut created: free-riding, like Nigeria in Figure 12.6. That incentive to cheat is why cartels are unstable. (A cartel is a group that *agrees* to restrict output; an oligopoly is just a market with a few interdependent firms.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "Increase its output to sell more at the higher price"
+    },
+    {
+     "id": "b",
+     "text": "Cut its output by the same amount"
+    },
+    {
+     "id": "c",
+     "text": "Keep output unchanged, since its decision doesn’t affect profit"
+    },
+    {
+     "id": "d",
+     "text": "Leave the cocoa market"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch12-f12.3a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Dominant strategy",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Figure 12.3 · Don’t Let This Happen to You",
+    "kind": "textbook"
+   },
+   "prompt": "Netflix’s managers somehow learn for certain that Max will charge $19.99. What price should Netflix charge?",
+   "explanation": "**$15.99**: $150m beats $100m. Charging $15.99 is Netflix’s **dominant strategy**: it’s also best if Max charges $15.99 ($75m vs $50m). The firms don’t end up at $15.99 out of fear of being undercut; it’s simply the most profitable choice whatever the rival does.",
+   "options": [
+    {
+     "id": "a",
+     "text": "$19.99, to reach the cooperative outcome"
+    },
+    {
+     "id": "b",
+     "text": "$15.99, because it earns $150m instead of $100m"
+    },
+    {
+     "id": "c",
+     "text": "$19.99, because Max will match it"
+    },
+    {
+     "id": "d",
+     "text": "Either price; the profits are the same"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-f12.3",
+   "scenario": "ch12-f12.3"
+  },
+  {
+   "id": "ch12-f12.3b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Prisoner’s dilemma",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Figure 12.3",
+    "kind": "textbook"
+   },
+   "prompt": "Which describes the equilibrium of this game?",
+   "explanation": "Both charge $15.99 and earn $75m: a **noncooperative** Nash equilibrium. Both charging $19.99 would be the **cooperative** equilibrium ($100m each), but each has an incentive to undercut. Both dominant, both worse off: a **prisoner’s dilemma**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both charge $19.99: a cooperative equilibrium"
+    },
+    {
+     "id": "b",
+     "text": "One charges $19.99 and the other $15.99"
+    },
+    {
+     "id": "c",
+     "text": "Both charge $15.99: a noncooperative equilibrium and a prisoner’s dilemma"
+    },
+    {
+     "id": "d",
+     "text": "There is no Nash equilibrium"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "group": "ch12-f12.3",
+   "scenario": "ch12-f12.3"
+  },
+  {
+   "id": "ch12-f12.4a",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Repeated games",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Figure 12.4(a)",
+    "kind": "textbook"
+   },
+   "prompt": "Without the price-matching offer, how much less profit **per day** does each store earn in equilibrium than if both charged $12?",
+   "explanation": "Without matching, $10 is each store’s dominant strategy (750 > 500 and 350 > 250), so each earns $350 instead of $500: **$150 a day** less, over $50,000 a year. Big losses give a big incentive to find a (legal) way to cooperate.",
+   "answer": {
+    "value": 150,
+    "tolerance": 0,
+    "prefix": "$",
+    "display": "$150 a day"
+   },
+   "group": "ch12-f12.4",
+   "scenario": "ch12-f12.4"
+  },
+  {
+   "id": "ch12-f12.4b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Price-matching guarantees",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Figure 12.4(b)",
+    "kind": "textbook"
+   },
+   "prompt": "After both advertise that they’ll match any competitor’s price, what happens?",
+   "explanation": "A $10 price is now matched automatically, so any cell with a $10 pays $350 each. Charging $12 earns $500 (if the rival also charges $12) and is never worse than $10, so the equilibrium shifts to **both charging $12**. The ad is a signal and an enforcement mechanism: it can **hurt consumers** through implicit collusion.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both charge $10, so consumers benefit from the guarantee"
+    },
+    {
+     "id": "b",
+     "text": "Each store alternates between $12 and $10"
+    },
+    {
+     "id": "c",
+     "text": "Nothing changes, because $10 is still dominant"
+    },
+    {
+     "id": "d",
+     "text": "Both charge $12: the matching promise removes the gain from undercutting, which can hurt consumers"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "d",
+   "group": "ch12-f12.4",
+   "scenario": "ch12-f12.4"
+  },
+  {
+   "id": "ch12-f12.6",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Cartels",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Figure 12.6",
+    "kind": "textbook"
+   },
+   "prompt": "What is the equilibrium of this game?",
+   "explanation": "Saudi Arabia: Low is dominant (100 > 80 and 75 > 60): it’s big enough that restricting output raises the world price by itself. Nigeria: High is dominant (15 > 10 and 10 > 7): it can’t move the price, so it free-rides. Equilibrium: **Saudi Low, Nigeria High** ($75m, $15m). Both have dominant strategies, but it isn’t a prisoner’s dilemma.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both produce Low output"
+    },
+    {
+     "id": "b",
+     "text": "Both produce High output"
+    },
+    {
+     "id": "c",
+     "text": "Saudi Arabia Low, Nigeria High"
+    },
+    {
+     "id": "d",
+     "text": "Saudi Arabia High, Nigeria Low"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "scenario": "ch12-f12.6"
+  },
+  {
+   "id": "ch12-p3.7a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "One-sided dominance",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 3.7(a)",
+    "kind": "textbook"
+   },
+   "prompt": "If they choose at the same time, what is the Nash equilibrium?",
+   "explanation": "Saudi Arabia still has a dominant strategy, Low (100 > 80, 75 > 60). Nigeria no longer does: Low if Saudi Arabia goes Low (15 > 10), High if it goes High (10 > 7). Predicting Low, Nigeria picks Low. **(Low, Low) = $100m, $15m.**",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both Low"
+    },
+    {
+     "id": "b",
+     "text": "Saudi Arabia Low, Nigeria High"
+    },
+    {
+     "id": "c",
+     "text": "Both High"
+    },
+    {
+     "id": "d",
+     "text": "There is no Nash equilibrium"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "a",
+   "group": "ch12-3.7",
+   "scenario": "ch12-p3.7"
+  },
+  {
+   "id": "ch12-p3.7b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Sequential games",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 3,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 3.7(b)–(c)",
+    "kind": "textbook"
+   },
+   "prompt": "Now Saudi Arabia moves first and Nigeria responds. Compared with part (a), the outcome is…",
+   "explanation": "Backward induction: Nigeria replies Low after Low (15 > 10) and High after High (10 > 7); Saudi Arabia compares 100 with 60 and picks Low. **Same outcome, (Low, Low).** Moving first changes nothing when the leader’s choice is dominant anyway and the follower’s best reply to it is the same either way.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Different: Saudi Arabia now picks High"
+    },
+    {
+     "id": "b",
+     "text": "The same, because Saudi Arabia’s Low is dominant either way and Nigeria’s best reply to Low is Low"
+    },
+    {
+     "id": "c",
+     "text": "Different: Nigeria now picks High"
+    },
+    {
+     "id": "d",
+     "text": "The same, because sequential and simultaneous games always have the same outcome"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-3.7",
+   "scenario": "ch12-p3.7"
+  },
+  {
+   "id": "ch12-f12.7",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Entry deterrence",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Figure 12.7",
+    "kind": "textbook"
+   },
+   "prompt": "Solve by backward induction. What rate of return (%) does Samsung earn in equilibrium?",
+   "explanation": "Apple (last mover): after $1,800 it enters (16% > 15%); after $1,500 it stays out (5% < 15%). Samsung compares $1,800 → 16% with $1,500 → 20% and **charges $1,500 to deter entry: 20%**. The 30% outcome isn’t reachable: Apple would never stay out at $1,800.",
+   "answer": {
+    "value": 20,
+    "tolerance": 0,
+    "display": "20%"
+   },
+   "scenario": "ch12-f12.7"
+  },
+  {
+   "id": "ch12-sp12.3",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Entry deterrence",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Solved Problem 12.3",
+    "kind": "textbook"
+   },
+   "prompt": "What does Samsung do?",
+   "explanation": "Apple: after $1,800 it stays out (10% < 15%); after $1,500 it enters (24% > 15%). Samsung compares $1,800 → 20% with $1,500 → 24%, so it **charges $1,500 and lets Apple enter**. The low price grows the market so much that sharing it beats having it alone at a high price. Deterrence pays only when it beats the alternatives.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Charges $1,800 to deter Apple and earns 20%"
+    },
+    {
+     "id": "b",
+     "text": "Charges $1,500, Apple stays out, and Samsung earns 45%"
+    },
+    {
+     "id": "c",
+     "text": "Charges $1,500 and accepts Apple’s entry, earning 24%"
+    },
+    {
+     "id": "d",
+     "text": "Charges $1,800 and Apple enters"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "scenario": "ch12-sp12.3"
+  },
+  {
+   "id": "ch12-p3.4a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Entry deterrence",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 3,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 3.4",
+    "kind": "textbook"
+   },
+   "prompt": "Suppose owners need a **15%** return to break even. What happens?",
+   "explanation": "At 15%, Burger King enters after either store (16% and 20% both beat 15%). McDonald’s compares large → 16% with small → 20%: **small store, Burger King enters.** So yes, the answer depends on the break-even rate.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Small store, Burger King enters"
+    },
+    {
+     "id": "b",
+     "text": "Large store, Burger King stays out"
+    },
+    {
+     "id": "c",
+     "text": "Small store, Burger King stays out"
+    },
+    {
+     "id": "d",
+     "text": "Large store, Burger King enters"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "a",
+   "group": "ch12-3.4",
+   "scenario": "ch12-p3.4"
+  },
+  {
+   "id": "ch12-p3.4b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Entry deterrence",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 3,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 3.4",
+    "kind": "textbook"
+   },
+   "prompt": "Suppose owners need a **18%** return to break even. What happens?",
+   "explanation": "At 18%, Burger King stays out after a large store (16% < 18%) but enters after a small one (20% > 18%). McDonald’s compares large → 25% with small → 20%: **large store, Burger King stays out.** So yes, the answer depends on the break-even rate.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Small store, Burger King enters"
+    },
+    {
+     "id": "b",
+     "text": "Large store, Burger King stays out"
+    },
+    {
+     "id": "c",
+     "text": "Small store, Burger King stays out"
+    },
+    {
+     "id": "d",
+     "text": "Large store, Burger King enters"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "b",
+   "group": "ch12-3.4",
+   "scenario": "ch12-p3.4"
+  },
+  {
+   "id": "ch12-p3.4c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Entry deterrence",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 3,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 3.4",
+    "kind": "textbook"
+   },
+   "prompt": "Suppose owners need a **22%** return to break even. What happens?",
+   "explanation": "At 22%, Burger King never enters (16% and 20% are both below 22%). McDonald’s picks the store with the higher solo return: **small store (30%), Burger King stays out.** So yes, the answer depends on the break-even rate.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Small store, Burger King enters"
+    },
+    {
+     "id": "b",
+     "text": "Large store, Burger King stays out"
+    },
+    {
+     "id": "c",
+     "text": "Small store, Burger King stays out"
+    },
+    {
+     "id": "d",
+     "text": "Large store, Burger King enters"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "group": "ch12-3.4",
+   "scenario": "ch12-p3.4"
+  },
+  {
+   "id": "ch12-f12.8a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Credible threats",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "textbook-figure"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Figure 12.8",
+    "kind": "textbook"
+   },
+   "prompt": "TruImage announces that it will reject a $20 offer. What should Dell do?",
+   "explanation": "The threat isn’t **credible**: once $20 is on the table, rejecting cuts TruImage’s profit from $3m to $2m, so a rational TruImage accepts. Dell ignores the threat and offers **$20** (gaining $15m instead of $10m). This is the **subgame-perfect equilibrium**; ($30, “reject $20”) is a Nash equilibrium only if Dell believes the threat.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Offer $20: the threat isn’t credible, since rejecting would cost TruImage $1m"
+    },
+    {
+     "id": "b",
+     "text": "Offer $30, because TruImage has threatened to reject $20"
+    },
+    {
+     "id": "c",
+     "text": "Make no offer"
+    },
+    {
+     "id": "d",
+     "text": "Offer $20, because TruImage’s threat is credible"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "a",
+   "group": "ch12-f12.8",
+   "scenario": "ch12-f12.8"
+  },
+  {
+   "id": "ch12-p3.6",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Credible threats",
+   "tags": [
+    "week-10",
+    "game-theory",
+    "problem"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Textbook Chapter 12",
+    "ref": "Problem 3.6",
+    "kind": "textbook"
+   },
+   "prompt": "Now suppose TruImage’s profit from accepting the $20 offer is only **$1.5m** (everything else unchanged). What does Dell offer?",
+   "explanation": "After a $20 offer TruImage now compares $1.5m (accept) with $2m (reject) and **rejects**, so Dell would get $0. After $30 it accepts ($5m > $2m) and Dell gets $10m. Dell offers **$30**: TruImage’s threat to reject $20 is now credible because carrying it out is in its own interest.",
+   "options": [
+    {
+     "id": "a",
+     "text": "$20, because threats are never credible"
+    },
+    {
+     "id": "b",
+     "text": "$20, and TruImage accepts"
+    },
+    {
+     "id": "c",
+     "text": "$30, because TruImage would now reject $20"
+    },
+    {
+     "id": "d",
+     "text": "No offer"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c",
+   "group": "ch12-f12.8",
+   "scenario": "ch12-f12.8"
+  },
+  {
+   "id": "ch12-r4.1",
+   "type": "multi",
+   "unit": 10,
+   "topic": "Five competitive forces",
+   "tags": [
+    "week-10",
+    "oligopoly",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 4.1"
+   },
+   "prompt": "Select **all** of the forces in Michael Porter’s five competitive forces model.",
+   "explanation": "The five forces: competition from **existing firms**, the threat from **potential entrants**, competition from **substitutes**, the bargaining power of **buyers**, and the bargaining power of **suppliers** (RESBS). Government regulation and the price elasticity of supply are not among them.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Competition from existing firms"
+    },
+    {
+     "id": "b",
+     "text": "The threat from potential entrants"
+    },
+    {
+     "id": "c",
+     "text": "Competition from substitute goods or services"
+    },
+    {
+     "id": "d",
+     "text": "Government regulation of the industry"
+    },
+    {
+     "id": "e",
+     "text": "The bargaining power of buyers"
+    },
+    {
+     "id": "f",
+     "text": "The bargaining power of suppliers"
+    },
+    {
+     "id": "g",
+     "text": "The price elasticity of supply"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "b",
+    "c",
+    "e",
+    "f"
+   ]
+  }
+ ]
+}
