@@ -269,12 +269,13 @@
       work: `Sorted: ${v.join(', ')} → middle (#${(n + 1) / 2}) = ${v[(n - 1) / 2]}   (average would be ${fmt(v.reduce((a, b) => a + b, 0) / n, 2)})` };
   } });
   add({ id: 'u12-taxrate', unit: 'u12', skill: 'tax-rates', label: 'Marginal & average tax', make() {
-    const inc = rint(30, 170) * 1000;
-    const br = [[55000, 0.15], [110000, 0.205], [Infinity, 0.26]];
+    const inc = rint(30, 300) * 1000;
+    /* Hubbard Table 15.2: 2024 federal brackets for a single taxpayer */
+    const br = [[55867, 0.15], [111733, 0.205], [173205, 0.26], [246752, 0.29], [Infinity, 0.33]];
     let tax = 0, prev = 0, marg = 0;
     br.forEach(([top, r]) => { if (inc > prev) { tax += (Math.min(inc, top) - prev) * r; marg = r; } prev = top; });
-    return { kind: 'num', prompt: `Illustrative income-tax brackets: 15% on the first $55,000, 20.5% from $55,000 to $110,000, 26% above $110,000. For taxable income of <b>${money(inc, 0)}</b>, find the total tax, the marginal rate and the average rate (in %).`,
-      fields: [{ label: 'Total tax', answer: tax, tol: 1, pre: '$' }, { label: 'Marginal rate %', answer: marg * 100, tol: 0.01 }, { label: 'Average rate %', answer: tax / inc * 100, tol: 0.06 }],
+    return { kind: 'num', prompt: `Hubbard’s 2024 federal brackets (Table 15.2): 15% up to $55,867; 20.5% to $111,733; 26% to $173,205; 29% to $246,752; 33% above. Ignoring deductions, for taxable income of <b>${money(inc, 0)}</b>, find the federal tax, the marginal rate and the average rate (in %).`,
+      fields: [{ label: 'Total tax', answer: tax, tol: 1.5, pre: '$' }, { label: 'Marginal rate %', answer: marg * 100, tol: 0.01 }, { label: 'Average rate %', answer: tax / inc * 100, tol: 0.06 }],
       explain: 'Each rate applies only to the income inside its bracket. Marginal = the rate on the last dollar; average = total tax ÷ income (always below the marginal rate in a progressive system).',
       work: br.map(([top, r], i) => { const lo = i ? br[i - 1][0] : 0; const amt = Math.max(0, Math.min(inc, top) - lo); return amt ? `${(r * 100).toFixed(1)}% × ${fmt(amt, 0)} = ${fmt(amt * r, 2)}` : ''; }).filter(Boolean).join('\n') + `\nTotal = ${fmt(tax, 2)} · marginal ${(marg * 100).toFixed(1)}% · average ${fmt(tax / inc * 100, 2)}%` };
   } });
