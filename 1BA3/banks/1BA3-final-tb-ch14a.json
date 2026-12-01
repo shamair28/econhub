@@ -1,0 +1,3751 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch14a",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 14 (Structure)",
+ "description": "Johns & Saks chapter test bank (Environment, Strategy, and Structure: the old test bank's Organizational Structure chapter): multiple-choice and true/false items, each key re-checked against the 13th-edition text.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 14,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb14s-q001",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Vertical Division of Labour",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q1"
+   },
+   "prompt": "The vertical division of labour is best characterized by terms such as",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "span of control, size, formalization."
+    },
+    {
+     "id": "b",
+     "text": "differentiation, job design, matrix."
+    },
+    {
+     "id": "c",
+     "text": "functional, product, geographic."
+    },
+    {
+     "id": "d",
+     "text": "president, manager, worker."
+    },
+    {
+     "id": "e",
+     "text": "finance, production, marketing."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The **vertical division of labour** is about authority levels, so it shows up in titles like president, manager and worker. Finance, production and marketing are the horizontal split."
+  },
+  {
+   "id": "tb14s-q002",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q2"
+   },
+   "prompt": "There is consensus that functional departmentation __________ than product departmentation.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is more logical"
+    },
+    {
+     "id": "b",
+     "text": "leads to more coordination problems between functions"
+    },
+    {
+     "id": "c",
+     "text": "is less efficient"
+    },
+    {
+     "id": "d",
+     "text": "is more sensitive to customers' needs"
+    },
+    {
+     "id": "e",
+     "text": "works better in very large firms"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Specialization under **functional departmentation** breeds high differentiation (silo mentality), which causes poor coordination between functions. It works best in small to medium firms, not very large ones."
+  },
+  {
+   "id": "tb14s-q003",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q3"
+   },
+   "prompt": "Functional departmentation may be based on division of the organization according to",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "different skills and responsibilities of individuals."
+    },
+    {
+     "id": "b",
+     "text": "different customer types."
+    },
+    {
+     "id": "c",
+     "text": "different services offered to external customers."
+    },
+    {
+     "id": "d",
+     "text": "different geographic areas."
+    },
+    {
+     "id": "e",
+     "text": "different products."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Under **functional departmentation** people with closely related skills and responsibilities share a department. Customer, service, geographic and product groupings are other forms."
+  },
+  {
+   "id": "tb14s-q004",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q4"
+   },
+   "prompt": "At Magno Limited, a consumer goods company, all the sales reps are in the same department and report to one sales manager. Magno is probably structured according to __________ departmentation.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "process"
+    },
+    {
+     "id": "b",
+     "text": "product"
+    },
+    {
+     "id": "c",
+     "text": "geographic"
+    },
+    {
+     "id": "d",
+     "text": "functional"
+    },
+    {
+     "id": "e",
+     "text": "customer"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "All the sales reps sitting in one department under one sales manager means employees are grouped by skill and function, so the structure is **functional**."
+  },
+  {
+   "id": "tb14s-q005",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Product vs Functional",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q5"
+   },
+   "prompt": "Organizations with product departmentation tend to be __________ than those with functional departmentation.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "more complex"
+    },
+    {
+     "id": "b",
+     "text": "less flexible"
+    },
+    {
+     "id": "c",
+     "text": "smaller"
+    },
+    {
+     "id": "d",
+     "text": "more efficient"
+    },
+    {
+     "id": "e",
+     "text": "more centralized"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Product departmentation duplicates research, production and marketing in each division, so those organizations are **more complex** (and more decentralized) than functional ones."
+  },
+  {
+   "id": "tb14s-q006",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q6"
+   },
+   "prompt": "An effective organization has very large spans of control but little direct supervision. It is likely that",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "there are few task forces in the organization."
+    },
+    {
+     "id": "b",
+     "text": "the organization is highly differentiated."
+    },
+    {
+     "id": "c",
+     "text": "work is coordinated with skill standardization."
+    },
+    {
+     "id": "d",
+     "text": "the organization structure is very tall."
+    },
+    {
+     "id": "e",
+     "text": "the organization uses hybrid departmentation."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Very large spans with little direct supervision means coordination comes from somewhere else, such as **standardization of skills** among trained specialists. A large span means a flat, not tall, structure."
+  },
+  {
+   "id": "tb14s-q007",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Horizontal Division of Labour",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q7"
+   },
+   "prompt": "The grouping together of the basic tasks that must be performed for the organization to achieve its goals is called",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "horizontal division of labour."
+    },
+    {
+     "id": "b",
+     "text": "integration."
+    },
+    {
+     "id": "c",
+     "text": "formalization."
+    },
+    {
+     "id": "d",
+     "text": "vertical division of labour."
+    },
+    {
+     "id": "e",
+     "text": "span of control."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Horizontal division of labour** groups basic tasks into jobs and then departments. Vertical division is about authority levels, and span of control is about how many people a manager supervises."
+  },
+  {
+   "id": "tb14s-q008",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Matrix Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q8"
+   },
+   "prompt": "Which of the following is a problem with the matrix structure?",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Loss of economies of scale without proper coordination."
+    },
+    {
+     "id": "b",
+     "text": "Poor coordination between departments results in slow response to organizational problems."
+    },
+    {
+     "id": "c",
+     "text": "Permanent nature of the matrix requires total restructuring with each new project."
+    },
+    {
+     "id": "d",
+     "text": "Potential for conflict between the product manager and the functional manager."
+    },
+    {
+     "id": "e",
+     "text": "All of the above."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "The matrix problem is the likely conflict between product (or project) managers and functional managers, since employees report to both. The other options describe problems of product or functional designs, not the matrix."
+  },
+  {
+   "id": "tb14s-q009",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Product vs Functional",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q9"
+   },
+   "prompt": "Which of the following statements is least accurate?",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "As an organization's size increases, product departmentation is preferable to functional departmentation."
+    },
+    {
+     "id": "b",
+     "text": "Communication between functional specialists tends to be more coordinated in organizations with product departmentation than in those with functional departmentation."
+    },
+    {
+     "id": "c",
+     "text": "Organizations with functional departmentation are less complex than those with product departmentation."
+    },
+    {
+     "id": "d",
+     "text": "Organizations with product departmentation may duplicate effort more than those with functional departmentation."
+    },
+    {
+     "id": "e",
+     "text": "Organizations with product departmentation are more centralized than those with functional departmentation."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "This is a least-accurate question. Product departmentation is more **decentralized**, not more centralized, because each product line is self-contained and decisions are made lower down."
+  },
+  {
+   "id": "tb14s-q010",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Coordination Methods",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q10"
+   },
+   "prompt": "Which method of organizational coordination permits workers the most discretion concerning the way they perform their jobs?",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Standardization of work processes"
+    },
+    {
+     "id": "b",
+     "text": "Direct supervision"
+    },
+    {
+     "id": "c",
+     "text": "Integration"
+    },
+    {
+     "id": "d",
+     "text": "Standardization of outputs"
+    },
+    {
+     "id": "e",
+     "text": "Mutual adjustment"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Discretion rises as coordination moves from algorithms and direct supervision toward standardization of skills and **mutual adjustment**, which leaves the most control with the people doing the work."
+  },
+  {
+   "id": "tb14s-q011",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mutual Adjustment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q11"
+   },
+   "prompt": "The least formal means by which divided labour is coordinated is",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "standardization of work processes."
+    },
+    {
+     "id": "b",
+     "text": "standardization of outputs."
+    },
+    {
+     "id": "c",
+     "text": "direct supervision."
+    },
+    {
+     "id": "d",
+     "text": "with an integrator."
+    },
+    {
+     "id": "e",
+     "text": "mutual adjustment."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Mutual adjustment** relies on informal communication among the workers themselves, making it the least formal coordination method."
+  },
+  {
+   "id": "tb14s-q012",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mutual Adjustment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q12"
+   },
+   "prompt": "Mutual adjustment is useful for coordinating __________ divisions of labour.",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the most simple and the most complicated"
+    },
+    {
+     "id": "b",
+     "text": "routine but moderately complicated"
+    },
+    {
+     "id": "c",
+     "text": "neither the most simple nor the most complicated"
+    },
+    {
+     "id": "d",
+     "text": "only the most complicated"
+    },
+    {
+     "id": "e",
+     "text": "only the most simple"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false,
+   "explanation": "**Mutual adjustment** suits both extremes: a tiny shop such as a three-person florist and a top executive team facing non-routine problems. Routine mid-level work uses more standardized methods."
+  },
+  {
+   "id": "tb14s-q013",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Size and Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q13"
+   },
+   "prompt": "Other things equal, smaller organizations tend to be more __________ than larger organizations.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "centralized"
+    },
+    {
+     "id": "b",
+     "text": "mechanistic"
+    },
+    {
+     "id": "c",
+     "text": "complex"
+    },
+    {
+     "id": "d",
+     "text": "formalized"
+    },
+    {
+     "id": "e",
+     "text": "differentiated"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Smaller organizations tend to be more **centralized**, since the president can be involved in most decisions. Larger ones are more complex, formalized and decentralized."
+  },
+  {
+   "id": "tb14s-q014",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Standardization of Work Processes",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q14"
+   },
+   "prompt": "When work tasks are routine, coordination of labour through __________ often substitutes for direct supervision.",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "standardization of work processes"
+    },
+    {
+     "id": "b",
+     "text": "integrators"
+    },
+    {
+     "id": "c",
+     "text": "vertical division"
+    },
+    {
+     "id": "d",
+     "text": "differentiation"
+    },
+    {
+     "id": "e",
+     "text": "small spans of control"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "When tasks are routine, **standardization of work processes** (technology or rules) coordinates people and reduces the need for direct supervision, as on an assembly line."
+  },
+  {
+   "id": "tb14s-q015",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q15"
+   },
+   "prompt": "One reason the span of control tends to be smaller at upper levels in an organizational hierarchy is because",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "coordination by direct supervision is easier."
+    },
+    {
+     "id": "b",
+     "text": "recent trends in restructuring organizations have reduced the number of top management positions required."
+    },
+    {
+     "id": "c",
+     "text": "adequate time is necessary for informal mutual adjustment."
+    },
+    {
+     "id": "d",
+     "text": "of the standardized nature of managerial work processes."
+    },
+    {
+     "id": "e",
+     "text": "in the managerial ranks tasks are more routine."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Managerial work is less routine and involves very different specialties, and upper management leans on **mutual adjustment**, which needs time and attention. So spans are smaller at the top; the other options reverse the logic."
+  },
+  {
+   "id": "tb14s-q016",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q16"
+   },
+   "prompt": "A supervisor with a large span of control has",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "found herself a job in a very tall organization."
+    },
+    {
+     "id": "b",
+     "text": "a large number of employees."
+    },
+    {
+     "id": "c",
+     "text": "quite a few managers above him in the hierarchy."
+    },
+    {
+     "id": "d",
+     "text": "authority over a wide range of decisions."
+    },
+    {
+     "id": "e",
+     "text": "many employees who require a lot of direct supervision"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Span of control** is the number of employees a manager supervises, so a large span means a large number of direct subordinates."
+  },
+  {
+   "id": "tb14s-q017",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Integrators",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q17"
+   },
+   "prompt": "Which method of coordination is most elaborate and reflects the greatest commitment to ensuring coordination?",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Liaison role"
+    },
+    {
+     "id": "b",
+     "text": "Task force"
+    },
+    {
+     "id": "c",
+     "text": "Decentralization"
+    },
+    {
+     "id": "d",
+     "text": "Differentiation"
+    },
+    {
+     "id": "e",
+     "text": "Integrator"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Of the integration methods, liaison roles, task forces and **integrators** run in ascending order of elaboration, and a full-time integrator is the most elaborate."
+  },
+  {
+   "id": "tb14s-q018",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q18"
+   },
+   "prompt": "An organization has one production unit. Other factors equal, it probably relies on __________ departmentation.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "functional"
+    },
+    {
+     "id": "b",
+     "text": "customer"
+    },
+    {
+     "id": "c",
+     "text": "geographic"
+    },
+    {
+     "id": "d",
+     "text": "organic"
+    },
+    {
+     "id": "e",
+     "text": "product"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "With only one production unit (a small, single-line operation) the natural grouping is **functional**. Product, customer and geographic forms suit larger or more varied firms."
+  },
+  {
+   "id": "tb14s-q019",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Standardization of Skills",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q19"
+   },
+   "prompt": "Highly trained professionals with similar backgrounds and training most likely have their work coordinated through",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "standardization of skills."
+    },
+    {
+     "id": "b",
+     "text": "standardization of outputs."
+    },
+    {
+     "id": "c",
+     "text": "direct supervision."
+    },
+    {
+     "id": "d",
+     "text": "liaison roles."
+    },
+    {
+     "id": "e",
+     "text": "standardization of work processes."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Highly trained professionals share similar training, so their work can be coordinated through **standardization of skills**, as in a surgical team."
+  },
+  {
+   "id": "tb14s-q020",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Integrators",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q20"
+   },
+   "prompt": "Who is permanently installed between two departments and given the full-time responsibility to assist in their coordination?",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "An integrator"
+    },
+    {
+     "id": "b",
+     "text": "A liaison role occupant"
+    },
+    {
+     "id": "c",
+     "text": "A direct supervisor"
+    },
+    {
+     "id": "d",
+     "text": "A mediator"
+    },
+    {
+     "id": "e",
+     "text": "A task force member"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "An **integrator** is permanently placed between two departments that clearly need coordination. A liaison is a part-time link and a task force is temporary."
+  },
+  {
+   "id": "tb14s-q021",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Flat vs Tall",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q21"
+   },
+   "prompt": "Holding organizational size constant, a tall organization __________ than a flat organization.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "has smaller spans of control"
+    },
+    {
+     "id": "b",
+     "text": "has fewer hierarchical levels"
+    },
+    {
+     "id": "c",
+     "text": "is less formalized"
+    },
+    {
+     "id": "d",
+     "text": "is less centralized"
+    },
+    {
+     "id": "e",
+     "text": "has better vertical communication and coordination"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Holding size constant, a tall organization has more levels and therefore **smaller spans of control**. Flat structures are the ones with better vertical communication."
+  },
+  {
+   "id": "tb14s-q022",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q22"
+   },
+   "prompt": "The term span of control is defined as",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the extent to which an organization relies on formalized rules and processes to control output."
+    },
+    {
+     "id": "b",
+     "text": "the number of levels in an organizational hierarchy."
+    },
+    {
+     "id": "c",
+     "text": "the amount of power held by a chief executive."
+    },
+    {
+     "id": "d",
+     "text": "the number of employees supervised by a superior."
+    },
+    {
+     "id": "e",
+     "text": "the extent to which an organization is independent of its environment."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Span of control** is the number of employees supervised by a manager. The other options describe formalization, hierarchy levels, power and environmental independence."
+  },
+  {
+   "id": "tb14s-q023",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Centralization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q23"
+   },
+   "prompt": "When organizational behaviour experts describe an organization as highly centralized, they mean that",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "all or almost all of the members of the organization know each other."
+    },
+    {
+     "id": "b",
+     "text": "the managers in the organization form a highly cohesive group."
+    },
+    {
+     "id": "c",
+     "text": "decision-making power is concentrated at the top of the organizational hierarchy."
+    },
+    {
+     "id": "d",
+     "text": "the organization is located in a single geographic location."
+    },
+    {
+     "id": "e",
+     "text": "the organization uses empowerment and wide spans of control to coordinate work processes."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A highly **centralized** organization concentrates decision-making power at the top, as opposed to dispersing it down the hierarchy and across departments."
+  },
+  {
+   "id": "tb14s-q024",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q24"
+   },
+   "prompt": "Which of the following statements about organizational structure is inconsistent with the mechanistic viewpoint?",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Organizations should be highly formalized."
+    },
+    {
+     "id": "b",
+     "text": "Organizations should be highly centralized."
+    },
+    {
+     "id": "c",
+     "text": "Detailed rules and regulations should be documented in writing."
+    },
+    {
+     "id": "d",
+     "text": "There should be a very low degree of specialization of labour."
+    },
+    {
+     "id": "e",
+     "text": "The span of control should be small."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Mechanistic structures feature **high specialization**, so a very low degree of specialization is inconsistent with them. Formalization, centralization, written rules and narrow spans all fit."
+  },
+  {
+   "id": "tb14s-q025",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Formalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q25"
+   },
+   "prompt": "Because formalization through strict, impersonal rules may lead members to adopt the minimum acceptable level of performance, it is evident that",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "direct supervision is the best method of coordinating labour."
+    },
+    {
+     "id": "b",
+     "text": "taller structures are better than flatter ones."
+    },
+    {
+     "id": "c",
+     "text": "organic structures are better for most organizations."
+    },
+    {
+     "id": "d",
+     "text": "bureaucracy is not always inefficient."
+    },
+    {
+     "id": "e",
+     "text": "mechanistic structures have their liabilities."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Strict impersonal rules can reduce people to doing the minimum, so **mechanistic structures** carry costs as well as benefits. This does not show that the other options are always true or false."
+  },
+  {
+   "id": "tb14s-q026",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Vertical Division of Labour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q26"
+   },
+   "prompt": "The domain of an individual's decision-making and authority __________ as the number of levels in the hierarchy increases.",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is decentralized"
+    },
+    {
+     "id": "b",
+     "text": "becomes more integrated"
+    },
+    {
+     "id": "c",
+     "text": "is increased"
+    },
+    {
+     "id": "d",
+     "text": "is reduced"
+    },
+    {
+     "id": "e",
+     "text": "stays the same"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Holding other factors constant, each added level of hierarchy **reduces** the decision-making domain and authority of managers, while flatter hierarchies push authority down."
+  },
+  {
+   "id": "tb14s-q027",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Formalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q27"
+   },
+   "prompt": "Employees sometimes resist employers by \"working to rule.\" This means that they stick to the exact letter of work rules, often slowing their work considerably. Which structural characteristic are employees using to their advantage?",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Centralization"
+    },
+    {
+     "id": "b",
+     "text": "Span of control"
+    },
+    {
+     "id": "c",
+     "text": "Formalization"
+    },
+    {
+     "id": "d",
+     "text": "Complexity"
+    },
+    {
+     "id": "e",
+     "text": "Differentiation"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Sticking to the exact letter of the rules uses the organization's **formalization** (detailed, written work roles) against it."
+  },
+  {
+   "id": "tb14s-q028",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Formalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q28"
+   },
+   "prompt": "The Rumpole Company had twelve thick procedures manuals that covered every contingency. From this, we know for certain that Rumpole was",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "highly centralized."
+    },
+    {
+     "id": "b",
+     "text": "very large."
+    },
+    {
+     "id": "c",
+     "text": "extremely flat."
+    },
+    {
+     "id": "d",
+     "text": "highly formalized."
+    },
+    {
+     "id": "e",
+     "text": "highly integrated."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Twelve thick procedure manuals covering every contingency is classic evidence of high **formalization**. They say nothing certain about size, centralization or flatness."
+  },
+  {
+   "id": "tb14s-q029",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q29"
+   },
+   "prompt": "A mechanistic organization would not tend to be highly",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "centralized."
+    },
+    {
+     "id": "b",
+     "text": "organic."
+    },
+    {
+     "id": "c",
+     "text": "specialized."
+    },
+    {
+     "id": "d",
+     "text": "bureaucratic."
+    },
+    {
+     "id": "e",
+     "text": "formalized."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A mechanistic organization is centralized, specialized, bureaucratic and formalized, so it would **not** be organic."
+  },
+  {
+   "id": "tb14s-q030",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q30"
+   },
+   "prompt": "An organic organization would not tend to be",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "flexible."
+    },
+    {
+     "id": "b",
+     "text": "flat."
+    },
+    {
+     "id": "c",
+     "text": "informal."
+    },
+    {
+     "id": "d",
+     "text": "decentralized."
+    },
+    {
+     "id": "e",
+     "text": "bureaucratic."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Organic structures are flexible, flat, informal and decentralized, so they would **not** be bureaucratic."
+  },
+  {
+   "id": "tb14s-q031",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Flat vs Tall",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q31"
+   },
+   "prompt": "The extent to which an organization divides labour vertically is most likely to be reflected in how __________ it is.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "bureaucratic"
+    },
+    {
+     "id": "b",
+     "text": "formalized"
+    },
+    {
+     "id": "c",
+     "text": "integrated"
+    },
+    {
+     "id": "d",
+     "text": "flat"
+    },
+    {
+     "id": "e",
+     "text": "centralized"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "How much labour is divided vertically shows up in the number of levels, that is, how **flat** or tall the organization is."
+  },
+  {
+   "id": "tb14s-q032",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Flat vs Tall",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q32"
+   },
+   "prompt": "Holding overall organizational size constant, __________ organizations have __________ spans of control.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "decentralized; smaller"
+    },
+    {
+     "id": "b",
+     "text": "centralized; larger"
+    },
+    {
+     "id": "c",
+     "text": "taller; smaller"
+    },
+    {
+     "id": "d",
+     "text": "flatter; smaller"
+    },
+    {
+     "id": "e",
+     "text": "taller; larger"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "With size held constant, **taller** organizations have more levels and therefore smaller spans, while flatter ones have larger spans."
+  },
+  {
+   "id": "tb14s-q033",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q33"
+   },
+   "prompt": "Which equality is most accurate?",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Mutual adjustment = direct supervision"
+    },
+    {
+     "id": "b",
+     "text": "Centralization = complexity"
+    },
+    {
+     "id": "c",
+     "text": "Differentiation = integration"
+    },
+    {
+     "id": "d",
+     "text": "Formalized = organic"
+    },
+    {
+     "id": "e",
+     "text": "Mechanistic= bureaucratic"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Mechanistic structures are the bureaucratic type, with tallness, narrow spans, specialization and formalization. The other pairs equate unlike or opposite concepts."
+  },
+  {
+   "id": "tb14s-q034",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q34"
+   },
+   "prompt": "Organic structures tend to __________ than mechanistic structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "be more formalized"
+    },
+    {
+     "id": "b",
+     "text": "be more inflexible"
+    },
+    {
+     "id": "c",
+     "text": "have wider spans of control"
+    },
+    {
+     "id": "d",
+     "text": "exhibit more centralization"
+    },
+    {
+     "id": "e",
+     "text": "be taller"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Organic structures favour **wider spans**, fewer levels, less formalization and decentralization, the opposite of mechanistic structures."
+  },
+  {
+   "id": "tb14s-q035",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q35"
+   },
+   "prompt": "Which term tends to describe mechanistic structures?",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Formalized"
+    },
+    {
+     "id": "b",
+     "text": "Decentralized"
+    },
+    {
+     "id": "c",
+     "text": "Wide spans of control"
+    },
+    {
+     "id": "d",
+     "text": "Flat"
+    },
+    {
+     "id": "e",
+     "text": "Flexible"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Formalized** describes mechanistic structures. Decentralized, wide-span, flat and flexible all describe organic ones."
+  },
+  {
+   "id": "tb14s-q036",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q36"
+   },
+   "prompt": "The classical organizational theorists tended to favour __________ organizational structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "organic"
+    },
+    {
+     "id": "b",
+     "text": "hybrid"
+    },
+    {
+     "id": "c",
+     "text": "flat"
+    },
+    {
+     "id": "d",
+     "text": "mechanistic"
+    },
+    {
+     "id": "e",
+     "text": "decentralized"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Classical theorists favoured **mechanistic** structures: tall, narrow spans, specialized, centralized and formalized."
+  },
+  {
+   "id": "tb14s-q037",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q37"
+   },
+   "prompt": "The human relations organizational theorists tended to favour __________ organizational structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "formalized"
+    },
+    {
+     "id": "b",
+     "text": "centralized"
+    },
+    {
+     "id": "c",
+     "text": "mechanistic"
+    },
+    {
+     "id": "d",
+     "text": "organic"
+    },
+    {
+     "id": "e",
+     "text": "bureaucratic"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The human relations movement lines up with **organic** structures, which prefer flexibility and informal communication over a strict chain of command."
+  },
+  {
+   "id": "tb14s-q038",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Formalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q38"
+   },
+   "prompt": "Rules, regulations, and procedures denote an organization that is very",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "complex."
+    },
+    {
+     "id": "b",
+     "text": "flat."
+    },
+    {
+     "id": "c",
+     "text": "organic."
+    },
+    {
+     "id": "d",
+     "text": "small."
+    },
+    {
+     "id": "e",
+     "text": "formal."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Rules, regulations and procedures define a highly **formal** (formalized) organization."
+  },
+  {
+   "id": "tb14s-q039",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q39"
+   },
+   "prompt": "Downsizing is defined as",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the intentional reduction in vertical scale of an organizational structure."
+    },
+    {
+     "id": "b",
+     "text": "the intentional reduction in management positions to improve profitability."
+    },
+    {
+     "id": "c",
+     "text": "layoffs to reduce debt during a recession."
+    },
+    {
+     "id": "d",
+     "text": "the intentional reduction in workforce size to improve efficiency."
+    },
+    {
+     "id": "e",
+     "text": "the intentional reduction in workforce size to shrink the organization."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Downsizing is a deliberate reduction in the size of the workforce aimed at improving efficiency. The other options are narrower (managers only, layoffs only) or give a different goal.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q040",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q40"
+   },
+   "prompt": "A small span of control means that a manager",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "has little power."
+    },
+    {
+     "id": "b",
+     "text": "works for a small company."
+    },
+    {
+     "id": "c",
+     "text": "works in a flat organization."
+    },
+    {
+     "id": "d",
+     "text": "has few employees."
+    },
+    {
+     "id": "e",
+     "text": "works near the bottom of the hierarchy."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "A small span of control means the manager supervises **few employees**. It says nothing directly about power, company size or position in the hierarchy."
+  },
+  {
+   "id": "tb14s-q041",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q41"
+   },
+   "prompt": "Which of the following methods are used to reduce the size of the workforce during downsizing?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Removal of management levels"
+    },
+    {
+     "id": "b",
+     "text": "Hiring freezes"
+    },
+    {
+     "id": "c",
+     "text": "Layoffs"
+    },
+    {
+     "id": "d",
+     "text": "Attrition"
+    },
+    {
+     "id": "e",
+     "text": "All of the above"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "Workforce reduction can use several tools, including removing management levels, hiring freezes, layoffs and attrition, so **all of the above** apply.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q042",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Size and Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q42"
+   },
+   "prompt": "As organizations get bigger",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "they become less formalized."
+    },
+    {
+     "id": "b",
+     "text": "they tend to centralize."
+    },
+    {
+     "id": "c",
+     "text": "they become flatter."
+    },
+    {
+     "id": "d",
+     "text": "functional departmentation is preferable to product departmentation."
+    },
+    {
+     "id": "e",
+     "text": "they tend to decentralize."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Larger organizations tend to be more complex, more formal and **decentralized**, since top managers become overloaded and too far from operations. They also get taller, not flatter."
+  },
+  {
+   "id": "tb14s-q043",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q43"
+   },
+   "prompt": "Which of the following is not a common problem of downsizing?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The loss of flexibility resulting from downsizing and the transition to a more organic form."
+    },
+    {
+     "id": "b",
+     "text": "The loss of flexibility resulting from downsizing and the transition to mechanistic form."
+    },
+    {
+     "id": "c",
+     "text": "Reduction in employee motivation."
+    },
+    {
+     "id": "d",
+     "text": "Distrust of management."
+    },
+    {
+     "id": "e",
+     "text": "Low employee morale."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "This is a not-a-problem question. A shift to a more **organic** form is not a typical downsizing problem; the usual ones involve lower motivation, distrust and morale. Moving to a mechanistic form is the sort of flexibility loss that would be a problem.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q044",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Differentiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q44"
+   },
+   "prompt": "Which of the following is a logical symptom of high differentiation at Atlas Products Limited?",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Marketing managers and engineering managers often don't see eye-to-eye."
+    },
+    {
+     "id": "b",
+     "text": "Atlas has very large spans of control."
+    },
+    {
+     "id": "c",
+     "text": "There are few formalized rules or procedures governing worker conduct."
+    },
+    {
+     "id": "d",
+     "text": "There is a high degree of superior-subordinate conflict."
+    },
+    {
+     "id": "e",
+     "text": "The organization is in poor financial shape and gravitating toward bankruptcy."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "High **differentiation** means managers in different functions differ in goals, time horizons and style, so marketing and engineering managers not seeing eye to eye is the logical symptom."
+  },
+  {
+   "id": "tb14s-q045",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Differentiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q45"
+   },
+   "prompt": "At Ajax Corporation, differentiation is high and integration is low. This suggests that",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Ajax offers a large number of products and services."
+    },
+    {
+     "id": "b",
+     "text": "managers have very wide spans of control."
+    },
+    {
+     "id": "c",
+     "text": "sales and production don't see eye-to-eye."
+    },
+    {
+     "id": "d",
+     "text": "Ajax is performing very effectively."
+    },
+    {
+     "id": "e",
+     "text": "functional managers have similar goals and time orientations."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "High differentiation with weak integration means departments such as sales and production pull in different directions and **do not see eye to eye**, which is a coordination problem rather than a sign of effectiveness."
+  },
+  {
+   "id": "tb14s-q046",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Structural Problems",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q46"
+   },
+   "prompt": "Inappropriate organizational structure can result in",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "slow response times."
+    },
+    {
+     "id": "b",
+     "text": "persistent conflict between departments"
+    },
+    {
+     "id": "c",
+     "text": "too many committees."
+    },
+    {
+     "id": "d",
+     "text": "bad job design."
+    },
+    {
+     "id": "e",
+     "text": "All of the above."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "Poor structure can show up as slow response, persistent conflict between departments, too many committees and bad job design, so **all of the above** apply."
+  },
+  {
+   "id": "tb14s-q047",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Network Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q47"
+   },
+   "prompt": "Various functions are coordinated as much by market mechanisms as by managers and formal lines of authority in what type of organization?",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Boundaryless organization."
+    },
+    {
+     "id": "b",
+     "text": "Network organization"
+    },
+    {
+     "id": "c",
+     "text": "Virtual organization."
+    },
+    {
+     "id": "d",
+     "text": "Modular organization."
+    },
+    {
+     "id": "e",
+     "text": "Organic organization."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "In a **network organization**, functions are coordinated as much by market mechanisms as by managers and formal authority lines."
+  },
+  {
+   "id": "tb14s-q048",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Virtual Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q48"
+   },
+   "prompt": "An alliance of independent companies share skills, costs, and access to one another's markets in what kind of organization?",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Organic organization."
+    },
+    {
+     "id": "b",
+     "text": "Virtual organization."
+    },
+    {
+     "id": "c",
+     "text": "Network organization."
+    },
+    {
+     "id": "d",
+     "text": "Modular organization."
+    },
+    {
+     "id": "e",
+     "text": "Boundaryless organization."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A **virtual organization** is an alliance of independent companies that share skills, costs and access to one another's markets."
+  },
+  {
+   "id": "tb14s-q049",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q49"
+   },
+   "prompt": "An organization that performs a few core functions and outsources noncore activities to specialists and suppliers is called a",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "network organization."
+    },
+    {
+     "id": "b",
+     "text": "modular organization."
+    },
+    {
+     "id": "c",
+     "text": "boundaryless organization."
+    },
+    {
+     "id": "d",
+     "text": "spherical organization."
+    },
+    {
+     "id": "e",
+     "text": "virtual organization."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A **modular organization** keeps a few core functions and outsources the rest to specialists and suppliers. A virtual organization is the one built on a shifting alliance."
+  },
+  {
+   "id": "tb14s-q050",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q50"
+   },
+   "prompt": "Outsourcing is a key characteristic of what type of organization?",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Virtual organization."
+    },
+    {
+     "id": "b",
+     "text": "Organic organization."
+    },
+    {
+     "id": "c",
+     "text": "Boundaryless organization."
+    },
+    {
+     "id": "d",
+     "text": "Network organization."
+    },
+    {
+     "id": "e",
+     "text": "Modular organization."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Outsourcing everything outside a few core functions defines the **modular organization**. Virtual and network forms rely on partners but are not defined by outsourcing noncore work."
+  },
+  {
+   "id": "tb14s-q051",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Boundaryless Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q51"
+   },
+   "prompt": "Former General Electric CEO Jack Welch is credited with creating what kind of organizational structure?",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Network."
+    },
+    {
+     "id": "b",
+     "text": "Boundaryless."
+    },
+    {
+     "id": "c",
+     "text": "Modular."
+    },
+    {
+     "id": "d",
+     "text": "Virtual."
+    },
+    {
+     "id": "e",
+     "text": "Organic."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The boundaryless organization was credited to Jack Welch of General Electric in the older material.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the boundaryless organization is not covered in the current Contemporary Organic Structures section."
+  },
+  {
+   "id": "tb14s-q052",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Boundaryless Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q52"
+   },
+   "prompt": "What kind of organization removes vertical, horizontal, and external barriers?",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Virtual."
+    },
+    {
+     "id": "b",
+     "text": "Boundaryless."
+    },
+    {
+     "id": "c",
+     "text": "Spherical."
+    },
+    {
+     "id": "d",
+     "text": "Network."
+    },
+    {
+     "id": "e",
+     "text": "Modular."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A boundaryless organization removes vertical, horizontal and external barriers.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the boundaryless organization is not covered in the current Contemporary Organic Structures section."
+  },
+  {
+   "id": "tb14s-q053",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Boundaryless Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q53"
+   },
+   "prompt": "What kind of organizational structure consists of self-managing and cross-functional teams?",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Boundaryless."
+    },
+    {
+     "id": "b",
+     "text": "Network."
+    },
+    {
+     "id": "c",
+     "text": "Modular."
+    },
+    {
+     "id": "d",
+     "text": "Vertical."
+    },
+    {
+     "id": "e",
+     "text": "Spherical."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Self-managing, cross-functional teams are the building blocks of the boundaryless organization, rather than outsourcing or alliances.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the boundaryless organization is not covered in the current Contemporary Organic Structures section."
+  },
+  {
+   "id": "tb14s-q054",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Boundaryless Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q54"
+   },
+   "prompt": "Which of the following accurately describes a boundaryless organization?",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Noncore activities are outsourced to specialists and suppliers."
+    },
+    {
+     "id": "b",
+     "text": "Skills, costs, and access to markets is shared with other organizations."
+    },
+    {
+     "id": "c",
+     "text": "Various functions are coordinated by market mechanisms."
+    },
+    {
+     "id": "d",
+     "text": "It is made up of layers of teams."
+    },
+    {
+     "id": "e",
+     "text": "All of the above."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "A boundaryless organization is made up of layers of teams. Outsourcing noncore work, sharing skills and costs, and market coordination describe the modular, virtual and network forms.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the boundaryless organization is not covered in the current Contemporary Organic Structures section."
+  },
+  {
+   "id": "tb14s-q055",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Division of Labour",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q55"
+   },
+   "prompt": "What two basic things must an organization do to achieve its goals?",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "divide and structure labour"
+    },
+    {
+     "id": "b",
+     "text": "structure and coordinate labour"
+    },
+    {
+     "id": "c",
+     "text": "divide and coordinate labour"
+    },
+    {
+     "id": "d",
+     "text": "departmentalize and coordinate labour"
+    },
+    {
+     "id": "e",
+     "text": "divide and differentiate labour"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "To reach its goals an organization must **divide** labour and then **coordinate** what has been divided."
+  },
+  {
+   "id": "tb14s-q056",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organizational Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q56"
+   },
+   "prompt": "Organizational structure intervenes between __________ and organizational accomplishments and thus influences organizational effectiveness.",
+   "tags": [
+    "§14.3",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "attitudes"
+    },
+    {
+     "id": "b",
+     "text": "groups"
+    },
+    {
+     "id": "c",
+     "text": "goals"
+    },
+    {
+     "id": "d",
+     "text": "behaviours"
+    },
+    {
+     "id": "e",
+     "text": "individuals"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "In the older framing, structure sits between organizational goals and accomplishments, influencing effectiveness, which is why goals is the keyed answer.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the idea that structure intervenes between goals and accomplishments does not appear in the current chapter."
+  },
+  {
+   "id": "tb14s-q057",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Ambidextrous Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q57"
+   },
+   "prompt": "When a large and established firm gets into a new line of business, either on its own or by acquiring a smaller and newer innovative firm, what does the new innovative unit require?",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "coordination"
+    },
+    {
+     "id": "b",
+     "text": "decentralization"
+    },
+    {
+     "id": "c",
+     "text": "differentiation"
+    },
+    {
+     "id": "d",
+     "text": "formalization"
+    },
+    {
+     "id": "e",
+     "text": "integration"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A new innovative unit needs **differentiation**: autonomy from the established parent so it can pursue exploration. Integration still has to be managed by senior management."
+  },
+  {
+   "id": "tb14s-q058",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Ambidextrous Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q58"
+   },
+   "prompt": "When a large and established firm gets into a new line of business, either on its own or by acquiring a smaller and newer innovative firm, what kind of structure does the new innovative unit require compared to that of the established parent?",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "more mechanistic"
+    },
+    {
+     "id": "b",
+     "text": "more virtual"
+    },
+    {
+     "id": "c",
+     "text": "more organic"
+    },
+    {
+     "id": "d",
+     "text": "more matrix"
+    },
+    {
+     "id": "e",
+     "text": "more modular"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Exploration and innovation call for a more **organic** structure, while the established parent's exploitation of existing competencies is more mechanistic."
+  },
+  {
+   "id": "tb14s-q059",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Ambidextrous Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q59"
+   },
+   "prompt": "As innovative units mature, they often tend to become more",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "hybrid"
+    },
+    {
+     "id": "b",
+     "text": "mechanistic"
+    },
+    {
+     "id": "c",
+     "text": "boundaryless"
+    },
+    {
+     "id": "d",
+     "text": "virtual"
+    },
+    {
+     "id": "e",
+     "text": "organic"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Innovations have life cycles. As an innovation becomes familiar, efficiency and integration matter more, so the unit tends to become more **mechanistic**."
+  },
+  {
+   "id": "tb14s-q060",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Ambidextrous Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q60"
+   },
+   "prompt": "The Smelly Cheese Company has decided to get into a new line of business - smelly cheese sticks for children. Compared to the rest of the company, what kind of structure is best for this new unit?",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "virtual"
+    },
+    {
+     "id": "b",
+     "text": "boundaryless"
+    },
+    {
+     "id": "c",
+     "text": "modular"
+    },
+    {
+     "id": "d",
+     "text": "organic"
+    },
+    {
+     "id": "e",
+     "text": "mechanistic"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "A brand-new, uncertain line of business suits an **organic** structure, in contrast to the more mechanistic established firm."
+  },
+  {
+   "id": "tb14s-q061",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q61"
+   },
+   "prompt": "What jobs have been disproportionately reduced in the most recent downsizings?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "blue-collar"
+    },
+    {
+     "id": "b",
+     "text": "service"
+    },
+    {
+     "id": "c",
+     "text": "technology"
+    },
+    {
+     "id": "d",
+     "text": "manufacturing"
+    },
+    {
+     "id": "e",
+     "text": "white-collar"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "In the older material, white-collar managerial and staff jobs were disproportionately cut in recent downsizings.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q062",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q62"
+   },
+   "prompt": "Downsizing is often accompanied by reducing",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "formalization"
+    },
+    {
+     "id": "b",
+     "text": "vertical complexity"
+    },
+    {
+     "id": "c",
+     "text": "horizontal or vertical complexity"
+    },
+    {
+     "id": "d",
+     "text": "span of control"
+    },
+    {
+     "id": "e",
+     "text": "horizontal complexity"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Downsizing is often accompanied by reducing horizontal or vertical complexity, such as fewer departments or fewer management levels.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q063",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Network Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q63"
+   },
+   "prompt": "The video game industry is a good example of",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "network organizations"
+    },
+    {
+     "id": "b",
+     "text": "downsizing"
+    },
+    {
+     "id": "c",
+     "text": "modular organizations"
+    },
+    {
+     "id": "d",
+     "text": "matrix organizations"
+    },
+    {
+     "id": "e",
+     "text": "boundaryless organizations"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The video game industry splits developers and console producers into separate specialist firms linked by ties, which is a good example of a **network organization**."
+  },
+  {
+   "id": "tb14s-q064",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mutual Adjustment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q64"
+   },
+   "prompt": "Mutual adjustment relies upon formal communication and written rules to coordinate tasks.",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Mutual adjustment relies on informal communication among workers, not formal communication and written rules."
+  },
+  {
+   "id": "tb14s-q065",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q65"
+   },
+   "prompt": "The larger the span of control, the more potential there is for coordination by direct supervision.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** The larger the span, the **less** potential there is for direct supervision, since a manager's attention per subordinate shrinks."
+  },
+  {
+   "id": "tb14s-q066",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q66"
+   },
+   "prompt": "Bureaucracies tend to be organically structured.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Bureaucracies are tall, formalized and centralized, which makes them mechanistic rather than organic."
+  },
+  {
+   "id": "tb14s-q067",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Flat vs Tall",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q67"
+   },
+   "prompt": "Flatter structures push decision-making powers downward in the organization.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** A flatter hierarchy apportions decisions among fewer levels, so decision-making power is pushed downward."
+  },
+  {
+   "id": "tb14s-q068",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Organic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q68"
+   },
+   "prompt": "Organic structures tend to have fewer levels of authority than mechanistic structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Organic structures have few authority levels and wider spans, while mechanistic structures have many levels."
+  },
+  {
+   "id": "tb14s-q069",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Product vs Functional",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q69"
+   },
+   "prompt": "Functional departmentation is preferable to product departmentation as the organization increases in size.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** As an organization grows, **product** departmentation usually becomes preferable to functional, which suits small to medium firms."
+  },
+  {
+   "id": "tb14s-q070",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q70"
+   },
+   "prompt": "Achieving adequate integration is often a problem of functional departmentation.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Specialization creates high differentiation between functional departments, so coordination and **integration** are a common problem."
+  },
+  {
+   "id": "tb14s-q071",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Centralization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q71"
+   },
+   "prompt": "A decentralized organization is defined as one that has operations at two or more physical locations.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Decentralization means decision-making power is dispersed down the hierarchy and across departments, not that there are multiple locations (that is geographic complexity)."
+  },
+  {
+   "id": "tb14s-q072",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q72"
+   },
+   "prompt": "Alice has very few employees. This means she has a small span of control.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Span of control is the number of employees a manager supervises, so very few employees means a small span."
+  },
+  {
+   "id": "tb14s-q073",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q73"
+   },
+   "prompt": "Under functional departmentation, all the chemists employed by the organization will likely be in the same department.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Functional departmentation groups people with the same skills together, so all the chemists would be in one department."
+  },
+  {
+   "id": "tb14s-q074",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Differentiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q74"
+   },
+   "prompt": "The more differentiated an organization is, the more integration it requires.",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Greater differentiation raises coordination needs, so the organization requires more **integration**."
+  },
+  {
+   "id": "tb14s-q075",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Product Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q75"
+   },
+   "prompt": "Organizational customers are likely to prefer functional departmentation rather than product departmentation.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Product departmentation, not functional, generally serves customers better since clients can see who produced the product and responses are quicker."
+  },
+  {
+   "id": "tb14s-q076",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Formalization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q76"
+   },
+   "prompt": "Highly formalized organizations have a lot of rules, regulations, and procedures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** High formalization means many rules, regulations and procedures plus written job descriptions."
+  },
+  {
+   "id": "tb14s-q077",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Integrators",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q77"
+   },
+   "prompt": "While task forces are temporary fixtures, integrators are permanent fixtures.",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** A task force is a temporary group that disbands once integration is achieved, whereas an integrator is a permanent position between departments."
+  },
+  {
+   "id": "tb14s-q078",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Flat vs Tall",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q78"
+   },
+   "prompt": "Holding organizational size constant, taller organizations have larger spans of control.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Holding size constant, taller organizations have more levels and therefore **smaller** spans of control."
+  },
+  {
+   "id": "tb14s-q079",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q79"
+   },
+   "prompt": "Mechanistic structures are typical of bureaucracies.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Bureaucracies (tall, formalized, centralized, rule-bound) are typically mechanistic."
+  },
+  {
+   "id": "tb14s-q080",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Matrix Departmentation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q80"
+   },
+   "prompt": "The matrix departmentation method means that employees are members of both a functional department and a special product team.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** In a matrix, employees stay in a functional department while also reporting to a product or project manager."
+  },
+  {
+   "id": "tb14s-q081",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Complexity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q81"
+   },
+   "prompt": "Rules, regulations, and procedures are clear examples of the organizational structure characteristic called complexity.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Rules, regulations and procedures are examples of **formalization**. Complexity is the vertical, horizontal and geographic division of labour."
+  },
+  {
+   "id": "tb14s-q082",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Differentiation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q82"
+   },
+   "prompt": "Differentiation is defined as the number of different products or services offered by a firm.",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** **Differentiation** is the tendency for managers in separate units to differ in goals, time spans and interpersonal style, not the number of products offered."
+  },
+  {
+   "id": "tb14s-q083",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q83"
+   },
+   "prompt": "The classical organizational theorists tended to favour organic structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Classical theorists favoured **mechanistic** structures; organic ones align with the human relations movement."
+  },
+  {
+   "id": "tb14s-q084",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Span of Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q84"
+   },
+   "prompt": "People who supervise extremely routine work usually have small spans of control.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Extremely routine work can be coordinated by standardization, so supervisors usually have **large** spans."
+  },
+  {
+   "id": "tb14s-q085",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Flat vs Tall",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q85"
+   },
+   "prompt": "The extent of vertical division of labour affects how flat an organization is.",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** How many levels labour is divided into vertically determines how flat or tall the organization is."
+  },
+  {
+   "id": "tb14s-q086",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Differentiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q86"
+   },
+   "prompt": "At Sigma Limited, the production managers and the sales managers can't agree about anything. It would appear that differentiation is high and integration is low.",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Managers of departments that disagree about everything show high differentiation together with poor integration."
+  },
+  {
+   "id": "tb14s-q087",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Product Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q87"
+   },
+   "prompt": "Under product departmentation, we are likely to find all the company's engineers housed in the same department.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Under product departmentation each division has its own engineers, so they are spread across divisions; it is functional departmentation that houses them together."
+  },
+  {
+   "id": "tb14s-q088",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mutual Adjustment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q88"
+   },
+   "prompt": "Mutual adjustment is an informal means by which divided labour is coordinated.",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** **Mutual adjustment** coordinates tasks through informal communication."
+  },
+  {
+   "id": "tb14s-q089",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Size and Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q89"
+   },
+   "prompt": "Larger organizations tend to be more decentralized than smaller organizations.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Larger organizations tend to be **less centralized** (more decentralized), because top managers cannot make all the decisions."
+  },
+  {
+   "id": "tb14s-q090",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q90"
+   },
+   "prompt": "Professional development and career ladders are probably more favourable under functional departmentation than under product departmentation.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Career ladders and training are stronger in functional departments, since specialists share one view of progression. Product departmentation may lack a critical mass of professionals."
+  },
+  {
+   "id": "tb14s-q091",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Integrators",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q91"
+   },
+   "prompt": "An integrator role is a more elaborate coordination mechanism than a liaison role.",
+   "tags": [
+    "§14.5",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Integration methods run in ascending order of elaboration from liaison roles through task forces to integrators."
+  },
+  {
+   "id": "tb14s-q092",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Size and Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q92"
+   },
+   "prompt": "Formalization is inversely related to organizational size.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Larger organizations tend to be **more** formalized, so formalization rises with size and is not inversely related."
+  },
+  {
+   "id": "tb14s-q093",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Product vs Functional",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q93"
+   },
+   "prompt": "Organizations with functional departmentation are usually more complex and decentralized than those with product departmentation.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Product departmentation duplicates functions, making it more complex and more decentralized than functional departmentation, the reverse of the statement."
+  },
+  {
+   "id": "tb14s-q094",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Matrix Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q94"
+   },
+   "prompt": "Conflict between the product manager and the functional manager is a potential problem with the matrix structure.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Product or project managers may not see eye to eye with functional managers, which is one of the two main matrix problems."
+  },
+  {
+   "id": "tb14s-q095",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Matrix Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q95"
+   },
+   "prompt": "Employees of an organization with a matrix structure may be trying to please two different superiors at the same time and experience an inter-role conflict.",
+   "tags": [
+    "§14.4",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Matrix employees report to two managers, which breaks the one-boss principle and produces role conflict and stress."
+  },
+  {
+   "id": "tb14s-q096",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q96"
+   },
+   "prompt": "Downsizing is defined as the intentional reduction in workforce size to improve efficiency.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "Downsizing is a deliberate reduction in the size of the workforce, intended to improve efficiency.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q097",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q97"
+   },
+   "prompt": "Layoffs are the only method used to reduce the size of the workforce during downsizing.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "Layoffs are not the only tool; hiring freezes, attrition and removing management levels are also used.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q098",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q98"
+   },
+   "prompt": "The negative effects of downsizing are primarily due to poor management.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "The older material argued the negative effects come mainly from poor implementation rather than from poor management in general, making this statement false.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q099",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q99"
+   },
+   "prompt": "In a modular organization, various functions are coordinated as much by market mechanisms as by managers and formal lines of authority.",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "The older material treated market-mechanism coordination as the mark of a network organization and not of a modular one, so the keyed answer is False. The 13th edition describes modular as a type of network organization.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: the modular organization is now presented as a kind of network organization, and market coordination is described for network organizations."
+  },
+  {
+   "id": "tb14s-q100",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Virtual Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q100"
+   },
+   "prompt": "In a virtual organization, an alliance of independent companies share skills, costs, and access to one another's markets.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** A **virtual organization** is an alliance of independent companies sharing skills, costs and access to markets."
+  },
+  {
+   "id": "tb14s-q101",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Virtual Organization",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q101"
+   },
+   "prompt": "Each partner in a modular organization contributes only to its area of core competencies.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** It is the partners in a **virtual** organization that each contribute only in their area of core competencies; a modular organization keeps its own core functions and outsources the rest."
+  },
+  {
+   "id": "tb14s-q102",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Virtual Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q102"
+   },
+   "prompt": "Contemporary book publishers are good examples of a virtual organization.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Book publishers contract authors and outsource printing and distribution, which the text uses as an example of a **virtual organization**."
+  },
+  {
+   "id": "tb14s-q103",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Boundaryless Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q103"
+   },
+   "prompt": "A boundaryless organization performs a few core functions and outsources noncore activities.",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "Performing a few core functions and outsourcing the rest is the modular organization, not the boundaryless organization.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the boundaryless organization is not covered in the current Contemporary Organic Structures section."
+  },
+  {
+   "id": "tb14s-q104",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Virtual Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q104"
+   },
+   "prompt": "A virtual organization maintains complete strategic control.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** In a virtual organization the partners give up part of their control and are interdependent, whereas the **modular** organization keeps complete strategic control."
+  },
+  {
+   "id": "tb14s-q105",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q105"
+   },
+   "prompt": "A disadvantage of modular organizations is that it decreases operational costs due to its dependence on outsiders.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Lower unit costs are an advantage of outsourcing, so a decrease in operational costs is not a disadvantage. The real disadvantages are dependence on reliable outsiders and the risk of outsourcing critical technology. Corrected against the 13th edition: Lower unit costs from outsourcing are an advantage in 14.7, not a disadvantage, so the statement is false."
+  },
+  {
+   "id": "tb14s-q106",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Boundaryless Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q106"
+   },
+   "prompt": "A boundaryless organization removes internal and external barriers.",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "A boundaryless organization removes both internal and external barriers.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the boundaryless organization is not covered in the current Contemporary Organic Structures section."
+  },
+  {
+   "id": "tb14s-q107",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q107"
+   },
+   "prompt": "Modular organizations are made up of self-managing and cross-functional teams.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** A modular organization is defined by a few core functions with the rest outsourced, not by self-managing, cross-functional teams."
+  },
+  {
+   "id": "tb14s-q108",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Boundaryless Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q108"
+   },
+   "prompt": "In a boundaryless organization, the vertical hierarchy is flattened.",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "In the older material a boundaryless organization flattened the vertical hierarchy.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the boundaryless organization is not covered in the current Contemporary Organic Structures section."
+  },
+  {
+   "id": "tb14s-q109",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q109"
+   },
+   "prompt": "A modular organization is made up of layers of teams.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** A modular organization is a hub of core functions surrounded by outsourced suppliers, not layers of teams."
+  },
+  {
+   "id": "tb14s-q110",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q110"
+   },
+   "prompt": "Modular organizations remove internal and external barriers.",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "Removing internal and external barriers was the mark of the boundaryless form in the older material, so the keyed answer is False for modular. The 13th edition treats modular as a more organic form that blurs boundaries.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: the boundaryless organization is gone and modular is presented only as outsourcing non-core functions."
+  },
+  {
+   "id": "tb14s-q111",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Organizational Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q111"
+   },
+   "prompt": "Structure affects how effectively and efficiently individual effort is coordinated.",
+   "tags": [
+    "§14.3",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "The older material drew a distinction between individual and group effort, which the current text does not make; structure concerns how divided tasks are coordinated.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the individual versus group effort distinction is not made in the current text."
+  },
+  {
+   "id": "tb14s-q112",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Organizational Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q112"
+   },
+   "prompt": "Structure affects how effectively and efficiently group effort is coordinated.",
+   "tags": [
+    "§14.3",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Structure is how labour is divided and coordinated, so it determines how effectively and efficiently group effort is coordinated."
+  },
+  {
+   "id": "tb14s-q113",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Organic vs Mechanistic",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q113"
+   },
+   "prompt": "For most organizations there is usually \"one best way\" to organize.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** There is no \"one best way\" to organize; mechanistic suits stable environments and routine technology, organic suits uncertainty and innovation."
+  },
+  {
+   "id": "tb14s-q114",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Organic vs Mechanistic",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q114"
+   },
+   "prompt": "Structure can and should change over time.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Structure can and should change over time as the organization and its environment change."
+  },
+  {
+   "id": "tb14s-q115",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Organic vs Mechanistic",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q115"
+   },
+   "prompt": "Most organizations have a single structure.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Many organizations have more than one structure, for example different structures for routine and innovative units."
+  },
+  {
+   "id": "tb14s-q116",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Organic vs Mechanistic",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q116"
+   },
+   "prompt": "Innovation is one factor that often dictates multiple structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Innovation is one factor that often calls for **multiple structures** in the same organization."
+  },
+  {
+   "id": "tb14s-q117",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Ambidextrous Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q117"
+   },
+   "prompt": "When a large and established firm gets into a new line of business, the new innovative unit often requires formalization.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** An innovative unit needs more organic structure, which means **less** formalization, not more."
+  },
+  {
+   "id": "tb14s-q118",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Ambidextrous Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q118"
+   },
+   "prompt": "When a large and established firm gets into a new line of business, the new innovative unit requires a more mechanistic structure.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** The new innovative unit needs a more **organic** structure, not a more mechanistic one."
+  },
+  {
+   "id": "tb14s-q119",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Ambidextrous Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q119"
+   },
+   "prompt": "As innovative units mature, they often tend to become more organic.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** As innovations mature, units tend to become more **mechanistic** (more integration and efficiency), not more organic."
+  },
+  {
+   "id": "tb14s-q120",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q120"
+   },
+   "prompt": "Downsizing is primarily motivated by a shrinking market.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "In the older material downsizing was motivated mainly by the drive for efficiency, not by shrinking markets.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q121",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q121"
+   },
+   "prompt": "Downsizing occurs proportionally in all parts of an organization.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "In the older material downsizing was uneven; it was not spread proportionally across all parts of the organization.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q122",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Structure Q122"
+   },
+   "prompt": "White-collar managerial and staff jobs have been disproportionately reduced in the most recent downsizings.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "White-collar managerial and staff jobs were disproportionately reduced in recent downsizings in the older material.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q123",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q123"
+   },
+   "prompt": "A new downsized structure should look like a mini-version of the old structure.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "A downsized structure should be redesigned, not simply a miniature of the old one, according to the older material.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q124",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q124"
+   },
+   "prompt": "Downsizing is often accompanied by reducing horizontal or vertical complexity.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "Downsizing is often accompanied by reducing horizontal or vertical complexity, such as fewer departments or levels.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q125",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q125"
+   },
+   "prompt": "When faced with serious decline, organizations have a decided tendency to become more organic.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "In the older material, organizations facing serious decline tended to become more mechanistic and centralized, not more organic.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q126",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q126"
+   },
+   "prompt": "Downsizing results in cost reductions but only in the long run.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "In the older material downsizing could reduce costs promptly rather than only in the long run.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q127",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q127"
+   },
+   "prompt": "Downsizing results in improvements in productivity.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "The older material argued that downsizing did not reliably improve productivity.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q128",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q128"
+   },
+   "prompt": "The negative effects of downsizing are primarily due to poor implementation.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "In the older material the negative effects of downsizing stemmed mainly from poor implementation.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q129",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Downsizing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q129"
+   },
+   "prompt": "When carefully and properly implemented, downsizing can have positive consequences.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "In the older material, carefully and properly implemented downsizing could have positive consequences.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: downsizing as a topic (its methods, effects and consequences) is not covered; the term appears only in a passing company example."
+  },
+  {
+   "id": "tb14s-q130",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Virtual Organization",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Structure Q130"
+   },
+   "prompt": "A virtual organization is even more flexible than a matrix.",
+   "tags": [
+    "§14.7",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "The older material called a virtual organization even more flexible than a matrix; the current text calls both organic but does not rank them.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: no comparison of virtual organizations with the matrix for flexibility appears in the current chapter."
+  },
+  {
+   "id": "tb14s-q131",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Virtual Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Structure Q131"
+   },
+   "prompt": "Participating firms in a virtual organization maintain complete strategic control.",
+   "tags": [
+    "§14.7",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Partners in a virtual organization give up part of their control; complete strategic control belongs to the **modular** organization."
+  }
+ ]
+}

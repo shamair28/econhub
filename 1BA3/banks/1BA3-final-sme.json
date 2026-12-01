@@ -1,0 +1,3654 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-sme",
+ "course": "COMM 1BA3",
+ "title": "SME Self-Quiz",
+ "description": "The self-quiz questions from the SME Prep hub (Weeks 7–11), tagged by chapter.",
+ "defaultSource": {
+  "label": "SME Self-Quiz",
+  "kind": "custom"
+ },
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "sme-w7-q01",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Formal vs Informal Groups",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q1"
+   },
+   "prompt": "Which of the following is a <b>formal</b> group?",
+   "options": [
+    {
+     "id": "a",
+     "text": "A lunchtime circle of friends from different departments"
+    },
+    {
+     "id": "b",
+     "text": "A temporary task force set up by management to suggest productivity improvements"
+    },
+    {
+     "id": "c",
+     "text": "The company softball team that organized itself"
+    },
+    {
+     "id": "d",
+     "text": "Employees who share a love of cycling and commute together"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Formal groups are <b>established by the organization</b>, and temporary ones such as task forces are still formal. Informal groups emerge naturally from common interests.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q02",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Development Stages",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q2"
+   },
+   "prompt": "Members of a new project team argue over who should lead the data analysis and who should write the report. Which stage of group development is this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Forming"
+    },
+    {
+     "id": "b",
+     "text": "Norming"
+    },
+    {
+     "id": "c",
+     "text": "Storming"
+    },
+    {
+     "id": "d",
+     "text": "Performing"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Storming</b>: conflict and sorting out roles and responsibilities. Forming is testing the waters; norming is agreeing on rules.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q03",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q3"
+   },
+   "prompt": "A team has ten weeks to deliver a proposal. Weeks 1–5 show little visible progress, and in week 5 it scraps its plan after a client meeting. Which model best explains this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "The five-stage model"
+    },
+    {
+     "id": "b",
+     "text": "Punctuated equilibrium"
+    },
+    {
+     "id": "c",
+     "text": "Social loafing"
+    },
+    {
+     "id": "d",
+     "text": "Role conflict"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A <b>deadline</b>, a Phase 1 of little progress and a change of approach at the <b>halfway point</b> are Gersick’s punctuated equilibrium model.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q04",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Task Types",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q4"
+   },
+   "prompt": "Performance of a group is limited by the performance of its poorest member. This is a ___ task, and adding members ___ potential performance.",
+   "options": [
+    {
+     "id": "a",
+     "text": "conjunctive; lowers"
+    },
+    {
+     "id": "b",
+     "text": "disjunctive; lowers"
+    },
+    {
+     "id": "c",
+     "text": "additive; raises"
+    },
+    {
+     "id": "d",
+     "text": "conjunctive; raises"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "<b>Conjunctive</b> (weakest link, logical AND): more members means a greater chance of a weak link. Disjunctive depends on the <b>best</b> member.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q05",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Role Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q5"
+   },
+   "prompt": "A manager tells an employee to “take it easy” and in the same hour hands over a stack of urgent reports. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Role ambiguity"
+    },
+    {
+     "id": "b",
+     "text": "Intersender role conflict"
+    },
+    {
+     "id": "c",
+     "text": "Intrasender role conflict"
+    },
+    {
+     "id": "d",
+     "text": "Person–role conflict"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "One sender gives incompatible expectations: <b>intrasender</b> role conflict. Fix: avoid self-contradictory messages.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q06",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Role Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q6"
+   },
+   "prompt": "An employee is asked to backdate invoices, which she believes is unethical. This is most likely:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Interrole conflict"
+    },
+    {
+     "id": "b",
+     "text": "Role ambiguity"
+    },
+    {
+     "id": "c",
+     "text": "Intersender conflict"
+    },
+    {
+     "id": "d",
+     "text": "Person–role conflict"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The role demands behaviour incompatible with her values: <b>person–role</b> conflict (many whistle-blowing cases signal it).",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q07",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Cohesiveness",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q7"
+   },
+   "prompt": "Which of the following <b>lowers</b> group cohesiveness?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Competition with another group"
+    },
+    {
+     "id": "b",
+     "text": "A tough initiation process"
+    },
+    {
+     "id": "c",
+     "text": "Increasing group size"
+    },
+    {
+     "id": "d",
+     "text": "A recent success"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Threat/competition, success and tough initiation raise cohesion; <b>diversity and larger size</b> tend to lower it (“Tight Squads Make Strong Teams”).",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q08",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Social Loafing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q8"
+   },
+   "prompt": "After two weeks, Priya cuts her own effort on a group report because she believes Jordan is doing almost nothing. Her behaviour is the:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Free rider effect"
+    },
+    {
+     "id": "b",
+     "text": "Sucker effect"
+    },
+    {
+     "id": "c",
+     "text": "Risky shift"
+    },
+    {
+     "id": "d",
+     "text": "Process gain"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The <b>sucker effect</b> is lowering effort because you feel others are free riding, to restore equity. Jordan is the free rider.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q09",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Social Loafing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q9"
+   },
+   "prompt": "Which of the following is NOT one of the textbook’s ways to counteract social loafing?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Make individual performance more visible"
+    },
+    {
+     "id": "b",
+     "text": "Increase performance feedback"
+    },
+    {
+     "id": "c",
+     "text": "Reward group performance"
+    },
+    {
+     "id": "d",
+     "text": "Make the group larger so effort is spread out"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The text says to keep groups <b>small</b> so contributions are visible. The five counters: visible, interesting, indispensable, feedback, group rewards.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q10",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cross-Functional Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q10"
+   },
+   "prompt": "Cross-functional teams are most effective when, among other things, they have a <b>superordinate goal</b>. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Any ambitious goal set by senior management"
+    },
+    {
+     "id": "b",
+     "text": "An outcome attainable only by collaboration, which overrides conflicting functional objectives"
+    },
+    {
+     "id": "c",
+     "text": "A goal that each specialty can reach alone"
+    },
+    {
+     "id": "d",
+     "text": "The team leader’s personal goal"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A superordinate goal is attractive and can be achieved <b>only by collaboration</b>; it overrides conflicts such as finance versus design (Mustang: keep the name alive).",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q11",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q11"
+   },
+   "prompt": "Which is a listed <b>challenge</b> of virtual teams?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Larger talent pool"
+    },
+    {
+     "id": "b",
+     "text": "Around-the-clock work"
+    },
+    {
+     "id": "c",
+     "text": "Trust"
+    },
+    {
+     "id": "d",
+     "text": "Reduced travel cost"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Challenges: <b>trust, miscommunication, isolation, management issues</b>. The other three are the advantages.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q12",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Group Decision Making",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q12"
+   },
+   "prompt": "Which one is NOT one of the four disadvantages of group decision making?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Time"
+    },
+    {
+     "id": "b",
+     "text": "Diffusion of responsibility"
+    },
+    {
+     "id": "c",
+     "text": "Domination"
+    },
+    {
+     "id": "d",
+     "text": "Groupthink"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The disadvantages are <b>Time, Conflict, Domination, Groupthink</b>. Diffusion of responsibility is a (poor) <b>reason to use groups</b>.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q13",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Groupthink",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q13"
+   },
+   "prompt": "A board approves a risky acquisition. A junior director who doubts the numbers stays silent, and the minutes record a “unanimous” decision. Which two groupthink symptoms are most directly shown?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Self-censorship and illusion of unanimity"
+    },
+    {
+     "id": "b",
+     "text": "Mindguards and illusion of morality"
+    },
+    {
+     "id": "c",
+     "text": "Stereotypes of outsiders and pressure for conformity"
+    },
+    {
+     "id": "d",
+     "text": "Illusion of invulnerability and rationalization"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Talking herself out of dissent is <b>self-censorship</b>; silence read as agreement is the <b>illusion of unanimity</b>.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q14",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Groupthink",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q14"
+   },
+   "prompt": "According to the textbook, the strongest cause of groupthink appears to be:",
+   "options": [
+    {
+     "id": "a",
+     "text": "High cohesiveness"
+    },
+    {
+     "id": "b",
+     "text": "Promotion of a particular decision by the group leader"
+    },
+    {
+     "id": "c",
+     "text": "Large group size"
+    },
+    {
+     "id": "d",
+     "text": "Time pressure"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Janis blamed cohesiveness, but the text says the <b>leader’s promotion of a decision</b> appears to be the strongest cause. Slide 27 leads with cohesiveness.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q15",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Group Polarization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q15"
+   },
+   "prompt": "Members of a board who individually favour a high offer for a takeover target deliberate and end up agreeing on an even higher offer. This illustrates:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Groupthink"
+    },
+    {
+     "id": "b",
+     "text": "Diffusion of responsibility"
+    },
+    {
+     "id": "c",
+     "text": "Risky shift (group polarization)"
+    },
+    {
+     "id": "d",
+     "text": "Satisficing"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Discussion <b>polarizes</b> the initial leaning. It can go either way: conservative starters become more conservative.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q16",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Crowdsourcing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q16"
+   },
+   "prompt": "A company invites the public to submit and vote on new product designs, and uses the votes for final production decisions. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Crowdsourcing"
+    },
+    {
+     "id": "b",
+     "text": "Consulting"
+    },
+    {
+     "id": "c",
+     "text": "A devil’s advocate approach"
+    },
+    {
+     "id": "d",
+     "text": "Overfitting"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "<b>Crowdsourcing</b> outsources parts of a decision to a large crowd. It is not a formal consulting relationship.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q17",
+   "type": "mc",
+   "unit": 7,
+   "topic": "AI as a Teammate",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q17"
+   },
+   "prompt": "A hospital adds an AI agent to a nursing team. Which of the following is NOT one of the textbook’s factors that affect trust in AI agents?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Transparency about how the AI works and how reliable its advice is"
+    },
+    {
+     "id": "b",
+     "text": "A friendly, approachable look with a name, face and voice"
+    },
+    {
+     "id": "c",
+     "text": "Trust being higher for technical knowledge than for issues needing emotional intelligence"
+    },
+    {
+     "id": "d",
+     "text": "The AI delivering flawless advice every time"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The text says low reliability decreases trust, but <b>people do not expect perfection</b>; they want to know when to rely on AI and when not to. The other three are the factors: <b>transparency</b>, <b>appearance, identity and social interface</b>, and <b>technical vs emotional</b> knowledge (plus reliability expectations).",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q18",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Status",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q18"
+   },
+   "prompt": "A fact checker has no authority in the newsroom hierarchy but can require reporters to change their stories. The text calls this:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Role ambiguity"
+    },
+    {
+     "id": "b",
+     "text": "Status–authority asymmetry"
+    },
+    {
+     "id": "c",
+     "text": "Intersender role conflict"
+    },
+    {
+     "id": "d",
+     "text": "Hero-washing"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Status–authority asymmetry</b> (13th ed.): people of perceived lower occupational status hold functional authority over the work of higher-status people, and need considerable relational skill to win compliance. Hero-washing is the public praise and private shunning of healthcare workers in the pandemic.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w7-q19",
+   "type": "mc",
+   "unit": 11,
+   "topic": "AI in Decision Making",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 7 · Q19"
+   },
+   "prompt": "A retailer uses AI facial recognition that falsely flags people of colour as shoplifters, and is barred by a regulator from using it. Which concern about AI in decision making does this best illustrate?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Simple misapplication, like cutting editors and automating news selection"
+    },
+    {
+     "id": "b",
+     "text": "Amplified bias, since AI can replicate and amplify biases in its data"
+    },
+    {
+     "id": "c",
+     "text": "Lack of transparency, like requiring applicants to be told AI scores interviews"
+    },
+    {
+     "id": "d",
+     "text": "Information overload"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The text’s Rite Aid example is the <b>bias</b> concern, “perhaps most important”: AI can replicate and amplify racial, ethnic and gender biases in the databases used to build algorithms. MSN is misapplication; the Illinois video-interview act is transparency.",
+   "tags": [
+    "wk7"
+   ]
+  },
+  {
+   "id": "sme-w8-q01",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Compliance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q1"
+   },
+   "prompt": "A new bank teller follows the dress code exactly because her manager checks and promotions depend on it, although she thinks it is silly. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Internalization"
+    },
+    {
+     "id": "b",
+     "text": "Identification"
+    },
+    {
+     "id": "c",
+     "text": "Compliance"
+    },
+    {
+     "id": "d",
+     "text": "Reality shock"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Conformity to win rewards or avoid punishment, without believing in the norm, is <b>compliance</b> (mainly effect dependence). Carrot, Crush, Creed.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q02",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Identification",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q2"
+   },
+   "prompt": "A new auditor copies the phrases and note-taking habits of a senior partner he admires and resembles. Which statement is best?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Identification, with information dependence especially important"
+    },
+    {
+     "id": "b",
+     "text": "Compliance, because he is imitating"
+    },
+    {
+     "id": "c",
+     "text": "Internalization, because he has adopted the habits"
+    },
+    {
+     "id": "d",
+     "text": "Organizational identification, an outcome of socialization"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Imitation of an attractive or similar model is <b>identification</b>. Don’t confuse it with <b>organizational identification</b>, a distal socialization outcome.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q03",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Person–Environment Fit",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q3"
+   },
+   "prompt": "Which pair correctly matches fit with what is matched?",
+   "options": [
+    {
+     "id": "a",
+     "text": "PG fit: employee abilities and the job requirements"
+    },
+    {
+     "id": "b",
+     "text": "PO fit: personal values and the organization’s values"
+    },
+    {
+     "id": "c",
+     "text": "PJ fit: personal values and the group’s values"
+    },
+    {
+     "id": "d",
+     "text": "PO fit: skills and the organization’s tasks"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "PJ = skills to the job; <b>PO = values to the organization</b>; PG = values to the work group. Only PJ is about abilities.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q04",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization Stages",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q4"
+   },
+   "prompt": "A recruit has accepted a job and is now in her first weeks, attending orientation and discovering how her boss works. Which of Feldman’s stages is this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anticipatory socialization"
+    },
+    {
+     "id": "b",
+     "text": "Role management"
+    },
+    {
+     "id": "c",
+     "text": "Encounter"
+    },
+    {
+     "id": "d",
+     "text": "Internalization"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The first days facing reality are the <b>encounter</b> stage. Anticipatory is before entry; role management is settling in and fine-tuning the role.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q05",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Psychological Contract",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q5"
+   },
+   "prompt": "A consulting recruit is told the job involves “some travel” but travels four days a week. She feels blindsided and starts job hunting. This best illustrates:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Role ambiguity"
+    },
+    {
+     "id": "b",
+     "text": "Psychological contract breach"
+    },
+    {
+     "id": "c",
+     "text": "Institutionalized socialization"
+    },
+    {
+     "id": "d",
+     "text": "Social loafing"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "She perceives the organization failed to fulfill a promise made in recruiting: <b>breach</b>, producing mistrust and turnover intentions.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q06",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Psychological Contract Breach",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q6"
+   },
+   "prompt": "Which is NOT one of the three groups of outcomes linked to perceived psychological contract breach?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Affective reactions such as mistrust"
+    },
+    {
+     "id": "b",
+     "text": "Work attitudes such as lower commitment"
+    },
+    {
+     "id": "c",
+     "text": "Work behaviours such as lower OCB"
+    },
+    {
+     "id": "d",
+     "text": "Role orientation such as custodial behaviour"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Breach hits <b>A</b>ffect, <b>A</b>ttitudes and <b>B</b>ehaviours. Custodial vs innovative is the outcome of socialization tactics.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q07",
+   "type": "mc",
+   "unit": 8,
+   "topic": "ROPES",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q7"
+   },
+   "prompt": "According to the textbook, ROPES stands for:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Employee Orientation Program for Entry Stress"
+    },
+    {
+     "id": "b",
+     "text": "Realistic Orientation Program for Entry Stress"
+    },
+    {
+     "id": "c",
+     "text": "Realistic Orientation Plan for Employee Socialization"
+    },
+    {
+     "id": "d",
+     "text": "Role Orientation and Placement for Entry Stress"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Slide 10 gives “Employee Orientation Program for Entry Stress”; the textbook term is <b>Realistic Orientation Program for Entry Stress</b>. It adds coping techniques to realistic information.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q08",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Realistic Job Previews",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q8"
+   },
+   "prompt": "A realistic job preview is best described as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "An introduction to the job and people given to new employees in their first week"
+    },
+    {
+     "id": "b",
+     "text": "A balanced picture of the positive and negative aspects of a job given to applicants"
+    },
+    {
+     "id": "c",
+     "text": "A program that teaches newcomers coping skills for entry stress"
+    },
+    {
+     "id": "d",
+     "text": "A written statement of the organization’s promises to employees"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The RJP is for <b>applicants</b> (anticipatory stage). Option A is orientation; C is ROPES; D is closer to the psychological contract.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q09",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q9"
+   },
+   "prompt": "A bank trains 40 new tellers together in a classroom for six weeks in a fixed order of modules, then pairs each with a veteran, and hires for attitudes it already wants. The role orientation this should produce is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Innovative"
+    },
+    {
+     "id": "b",
+     "text": "Custodial"
+    },
+    {
+     "id": "c",
+     "text": "Disjunctive"
+    },
+    {
+     "id": "d",
+     "text": "Random"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Collective, formal, sequential, fixed, serial and investiture = <b>institutionalized</b> socialization, which produces a <b>custodial</b> orientation (accepting the status quo).",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q10",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q10"
+   },
+   "prompt": "According to the textbook (not slide 16), which two tactics complete the institutionalized and individualized lists?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Institutionalized: divestiture; individualized: investiture"
+    },
+    {
+     "id": "b",
+     "text": "Institutionalized: investiture; individualized: divestiture"
+    },
+    {
+     "id": "c",
+     "text": "Both include investiture"
+    },
+    {
+     "id": "d",
+     "text": "Both include divestiture"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>IN-stitutionalized keeps you IN-vested.</b> Slide 16 swaps the two; follow the textbook.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q11",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Mentoring",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q11"
+   },
+   "prompt": "A mentor nominates a protégé for a promotion and arranges for her to work with senior executives. These are ___ functions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Psychosocial, because they build confidence"
+    },
+    {
+     "id": "b",
+     "text": "Career, namely sponsorship and exposure and visibility"
+    },
+    {
+     "id": "c",
+     "text": "Career, namely coaching and feedback"
+    },
+    {
+     "id": "d",
+     "text": "Psychosocial, namely role modelling"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Nominating for promotions = <b>sponsorship</b>; working with key people = <b>exposure and visibility</b>. Both career functions (Sponsor, Spotlight, Sharpen, Stretch).",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q12",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Proactive Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q12"
+   },
+   "prompt": "Which statement about the newcomer’s proactive behaviours is correct?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Slide 24 and the textbook both list eight behaviours"
+    },
+    {
+     "id": "b",
+     "text": "Positive framing is the strongest predictor of most outcomes (13th ed.), yet slide 24 omits it"
+    },
+    {
+     "id": "c",
+     "text": "Job change negotiation is the strongest predictor"
+    },
+    {
+     "id": "d",
+     "text": "Networking means getting to know your own boss"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The text lists <b>eight</b>; slide 24 lists seven without positive framing. Job change negotiation is the <b>weakest</b>; boss-relationship building is about the boss.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q13",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Cultures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q13"
+   },
+   "prompt": "A firm’s highly profitable aggressive sales culture can’t adapt when the market shifts to relationship selling. Which liability?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Culture clash"
+    },
+    {
+     "id": "b",
+     "text": "Pathology"
+    },
+    {
+     "id": "c",
+     "text": "Resistance to change"
+    },
+    {
+     "id": "d",
+     "text": "Subculture conflict"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A culture that fit the past blocks adaptation: <b>resistance to change</b> (IBM, Oracle). Clash = two cultures colliding; pathology = toxic values.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q14",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Cultures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q14"
+   },
+   "prompt": "Which of the following is NOT true of strong cultures?",
+   "options": [
+    {
+     "id": "a",
+     "text": "They can exist in small organizations"
+    },
+    {
+     "id": "b",
+     "text": "They are intense and pervasive"
+    },
+    {
+     "id": "c",
+     "text": "They necessarily produce blind conformity"
+    },
+    {
+     "id": "d",
+     "text": "They can be a bad thing (pathology)"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Strong cultures need not mean blind conformity: 3M’s strong culture rewards nonconformity as innovation. “Strong” is not “good,” “large” or “uniform.”",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q15",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Pascale's Steps",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q15"
+   },
+   "prompt": "Which is Pascale’s Step 2, which slide 23 labels “Hazing”?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Selecting employees"
+    },
+    {
+     "id": "b",
+     "text": "Training in the trenches"
+    },
+    {
+     "id": "c",
+     "text": "Debasement"
+    },
+    {
+     "id": "d",
+     "text": "Organizational folklore"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The textbook calls it <b>debasement</b> (provoking humility so hires are open to norms); same idea as divestiture. Sort, <b>Strip</b>, Skill, Score, Say, Story, Show.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w8-q16",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Culture Symbols",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 8 · Q16"
+   },
+   "prompt": "A CEO who removes the doors from his office and hangs them in the lobby to signal openness is best described as using a:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Story"
+    },
+    {
+     "id": "b",
+     "text": "Symbol"
+    },
+    {
+     "id": "c",
+     "text": "Rite of passage"
+    },
+    {
+     "id": "d",
+     "text": "Ceremonial"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "An object or act that conveys meaning is a <b>symbol</b> (See it, Do it, Tell it). A story is a retold narrative; rites and ceremonials are events.",
+   "tags": [
+    "wk8"
+   ]
+  },
+  {
+   "id": "sme-w9-q01",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Emergent Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q1"
+   },
+   "prompt": "Slide 3 contrasts “formal” and “informal” leaders. The textbook’s term for informal leadership is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Shared leadership"
+    },
+    {
+     "id": "b",
+     "text": "Emergent leadership"
+    },
+    {
+     "id": "c",
+     "text": "Strategic leadership"
+    },
+    {
+     "id": "d",
+     "text": "Laissez-faire leadership"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Informal = emergent</b>: someone with no formal status seen as a leader. Shared leadership is influence distributed across team members; strategic is about the organization’s future; laissez-faire is the avoidance of leadership.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q02",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Initiating Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q2"
+   },
+   "prompt": "Slide 10 labels one Ohio State behaviour “initiating consideration.” The textbook’s term is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Initiating structure"
+    },
+    {
+     "id": "b",
+     "text": "Individualized consideration"
+    },
+    {
+     "id": "c",
+     "text": "Consideration"
+    },
+    {
+     "id": "d",
+     "text": "Supportive behaviour only"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The textbook behaviour is simply <b>consideration</b>. “Initiating consideration” is the slide’s slip; individualized consideration is a transformational dimension. (Supportive is path–goal’s near-identical behaviour.)",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q03",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transactional Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q3"
+   },
+   "prompt": "A manager promises a bonus to any rep who beats quota, and pays it out only when quota is beaten. In the text, this is best described as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contingent reward behaviour, one of the two transactional behaviours"
+    },
+    {
+     "id": "b",
+     "text": "Individualized consideration"
+    },
+    {
+     "id": "c",
+     "text": "Management by exception, active"
+    },
+    {
+     "id": "d",
+     "text": "Leader punishment behaviour"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Reward made <b>contingent on meeting goals</b> is contingent reward behaviour, the first of the two transactional behaviours (the other is management by exception).",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q04",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q4"
+   },
+   "prompt": "A senior leader meets each of her managers one-on-one, learns their career goals and coaches them. Which transformational dimension is this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Intellectual stimulation"
+    },
+    {
+     "id": "b",
+     "text": "Inspirational motivation"
+    },
+    {
+     "id": "c",
+     "text": "Charisma"
+    },
+    {
+     "id": "d",
+     "text": "Individualized consideration"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "<b>Individualized consideration</b> = one-on-one attention, development and coaching (Hand). It differs from Ohio State consideration, which is a style toward the whole group.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q05",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's LPC",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q5"
+   },
+   "prompt": "A leader describes her least preferred co-worker in warm terms despite their poor performance. According to Fiedler she is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Task oriented (high LPC)"
+    },
+    {
+     "id": "b",
+     "text": "Relationship oriented (high LPC)"
+    },
+    {
+     "id": "c",
+     "text": "Relationship oriented (low LPC)"
+    },
+    {
+     "id": "d",
+     "text": "Task oriented (low LPC)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A <b>favourable</b> description is a <b>high</b> LPC score, which means <b>relationship oriented</b>. Low LPC = task oriented.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q06",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q6"
+   },
+   "prompt": "A leader has poor relations with the team, an unstructured task and weak position power. Fiedler predicts the most effective leader will be:",
+   "options": [
+    {
+     "id": "a",
+     "text": "High LPC (relationship oriented)"
+    },
+    {
+     "id": "b",
+     "text": "Whoever scores highest on consideration"
+    },
+    {
+     "id": "c",
+     "text": "Low LPC (task oriented)"
+    },
+    {
+     "id": "d",
+     "text": "Equally effective either way"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Octant VIII, the <b>least favourable</b> situation. Task orientation (low LPC) is predicted at both extremes; relationship orientation (high LPC) in the middle.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q07",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q7"
+   },
+   "prompt": "Good leader–member relations, an unstructured task and weak position power (octant IV) are predicted by Fiedler to favour:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A relationship-oriented (high-LPC) leader"
+    },
+    {
+     "id": "b",
+     "text": "A task-oriented (low-LPC) leader"
+    },
+    {
+     "id": "c",
+     "text": "A directive leader under path–goal"
+    },
+    {
+     "id": "d",
+     "text": "No orientation; the situation is too unfavourable"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Octant IV is <b>medium</b> favourability, where relationship orientation (high LPC) wins. Switching power to strong would give octant III (very favourable), which flips the prediction to task.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q08",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path–Goal Theory",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q8"
+   },
+   "prompt": "Under path–goal theory, which behaviour is most likely to lower satisfaction and leader acceptance for experienced employees doing clear, routine work?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Supportive leadership to offset a dull job"
+    },
+    {
+     "id": "b",
+     "text": "Achievement-oriented leadership with high goals"
+    },
+    {
+     "id": "c",
+     "text": "Praise that is tied to performance"
+    },
+    {
+     "id": "d",
+     "text": "Directive leadership"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "On clear, routine tasks directive leadership is <b>redundant</b> and reduces satisfaction and leader acceptance, and capable employees find it irritating. Participation is not useful either.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q09",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path–Goal Theory",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q9"
+   },
+   "prompt": "Which employee characteristics appear on slide 16 but not in the 13th-ed discussion of path–goal?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Need for achievement and perceived ability"
+    },
+    {
+     "id": "b",
+     "text": "Authoritarianism and locus of control"
+    },
+    {
+     "id": "c",
+     "text": "Task ambiguity and frustrating jobs"
+    },
+    {
+     "id": "d",
+     "text": "Preference for being told what to do"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The text’s examples are need for achievement, preference for direction and perceived ability. <b>Authoritarianism and locus of control</b> (and “formal authority” as an environmental factor) are slide wording only.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q10",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom–Jago Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q10"
+   },
+   "prompt": "What best distinguishes the Vroom–Jago model from path–goal’s participative behaviour?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vroom–Jago prescribes a range of five strategies and how much participation to use for a given decision"
+    },
+    {
+     "id": "b",
+     "text": "Vroom–Jago is about supportive behaviour, not participation"
+    },
+    {
+     "id": "c",
+     "text": "Path–goal recommends participation in every situation"
+    },
+    {
+     "id": "d",
+     "text": "They are the same idea under two names"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Path–goal: participative is one of four behaviours that suits some situations. Vroom–Jago: <b>AI, AII, CI, CII, GII</b> chosen with a decision tree on quality and commitment.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q11",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom–Jago Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q11"
+   },
+   "prompt": "Quality of the decision hardly matters, but employee commitment matters a lot and would not follow if the manager decided alone. Vroom–Jago points to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "AI"
+    },
+    {
+     "id": "b",
+     "text": "CI"
+    },
+    {
+     "id": "c",
+     "text": "GII"
+    },
+    {
+     "id": "d",
+     "text": "AII"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "QR low, CR high, and commitment would not follow a solo decision (CP no): <b>GII</b>. If employees would accept it anyway, AI.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q12",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom–Jago Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q12"
+   },
+   "prompt": "In which Vroom–Jago strategy does the leader gather information from employees but then decide alone, without asking them for ideas or evaluations?",
+   "options": [
+    {
+     "id": "a",
+     "text": "AI"
+    },
+    {
+     "id": "b",
+     "text": "AII"
+    },
+    {
+     "id": "c",
+     "text": "CI"
+    },
+    {
+     "id": "d",
+     "text": "CII"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>AII</b>: employees are information providers only, not generating or evaluating alternatives. In CI / CII they act as advisers (one at a time / as a group).",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q13",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q13"
+   },
+   "prompt": "A leader challenges long-held assumptions and asks followers to look at old problems in new ways. Which transformational dimension is this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Charisma (idealized influence)"
+    },
+    {
+     "id": "b",
+     "text": "Inspirational motivation"
+    },
+    {
+     "id": "c",
+     "text": "Individualized consideration"
+    },
+    {
+     "id": "d",
+     "text": "Intellectual stimulation"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "<b>Intellectual stimulation</b> (Head). Charisma is loyalty and devotion to the leader, and it is the most important of the four.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q14",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leadership Effectiveness Equation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q14"
+   },
+   "prompt": "In the lecture’s Leadership Effectiveness Equation, “GM” stands for:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Group management practices"
+    },
+    {
+     "id": "b",
+     "text": "General motivation"
+    },
+    {
+     "id": "c",
+     "text": "Group member characteristics"
+    },
+    {
+     "id": "d",
+     "text": "Goal and mission"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Leader Effectiveness = <b>L1</b> (leader traits) + <b>L2</b> (leader behaviours) + <b>GM</b> (group member characteristics) + <b>S</b> (situation). The equation is lecture-only.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9-q15",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Slides vs Textbook",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9 · Q15"
+   },
+   "prompt": "Which slide 20 heading has no explanation in the 13th-ed Chapter 9?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Authentic leadership"
+    },
+    {
+     "id": "b",
+     "text": "Change leadership"
+    },
+    {
+     "id": "c",
+     "text": "Servant leadership"
+    },
+    {
+     "id": "d",
+     "text": "Gender and leadership"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Change leadership</b> (like emotional intelligence and leadership, and leadership and sustainability) is a heading only. The other three are in §9.7–9.8.",
+   "tags": [
+    "wk9-lead"
+   ]
+  },
+  {
+   "id": "sme-w9b-q01",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Expert Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q1"
+   },
+   "prompt": "Everyone in the office brings data-analytics questions to Sam because of her advanced training, though she has no formal authority. Her power base is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Legitimate"
+    },
+    {
+     "id": "b",
+     "text": "Referent"
+    },
+    {
+     "id": "c",
+     "text": "Expert"
+    },
+    {
+     "id": "d",
+     "text": "Reward"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Expert</b> power comes from special information or expertise the organization values. Legitimate needs a position; referent comes from being liked or admired.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q02",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Bases of Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q2"
+   },
+   "prompt": "On the continuum of employee cooperation, which bases are most likely to produce genuine commitment?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Coercive and reward"
+    },
+    {
+     "id": "b",
+     "text": "Legitimate and reward"
+    },
+    {
+     "id": "c",
+     "text": "Expert and referent"
+    },
+    {
+     "id": "d",
+     "text": "Coercive and legitimate"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Coercive → <b>resistance</b>; reward and legitimate → <b>compliance</b>; <b>expert and referent → commitment</b>.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q03",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Kanter's Power Activities",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q3"
+   },
+   "prompt": "According to Kanter, activities that build power must be:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Extraordinary, visible and relevant"
+    },
+    {
+     "id": "b",
+     "text": "Routine, visible and profitable"
+    },
+    {
+     "id": "c",
+     "text": "Extraordinary, private and urgent"
+    },
+    {
+     "id": "d",
+     "text": "Relevant, rewarded and coercive"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "<b>Extraordinary</b> (non-routine), <b>visible</b> and <b>relevant</b>; all three are needed. The other strategy is cultivating the right people.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q04",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Obtaining Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q4"
+   },
+   "prompt": "Which relationships does the text identify as the best way of obtaining power through cultivating others?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Outsiders"
+    },
+    {
+     "id": "b",
+     "text": "Subordinates"
+    },
+    {
+     "id": "c",
+     "text": "Peers"
+    },
+    {
+     "id": "d",
+     "text": "Superiors (mentors and sponsors)"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Ties to <b>superiors</b> (mentors, sponsors) provide information and introductions and are probably the best route.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q05",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Empowerment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q5"
+   },
+   "prompt": "An empowerment program gave assembly workers almost complete control, and productivity fell while costs doubled. The power–performance curve suggests the manager should:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Give workers even more power"
+    },
+    {
+     "id": "b",
+     "text": "Bring power back to a sufficient level"
+    },
+    {
+     "id": "c",
+     "text": "Switch to coercive power"
+    },
+    {
+     "id": "d",
+     "text": "End all participation"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Performance is ineffective at <b>both</b> extremes. Excessive power leads to abuse, so the fix is <b>sufficient</b> power, not more.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q06",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Ingratiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q6"
+   },
+   "prompt": "A manager flatters her director and agrees with his views before asking for a bigger budget. Which tactic is she using, and which base does it usually draw on?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Exchange, reward"
+    },
+    {
+     "id": "b",
+     "text": "Ingratiation, referent"
+    },
+    {
+     "id": "c",
+     "text": "Assertiveness, coercive"
+    },
+    {
+     "id": "d",
+     "text": "Upward appeal, legitimate"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Ingratiation</b> (flattery, friendliness, opinion conformity) fits <b>referent</b> power.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q07",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q7"
+   },
+   "prompt": "Which influence tactic do people report using most frequently?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ingratiation"
+    },
+    {
+     "id": "b",
+     "text": "Exchange"
+    },
+    {
+     "id": "c",
+     "text": "Assertiveness"
+    },
+    {
+     "id": "d",
+     "text": "Rationality (rational persuasion)"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "<b>Rationality</b>, the logical presentation of facts and data, is the most frequently reported tactic.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q08",
+   "type": "mc",
+   "unit": 12,
+   "topic": "McClelland's Power Motive",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q8"
+   },
+   "prompt": "According to McClelland, the most effective managers are:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Affiliative managers, who most want to be liked"
+    },
+    {
+     "id": "b",
+     "text": "Personal power managers"
+    },
+    {
+     "id": "c",
+     "text": "Institutional managers, high in n Pow and using power for organizational goals"
+    },
+    {
+     "id": "d",
+     "text": "Managers with low need for power"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Institutional managers</b>: high n Pow, power used for the organization, a participative or coaching style, relatively unconcerned with being liked.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q09",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q9"
+   },
+   "prompt": "A university’s finance office is powerful because every department’s spending needs its approval. Which strategic contingency explains this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Scarcity"
+    },
+    {
+     "id": "b",
+     "text": "Uncertainty"
+    },
+    {
+     "id": "c",
+     "text": "Centrality"
+    },
+    {
+     "id": "d",
+     "text": "Substitutability"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Centrality</b>: the unit’s work affects most other units. Scarcity would need control of a scarce resource; uncertainty, coping with unpredictability.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q10",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q10"
+   },
+   "prompt": "A department’s power will rise if its work becomes:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Easier to outsource"
+    },
+    {
+     "id": "b",
+     "text": "Harder for anyone else to do"
+    },
+    {
+     "id": "c",
+     "text": "More routine"
+    },
+    {
+     "id": "d",
+     "text": "Less connected to other units"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Power rises as <b>substitutability falls</b>. Outsourcing, routine work and isolation all lower subunit power.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q11",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Organizational Politics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q11"
+   },
+   "prompt": "An employee uses unsanctioned means to achieve a goal the organization wants. In the means × ends matrix, this is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non-political job behaviour"
+    },
+    {
+     "id": "b",
+     "text": "Political behaviour potentially functional to the organization"
+    },
+    {
+     "id": "c",
+     "text": "Dysfunctional political behaviour"
+    },
+    {
+     "id": "d",
+     "text": "Not political, because the goal is legitimate"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Quadrant <b>III</b>: unsanctioned means, sanctioned ends, potentially <b>functional</b>. Unsanctioned ends (II, IV) are dysfunctional.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q12",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q12"
+   },
+   "prompt": "Which is NOT one of the four facets of political skill?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Social astuteness"
+    },
+    {
+     "id": "b",
+     "text": "Apparent sincerity"
+    },
+    {
+     "id": "c",
+     "text": "Machiavellianism"
+    },
+    {
+     "id": "d",
+     "text": "Networking ability"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The four facets are social astuteness, interpersonal influence, apparent sincerity and networking ability. <b>Machiavellianism</b> is listed under “beware.”",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q13",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Defensive Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q13"
+   },
+   "prompt": "A manager keeps excessive paperwork to prove he followed every procedure in case the project fails. This defensive behaviour is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Stalling"
+    },
+    {
+     "id": "b",
+     "text": "Buck passing"
+    },
+    {
+     "id": "c",
+     "text": "Buffing"
+    },
+    {
+     "id": "d",
+     "text": "Scapegoating"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Buffing</b> is over-documenting to avoid blame. Scapegoating also avoids blame, but by blaming others.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q14",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Moral Disengagement",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q14"
+   },
+   "prompt": "“The psychological process by which people engage in behaviour that violates their own ethical standards” defines:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bounded rationality"
+    },
+    {
+     "id": "b",
+     "text": "Bounded ethicality"
+    },
+    {
+     "id": "c",
+     "text": "Machiavellianism"
+    },
+    {
+     "id": "d",
+     "text": "Bottom-line mentality"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Bounded ethicality</b>: ethical blind spots; people would likely act differently on reflection. It parallels bounded rationality.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q15",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Ethical Dilemmas",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q15"
+   },
+   "prompt": "Engineers sign off on an unsafe launch because managers insist the schedule must hold. Which cause of unethical behaviour is this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gain"
+    },
+    {
+     "id": "b",
+     "text": "Competition"
+    },
+    {
+     "id": "c",
+     "text": "Role conflict"
+    },
+    {
+     "id": "d",
+     "text": "Strong organizational identification"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Role conflict</b>: the organizational role clashes with the professional role (the <i>Challenger</i> case).",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q16",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Competition and Ethics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q16"
+   },
+   "prompt": "Which statement about competition and unethical behaviour is correct?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only intense competition raises unethical behaviour"
+    },
+    {
+     "id": "b",
+     "text": "Only a lack of competition raises it"
+    },
+    {
+     "id": "c",
+     "text": "Both intense competition and no competition raise it"
+    },
+    {
+     "id": "d",
+     "text": "Competition is unrelated to ethics"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Both extremes</b>: intense competition creates pressure; no competition removes market checks and balances.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w9b-q17",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Corporate Social Responsibility",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 9B · Q17"
+   },
+   "prompt": "In Carroll’s four components of CSR, “be a good corporate citizen” is the:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Economic component"
+    },
+    {
+     "id": "b",
+     "text": "Legal component"
+    },
+    {
+     "id": "c",
+     "text": "Ethical component"
+    },
+    {
+     "id": "d",
+     "text": "Philanthropic component"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "<b>Philanthropic</b> responsibility is desired by society. Economic and legal are required; ethical is expected.",
+   "tags": [
+    "wk9-power"
+   ]
+  },
+  {
+   "id": "sme-w10-q01",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Levels of Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q1"
+   },
+   "prompt": "The Week 10 deck treats stress as which level of conflict?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Interpersonal"
+    },
+    {
+     "id": "b",
+     "text": "Intrapersonal"
+    },
+    {
+     "id": "c",
+     "text": "Intragroup"
+    },
+    {
+     "id": "d",
+     "text": "Intergroup"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The stress-process slide is titled “The Stress Process (<b>Intrapersonal</b> Conflict)”: conflict within one person.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q02",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Views of Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q2"
+   },
+   "prompt": "Which belongs to the contemporary view of conflict?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Conflict distracts managers and should be eliminated"
+    },
+    {
+     "id": "b",
+     "text": "Conflict is inevitable, and suppressing it can cause further problems"
+    },
+    {
+     "id": "c",
+     "text": "Conflict is always dysfunctional"
+    },
+    {
+     "id": "d",
+     "text": "Good managers can prevent all conflict"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Contemporary view: benefits recognized, suppression backfires, conflict is <b>inevitable</b>. The others describe the traditional view.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q03",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Causes of Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q3"
+   },
+   "prompt": "Marketing promises delivery dates that production can’t meet, and neither department can hit its goals without the other. The cause of conflict is primarily:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Interdependence"
+    },
+    {
+     "id": "b",
+     "text": "Scarce resources"
+    },
+    {
+     "id": "c",
+     "text": "Ambiguity"
+    },
+    {
+     "id": "d",
+     "text": "Intergroup bias"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Each relies on the other to reach its goals: <b>interdependence</b>. It forces interaction and gives each side power over the other.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q04",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Types of Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q4"
+   },
+   "prompt": "Two team members argue over whose job it is to format the final report. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Relationship conflict"
+    },
+    {
+     "id": "b",
+     "text": "Task conflict"
+    },
+    {
+     "id": "c",
+     "text": "Process conflict"
+    },
+    {
+     "id": "d",
+     "text": "Intergroup conflict"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "“Who does what” is <b>process</b> conflict (the how). Task conflict would be about the report’s content.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q05",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Types of Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q5"
+   },
+   "prompt": "Which type of conflict can improve outcomes in moderate amounts on non-routine work?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Relationship"
+    },
+    {
+     "id": "b",
+     "text": "Process"
+    },
+    {
+     "id": "c",
+     "text": "Task"
+    },
+    {
+     "id": "d",
+     "text": "All three equally"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Moderate <b>task</b> conflict brings in multiple perspectives. Relationship and process conflict usually hurt.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q06",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Intergroup Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q6"
+   },
+   "prompt": "Once intergroup conflict begins, what tends to happen inside each group?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Leadership becomes more participative"
+    },
+    {
+     "id": "b",
+     "text": "Cohesiveness and loyalty to the group increase"
+    },
+    {
+     "id": "c",
+     "text": "Structure becomes looser"
+    },
+    {
+     "id": "d",
+     "text": "Members share more information with the rival"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Within groups: loyalty matters more, task concern rises, leadership becomes <b>autocratic</b>, structure becomes rigid, and <b>cohesiveness increases</b>.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q07",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Conflict Management Styles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q7"
+   },
+   "prompt": "High assertiveness and low cooperativeness describes:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Collaborating"
+    },
+    {
+     "id": "b",
+     "text": "Compromise"
+    },
+    {
+     "id": "c",
+     "text": "Competing"
+    },
+    {
+     "id": "d",
+     "text": "Accommodating"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Competing</b>: satisfy your own concerns, not the other party’s. Collaborating is high/high; accommodating low/high.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q08",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Conflict Management Styles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q8"
+   },
+   "prompt": "Which approach fits best when the conflict is not intense and each side has information the other needs?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Avoiding"
+    },
+    {
+     "id": "b",
+     "text": "Collaborating"
+    },
+    {
+     "id": "c",
+     "text": "Competing"
+    },
+    {
+     "id": "d",
+     "text": "Accommodating"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Collaborating</b> (high/high) aims for an integrative, win–win agreement and needs exactly those conditions.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q09",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Superordinate Goals",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q9"
+   },
+   "prompt": "A manager gives two feuding departments a goal that neither can reach without the other. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reducing differentiation"
+    },
+    {
+     "id": "b",
+     "text": "A superordinate goal (emphasizing common goals)"
+    },
+    {
+     "id": "c",
+     "text": "Distributive negotiation"
+    },
+    {
+     "id": "d",
+     "text": "Final-offer arbitration"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A <b>superordinate goal</b> is an attractive outcome achievable only through collaboration, the slide’s “emphasize common goals.”",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q10",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Arbitration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q10"
+   },
+   "prompt": "In final-offer arbitration:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The arbitrator can impose any outcome"
+    },
+    {
+     "id": "b",
+     "text": "The mediator helps the parties reach their own deal"
+    },
+    {
+     "id": "c",
+     "text": "Each party makes a final offer and the arbitrator picks one"
+    },
+    {
+     "id": "d",
+     "text": "The parties split the difference"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Final offer: the arbitrator chooses between the parties’ final offers. In conventional arbitration any outcome is possible; mediation imposes nothing.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q11",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stress Equation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q11"
+   },
+   "prompt": "D<sup>p</sup> &gt; R<sup>p</sup> = S<sup>d</sup> means:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Distress occurs when perceived demands exceed perceived resources"
+    },
+    {
+     "id": "b",
+     "text": "Performance falls when demands exceed pay"
+    },
+    {
+     "id": "c",
+     "text": "Stress equals demands minus resources"
+    },
+    {
+     "id": "d",
+     "text": "Distress occurs when resources exceed demands"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "When <b>perceived demands exceed perceived resources</b>, <b>distress</b> results. Perception is the key word.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q12",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stress Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q12"
+   },
+   "prompt": "An employee says, “I can’t possibly cope with this workload.” In the textbook’s model, this feeling is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The stressor"
+    },
+    {
+     "id": "b",
+     "text": "Stress"
+    },
+    {
+     "id": "c",
+     "text": "A stress reaction"
+    },
+    {
+     "id": "d",
+     "text": "Negative affectivity"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The workload is the <b>stressor</b>; the psychological reaction of not being able to cope is <b>stress</b>; consequences such as absence are <b>stress reactions</b>.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q13",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Work–Family Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q13"
+   },
+   "prompt": "Overtime keeps clashing with an employee’s childcare pickups. This work/non-work stressor is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Strain conflict"
+    },
+    {
+     "id": "b",
+     "text": "Time conflict"
+    },
+    {
+     "id": "c",
+     "text": "Role ambiguity"
+    },
+    {
+     "id": "d",
+     "text": "Techno-stress"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Time conflict</b>: work and family compete for the same hours. Strain conflict is stress in one role spilling into the other.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q14",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Defence Mechanisms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q14"
+   },
+   "prompt": "Angry at his boss but afraid of being fired, Mike yells at his assistant. Which defence mechanism is this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Projection"
+    },
+    {
+     "id": "b",
+     "text": "Rationalization"
+    },
+    {
+     "id": "c",
+     "text": "Displacement"
+    },
+    {
+     "id": "d",
+     "text": "Reaction formation"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Displacement</b>: directing anger at a safer target. Projection attributes your own motives to others.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q15",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q15"
+   },
+   "prompt": "Which is the correct order of the three burnout components?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cynicism → exhaustion → reduced accomplishment"
+    },
+    {
+     "id": "b",
+     "text": "Emotional exhaustion → cynicism / depersonalization → reduced accomplishment"
+    },
+    {
+     "id": "c",
+     "text": "Reduced accomplishment → exhaustion → cynicism"
+    },
+    {
+     "id": "d",
+     "text": "Exhaustion → reduced accomplishment → cynicism"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Burnout begins with <b>emotional exhaustion</b>, leads to <b>depersonalization</b>, then to <b>low personal accomplishment</b>.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q16",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Locus of Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q16"
+   },
+   "prompt": "Which personality variable describes people who believe outcomes depend on luck and powerful others?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Type B"
+    },
+    {
+     "id": "b",
+     "text": "External locus of control"
+    },
+    {
+     "id": "c",
+     "text": "Negative affectivity"
+    },
+    {
+     "id": "d",
+     "text": "Workaholism"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Externals</b> feel more anxious when facing potential stressors; internals confront stressors directly.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q17",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Negative Affectivity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q17"
+   },
+   "prompt": "People high in negative affectivity:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Report fewer stressors"
+    },
+    {
+     "id": "b",
+     "text": "Report more stressors and feel more subjective stress"
+    },
+    {
+     "id": "c",
+     "text": "Are always Type A"
+    },
+    {
+     "id": "d",
+     "text": "Cope by direct confrontation"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "High NA = a negative view of self, others and the world, so more perceived stressors and more subjective stress, especially under heavy workload.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w10-q18",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Coping with Stress",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 10 · Q18"
+   },
+   "prompt": "Which of these is NOT one of the slide’s five methods for reducing or coping with stress?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Job redesign"
+    },
+    {
+     "id": "b",
+     "text": "Social support"
+    },
+    {
+     "id": "c",
+     "text": "Increasing span of control"
+    },
+    {
+     "id": "d",
+     "text": "Work–life balance programs"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The five: job redesign, social support, HR policies, stress management programs and work–life balance programs. Span of control is Ch 14.",
+   "tags": [
+    "wk10"
+   ]
+  },
+  {
+   "id": "sme-w11-q01",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organizational Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q1"
+   },
+   "prompt": "Organizational structure is best defined as:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The organization chart"
+    },
+    {
+     "id": "b",
+     "text": "The manner in which an organization divides its labour into specific tasks and achieves coordination among them"
+    },
+    {
+     "id": "c",
+     "text": "The set of rules employees must follow"
+    },
+    {
+     "id": "d",
+     "text": "The number of levels in the hierarchy"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Structure = <b>divide labour + coordinate</b> what has been divided. The chart, rules and levels are pieces of it.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q02",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Division of Labour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q2"
+   },
+   "prompt": "The vertical division of labour mainly concerns:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Grouping tasks into departments"
+    },
+    {
+     "id": "b",
+     "text": "Assigning authority for planning and decision making"
+    },
+    {
+     "id": "c",
+     "text": "Differentiation between departments"
+    },
+    {
+     "id": "d",
+     "text": "Customer groups"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Vertical: “who gets to tell whom what to do?” Horizontal division groups tasks into jobs and departments and creates differentiation.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q03",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Division of Labour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q3"
+   },
+   "prompt": "As the horizontal division of labour increases, what also increases?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Centralization"
+    },
+    {
+     "id": "b",
+     "text": "Differentiation"
+    },
+    {
+     "id": "c",
+     "text": "Span of control"
+    },
+    {
+     "id": "d",
+     "text": "Mutual adjustment"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Differentiation</b>: departments come to differ in goals, styles and time horizons, which raises the need for integration.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q04",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Functional Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q4"
+   },
+   "prompt": "Which is a disadvantage of functional departmentation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Loss of economies of scale"
+    },
+    {
+     "id": "b",
+     "text": "Poor coordination and slow response to organizational problems"
+    },
+    {
+     "id": "c",
+     "text": "Two bosses for every employee"
+    },
+    {
+     "id": "d",
+     "text": "Weak career ladders"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Functional: efficient, good within-department communication and career ladders, but high differentiation, <b>poor coordination, slow response</b> and conflict between departments.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q05",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Matrix Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q5"
+   },
+   "prompt": "An engineer reports to the head of Engineering and to the manager of a new-product project. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Product departmentation"
+    },
+    {
+     "id": "b",
+     "text": "Matrix departmentation"
+    },
+    {
+     "id": "c",
+     "text": "Hybrid departmentation"
+    },
+    {
+     "id": "d",
+     "text": "A network organization"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Matrix</b>: employees stay in a functional department while also reporting to a product or project manager (two bosses).",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q06",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Hybrid Departmentation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q6"
+   },
+   "prompt": "A company keeps finance and HR at head office but runs sales and production in regional divisions. This is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Matrix"
+    },
+    {
+     "id": "b",
+     "text": "Functional"
+    },
+    {
+     "id": "c",
+     "text": "Hybrid"
+    },
+    {
+     "id": "d",
+     "text": "Customer"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Hybrid</b>: a mixture of functional and geographic (or product) departmentation.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q07",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Coordination",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q7"
+   },
+   "prompt": "Budgets and profit targets coordinate work through:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Direct supervision"
+    },
+    {
+     "id": "b",
+     "text": "Standardization of work processes"
+    },
+    {
+     "id": "c",
+     "text": "Standardization of outputs"
+    },
+    {
+     "id": "d",
+     "text": "Mutual adjustment"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Standardization of outputs</b>: physical or economic standards and budgets. Work processes = routines and rules; skills = shared training.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q08",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Task Forces",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q8"
+   },
+   "prompt": "A temporary group drawn from several departments to fix a coordination problem, then disbanded, is a:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Liaison role"
+    },
+    {
+     "id": "b",
+     "text": "Task force"
+    },
+    {
+     "id": "c",
+     "text": "Integrator"
+    },
+    {
+     "id": "d",
+     "text": "Matrix team"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Task force</b>: temporary and multi-department. A liaison role is one person linking two departments; an integrator is permanent.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q09",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Flat vs Tall",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q9"
+   },
+   "prompt": "Holding total size constant, flatter organizations have:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Narrower spans of control"
+    },
+    {
+     "id": "b",
+     "text": "Larger spans of control"
+    },
+    {
+     "id": "c",
+     "text": "More formalization"
+    },
+    {
+     "id": "d",
+     "text": "More levels"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Fewer levels for the same number of people means each manager supervises more: <b>larger spans</b>.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q10",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q10"
+   },
+   "prompt": "Which describes a mechanistic structure?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Flat, decentralized, low formalization"
+    },
+    {
+     "id": "b",
+     "text": "Tall, specialized, centralized, formalized"
+    },
+    {
+     "id": "c",
+     "text": "Wide spans and few levels"
+    },
+    {
+     "id": "d",
+     "text": "Self-managing circles"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Mechanistic: <b>tallness, specialization, centralization, formalization</b>. The others describe organic or contemporary structures.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q11",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organic Structures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q11"
+   },
+   "prompt": "Organic structures work better when:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The environment is stable and technology routine"
+    },
+    {
+     "id": "b",
+     "text": "The environment is uncertain, technology non-routine and innovation important"
+    },
+    {
+     "id": "c",
+     "text": "The organization is very large and old"
+    },
+    {
+     "id": "d",
+     "text": "Costs must be minimized above all"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Organic fits <b>uncertainty, non-routine technology and innovation</b>; mechanistic fits stability and routine technology.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q12",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Modular Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q12"
+   },
+   "prompt": "An organization that performs a few core functions, outsources the rest and keeps full strategic control is a:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Virtual organization"
+    },
+    {
+     "id": "b",
+     "text": "Modular organization"
+    },
+    {
+     "id": "c",
+     "text": "Holacracy"
+    },
+    {
+     "id": "d",
+     "text": "Matrix organization"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Modular</b> (IKEA). A virtual organization shares control among continually evolving partners.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q13",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Holacracy",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q13"
+   },
+   "prompt": "Zappos’ flat structure of self-managing teams called circles, with employees holding multiple roles, is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A holacracy"
+    },
+    {
+     "id": "b",
+     "text": "An ambidextrous organization"
+    },
+    {
+     "id": "c",
+     "text": "A network organization"
+    },
+    {
+     "id": "d",
+     "text": "Customer departmentation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "<b>Holacracy</b>. An ambidextrous organization exploits current competencies while exploring new opportunities.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q14",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Resource Dependence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q14"
+   },
+   "prompt": "The dependency of organizations on environmental inputs such as capital, raw materials and people, and outputs such as customers, is:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Environmental uncertainty"
+    },
+    {
+     "id": "b",
+     "text": "Resource dependence"
+    },
+    {
+     "id": "c",
+     "text": "Loose coupling"
+    },
+    {
+     "id": "d",
+     "text": "Differentiation"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "That is the slide’s definition of <b>resource dependence</b>. Uncertainty is about the environment being vague and unpredictable.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q15",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Environmental Uncertainty",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q15"
+   },
+   "prompt": "In Duncan’s model, which cell has the highest uncertainty?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Simple and static"
+    },
+    {
+     "id": "b",
+     "text": "Complex and static"
+    },
+    {
+     "id": "c",
+     "text": "Simple and dynamic"
+    },
+    {
+     "id": "d",
+     "text": "Complex and dynamic"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "<b>Complex + dynamic</b> (cell 4). Rate of change matters more than complexity, so simple + dynamic is next.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q16",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Environmental Uncertainty",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q16"
+   },
+   "prompt": "An organization facing a complex, dynamic environment should, according to Duncan’s model, lean toward:",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mechanistic structure with few departments"
+    },
+    {
+     "id": "b",
+     "text": "An organic structure with many integrating roles and extensive planning"
+    },
+    {
+     "id": "c",
+     "text": "Centralizing all decisions"
+    },
+    {
+     "id": "d",
+     "text": "Eliminating boundary spanning"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Cell 4: <b>organic</b>, decentralized, many differentiated departments, extensive boundary spanning, <b>many integrating roles</b>, extensive forecasting.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q17",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategy Formulation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q17"
+   },
+   "prompt": "Strategy is formulated on the basis of:",
+   "options": [
+    {
+     "id": "a",
+     "text": "The objective environment only"
+    },
+    {
+     "id": "b",
+     "text": "The environment as perceived by managers, filtered through their experience and personality"
+    },
+    {
+     "id": "c",
+     "text": "Competitors’ strategies only"
+    },
+    {
+     "id": "d",
+     "text": "The organization chart"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Exhibit 14.4: objective environment → <b>perceived</b> environment (managerial experience and personality) → formulation → implementation → effectiveness.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q18",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Interlocking Directorates",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q18"
+   },
+   "prompt": "A bank executive joins the board of a manufacturer that depends on the bank for financing. Which strategy for managing dependencies is this?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Scanning (anticipation)"
+    },
+    {
+     "id": "b",
+     "text": "Interlocking directorates (negotiation)"
+    },
+    {
+     "id": "c",
+     "text": "Vertical integration (control)"
+    },
+    {
+     "id": "d",
+     "text": "Forecasting (anticipation)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "<b>Interlocking directorates</b> sit under <b>negotiation</b>, with lobbying and PR/legitimacy.",
+   "tags": [
+    "wk11"
+   ]
+  },
+  {
+   "id": "sme-w11-q19",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategic Responses",
+   "difficulty": 2,
+   "source": {
+    "ref": "Week 11 · Q19"
+   },
+   "prompt": "Buying your main supplier to secure raw materials is an example of which category of strategy?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anticipation"
+    },
+    {
+     "id": "b",
+     "text": "Negotiation"
+    },
+    {
+     "id": "c",
+     "text": "Control"
+    },
+    {
+     "id": "d",
+     "text": "Loose coupling"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "<b>Control</b>: vertical integration, along with contracts and buffers, M&amp;A, alliances and joint ventures.",
+   "tags": [
+    "wk11"
+   ]
+  }
+ ]
+}

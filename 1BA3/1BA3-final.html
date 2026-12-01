@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>COMM 1BA3 — Final Exam Practice</title>
+<link rel="stylesheet" href="../practice/graph.css?v=5">
+<link rel="stylesheet" href="../practice/engine.css?v=8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  /* course accent: COMM 1BA3 pink (matches --c-1BA3 in site/site.css) */
+  .pe { --pe-accent: #DB2777; --pe-accent-2: #EC4899; --pe-accent-soft: #FDF2F8; }
+  @media (prefers-color-scheme: dark) { .pe:not([data-theme="light"]) { --pe-accent: #F472B6; --pe-accent-2: #F9A8D4; --pe-accent-soft: #500724; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../practice/graph.js?v=5"></script>
+<script src="../practice/engine.js?v=10"></script>
+<script>
+PracticeEngine.mount(document.getElementById('app'), {
+  id: '1BA3-final',
+  course: 'COMM 1BA3',
+  courseTitle: 'Organizational Behaviour',
+  title: 'Final Exam Practice',
+  subtitle: 'Ch. 7–9, 11.6–11.7, 12–15 · Fall 2026 (Dr. Kassaye) · Final: Friday December 18, 2026, 7:30–9:30pm',
+  homeHref: '/',
+  banks: [
+    'banks/1BA3-final-tb-ch7.json',
+    'banks/1BA3-final-tb-ch11.json',
+    'banks/1BA3-final-tb-ch8.json',
+    'banks/1BA3-final-tb-ch9.json',
+    'banks/1BA3-final-tb-ch12.json',
+    'banks/1BA3-final-tb-ch13.json',
+    'banks/1BA3-final-tb-ch14a.json',
+    'banks/1BA3-final-tb-ch14b.json',
+    'banks/1BA3-final-ch15.json',
+    'banks/1BA3-final-sme.json'
+  ],
+  scope: {
+    id: 'f26-final',
+    label: 'Fall 2026 Final',
+    units: [7, 8, 9, 11, 12, 13, 14, 15],
+    note: `The final (35%, **not cumulative**) is **100 multiple-choice questions** in 2 hours on **Ch. 7–9, §11.6–11.7 and Ch. 12–15**. Dr. Kassaye’s breakdown: **Group Dynamics & Teams** 12 · **Culture & Socialization** 12 · **Leadership** 14 · **Power, Politics & Ethics** 14 · **Conflict & Stress** 19 · **Environment, Strategy & Structure** 18 · **Organizational Change** 11. **Simulate the real final** (below) gives you exactly that: 100 MC questions in 120 minutes in those proportions. Any 10/20/50-question set uses the same mix unless you switch *Topic mix* to even, and your results are broken down by topic.
+
+Most questions come from the publisher’s chapter **test bank**, the same bank 14 of his 15 midterm sample questions came from word for word. The bank was written for an older edition, so every key was re-checked against the **13th-edition** text; corrected items say so under the explanation, and items on content the current text dropped are hidden. The old bank splits today’s Ch. 14 into two chapters (structure; environment, strategy and technology), and it has **no chapter on organizational change**, so the Ch. 15 questions were written for this hub from the 13th-edition text and the Week 12 slides. He also recommends the lecture slides and in-class examples. True/false items are drill only; untick them under *Question types* for MC only.`
+  },
+  /* the stat tile for the test bank links to the full answer-key listing */
+  sourceLinks: { 'Textbook Test Bank': { href: '/1BA3/testbank?exam=final', title: 'Browse every test-bank question with its answer, by chapter or topic' } },
+  unitWord: 'Ch.',
+  unitNoun: 'chapter',
+  unitNames: {
+    7: 'Groups and Teamwork',
+    8: 'Social Influence, Socialization & Culture',
+    9: 'Leadership',
+    11: 'Group Decision Making (§11.6–11.7)',
+    12: 'Power, Politics & Ethics',
+    13: 'Conflict and Stress',
+    14: 'Environment, Strategy & Structure',
+    15: 'Organizational Change, Development & Innovation'
+  },
+  exam: {
+    questions: 100, minutes: 120,
+    /* Dr. Kassaye's Nov 28 announcement: questions per weekly topic (week tags added in the bank build) */
+    blueprintTitle: 'By topic (exam weighting)',
+    realTitle: 'Simulate the real final',
+    realNote: 'multiple choice only · Dr. Kassaye’s topic distribution',
+    realTypes: ['mc'],
+    mixLabel: 'Real final distribution',
+    blueprint: [
+      { label: 'Week 7 · Group Dynamics & Teams', n: 12, tags: ['wk7'] },
+      { label: 'Week 8 · Culture & Socialization', n: 12, tags: ['wk8'] },
+      { label: 'Week 9 · Leadership', n: 14, tags: ['wk9-lead'] },
+      { label: 'Week 9 · Power, Politics & Ethics', n: 14, tags: ['wk9-power'] },
+      { label: 'Week 10 · Conflict & Stress', n: 19, tags: ['wk10'] },
+      { label: 'Week 11 · Environment, Strategy & Structure', n: 18, tags: ['wk11'] },
+      { label: 'Week 12 · Organizational Change', n: 11, tags: ['wk12'] }
+    ]
+  }
+});
+</script>
+</body>
+</html>

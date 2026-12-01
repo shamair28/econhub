@@ -1,0 +1,4177 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch13",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 13",
+ "description": "Johns & Saks chapter test bank (Conflict and Stress): multiple-choice and true/false items, each key re-checked against the 13th-edition text.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 13,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb13-q001",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Conflict Stimulation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q1"
+   },
+   "prompt": "In order to stimulate conflict, a manager might",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "clarify goals."
+    },
+    {
+     "id": "b",
+     "text": "make resources scarcer."
+    },
+    {
+     "id": "c",
+     "text": "assign a superordinate goal."
+    },
+    {
+     "id": "d",
+     "text": "ignore controversy."
+    },
+    {
+     "id": "e",
+     "text": "stop networking."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Managers can stimulate conflict by manipulating its causes, and making **resources scarcer** is one of them. Clarifying goals, a superordinate goal and ignoring controversy all dampen or hide conflict instead."
+  },
+  {
+   "id": "tb13-q002",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Conflict Stimulation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q2"
+   },
+   "prompt": "One way to stimulate conflict is to",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "make lower status individuals dependent on those of higher status."
+    },
+    {
+     "id": "b",
+     "text": "make the parties independent of each other."
+    },
+    {
+     "id": "c",
+     "text": "invoke a superordinate goal."
+    },
+    {
+     "id": "d",
+     "text": "make resources scarce."
+    },
+    {
+     "id": "e",
+     "text": "clarify ambiguous jurisdictions."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Conflict can be provoked by changing its causes, such as making **resources scarce** or ambiguity higher. Independence, clear jurisdictions and superordinate goals reduce the sources of conflict."
+  },
+  {
+   "id": "tb13-q003",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Conflict Dynamics",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Q3"
+   },
+   "prompt": "Which of the following events is least likely to happen when conflict begins between two groups?",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Each group becomes more cohesive."
+    },
+    {
+     "id": "b",
+     "text": "On each side, conciliatory persons who are skilled at conflict resolution emerge as leaders."
+    },
+    {
+     "id": "c",
+     "text": "The parties begin to conceal information from each other."
+    },
+    {
+     "id": "d",
+     "text": "Informal contact with the opposite party is discouraged."
+    },
+    {
+     "id": "e",
+     "text": "While the opposite party is negatively stereotyped, the image of one's own position is boosted."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "When conflict begins, the more **aggressive people skilled at conflict** tend to emerge as leaders, not conciliators; conciliatory deviants are punished. The other events listed (cohesion, concealed information, limited contact, stereotyping) do occur."
+  },
+  {
+   "id": "tb13-q004",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Distributive Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q4"
+   },
+   "prompt": "Which of the following is not a distributive negotiation tactic?",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Verbal persuasion"
+    },
+    {
+     "id": "b",
+     "text": "Threats"
+    },
+    {
+     "id": "c",
+     "text": "Concessions"
+    },
+    {
+     "id": "d",
+     "text": "Promises"
+    },
+    {
+     "id": "e",
+     "text": "Enlarging the pie"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Distributive tactics are threats, promises, firmness versus concessions and persuasion. **Enlarging the pie** is integrative, because distributive bargaining assumes a fixed pie."
+  },
+  {
+   "id": "tb13-q005",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Integrative Tactics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q5"
+   },
+   "prompt": "Which of the following are integrative negotiation tactics?",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Framing differences as opportunities"
+    },
+    {
+     "id": "b",
+     "text": "Cutting costs"
+    },
+    {
+     "id": "c",
+     "text": "Copious information exchange"
+    },
+    {
+     "id": "d",
+     "text": "Increasing resources"
+    },
+    {
+     "id": "e",
+     "text": "All of the above"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "Framing differences as opportunities, cutting costs, copious information exchange and increasing resources are all integrative tactics, so **all of the above** is correct; the keyed single option leaves out three equally valid ones. Corrected against the 13th edition: Every listed item is an integrative tactic in the chapter, so 'All of the above' is right, not option A alone."
+  },
+  {
+   "id": "tb13-q006",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Compromise",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q6"
+   },
+   "prompt": "Which of the following statements concerning compromise is false?",
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Compromise involves each party giving up something with the expectation that it will receive something in exchange."
+    },
+    {
+     "id": "b",
+     "text": "Compromise is especially useful for resolving conflicts that stem from power differences."
+    },
+    {
+     "id": "c",
+     "text": "Compromise is especially useful for resolving conflicts that stem from scarce resources."
+    },
+    {
+     "id": "d",
+     "text": "Effective compromises are highly dependent on the bargaining skills and the good will of the bargainers."
+    },
+    {
+     "id": "e",
+     "text": "The goal of compromise is to establish rules of exchange to resolve conflict."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Compromise is a poor fit for conflicts rooted in **power differences**, because the weaker party has little to offer the stronger one. It does suit scarce-resource conflicts and centres on rules of exchange."
+  },
+  {
+   "id": "tb13-q007",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Superordinate Goals",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q7"
+   },
+   "prompt": "Superordinate goals are",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "goals that can only be achieved through distributive negotiation."
+    },
+    {
+     "id": "b",
+     "text": "goals that have the highest priority in the organization."
+    },
+    {
+     "id": "c",
+     "text": "goals that are most likely to provoke dysfunctional organizational politics."
+    },
+    {
+     "id": "d",
+     "text": "goals that are used to stimulate conflict."
+    },
+    {
+     "id": "e",
+     "text": "goals that can only be achieved by collaboration between conflicting parties."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Superordinate goals are attractive outcomes that **can be achieved only by collaboration**; neither party can reach them alone."
+  },
+  {
+   "id": "tb13-q008",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Superordinate Goals",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q8"
+   },
+   "prompt": "A superordinate goal is a goal that requires",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "competition"
+    },
+    {
+     "id": "b",
+     "text": "conflict"
+    },
+    {
+     "id": "c",
+     "text": "compromise"
+    },
+    {
+     "id": "d",
+     "text": "accommodation"
+    },
+    {
+     "id": "e",
+     "text": "collaboration"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "A superordinate goal is one neither party can reach alone, so it requires **collaboration**."
+  },
+  {
+   "id": "tb13-q009",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Arbitration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q9"
+   },
+   "prompt": "In the labour dispute, a third party was assigned to decide on the wage rate the company would have to pay the union. In this case, we can be fairly certain that",
+   "tags": [
+    "§13.4",
+    "wk10",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the appointment of a mediator has been mandated by law."
+    },
+    {
+     "id": "b",
+     "text": "an arbitrator was assigned because integrative negotiation failed."
+    },
+    {
+     "id": "c",
+     "text": "a mediator was assigned because integrative negotiation failed."
+    },
+    {
+     "id": "d",
+     "text": "an arbitrator was assigned because distributive negotiation failed."
+    },
+    {
+     "id": "e",
+     "text": "a mediator was assigned because distributive negotiation failed."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "A third party who imposes the wage settlement is an **arbitrator**, called in because the parties' own (distributive) bargaining over a fixed pie failed. A mediator only facilitates and does not decide. Lecture content: Week 10 slide 13 (third-party involvement: mediation, conventional and final-offer arbitration). The 13th-edition chapter text no longer covers it."
+  },
+  {
+   "id": "tb13-q010",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stress Episode",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q10"
+   },
+   "prompt": "By definition, which event occurs first?",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Burnout"
+    },
+    {
+     "id": "b",
+     "text": "Stress reaction"
+    },
+    {
+     "id": "c",
+     "text": "Stress"
+    },
+    {
+     "id": "d",
+     "text": "Stressor"
+    },
+    {
+     "id": "e",
+     "text": "Anxiety"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "A stress episode starts with the **stressor**, which leads to stress and then to stress reactions."
+  },
+  {
+   "id": "tb13-q011",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stressors",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q11"
+   },
+   "prompt": "Environmental events or conditions that have the potential to induce stress are called",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "defence mechanisms."
+    },
+    {
+     "id": "b",
+     "text": "stressors."
+    },
+    {
+     "id": "c",
+     "text": "stress reactions."
+    },
+    {
+     "id": "d",
+     "text": "burnout."
+    },
+    {
+     "id": "e",
+     "text": "anxiety episodes."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Stressors** are environmental events or conditions with the potential to induce stress. Stress reactions are the consequences, not the causes."
+  },
+  {
+   "id": "tb13-q012",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stress Episode",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q12"
+   },
+   "prompt": "The three stages of a stress episode are, in order,",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "frustration, stress, conflict."
+    },
+    {
+     "id": "b",
+     "text": "stress, anxiety, conflict."
+    },
+    {
+     "id": "c",
+     "text": "stress reactions, stressor, stress."
+    },
+    {
+     "id": "d",
+     "text": "stressor, stress, stress reactions."
+    },
+    {
+     "id": "e",
+     "text": "stress, stressor, stress reactions."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The stress model runs **stressor, stress, stress reactions**, in that order."
+  },
+  {
+   "id": "tb13-q013",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Personality and Stress",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q13"
+   },
+   "prompt": "An individual's __________ often determines the extent to which a potential stressor becomes an actual stressor.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "personality"
+    },
+    {
+     "id": "b",
+     "text": "frustration quotient"
+    },
+    {
+     "id": "c",
+     "text": "anxiety reduction factor"
+    },
+    {
+     "id": "d",
+     "text": "stress reaction"
+    },
+    {
+     "id": "e",
+     "text": "reaction formation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "An individual's **personality** often determines whether a potential stressor becomes a real stressor."
+  },
+  {
+   "id": "tb13-q014",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Problem Solving",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q14"
+   },
+   "prompt": "Which stress reaction has the best potential to permanently terminate a stress episode?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Temporary withdrawal"
+    },
+    {
+     "id": "b",
+     "text": "Rationalization"
+    },
+    {
+     "id": "c",
+     "text": "Displacement"
+    },
+    {
+     "id": "d",
+     "text": "Problem solving"
+    },
+    {
+     "id": "e",
+     "text": "Projection"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Problem solving** targets the stressor itself, so it can actually end the stress episode. Rationalization, displacement and projection only reduce anxiety, and withdrawal leaves the stressor in place."
+  },
+  {
+   "id": "tb13-q015",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Job Insecurity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q15"
+   },
+   "prompt": "Professionals are most likely to experience stress from job insecurity and change for which of the following reasons?",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The boundary roles they occupy tend to be insecure positions."
+    },
+    {
+     "id": "b",
+     "text": "Increasing pressures for corporate performance have led to the recruitment of many professionals in recent years."
+    },
+    {
+     "id": "c",
+     "text": "They tend to be overqualified or too specialized to easily obtain jobs in related industries should social or economic forces change."
+    },
+    {
+     "id": "d",
+     "text": "The great amount of authority they possess in the organization may make them the targets of much hostility."
+    },
+    {
+     "id": "e",
+     "text": "They face the constant threat of automation."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Specialized professionals can be seen as **overqualified or too specialized** to move to related industries when conditions change, so layoffs hit them hard."
+  },
+  {
+   "id": "tb13-q016",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Role Ambiguity",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q16"
+   },
+   "prompt": "When the goals of one's job or the methods of performing it are unclear to an employee, __________ exists.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "role ambiguity"
+    },
+    {
+     "id": "b",
+     "text": "job insecurity"
+    },
+    {
+     "id": "c",
+     "text": "role overload"
+    },
+    {
+     "id": "d",
+     "text": "role conflict"
+    },
+    {
+     "id": "e",
+     "text": "a boundary role"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Role ambiguity** exists when the goals or methods of the job are unclear. Role conflict is incompatible expectations; role overload is too much to do."
+  },
+  {
+   "id": "tb13-q017",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q17"
+   },
+   "prompt": "Burnout seems especially likely to occur to",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "people who occupy organizational boundary roles."
+    },
+    {
+     "id": "b",
+     "text": "those who experience role overload."
+    },
+    {
+     "id": "c",
+     "text": "those who experience excessive role ambiguity."
+    },
+    {
+     "id": "d",
+     "text": "those with Type B personalities."
+    },
+    {
+     "id": "e",
+     "text": "people who make excessive use of defense mechanisms."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Burnout is a form of stress particularly experienced by **boundary role occupants**, especially those who work with clients needing special attention. The other conditions are stressors but not the typical burnout group."
+  },
+  {
+   "id": "tb13-q018",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q18"
+   },
+   "prompt": "Compared with people having Type B personalities, people with Type A personalities",
+   "tags": [
+    "§13.5",
+    "wk10",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "are more relaxed and easy going."
+    },
+    {
+     "id": "b",
+     "text": "achieve higher occupational success."
+    },
+    {
+     "id": "c",
+     "text": "exhibit more job dissatisfaction."
+    },
+    {
+     "id": "d",
+     "text": "are less effective in situations requiring persistence, endurance or speed."
+    },
+    {
+     "id": "e",
+     "text": "are less prone to coronary heart disease."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The keyed claim, that Type A people achieve higher occupational success than Type B, is not made in the current text; it describes Type A as aggressive, hostile and prone to heart-related reactions, and notes workaholics do not perform better. The other options are clearly wrong (Type A are not relaxed or less prone to heart disease).",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: a comparison of Type A and Type B occupational success."
+  },
+  {
+   "id": "tb13-q019",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Role Overload",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q19"
+   },
+   "prompt": "Jack has so much work to do that he doesn't even know where to begin. We can be sure that Jack",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is a boundary role occupant."
+    },
+    {
+     "id": "b",
+     "text": "is experiencing burnout."
+    },
+    {
+     "id": "c",
+     "text": "is a Type A personality."
+    },
+    {
+     "id": "d",
+     "text": "is experiencing role ambiguity."
+    },
+    {
+     "id": "e",
+     "text": "is encountering role overload."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Too much to do in too little time is **role overload**. Ambiguity would mean unclear goals, which is not described."
+  },
+  {
+   "id": "tb13-q020",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Role Overload",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q20"
+   },
+   "prompt": "Role overload is a potential example of",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a stress reaction."
+    },
+    {
+     "id": "b",
+     "text": "a stressor."
+    },
+    {
+     "id": "c",
+     "text": "role ambiguity."
+    },
+    {
+     "id": "d",
+     "text": "burnout."
+    },
+    {
+     "id": "e",
+     "text": "stress."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Role overload is a **stressor**, an environmental condition with the potential to cause stress; stress and stress reactions are outcomes."
+  },
+  {
+   "id": "tb13-q021",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Boundary Roles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q21"
+   },
+   "prompt": "Angela is a vice-president of public relations while Peter is a telephone installer. Both occupy",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "boundary roles."
+    },
+    {
+     "id": "b",
+     "text": "operative roles."
+    },
+    {
+     "id": "c",
+     "text": "professional roles."
+    },
+    {
+     "id": "d",
+     "text": "conflicting roles."
+    },
+    {
+     "id": "e",
+     "text": "ambiguous roles."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Both a public relations VP and a telephone installer deal with the public or other organizations, so both hold **boundary roles**."
+  },
+  {
+   "id": "tb13-q022",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Boundary Roles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q22"
+   },
+   "prompt": "People who occupy boundary role positions in organizations are especially likely to experience stress because",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "they tend to work longer hours under poor physical conditions."
+    },
+    {
+     "id": "b",
+     "text": "their roles as organizational members may be incompatible with the demands made by the public or other organizations."
+    },
+    {
+     "id": "c",
+     "text": "their roles tend to be boring and unchallenging."
+    },
+    {
+     "id": "d",
+     "text": "they are inherently unable to deal with the causes of their anxiety."
+    },
+    {
+     "id": "e",
+     "text": "their roles lead to increased work-family conflict."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Boundary role stress arises because the **organizational role can be incompatible with outside demands** from the public or other organizations (a form of role conflict)."
+  },
+  {
+   "id": "tb13-q023",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Reaction Formation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q23"
+   },
+   "prompt": "It was clear to everybody that the advertising campaign designed by Edwin had been a flop—sales had fallen rather than risen. Although under considerable stress and embarrassed, Edwin put up a false front, smiling and speaking positively about the campaign. What defense mechanism was he exhibiting?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Rationalization"
+    },
+    {
+     "id": "b",
+     "text": "Compensation"
+    },
+    {
+     "id": "c",
+     "text": "Displacement"
+    },
+    {
+     "id": "d",
+     "text": "Projection"
+    },
+    {
+     "id": "e",
+     "text": "Reaction formation"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Acting positive and smiling when feeling the opposite is **reaction formation**: expressing the reverse of one's true feelings."
+  },
+  {
+   "id": "tb13-q024",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Defence Mechanisms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q24"
+   },
+   "prompt": "Which of the following statements concerning defence mechanisms is false?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Defence mechanisms actually confront the stressor directly."
+    },
+    {
+     "id": "b",
+     "text": "Used occasionally to temporarily reduce anxiety, they appear to be a useful reaction."
+    },
+    {
+     "id": "c",
+     "text": "When the use of defense mechanisms becomes a chronic reaction to stress, individuals may not be able to accurately assess the true reason for their anxiety."
+    },
+    {
+     "id": "d",
+     "text": "Stress might increase with the knowledge that a defense mechanism has been ineffective."
+    },
+    {
+     "id": "e",
+     "text": "Individuals who do not use defense mechanisms may be incapacitated by anxiety and resort to dysfunctional withdrawal or addiction."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Defence mechanisms do **not** confront the stressor; they only reduce anxiety. The other statements are consistent with the chapter's view of short-term use versus chronic use."
+  },
+  {
+   "id": "tb13-q025",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Projection",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q25"
+   },
+   "prompt": "Tanya is a nurse who has been stealing medical supplies from the hospital where she works. To cope with the stress provoked by her guilt, she tells herself that \"all the nurses steal supplies.\" In fact, they don't. Tanya is exhibiting",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "displacement."
+    },
+    {
+     "id": "b",
+     "text": "compensation."
+    },
+    {
+     "id": "c",
+     "text": "reaction formation."
+    },
+    {
+     "id": "d",
+     "text": "projection."
+    },
+    {
+     "id": "e",
+     "text": "rationalization"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Believing that everyone else shares one's undesirable behaviour is **projection**: attributing one's own undesirable motives to others to make them seem less negative."
+  },
+  {
+   "id": "tb13-q026",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Problem Solving",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q26"
+   },
+   "prompt": "Diana's first job was as an air traffic controller, a position she found very stressful. Realizing that this wasn't for her, she found another job as a management trainee and resigned from her air traffic controller position. Her reaction to stress was one of",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "rationalization."
+    },
+    {
+     "id": "b",
+     "text": "reaction formation."
+    },
+    {
+     "id": "c",
+     "text": "time management."
+    },
+    {
+     "id": "d",
+     "text": "displacement."
+    },
+    {
+     "id": "e",
+     "text": "problem solving."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Leaving a stressful job for a better-suited one is a planned, **problem-solving** reaction (searching for alternatives), not a defence mechanism."
+  },
+  {
+   "id": "tb13-q027",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Displacement",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q27"
+   },
+   "prompt": "After Alex was fired from his job he went home and ripped up his small tomato patch. His reaction to stress was one of",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "projection."
+    },
+    {
+     "id": "b",
+     "text": "reaction formation."
+    },
+    {
+     "id": "c",
+     "text": "problem solving."
+    },
+    {
+     "id": "d",
+     "text": "rationalization."
+    },
+    {
+     "id": "e",
+     "text": "displacement."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Taking anger out on a safe target (the tomato patch) rather than the boss is **displacement**."
+  },
+  {
+   "id": "tb13-q028",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Physiological Reactions",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q28"
+   },
+   "prompt": "The most studied physiological reaction to stress is",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "cardiovascular risk."
+    },
+    {
+     "id": "b",
+     "text": "drinking."
+    },
+    {
+     "id": "c",
+     "text": "cigarette use."
+    },
+    {
+     "id": "d",
+     "text": "drug abuse."
+    },
+    {
+     "id": "e",
+     "text": "kidney disease."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Most studies of physiological reactions focus on **cardiovascular risk factors**, such as blood pressure, cholesterol and pulse."
+  },
+  {
+   "id": "tb13-q029",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q29"
+   },
+   "prompt": "Which of the following is not a core characteristic of burnout?",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Low personal accomplishment"
+    },
+    {
+     "id": "b",
+     "text": "Severe memory loss"
+    },
+    {
+     "id": "c",
+     "text": "Feeling fatigued and frustrated"
+    },
+    {
+     "id": "d",
+     "text": "Emotional exhaustion"
+    },
+    {
+     "id": "e",
+     "text": "Depersonalization"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Burnout is emotional exhaustion, cynicism or depersonalization and low accomplishment or self-efficacy. **Severe memory loss** is not part of it."
+  },
+  {
+   "id": "tb13-q030",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q30"
+   },
+   "prompt": "According to the text, which is the most likely order of burnout stages?",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Depersonalization → Emotional exhaustion → Reduced accomplishment"
+    },
+    {
+     "id": "b",
+     "text": "Emotional exhaustion → Depersonalization → Reduced accomplishment"
+    },
+    {
+     "id": "c",
+     "text": "Depersonalization → Reduced accomplishment → Emotional exhaustion"
+    },
+    {
+     "id": "d",
+     "text": "Emotional exhaustion → Reduced accomplishment → Depersonalization"
+    },
+    {
+     "id": "e",
+     "text": "Reduced accomplishment → Depersonalization → Emotional exhaustion"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Burnout begins with **emotional exhaustion**, then cynicism and depersonalization to cope, then feelings of low accomplishment or self-efficacy."
+  },
+  {
+   "id": "tb13-q031",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q31"
+   },
+   "prompt": "Which aspect of the Type A behaviour pattern is most responsible for adverse physiological reactions that lead to heart disease?",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Persistence"
+    },
+    {
+     "id": "b",
+     "text": "Impatience"
+    },
+    {
+     "id": "c",
+     "text": "Hostility"
+    },
+    {
+     "id": "d",
+     "text": "Work involvement"
+    },
+    {
+     "id": "e",
+     "text": "Competitiveness"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The component of Type A most linked to harmful physiological reactions is **hostility** (with repressed anger), not impatience or competitiveness."
+  },
+  {
+   "id": "tb13-q032",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Role Overload",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q32"
+   },
+   "prompt": "In everyday language, role overload refers to",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "too much work."
+    },
+    {
+     "id": "b",
+     "text": "competing role demands."
+    },
+    {
+     "id": "c",
+     "text": "a boundary role."
+    },
+    {
+     "id": "d",
+     "text": "ambiguous role demands."
+    },
+    {
+     "id": "e",
+     "text": "lack of authority."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Role overload means **too much work** to do in too little time."
+  },
+  {
+   "id": "tb13-q033",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Compensation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q33"
+   },
+   "prompt": "Clarise's self-esteem was threatened when she lost several court cases in her law practice. To make up for this stressful reality, she concentrated on becoming a competitive amateur sailing champion. Which defense does this illustrate?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Displacement"
+    },
+    {
+     "id": "b",
+     "text": "Rationalization"
+    },
+    {
+     "id": "c",
+     "text": "Compensation"
+    },
+    {
+     "id": "d",
+     "text": "Reaction formation"
+    },
+    {
+     "id": "e",
+     "text": "Projection"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Making up for failure in one area by excelling in another is **compensation**."
+  },
+  {
+   "id": "tb13-q034",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q34"
+   },
+   "prompt": "In the realm of job burnout, depersonalization means",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "ignoring one's own needs for the sake of client welfare."
+    },
+    {
+     "id": "b",
+     "text": "taking an administrative job where one doesn't have to deal with clients."
+    },
+    {
+     "id": "c",
+     "text": "that the individual experiencing burnout feels like a machine instead of a person."
+    },
+    {
+     "id": "d",
+     "text": "treating clients like objects."
+    },
+    {
+     "id": "e",
+     "text": "that the individual experiencing burnout lacks social support."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Depersonalization is cynical distancing from clients, **treating them like objects**."
+  },
+  {
+   "id": "tb13-q035",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q35"
+   },
+   "prompt": "Extreme hostility and cynicism are the physiologically risky components of",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "approach-avoidance conflict."
+    },
+    {
+     "id": "b",
+     "text": "burnout."
+    },
+    {
+     "id": "c",
+     "text": "locus of control."
+    },
+    {
+     "id": "d",
+     "text": "rationalization."
+    },
+    {
+     "id": "e",
+     "text": "Type A behaviour."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Hostility and repressed anger, often with exaggerated cynicism and distrust, are the risky parts of **Type A behaviour**."
+  },
+  {
+   "id": "tb13-q036",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q36"
+   },
+   "prompt": "Burnout is a form of stress particularly associated with",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Type A behaviour."
+    },
+    {
+     "id": "b",
+     "text": "Type B behaviour."
+    },
+    {
+     "id": "c",
+     "text": "poor job design."
+    },
+    {
+     "id": "d",
+     "text": "working in isolation from others."
+    },
+    {
+     "id": "e",
+     "text": "boundary role occupancy."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Burnout is a form of stress particularly associated with **boundary role occupancy**, especially work with clients who have serious problems."
+  },
+  {
+   "id": "tb13-q037",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Compensation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q37"
+   },
+   "prompt": "Alexis, a writer, experienced much stress when she could not get her novel published. In response, she resolved to become a superior literature teacher. Which defense mechanism is at work here?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Rationalization"
+    },
+    {
+     "id": "b",
+     "text": "Reaction formation"
+    },
+    {
+     "id": "c",
+     "text": "Displacement"
+    },
+    {
+     "id": "d",
+     "text": "Compensation"
+    },
+    {
+     "id": "e",
+     "text": "Projection"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Making up for failure as a novelist by becoming a superior teacher is **compensation**."
+  },
+  {
+   "id": "tb13-q038",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Social Support",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q38"
+   },
+   "prompt": "Which of the following statements about social support and stress is least accurate?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The family is the best source of social support for dealing with work stress."
+    },
+    {
+     "id": "b",
+     "text": "Social support helps people cope with stress when it is encountered."
+    },
+    {
+     "id": "c",
+     "text": "co-workers and superiors are good sources of support for dealing with work stress."
+    },
+    {
+     "id": "d",
+     "text": "Social support refers to having close ties with other people."
+    },
+    {
+     "id": "e",
+     "text": "Social support improves physical and psychological well-being."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The claim that family is the **best** source of support for work stress is least accurate: co-workers and superiors are often best because their help is tied to the source of stress."
+  },
+  {
+   "id": "tb13-q039",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Personality and Stress",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q39"
+   },
+   "prompt": "The Type A behaviour pattern is a good example of how",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "strong defence mechanisms can reduce the physiological reactions to stress."
+    },
+    {
+     "id": "b",
+     "text": "people can cope effectively with stress."
+    },
+    {
+     "id": "c",
+     "text": "job dissatisfaction and poor performance are caused by stress."
+    },
+    {
+     "id": "d",
+     "text": "all humans respond very similarly to stressors."
+    },
+    {
+     "id": "e",
+     "text": "personality is involved in stress."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Type A is an example of **personality being involved in stress**, affecting both perceived stressors and reactions."
+  },
+  {
+   "id": "tb13-q040",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Job Demands-Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q40"
+   },
+   "prompt": "Which job demand pattern seems to produce the most stress and heart disease risk?",
+   "tags": [
+    "§13.6",
+    "wk10",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Moderate demand, high control"
+    },
+    {
+     "id": "b",
+     "text": "High demand, low control"
+    },
+    {
+     "id": "c",
+     "text": "Low demand, low control"
+    },
+    {
+     "id": "d",
+     "text": "Low demand, high control"
+    },
+    {
+     "id": "e",
+     "text": "High demand, high control"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The keyed pattern is high demand with low control, but the current text does not present this demand-control heart-disease finding; it frames stress via job demands and resources instead.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the demand-control pattern linked to heart disease (the chapter uses the job demands-resources model)."
+  },
+  {
+   "id": "tb13-q041",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Problem Solving",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q41"
+   },
+   "prompt": "Which of the following is targeted directly at the stressor itself?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Physiological reactions"
+    },
+    {
+     "id": "b",
+     "text": "Problem solving"
+    },
+    {
+     "id": "c",
+     "text": "Defence mechanisms"
+    },
+    {
+     "id": "d",
+     "text": "Work/life programs"
+    },
+    {
+     "id": "e",
+     "text": "Social support"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Problem solving** is aimed directly at the stressor; the other options address symptoms or reduce anxiety."
+  },
+  {
+   "id": "tb13-q042",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Projection",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Q42"
+   },
+   "prompt": "Bob's boss criticizes him for turning in a report late. The stressed-out Bob responds \"I'm not the only one. Everyone else around here turns in late reports too.\" This is probably an example of",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "reaction formation."
+    },
+    {
+     "id": "b",
+     "text": "projection."
+    },
+    {
+     "id": "c",
+     "text": "displacement."
+    },
+    {
+     "id": "d",
+     "text": "rationalization."
+    },
+    {
+     "id": "e",
+     "text": "compensation."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Pointing to others to excuse one's own lateness attributes one's undesirable behaviour to others, which the bank treats as **projection**. The tempting alternative is rationalization."
+  },
+  {
+   "id": "tb13-q043",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q43"
+   },
+   "prompt": "__________ are the key factors that make the Type A more prone to heart disease than the Type B.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Time urgency and strict deadlines"
+    },
+    {
+     "id": "b",
+     "text": "Impatience and competitiveness"
+    },
+    {
+     "id": "c",
+     "text": "Repressed anger and hostility"
+    },
+    {
+     "id": "d",
+     "text": "Endurance and persistence"
+    },
+    {
+     "id": "e",
+     "text": "Job involvement and work overload"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Repressed anger and hostility** are the key Type A components tied to heart disease."
+  },
+  {
+   "id": "tb13-q044",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Functional Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q44"
+   },
+   "prompt": "The book suggests that conflict can promote organizational survival by",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "creating a strong organizational culture."
+    },
+    {
+     "id": "b",
+     "text": "removing poor performers."
+    },
+    {
+     "id": "c",
+     "text": "creating stress which triggers individual defence mechanisms."
+    },
+    {
+     "id": "d",
+     "text": "signaling the organization's strength to outside parties."
+    },
+    {
+     "id": "e",
+     "text": "provoking change and adaptation."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Conflict can be functional by improving decisions and **provoking change** that organizations need to survive."
+  },
+  {
+   "id": "tb13-q045",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Job Demands-Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q45"
+   },
+   "prompt": "Which job characteristics are most highly associated with increased risk for heart disease?",
+   "tags": [
+    "§13.6",
+    "wk10",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Heavy work demands coupled with little decision authority."
+    },
+    {
+     "id": "b",
+     "text": "Those that are typical of enriched jobs."
+    },
+    {
+     "id": "c",
+     "text": "The job characteristics sought by those with Type A personalities."
+    },
+    {
+     "id": "d",
+     "text": "Those that are typical of executive and managerial jobs."
+    },
+    {
+     "id": "e",
+     "text": "Those that involve boundary roles."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The keyed answer (heavy demands with little decision authority) is not discussed in the current text, which explains strain through job demands and resources.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the heavy-demand, low-decision-authority link to heart disease."
+  },
+  {
+   "id": "tb13-q046",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q46"
+   },
+   "prompt": "What seems to be a key factor that is associated with the occurrence of burnout?",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Poor job design"
+    },
+    {
+     "id": "b",
+     "text": "Dealing with distressed clients"
+    },
+    {
+     "id": "c",
+     "text": "Being overqualified educationally and stuck in a dead-end job"
+    },
+    {
+     "id": "d",
+     "text": "Job insecurity"
+    },
+    {
+     "id": "e",
+     "text": "Role overload"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Burnout was studied among people working with **distressed clients**, who need special attention or have severe problems."
+  },
+  {
+   "id": "tb13-q047",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Functional Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q47"
+   },
+   "prompt": "Which of the following best depicts the connection between conflict and survival?",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Conflict→ Change→ Survival→ Adaptation"
+    },
+    {
+     "id": "b",
+     "text": "Change→ Conflict→ Survival → Adaptation"
+    },
+    {
+     "id": "c",
+     "text": "Conflict→ Change→ Adaptation→ Survival"
+    },
+    {
+     "id": "d",
+     "text": "Survival→ Conflict→ Change→ Adaptation"
+    },
+    {
+     "id": "e",
+     "text": "Change→ Conflict→ Adaptation→ Survival"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The chain is conflict, which provokes change, which allows adaptation, which supports **survival**. The other orderings put the steps in the wrong sequence."
+  },
+  {
+   "id": "tb13-q048",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Conflict Stimulation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q48"
+   },
+   "prompt": "A strategy of increasing conflict in order to motivate change is called",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "conflict strategy."
+    },
+    {
+     "id": "b",
+     "text": "conflict situation."
+    },
+    {
+     "id": "c",
+     "text": "conflict management."
+    },
+    {
+     "id": "d",
+     "text": "conflict stimulation."
+    },
+    {
+     "id": "e",
+     "text": "conflict adaptation."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Deliberately raising conflict to foster change is **conflict stimulation**."
+  },
+  {
+   "id": "tb13-q049",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Integrative Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q49"
+   },
+   "prompt": "Introducing a superordinate goal is an example of",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "third party involvement."
+    },
+    {
+     "id": "b",
+     "text": "distributive negotiation tactics."
+    },
+    {
+     "id": "c",
+     "text": "integrative negotiation tactics."
+    },
+    {
+     "id": "d",
+     "text": "arbitration."
+    },
+    {
+     "id": "e",
+     "text": "mediation."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Superordinate goals are an **integrative** tactic, since they require collaboration and enlarge the pie."
+  },
+  {
+   "id": "tb13-q050",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Arbitration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q50"
+   },
+   "prompt": "In conventional arbitration,",
+   "tags": [
+    "§13.4",
+    "wk10",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the arbitrator can choose any outcome."
+    },
+    {
+     "id": "b",
+     "text": "each party meets separately with the arbitrator to choose an outcome."
+    },
+    {
+     "id": "c",
+     "text": "the arbitrator and parties choose an outcome together."
+    },
+    {
+     "id": "d",
+     "text": "the parties choose the outcome together and then present it to the arbitrator."
+    },
+    {
+     "id": "e",
+     "text": "each party makes a final offer."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "In conventional arbitration the arbitrator is free to set **any outcome**. Lecture content: Week 10 slide 13 (third-party involvement: mediation, conventional and final-offer arbitration). The 13th-edition chapter text no longer covers it."
+  },
+  {
+   "id": "tb13-q051",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Arbitration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q51"
+   },
+   "prompt": "In final offer arbitration,",
+   "tags": [
+    "§13.4",
+    "wk10",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "each party decides on a final offer together and then presents it to the arbitrator."
+    },
+    {
+     "id": "b",
+     "text": "the arbitrator meets with each party and then makes a final offer."
+    },
+    {
+     "id": "c",
+     "text": "the arbitrator makes a final offer to each party and they can accept or reject it."
+    },
+    {
+     "id": "d",
+     "text": "each party makes a final offer, and the arbitrator chooses one of them."
+    },
+    {
+     "id": "e",
+     "text": "the arbitrator can choose any outcome on his/her own and it is final."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "In final-offer arbitration each side submits a final offer and the arbitrator must **pick one**. Lecture content: Week 10 slide 13 (third-party involvement: mediation, conventional and final-offer arbitration). The 13th-edition chapter text no longer covers it."
+  },
+  {
+   "id": "tb13-q052",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Arbitration",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q52"
+   },
+   "prompt": "One of the most commonly arbitrated disputes between employers and employees is",
+   "tags": [
+    "§13.4",
+    "wk10",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "dismissal for excessive lateness."
+    },
+    {
+     "id": "b",
+     "text": "dismissal for tardiness."
+    },
+    {
+     "id": "c",
+     "text": "dismissal for excessive absenteeism."
+    },
+    {
+     "id": "d",
+     "text": "dismissal for conflict."
+    },
+    {
+     "id": "e",
+     "text": "dismissal for theft."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Excessive absenteeism is the stated commonly arbitrated dismissal issue.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: arbitrated employer-employee disputes."
+  },
+  {
+   "id": "tb13-q053",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Intergroup Bias",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q53"
+   },
+   "prompt": "Which of the following is a critical factor associated with intergroup bias?",
+   "tags": [
+    "§13.1",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Negative affectivity."
+    },
+    {
+     "id": "b",
+     "text": "Self-esteem."
+    },
+    {
+     "id": "c",
+     "text": "Locus of control."
+    },
+    {
+     "id": "d",
+     "text": "Type B behaviour."
+    },
+    {
+     "id": "e",
+     "text": "Type A behaviour."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Self-esteem** is the critical factor behind intergroup bias: favouring one's own group boosts it."
+  },
+  {
+   "id": "tb13-q054",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Process Conflict",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q54"
+   },
+   "prompt": "What is a process conflict?",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Disagreements about the relationships among group members."
+    },
+    {
+     "id": "b",
+     "text": "Disagreements about the nature of work to be done."
+    },
+    {
+     "id": "c",
+     "text": "disagreements about how the organization should function."
+    },
+    {
+     "id": "d",
+     "text": "Disagreements about how work should be organized and accomplished."
+    },
+    {
+     "id": "e",
+     "text": "Disagreements about conflict should be managed."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Process conflict** is disagreement about how work is organized and accomplished (responsibility, authority, who does what)."
+  },
+  {
+   "id": "tb13-q055",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Task Conflict",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q55"
+   },
+   "prompt": "Disagreements about the nature of the work to be done are called",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "work conflicts."
+    },
+    {
+     "id": "b",
+     "text": "process conflicts."
+    },
+    {
+     "id": "c",
+     "text": "relationship conflicts."
+    },
+    {
+     "id": "d",
+     "text": "task conflicts."
+    },
+    {
+     "id": "e",
+     "text": "organization conflicts."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Disagreements about the nature of the work are **task conflicts**."
+  },
+  {
+   "id": "tb13-q056",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Process Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q56"
+   },
+   "prompt": "After a few days on a new job, you find yourself arguing with members of your group over who has authority and responsibility and who should do what. What is this an example of?",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A process conflict."
+    },
+    {
+     "id": "b",
+     "text": "A relationship conflict."
+    },
+    {
+     "id": "c",
+     "text": "Conflict dynamics."
+    },
+    {
+     "id": "d",
+     "text": "A task conflict."
+    },
+    {
+     "id": "e",
+     "text": "Intergroup bias."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Arguing over authority, responsibility and who does what is **process conflict**."
+  },
+  {
+   "id": "tb13-q057",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Conflict Styles",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q57"
+   },
+   "prompt": "Different approaches to managing conflict are a function of",
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "assertiveness and cooperativeness."
+    },
+    {
+     "id": "b",
+     "text": "assertiveness and communication."
+    },
+    {
+     "id": "c",
+     "text": "aggressiveness and cooperativeness."
+    },
+    {
+     "id": "d",
+     "text": "aggressiveness and communication."
+    },
+    {
+     "id": "e",
+     "text": "assertiveness and aggressiveness."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Conflict styles are a function of **assertiveness and cooperativeness**."
+  },
+  {
+   "id": "tb13-q058",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Avoiding",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q58"
+   },
+   "prompt": "A conflict management style characterized by low assertiveness of one's own interests and low cooperation with the other party is called",
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "collaborating."
+    },
+    {
+     "id": "b",
+     "text": "accommodating."
+    },
+    {
+     "id": "c",
+     "text": "avoiding."
+    },
+    {
+     "id": "d",
+     "text": "compromise."
+    },
+    {
+     "id": "e",
+     "text": "competing."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Low assertiveness and low cooperation define **avoiding**."
+  },
+  {
+   "id": "tb13-q059",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Accommodating",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q59"
+   },
+   "prompt": "A conflict management style in which one cooperates with the other party, while not asserting one's own interests is called",
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "collaborating."
+    },
+    {
+     "id": "b",
+     "text": "accommodating."
+    },
+    {
+     "id": "c",
+     "text": "avoiding."
+    },
+    {
+     "id": "d",
+     "text": "competing."
+    },
+    {
+     "id": "e",
+     "text": "compromise."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Cooperating while not asserting one's own interests is **accommodating**."
+  },
+  {
+   "id": "tb13-q060",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Compromise",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q60"
+   },
+   "prompt": "A conflict management style that combines intermediate levels of assertiveness and cooperation is called",
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "compromise."
+    },
+    {
+     "id": "b",
+     "text": "accommodating."
+    },
+    {
+     "id": "c",
+     "text": "avoiding."
+    },
+    {
+     "id": "d",
+     "text": "competing."
+    },
+    {
+     "id": "e",
+     "text": "collaborating."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Intermediate assertiveness and cooperation is **compromise**."
+  },
+  {
+   "id": "tb13-q061",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Competing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q61"
+   },
+   "prompt": "A conflict management style that maximizes assertiveness and minimizes cooperation is called",
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "compromise."
+    },
+    {
+     "id": "b",
+     "text": "accommodating."
+    },
+    {
+     "id": "c",
+     "text": "avoiding."
+    },
+    {
+     "id": "d",
+     "text": "collaborating."
+    },
+    {
+     "id": "e",
+     "text": "competing."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Maximum assertiveness with minimum cooperation is **competing**."
+  },
+  {
+   "id": "tb13-q062",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Collaborating",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q62"
+   },
+   "prompt": "A conflict management style that maximizes both assertiveness and cooperation is called",
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "avoiding."
+    },
+    {
+     "id": "b",
+     "text": "accommodating."
+    },
+    {
+     "id": "c",
+     "text": "compromise."
+    },
+    {
+     "id": "d",
+     "text": "collaborating."
+    },
+    {
+     "id": "e",
+     "text": "competing."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Maximizing both assertiveness and cooperation is **collaborating**."
+  },
+  {
+   "id": "tb13-q063",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Distributive Negotiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q63"
+   },
+   "prompt": "Distributive negotiation occurs on the axis between",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "collaboration and accommodation."
+    },
+    {
+     "id": "b",
+     "text": "collaboration and compromise."
+    },
+    {
+     "id": "c",
+     "text": "competition and collaboration."
+    },
+    {
+     "id": "d",
+     "text": "competition and accommodation."
+    },
+    {
+     "id": "e",
+     "text": "competition and avoiding."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Distributive negotiation lies on the axis between **competition and accommodation**."
+  },
+  {
+   "id": "tb13-q064",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Integrative Negotiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q64"
+   },
+   "prompt": "Integrative negotiation occurs on the axis between",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "avoiding and collaborating."
+    },
+    {
+     "id": "b",
+     "text": "avoiding and competing."
+    },
+    {
+     "id": "c",
+     "text": "avoiding and accommodating."
+    },
+    {
+     "id": "d",
+     "text": "avoiding and compromise."
+    },
+    {
+     "id": "e",
+     "text": "competition and accommodating."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Integrative negotiation lies on the axis between **avoiding and collaborating**, ideally tending toward collaborating."
+  },
+  {
+   "id": "tb13-q065",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q65"
+   },
+   "prompt": "Which of the following is a manifestation of interpersonal conflict?",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "role ambiguity"
+    },
+    {
+     "id": "b",
+     "text": "bullying"
+    },
+    {
+     "id": "c",
+     "text": "sexual harassment"
+    },
+    {
+     "id": "d",
+     "text": "burnout"
+    },
+    {
+     "id": "e",
+     "text": "work-family conflict"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The text calls **bullying** a particular counterproductive manifestation of conflict. Role ambiguity, burnout and work-family conflict are different stressors."
+  },
+  {
+   "id": "tb13-q066",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q66"
+   },
+   "prompt": "A repeated negative behaviour directed toward one or more individuals of lower power or status that creates a hostile work environment is known as",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "violence"
+    },
+    {
+     "id": "b",
+     "text": "bullying"
+    },
+    {
+     "id": "c",
+     "text": "stressor"
+    },
+    {
+     "id": "d",
+     "text": "sexual harassment"
+    },
+    {
+     "id": "e",
+     "text": "burnout"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Repeated negative behaviour toward someone of lower power or status that creates a hostile environment is **bullying**."
+  },
+  {
+   "id": "tb13-q067",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q67"
+   },
+   "prompt": "When Jerome asked Larry about his new job he was surprised to learn that Larry's coworkers have been teasing him and sabotaging his tools and equipment. What is this an example of?",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "bullying"
+    },
+    {
+     "id": "b",
+     "text": "sexual harassment"
+    },
+    {
+     "id": "c",
+     "text": "relationship conflict"
+    },
+    {
+     "id": "d",
+     "text": "avoiding"
+    },
+    {
+     "id": "e",
+     "text": "interpersonal conflict"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Ongoing teasing and sabotage of tools is **bullying**: repeated, subtle and aimed at a less powerful person."
+  },
+  {
+   "id": "tb13-q068",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q68"
+   },
+   "prompt": "An essential feature of bullying is",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "its persistence"
+    },
+    {
+     "id": "b",
+     "text": "its hostility"
+    },
+    {
+     "id": "c",
+     "text": "its demeaning"
+    },
+    {
+     "id": "d",
+     "text": "its harmfulness"
+    },
+    {
+     "id": "e",
+     "text": "its harshness"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The essential feature of bullying is its **persistence**; a single harsh incident is not bullying."
+  },
+  {
+   "id": "tb13-q069",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q69"
+   },
+   "prompt": "Which of the following is an example of bullying?",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Martin's boss was upset about a mistake he made and called him an idiot"
+    },
+    {
+     "id": "b",
+     "text": "Martin's co-workers are always teaching and criticising him"
+    },
+    {
+     "id": "c",
+     "text": "One of Martin's co-workers punched him in the face"
+    },
+    {
+     "id": "d",
+     "text": "One of Martin's co-workers stole his lunch and nobody would admit to it"
+    },
+    {
+     "id": "e",
+     "text": "Martin arrived at work one day to find that his tools were missing"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Co-workers repeatedly teaching and criticizing him shows **repeated** negative behaviour, which defines bullying. The other options are one-off incidents."
+  },
+  {
+   "id": "tb13-q070",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Mobbing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q70"
+   },
+   "prompt": "When a group of individuals, usually direct coworkers, \"gang up\" on a particular employee, it is called",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "sexual harassment"
+    },
+    {
+     "id": "b",
+     "text": "relationship conflict"
+    },
+    {
+     "id": "c",
+     "text": "conflict stimulation"
+    },
+    {
+     "id": "d",
+     "text": "interpersonal conflict"
+    },
+    {
+     "id": "e",
+     "text": "mobbing"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Co-workers ganging up on one person is **mobbing**."
+  },
+  {
+   "id": "tb13-q071",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Hindrance Stressors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q71"
+   },
+   "prompt": "Which of the following are examples of hindrance stressors?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "heavy workload and responsibility"
+    },
+    {
+     "id": "b",
+     "text": "heavy workload and role ambiguity"
+    },
+    {
+     "id": "c",
+     "text": "heavy workload and interpersonal conflict"
+    },
+    {
+     "id": "d",
+     "text": "responsibility and interpersonal conflict"
+    },
+    {
+     "id": "e",
+     "text": "role ambiguity and interpersonal conflict"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Role ambiguity and interpersonal conflict** are hindrance stressors; heavy workload and responsibility are challenge stressors."
+  },
+  {
+   "id": "tb13-q072",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Challenge Stressors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q72"
+   },
+   "prompt": "Which of the following are examples of challenge stressors?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "heavy workload and interpersonal conflict"
+    },
+    {
+     "id": "b",
+     "text": "responsibility and interpersonal conflict"
+    },
+    {
+     "id": "c",
+     "text": "heavy workload and role ambiguity"
+    },
+    {
+     "id": "d",
+     "text": "heavy workload and responsibility"
+    },
+    {
+     "id": "e",
+     "text": "role ambiguity and interpersonal conflict"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Heavy workload and responsibility** are challenge stressors that can add learning and motivation."
+  },
+  {
+   "id": "tb13-q073",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stressors and Performance",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Q73"
+   },
+   "prompt": "Which of the following represents the relationship between the type of stressor and performance?",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "hindrance and challenge stressors can damage but not stimulate performance"
+    },
+    {
+     "id": "b",
+     "text": "hindrance and challenge stressors can damage performance but only hindrance stressors can stimulate performance"
+    },
+    {
+     "id": "c",
+     "text": "hindrance stressors can damage performance and challenge stressors stimulate performance"
+    },
+    {
+     "id": "d",
+     "text": "hindrance and challenge stressors can damage performance but only challenge stressors can stimulate performance"
+    },
+    {
+     "id": "e",
+     "text": "hindrance and challenge stressors can damage and stimulate performance"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Stress frequently lowers performance, but only **challenge stressors** also help it, through learning and motivation; hindrance stressors only harm. This text frames it in terms of 'often' rather than strictly 'only'."
+  },
+  {
+   "id": "tb13-q074",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Negative Affectivity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q74"
+   },
+   "prompt": "People high in negative affectivity are particularly likely to feel stressed in response to the demands of",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "work-family conflict"
+    },
+    {
+     "id": "b",
+     "text": "poor physical working conditions"
+    },
+    {
+     "id": "c",
+     "text": "interpersonal conflict"
+    },
+    {
+     "id": "d",
+     "text": "poor job design"
+    },
+    {
+     "id": "e",
+     "text": "a heavy workload"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "People high in negative affectivity are especially stressed by a **heavy workload**."
+  },
+  {
+   "id": "tb13-q075",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Job Redesign",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q75"
+   },
+   "prompt": "There is growing evidence that providing more __________ in how service is delivered can alleviate stress and burnout.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "resources"
+    },
+    {
+     "id": "b",
+     "text": "feedback"
+    },
+    {
+     "id": "c",
+     "text": "autonomy"
+    },
+    {
+     "id": "d",
+     "text": "time"
+    },
+    {
+     "id": "e",
+     "text": "support"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "More **autonomy** in how service is delivered can reduce stress and burnout."
+  },
+  {
+   "id": "tb13-q076",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Personality and Stress",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q76"
+   },
+   "prompt": "How can personality influence the stress experience?",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "it can affect the extent to which stressors are perceived as stressful"
+    },
+    {
+     "id": "b",
+     "text": "it can affect the extent to which stressors are perceived as stressful and the extent to which stress reactions are effective"
+    },
+    {
+     "id": "c",
+     "text": "it can affect the extent to which stress reactions are effective"
+    },
+    {
+     "id": "d",
+     "text": "it can affect the types of stress reactions that occur"
+    },
+    {
+     "id": "e",
+     "text": "it can affect the extent to which stressors are perceived as stressful and the types of stress reactions that occur"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Personality affects how stressful stressors are perceived to be **and** the types of reactions that occur, not how effective they are."
+  },
+  {
+   "id": "tb13-q077",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Job Redesign",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q77"
+   },
+   "prompt": "Most formal job redesign efforts have involved enriching",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "managerial jobs"
+    },
+    {
+     "id": "b",
+     "text": "operative-level jobs"
+    },
+    {
+     "id": "c",
+     "text": "boundary role positions"
+    },
+    {
+     "id": "d",
+     "text": "executive jobs"
+    },
+    {
+     "id": "e",
+     "text": "all types of jobs"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Most redesign efforts have enriched **service and operative-level** jobs."
+  },
+  {
+   "id": "tb13-q078",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stress Reactions",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q78"
+   },
+   "prompt": "Stress reactions can be",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "cognitive, psychological, and behavioural"
+    },
+    {
+     "id": "b",
+     "text": "emotional, cognitive, and behavioural"
+    },
+    {
+     "id": "c",
+     "text": "emotional, behavioural, and physiological"
+    },
+    {
+     "id": "d",
+     "text": "behavioural, psychological, and physiological"
+    },
+    {
+     "id": "e",
+     "text": "cognitive, psychological, and physiological"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Stress reactions are **behavioural, psychological and physiological**."
+  },
+  {
+   "id": "tb13-q079",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Negative Affectivity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q79"
+   },
+   "prompt": "Taren has a new job and she never stops complaining about the demanding workload and how stressed she feels about it. What kind of personality does Taren have?",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "internal locus of control"
+    },
+    {
+     "id": "b",
+     "text": "high negative affectivity"
+    },
+    {
+     "id": "c",
+     "text": "Type A behavour pattern"
+    },
+    {
+     "id": "d",
+     "text": "low self-esteem"
+    },
+    {
+     "id": "e",
+     "text": "external locus of control"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Constant complaining about workload suggests **high negative affectivity**, which makes heavy workload especially stressful."
+  },
+  {
+   "id": "tb13-q080",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Negative Affectivity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q80"
+   },
+   "prompt": "Which of the following is most accurate about the relationship between personality and stress?",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "internals are more likely to feel anxious in the face of potential stressors"
+    },
+    {
+     "id": "b",
+     "text": "People low in negative affectivity feel stressed in response to the demands of a heavy workload"
+    },
+    {
+     "id": "c",
+     "text": "People high in negative affectivity report more objective but less subjective stress"
+    },
+    {
+     "id": "d",
+     "text": "People high in negative affectivity report more stressors in the work environment"
+    },
+    {
+     "id": "e",
+     "text": "externals are more likely to confront stressors directly"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "High negative affectivity people **report more stressors** at work. Internals are less anxious and externals are less likely to confront stressors."
+  },
+  {
+   "id": "tb13-q081",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Defining Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q81"
+   },
+   "prompt": "Competition is an example of conflict.",
+   "tags": [
+    "§13.1",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Conflict is frustrating another party's goal attainment; competing is one style of managing conflict, not the same thing as conflict.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: it defines conflict by goal frustration and treats competing as a style, with no discussion of competition as an example of conflict."
+  },
+  {
+   "id": "tb13-q082",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Stressors",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q82"
+   },
+   "prompt": "Stressors are the behavioural, psychological, and physiological consequences of stress.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Stressors are the environmental conditions; the consequences are stress reactions."
+  },
+  {
+   "id": "tb13-q083",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q83"
+   },
+   "prompt": "Type A personalities tend to achieve better occupational success than Type B personalities.",
+   "tags": [
+    "§13.5",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "The text does not say Type A people achieve better occupational success than Type B.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: a comparison of Type A and Type B occupational success."
+  },
+  {
+   "id": "tb13-q084",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Role Overload",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q84"
+   },
+   "prompt": "Role overload is an example of a stress reaction.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Role overload is a stressor, not a stress reaction."
+  },
+  {
+   "id": "tb13-q085",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Boundary Roles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q85"
+   },
+   "prompt": "A computer programmer probably occupies a boundary role.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Programmers are not typically in roles that interact with the public or other organizations."
+  },
+  {
+   "id": "tb13-q086",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Defence Mechanisms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q86"
+   },
+   "prompt": "Defence mechanisms provide effective short-term stress reduction because they directly attack the source of stress.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Defence mechanisms reduce anxiety but do not attack the source of stress."
+  },
+  {
+   "id": "tb13-q087",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q87"
+   },
+   "prompt": "Type A personalities experience less job satisfaction than Type B personalities.",
+   "tags": [
+    "§13.5",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "The text says nothing about Type A people having lower job satisfaction than Type B, so the key is not supported.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Type A versus Type B job satisfaction."
+  },
+  {
+   "id": "tb13-q088",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Personality and Stress",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q88"
+   },
+   "prompt": "People have remarkably similar levels of toleration for stress.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Personality largely determines how stressful a potential stressor is, so tolerance differs among people."
+  },
+  {
+   "id": "tb13-q089",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Boundary Roles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q89"
+   },
+   "prompt": "Professionals may experience stress because their profession and their employing organization make incompatible demands.",
+   "tags": [
+    "§13.6",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "The text does not discuss professionals facing incompatible demands from profession and employer.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: professional-versus-organization role conflict as a stressor."
+  },
+  {
+   "id": "tb13-q090",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q90"
+   },
+   "prompt": "Many burnout-prone jobs involve the performance of a boundary role.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Burnout is a form of stress experienced by many boundary role occupants such as teachers, nurses and police."
+  },
+  {
+   "id": "tb13-q091",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Role Overload",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q91"
+   },
+   "prompt": "Role overload is often a source of stress for executives.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Role overload is a common stressor for managers and executives."
+  },
+  {
+   "id": "tb13-q092",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Job Demands-Control",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q92"
+   },
+   "prompt": "Jobs with heavy workloads and considerable decision-making authority seem to prompt heart disease.",
+   "tags": [
+    "§13.6",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "The demand-control finding on heart disease is not in the current text.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the heavy-workload, high-decision-authority and heart disease link."
+  },
+  {
+   "id": "tb13-q093",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q93"
+   },
+   "prompt": "Working with clients who have severe emotional or physical problems is a prime cause of burnout.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Burnout was first studied among those working with clients with severe problems."
+  },
+  {
+   "id": "tb13-q094",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q94"
+   },
+   "prompt": "Burnout is an example of a stressor.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Burnout is a syndrome resulting from stress, not a stressor."
+  },
+  {
+   "id": "tb13-q095",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q95"
+   },
+   "prompt": "The key component of Type A behaviour that contributes to physiological problems is hostility and repressed anger.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Hostility and repressed anger are the key harmful component of Type A behaviour."
+  },
+  {
+   "id": "tb13-q096",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Problem Solving",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q96"
+   },
+   "prompt": "Careful time management to deal with stress is an example of using a defence mechanism.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Time management is a problem-solving reaction aimed at the stressor, not a defence mechanism."
+  },
+  {
+   "id": "tb13-q097",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Stressful Occupations",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q97"
+   },
+   "prompt": "Research shows that dentistry is a fairly stressful occupation.",
+   "tags": [
+    "§13.6",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "The text does not discuss dentistry as a stressful occupation.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: dentistry as a stressful occupation."
+  },
+  {
+   "id": "tb13-q098",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Type A Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q98"
+   },
+   "prompt": "Ambition and competitiveness are the key aspects of Type A behaviour that contribute to physiological problems.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** The key component is hostility and repressed anger, not ambition or competitiveness."
+  },
+  {
+   "id": "tb13-q099",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Conflict Stimulation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q99"
+   },
+   "prompt": "Conflict stimulation can promote organizational effectiveness.",
+   "tags": [
+    "§13.2",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Conflict stimulation can improve decisions and promote change."
+  },
+  {
+   "id": "tb13-q100",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Social Support",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q100"
+   },
+   "prompt": "People with strong social networks experience less stress and cope with stress better than those with weaker social networks.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Strong social networks improve well-being and help people cope with stressful events."
+  },
+  {
+   "id": "tb13-q101",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Reaction Formation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q101"
+   },
+   "prompt": "In trying to cope with a stressful situation at work, Chad smiles and acts relaxed in spite of inner tension. This an example of reaction formation.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Acting calm while tense is expressing the opposite of one's true feelings: reaction formation."
+  },
+  {
+   "id": "tb13-q102",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Burnout",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q102"
+   },
+   "prompt": "The text defines stress as a syndrome that includes depersonalization, emotional exhaustion, and perceptions of low accomplishment.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** That description is of burnout; stress is a psychological reaction to demands one feels unable to cope with."
+  },
+  {
+   "id": "tb13-q103",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Role Overload",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q103"
+   },
+   "prompt": "Too much work is a good example of role overload.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Role overload is too many tasks or hours in too little time."
+  },
+  {
+   "id": "tb13-q104",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Fitness Programs",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q104"
+   },
+   "prompt": "North American organizations have consistently failed to recognize the role of physical fitness in stress reduction and coping.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** The chapter describes fitness and wellness programs as recognized, effective stress strategies."
+  },
+  {
+   "id": "tb13-q105",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Withdrawal",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q105"
+   },
+   "prompt": "As discussed in the text, quitting one's stressful job would be an example of withdrawal, a behavioural reaction to stress.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Absence and turnover are forms of withdrawal, a behavioural reaction to stress."
+  },
+  {
+   "id": "tb13-q106",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Defence Mechanisms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q106"
+   },
+   "prompt": "Defence mechanisms are targeted at anxiety reduction rather than the source of stress.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Defence mechanisms reduce anxiety rather than confronting the stressor."
+  },
+  {
+   "id": "tb13-q107",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Defence Mechanisms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q107"
+   },
+   "prompt": "The individual who uses the most defence mechanisms against stress is exhibiting the best pattern of coping with stress.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Chronic use of defence mechanisms is poor coping since the stressor remains."
+  },
+  {
+   "id": "tb13-q108",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Compensation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q108"
+   },
+   "prompt": "The writer who could not get his novels published experienced much stress. He decided to become a superb teacher of literature to reduce his stress. This is an example of displacement.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Making up for publishing failure by teaching well is compensation, not displacement."
+  },
+  {
+   "id": "tb13-q109",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Status and Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q109"
+   },
+   "prompt": "Conflict is especially likely when those of low status are dependent upon those of high status.",
+   "tags": [
+    "§13.1",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Low-status people depending on high-status people is the expected pattern and creates little conflict."
+  },
+  {
+   "id": "tb13-q110",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Scarce Resources",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q110"
+   },
+   "prompt": "A ready supply of resources is especially likely to prompt conflict among organizational subunits.",
+   "tags": [
+    "§13.1",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Scarce, not plentiful, resources prompt conflict."
+  },
+  {
+   "id": "tb13-q111",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Superordinate Goals",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q111"
+   },
+   "prompt": "Superordinate goals require collaboration for their achievement.",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Superordinate goals can be achieved only through collaboration."
+  },
+  {
+   "id": "tb13-q112",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Distributive Negotiation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q112"
+   },
+   "prompt": "Distributive negotiation assumes a zero-sum, win-lose situation in which a fixed pie is divided up between the parties.",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Distributive negotiation divides a fixed pie in a win-lose situation."
+  },
+  {
+   "id": "tb13-q113",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Distributive Negotiation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q113"
+   },
+   "prompt": "Distributive negotiation assumes that mutual problem solving can result in a win-win situation in which the pie is actually enlarged before distribution.",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** That describes integrative negotiation."
+  },
+  {
+   "id": "tb13-q114",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Negotiation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q114"
+   },
+   "prompt": "Distributive and integrative negotiations can take place simultaneously.",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Distributive and integrative negotiation can take place simultaneously."
+  },
+  {
+   "id": "tb13-q115",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Integrative Negotiation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q115"
+   },
+   "prompt": "Integrative negotiation is essentially single-issue negotiation.",
+   "tags": [
+    "§13.4",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Single-issue negotiation is distributive."
+  },
+  {
+   "id": "tb13-q116",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q116"
+   },
+   "prompt": "Bullying always involves physical aggression.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Bullying is more commonly subtle psychological aggression."
+  },
+  {
+   "id": "tb13-q117",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q117"
+   },
+   "prompt": "Bullying is most commonly a subtle form of psychological aggression and intimidation.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Bullying is most often subtle psychological aggression and intimidation."
+  },
+  {
+   "id": "tb13-q118",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q118"
+   },
+   "prompt": "An essential feature of bullying is its harshness.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** The essential feature is persistence, not harshness."
+  },
+  {
+   "id": "tb13-q119",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Bullying",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q119"
+   },
+   "prompt": "A single harsh incident is a good example of bullying.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** A single incident is not bullying; repetition is required."
+  },
+  {
+   "id": "tb13-q120",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Abusive Supervision",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q120"
+   },
+   "prompt": "Managers have often been identified as bullies by subordinates.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Managers bullying subordinates is abusive supervision."
+  },
+  {
+   "id": "tb13-q121",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Mobbing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q121"
+   },
+   "prompt": "Mobbing is a form of interpersonal conflict.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Bullying is a form of conflict, and mobbing (co-workers ganging up) is a form of bullying, so it is interpersonal conflict. Corrected against the 13th edition: Mobbing is a form of bullying, which the chapter calls a manifestation of conflict, so it is a form of interpersonal conflict (13.6)."
+  },
+  {
+   "id": "tb13-q122",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Stress Across Cultures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q122"
+   },
+   "prompt": "Similar factors provoke stress and lead to similar reactions around the globe.",
+   "tags": [
+    "§13.5",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "The text offers no discussion of similar stress factors and reactions worldwide beyond the global cost of stress.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: cross-cultural similarity of stressors and reactions."
+  },
+  {
+   "id": "tb13-q123",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Stress Across Cultures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q123"
+   },
+   "prompt": "The stress model presented in the text is only relevant in certain cultures.",
+   "tags": [
+    "§13.5",
+    "wk10",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "The text does not discuss cultural limits of the stress model.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: cultural applicability of the stress model."
+  },
+  {
+   "id": "tb13-q124",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Work-Family Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q124"
+   },
+   "prompt": "Men and women are equally victimized by stress due to work-family conflict.",
+   "tags": [
+    "§13.6",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** The text states men and women are equally susceptible to work-family conflict, though women may be judged more harshly for taking time off. Corrected against the 13th edition: The text says men and women are equally susceptible to work-family conflict (13.6)."
+  },
+  {
+   "id": "tb13-q125",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Stressors and Performance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q125"
+   },
+   "prompt": "Stress but not stressors frequently cause reduce job performance.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Both stress and stressors frequently reduce performance."
+  },
+  {
+   "id": "tb13-q126",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Hindrance Stressors",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q126"
+   },
+   "prompt": "Hindrance stressors directly damage goal attainment.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Hindrance stressors directly damage goal attainment."
+  },
+  {
+   "id": "tb13-q127",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Hindrance Stressors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q127"
+   },
+   "prompt": "Hindrance stressors can sometimes stimulate performance via added motivation.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Hindrance stressors damage performance; challenge stressors can help it."
+  },
+  {
+   "id": "tb13-q128",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Hindrance Stressors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q128"
+   },
+   "prompt": "Hindrance stressors can damage and stimulate performance.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Hindrance stressors damage performance and do not stimulate it."
+  },
+  {
+   "id": "tb13-q129",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Hindrance Stressors",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q129"
+   },
+   "prompt": "Role ambiguity is an example of an hindrance stressor.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Role ambiguity is a hindrance stressor."
+  },
+  {
+   "id": "tb13-q130",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Challenge Stressors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q130"
+   },
+   "prompt": "Heavy workload is an example of an hindrance stressor.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Heavy workload is a challenge stressor."
+  },
+  {
+   "id": "tb13-q131",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Personality and Stress",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q131"
+   },
+   "prompt": "Personality can affect the extent to which stress reactions are effective.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Personality shapes perceived stressors and the types of reactions, not how effective they are."
+  },
+  {
+   "id": "tb13-q132",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Job Redesign",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q132"
+   },
+   "prompt": "Most formal job redesign efforts have involved enriching executive and managerial positions to make them more stimulating and challenging.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** Redesign has mostly enriched service and operative-level jobs."
+  },
+  {
+   "id": "tb13-q133",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Job Redesign",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Q133"
+   },
+   "prompt": "Especially for operative-level jobs, there is growing evidence that more autonomy can alleviate stress and burnout.",
+   "tags": [
+    "§13.7",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** The text says autonomy helps especially for service jobs (service delivery), not operative jobs in particular."
+  },
+  {
+   "id": "tb13-q134",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Locus of Control",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Q134"
+   },
+   "prompt": "Externals are more prone to simple anxiety-reduction strategies that only work in the short run.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "answer": true,
+   "explanation": "**True.** Externals prefer simple anxiety-reduction strategies that only work in the short run."
+  },
+  {
+   "id": "tb13-q135",
+   "type": "tf",
+   "unit": 13,
+   "topic": "Negative Affectivity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Q135"
+   },
+   "prompt": "People high in negative affectivity are particularly likely to feel stressed in response to the demands of poor job design.",
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "answer": false,
+   "explanation": "**False.** They are especially stressed by heavy workload."
+  }
+ ]
+}

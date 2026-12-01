@@ -1,0 +1,4082 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch8",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 8",
+ "description": "Johns & Saks chapter test bank (Social Influence, Socialization, and Organizational Culture): multiple-choice and true/false items, each key re-checked against the 13th-edition text.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 8,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb8-q001",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Compliance",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q1"
+   },
+   "prompt": "Which motive for conformity most clearly involves effect dependence?",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Socialization"
+    },
+    {
+     "id": "b",
+     "text": "Compliance"
+    },
+    {
+     "id": "c",
+     "text": "Internalization"
+    },
+    {
+     "id": "d",
+     "text": "Identification"
+    },
+    {
+     "id": "e",
+     "text": "Dissension"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Compliance** is conformity to gain rewards and avoid punishment, which is effect dependence. Identification leans more on information dependence, and internalization rests on genuine acceptance."
+  },
+  {
+   "id": "tb8-q002",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Identification",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q2"
+   },
+   "prompt": "If I conform to my boss's wishes because of identification, I am conforming because",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "I'm afraid of her."
+    },
+    {
+     "id": "b",
+     "text": "I might be able to get her to recommend me for promotion."
+    },
+    {
+     "id": "c",
+     "text": "I absolutely believe, trust, and accept her directives."
+    },
+    {
+     "id": "d",
+     "text": "I see myself as similar to her."
+    },
+    {
+     "id": "e",
+     "text": "I believe the issues at hand are difficult and ambiguous."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "With **identification**, you conform because you see the other person as similar and so rely on them for cues about how to think and act. Fear of the boss or hope of a promotion would be compliance."
+  },
+  {
+   "id": "tb8-q003",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Compliance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q3"
+   },
+   "prompt": "Which of the following is NOT a characteristic of compliance?",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "It occurs because a member subscribes to the beliefs and values underlying the norm."
+    },
+    {
+     "id": "b",
+     "text": "It primarily involves effect dependence."
+    },
+    {
+     "id": "c",
+     "text": "It is the simplest, most direct motive for conformity to group norms."
+    },
+    {
+     "id": "d",
+     "text": "It occurs because a member wishes to avoid punishment."
+    },
+    {
+     "id": "e",
+     "text": "It occurs because a member wishes to acquire rewards."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Subscribing to the beliefs behind a norm is **internalization**, not compliance. Compliance is the simplest motive, driven by effect dependence: gaining rewards and avoiding punishment."
+  },
+  {
+   "id": "tb8-q004",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Internalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q4"
+   },
+   "prompt": "Which of the following best explains why most religious leaders conform to the norms of their religion?",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Effect dependence."
+    },
+    {
+     "id": "b",
+     "text": "Information dependence."
+    },
+    {
+     "id": "c",
+     "text": "Internalization."
+    },
+    {
+     "id": "d",
+     "text": "Compliance."
+    },
+    {
+     "id": "e",
+     "text": "Identification."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Religious leaders conform because they truly accept the beliefs underlying the norms, which is **internalization**. Compliance and effect dependence would mean conforming for external rewards or punishments."
+  },
+  {
+   "id": "tb8-q005",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Compliance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q5"
+   },
+   "prompt": "What is the most likely motive for mere compliance to a request?",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "You identify with the person making the request."
+    },
+    {
+     "id": "b",
+     "text": "You like the person making the request."
+    },
+    {
+     "id": "c",
+     "text": "The request is easy and straightforward."
+    },
+    {
+     "id": "d",
+     "text": "You are afraid of the person making the request."
+    },
+    {
+     "id": "e",
+     "text": "You truly believe in the idea underlying the request."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Mere **compliance** is driven by effect dependence, so fear of the person who controls punishments is the most likely motive. Liking or identifying with the requester points to identification, and true belief to internalization."
+  },
+  {
+   "id": "tb8-q006",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Stages of Socialization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q6"
+   },
+   "prompt": "From first stage to last stage, which of the following sequences accurately portrays the stages of organizational socialization?",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Encounter; role management; anticipatory socialization"
+    },
+    {
+     "id": "b",
+     "text": "Anticipatory socialization; encounter; role management"
+    },
+    {
+     "id": "c",
+     "text": "Anticipatory socialization; role management; encounter"
+    },
+    {
+     "id": "d",
+     "text": "Role management; anticipatory socialization; encounter"
+    },
+    {
+     "id": "e",
+     "text": "Encounter; anticipatory socialization; role management"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The three stages run **anticipatory socialization**, then encounter, then role management. The first happens before entry, the second right after, and the third once the person has settled in."
+  },
+  {
+   "id": "tb8-q007",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Anticipatory Socialization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q7"
+   },
+   "prompt": "In his last year of college, even before he took a job with a conservative bank, Randall began wearing three piece suits regularly. To which stage of socialization does this example refer?",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Encounter"
+    },
+    {
+     "id": "b",
+     "text": "Anticipatory socialization"
+    },
+    {
+     "id": "c",
+     "text": "Role management"
+    },
+    {
+     "id": "d",
+     "text": "Debasement"
+    },
+    {
+     "id": "e",
+     "text": "Identification"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Adopting the dress of the future employer before joining is **anticipatory socialization**, which occurs before a person becomes a member. Encounter begins only once the job has started."
+  },
+  {
+   "id": "tb8-q008",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Psychological Contract",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q8"
+   },
+   "prompt": "A psychological contract is",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "conformity to a social norm prompted by the desire to acquire rewards."
+    },
+    {
+     "id": "b",
+     "text": "the shared beliefs, values and assumptions that exist in an organization."
+    },
+    {
+     "id": "c",
+     "text": "the set of beliefs held by employees concerning the reciprocal obligations between them and their employer."
+    },
+    {
+     "id": "d",
+     "text": "an explicit agreement between a worker and their employer which states the pay and benefits offered in exchange for work."
+    },
+    {
+     "id": "e",
+     "text": "the process by which people learn the norms required to function in an organization."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A **psychological contract** is the set of beliefs an employee holds about the reciprocal obligations and promises between them and the organization. It is not an explicit written agreement, which is why the pay-and-benefits contract option is wrong."
+  },
+  {
+   "id": "tb8-q009",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Divestiture and Debasement",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q9"
+   },
+   "prompt": "The first day on his new job, John's experienced workmates sent him to the equipment shed to ask the attendant for a ridiculously named, nonexistent tool. John came back very embarrassed, much to their amusement. This is not an example of",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a divestiture tactic."
+    },
+    {
+     "id": "b",
+     "text": "debasement."
+    },
+    {
+     "id": "c",
+     "text": "a realistic job preview."
+    },
+    {
+     "id": "d",
+     "text": "socialization."
+    },
+    {
+     "id": "e",
+     "text": "hazing."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The prank humbles and embarrasses the newcomer, so it is divestiture (debasement) and hazing, and it is part of socialization. A **realistic job preview** is a balanced description of the job given to applicants, which this is not."
+  },
+  {
+   "id": "tb8-q010",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Realistic Job Previews",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q10"
+   },
+   "prompt": "Given the research findings, an organization would most likely introduce realistic job previews to",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "increase applicant expectations about the job."
+    },
+    {
+     "id": "b",
+     "text": "increase the rate of job offer acceptance by applicants."
+    },
+    {
+     "id": "c",
+     "text": "reduce absenteeism."
+    },
+    {
+     "id": "d",
+     "text": "reduce turnover."
+    },
+    {
+     "id": "e",
+     "text": "reduce the effects of socialization."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Research shows realistic job previews help **reduce turnover** (and inflated expectations). They do not raise expectations, and acceptance rates may even fall as unsuited applicants self-select out."
+  },
+  {
+   "id": "tb8-q011",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Divestiture and Debasement",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q11"
+   },
+   "prompt": "What socialization tactics are also known as debasement or hazing?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "disjunctive"
+    },
+    {
+     "id": "b",
+     "text": "investiture"
+    },
+    {
+     "id": "c",
+     "text": "random"
+    },
+    {
+     "id": "d",
+     "text": "divestiture"
+    },
+    {
+     "id": "e",
+     "text": "serial"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Divestiture** tactics are also called debasement: experiences designed to humble newcomers and strip away their self-confidence. Investiture is the opposite, affirming the newcomer's identity."
+  },
+  {
+   "id": "tb8-q012",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Encounter Stage",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q12"
+   },
+   "prompt": "At which stage of socialization is the new organizational member most likely to be information dependent and effect dependent on experienced organizational members?",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Role management"
+    },
+    {
+     "id": "b",
+     "text": "Anticipatory socialization"
+    },
+    {
+     "id": "c",
+     "text": "Encounter"
+    },
+    {
+     "id": "d",
+     "text": "Internalization"
+    },
+    {
+     "id": "e",
+     "text": "Identification"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "At **encounter**, the new recruit meets day-to-day reality, needs information about how things work, and faces pressure to show an acceptable degree of conformity. That makes them dependent on others both for information and for rewards and punishments."
+  },
+  {
+   "id": "tb8-q013",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Anticipatory Socialization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q13"
+   },
+   "prompt": "Even before he graduated from business school, Stan replaced his knapsack with an expensive leather briefcase. This is an example of",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "anticipatory socialization."
+    },
+    {
+     "id": "b",
+     "text": "a strong culture."
+    },
+    {
+     "id": "c",
+     "text": "debasement."
+    },
+    {
+     "id": "d",
+     "text": "collective socialization."
+    },
+    {
+     "id": "e",
+     "text": "a realistic job preview."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Changing behaviour before graduating and joining a firm is **anticipatory socialization**. Debasement is something the organization does to a newcomer after entry."
+  },
+  {
+   "id": "tb8-q014",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Internalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q14"
+   },
+   "prompt": "Alan acts in accordance with group norms because he believes that the norms are truly right. He __________ the norms.",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is complying with"
+    },
+    {
+     "id": "b",
+     "text": "is dissenting from"
+    },
+    {
+     "id": "c",
+     "text": "is identifying with"
+    },
+    {
+     "id": "d",
+     "text": "is imitating"
+    },
+    {
+     "id": "e",
+     "text": "has internalized"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Conforming because the norms are seen as truly right is **internalization**, conformity driven by internal rather than external forces."
+  },
+  {
+   "id": "tb8-q015",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Learning Domains",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q15"
+   },
+   "prompt": "What do newcomers need to learn about during the socialization process?",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Performance expectations, psychological contract, culture, task."
+    },
+    {
+     "id": "b",
+     "text": "Task, performance expectations, psychological contract, organization."
+    },
+    {
+     "id": "c",
+     "text": "Career and psychosocial functions."
+    },
+    {
+     "id": "d",
+     "text": "Health and safety issues, terms and conditions of employment, psychological contract, organizational procedures."
+    },
+    {
+     "id": "e",
+     "text": "Task, role, group, organization."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Newcomers learn in four domains: the **task, role, group and organization**. The other lists mix in items such as the psychological contract or mentoring functions, which are not the learning domains."
+  },
+  {
+   "id": "tb8-q016",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Collective Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q16"
+   },
+   "prompt": "Which is the best example of collective socialization?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Marine Corps boot camp"
+    },
+    {
+     "id": "b",
+     "text": "An apprenticeship"
+    },
+    {
+     "id": "c",
+     "text": "Mentoring"
+    },
+    {
+     "id": "d",
+     "text": "On-the-job training"
+    },
+    {
+     "id": "e",
+     "text": "Any manager-employee relationship"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Collective** socialization takes a group of newcomers through the same experiences together, as in military boot camp. Apprenticeships and on-the-job training are individual tactics."
+  },
+  {
+   "id": "tb8-q017",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Realistic Job Previews",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q17"
+   },
+   "prompt": "As normally practiced, a realistic job preview",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is put in place to reduce employee absenteeism."
+    },
+    {
+     "id": "b",
+     "text": "permits a person to try out the job for a couple of weeks."
+    },
+    {
+     "id": "c",
+     "text": "increases the likelihood of job offer acceptance by applicants."
+    },
+    {
+     "id": "d",
+     "text": "portrays both the good and bad aspects of the job."
+    },
+    {
+     "id": "e",
+     "text": "concentrates on the bad aspects of the job."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "A **realistic job preview** gives a balanced picture of both the positive and negative aspects of the job. It does not focus only on the bad, nor is it a trial period."
+  },
+  {
+   "id": "tb8-q018",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Internalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q18"
+   },
+   "prompt": "The patriotic soldier truly agreed with the statement, \"My country, right or wrong.\" His agreement is indicative of",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "compliance."
+    },
+    {
+     "id": "b",
+     "text": "dissension."
+    },
+    {
+     "id": "c",
+     "text": "internalization."
+    },
+    {
+     "id": "d",
+     "text": "identification."
+    },
+    {
+     "id": "e",
+     "text": "effect dependence."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Truly agreeing with the position, rather than going along for rewards or because of similarity, is **internalization**."
+  },
+  {
+   "id": "tb8-q019",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Person-Organization Fit",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q19"
+   },
+   "prompt": "Person-organization fit refers to",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the match between an employee's knowledge, skills, and abilities and the requirements of a job."
+    },
+    {
+     "id": "b",
+     "text": "the match between an employee's expectations and the expectations of the organization."
+    },
+    {
+     "id": "c",
+     "text": "the match between an employee's personal values and the values of the organization."
+    },
+    {
+     "id": "d",
+     "text": "the match between an employee's goals and the goals of the organization."
+    },
+    {
+     "id": "e",
+     "text": "the match between an employee's personality and the personality of other members of the organization."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Person-organization fit** is the match between an employee's personal values and the organization's values. Matching skills to job requirements is person-job fit."
+  },
+  {
+   "id": "tb8-q020",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Unrealistic Expectations",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q20"
+   },
+   "prompt": "Research indicates that the expectations people have about organizations before they actually join them",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "are unrealistically low."
+    },
+    {
+     "id": "b",
+     "text": "are unrealistically high."
+    },
+    {
+     "id": "c",
+     "text": "are amazingly accurate."
+    },
+    {
+     "id": "d",
+     "text": "are unbelievably poor."
+    },
+    {
+     "id": "e",
+     "text": "are extremely vague."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Research finds that expectations of newcomers are often inaccurate and **unrealistically high**, which leads to reality shock when the job does not measure up."
+  },
+  {
+   "id": "tb8-q021",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Collective Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q21"
+   },
+   "prompt": "Collective socialization is not used to",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "promote loyalty to the organization."
+    },
+    {
+     "id": "b",
+     "text": "promote uniform behaviour among organizational members."
+    },
+    {
+     "id": "c",
+     "text": "socialize police officer recruits in a large urban police force."
+    },
+    {
+     "id": "d",
+     "text": "encourage individuality in the way jobs are performed."
+    },
+    {
+     "id": "e",
+     "text": "train soldiers in army boot camp."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Collective socialization produces loyalty and **uniform behaviour**, as with soldiers and police recruits. Encouraging individuality is what individualized socialization does."
+  },
+  {
+   "id": "tb8-q022",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Internal Socialization",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q22"
+   },
+   "prompt": "Organizations that handle a substantial proportion of their own socialization rather than relying on external agents to socialize their members",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "expect their recruits to enter the organization with a high degree of anticipatory socialization."
+    },
+    {
+     "id": "b",
+     "text": "don't socialize very extensively and pretty much accept recruits as they are."
+    },
+    {
+     "id": "c",
+     "text": "are less susceptible to inbreeding."
+    },
+    {
+     "id": "d",
+     "text": "are especially open to new ideas and procedures."
+    },
+    {
+     "id": "e",
+     "text": "wish to foster reliable, stable job behaviour over time."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Organizations that handle their own socialization want continuity and stability of job behaviours and culture. Those relying on external agents instead keep more room for innovation and less inbreeding."
+  },
+  {
+   "id": "tb8-q023",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Collective Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q23"
+   },
+   "prompt": "Which person least likely experienced collective socialization with regard to her work?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A soldier"
+    },
+    {
+     "id": "b",
+     "text": "A novelist"
+    },
+    {
+     "id": "c",
+     "text": "A police officer"
+    },
+    {
+     "id": "d",
+     "text": "An airline cabin attendant"
+    },
+    {
+     "id": "e",
+     "text": "An IBM salesperson"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Soldiers, police recruits, flight attendants and salespeople are socialized in groups. A **novelist** works alone and so is least likely to have had collective socialization."
+  },
+  {
+   "id": "tb8-q024",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Collective Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q24"
+   },
+   "prompt": "Which practice is most likely to lead to uniform conformity to a standard set of organizational norms?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Individual socialization"
+    },
+    {
+     "id": "b",
+     "text": "Socialization by external agents"
+    },
+    {
+     "id": "c",
+     "text": "Socialization via debasement"
+    },
+    {
+     "id": "d",
+     "text": "Disjunctive socialization"
+    },
+    {
+     "id": "e",
+     "text": "Collective socialization"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Collective** (institutionalized) socialization promotes uniformity of behaviour. Individualized tactics make newcomers resemble whoever socializes them, so behaviour varies."
+  },
+  {
+   "id": "tb8-q025",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Divestiture and Debasement",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q25"
+   },
+   "prompt": "The tailor sent the eager apprentice out to find some (nonexistent) striped thread. This is",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "socialization."
+    },
+    {
+     "id": "b",
+     "text": "debasement."
+    },
+    {
+     "id": "c",
+     "text": "divestiture tactic."
+    },
+    {
+     "id": "d",
+     "text": "hazing."
+    },
+    {
+     "id": "e",
+     "text": "all of the above."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "Sending the apprentice for a nonexistent item humbles them, which is **debasement**. Debasement is another name for divestiture, it is a form of hazing, and it is part of socialization, so all options apply."
+  },
+  {
+   "id": "tb8-q026",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Institutionalized Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q26"
+   },
+   "prompt": "Institutionalized socialization involves all of the following tactics EXCEPT:",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "investiture"
+    },
+    {
+     "id": "b",
+     "text": "collective"
+    },
+    {
+     "id": "c",
+     "text": "serial"
+    },
+    {
+     "id": "d",
+     "text": "fixed"
+    },
+    {
+     "id": "e",
+     "text": "disjunctive"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Institutionalized socialization is collective, formal, sequential, fixed, serial and investiture. **Disjunctive** belongs to individualized socialization."
+  },
+  {
+   "id": "tb8-q027",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Individualized Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q27"
+   },
+   "prompt": "Individualized socialization involves all of the following tactics EXCEPT:",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "disjunctive"
+    },
+    {
+     "id": "b",
+     "text": "informal"
+    },
+    {
+     "id": "c",
+     "text": "variable"
+    },
+    {
+     "id": "d",
+     "text": "random"
+    },
+    {
+     "id": "e",
+     "text": "serial"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Individualized socialization is individual, informal, random, variable, disjunctive and divestiture. **Serial** is an institutionalized tactic."
+  },
+  {
+   "id": "tb8-q028",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Career Functions of Mentoring",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q28"
+   },
+   "prompt": "Mentoring provides a number of career enhancing benefits for the apprentice. These include",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "special tours of company facilities and presentations by top managers."
+    },
+    {
+     "id": "b",
+     "text": "sponsorship, exposure and visibility, and developmental assignments."
+    },
+    {
+     "id": "c",
+     "text": "acceptance and confirmation, optimal levels of stress, and financial incentives."
+    },
+    {
+     "id": "d",
+     "text": "recognition and a \"positive reinforcer\" for being included in such a program."
+    },
+    {
+     "id": "e",
+     "text": "rigorous divestiture and debasement experiences."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The career functions are **sponsorship, exposure and visibility, coaching and feedback, and developmental assignments**. Acceptance and confirmation is a psychosocial function."
+  },
+  {
+   "id": "tb8-q029",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Women and Mentoring",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q29"
+   },
+   "prompt": "Research on women and mentoring suggests that",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "men have far more problems establishing this relationship due to the threat they pose to their mentors."
+    },
+    {
+     "id": "b",
+     "text": "women who make it to executive positions invariably have had a mentor earlier in their careers."
+    },
+    {
+     "id": "c",
+     "text": "women tend to link up with male mentors and men tend to link up with female mentors because cross-gender dynamics help cement these relationships."
+    },
+    {
+     "id": "d",
+     "text": "women generally make better mentors than men."
+    },
+    {
+     "id": "e",
+     "text": "women, unlike men, build successful careers through peer relationships rather than linking up with a mentor."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Mentoring is even more critical to women's careers than men's: women who reach executive positions have **invariably had a mentor**. The other options contradict the research."
+  },
+  {
+   "id": "tb8-q030",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Career Functions of Mentoring",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q30"
+   },
+   "prompt": "There are a number of career functions of mentoring. Which of the following is NOT a mentoring career function?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "discipline"
+    },
+    {
+     "id": "b",
+     "text": "developmental assignments"
+    },
+    {
+     "id": "c",
+     "text": "coaching"
+    },
+    {
+     "id": "d",
+     "text": "visibility"
+    },
+    {
+     "id": "e",
+     "text": "sponsorship"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Discipline** is not a mentoring function. Sponsorship, exposure and visibility, coaching, and developmental assignments are career functions."
+  },
+  {
+   "id": "tb8-q031",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Women and Mentoring",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q31"
+   },
+   "prompt": "Which mentoring relationship is most likely to experience difficulties?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "female protege, male mentor"
+    },
+    {
+     "id": "b",
+     "text": "visible minority protege, visible minority mentor"
+    },
+    {
+     "id": "c",
+     "text": "male protege, female mentor"
+    },
+    {
+     "id": "d",
+     "text": "female protege, female mentor"
+    },
+    {
+     "id": "e",
+     "text": "male protege, male mentor"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The text notes a young woman with a senior male mentor faces complexities a male protege does not, such as different concerns and fewer relevant strategies modelled. A **female protege with a male mentor** is thus the most difficult pairing."
+  },
+  {
+   "id": "tb8-q032",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Subcultures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q32"
+   },
+   "prompt": "The hardware division and the software division had rather different beliefs, values, and assumptions. This illustrates the operation of",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "symbolic cultures."
+    },
+    {
+     "id": "b",
+     "text": "subcultures."
+    },
+    {
+     "id": "c",
+     "text": "ritual cultures."
+    },
+    {
+     "id": "d",
+     "text": "strong cultures."
+    },
+    {
+     "id": "e",
+     "text": "pathological cultures."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Different beliefs and values by department or occupation (hardware versus software types) illustrate **subcultures**."
+  },
+  {
+   "id": "tb8-q033",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Culture Liabilities",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q33"
+   },
+   "prompt": "Which of the following is NOT a benefit of developing and maintaining a strong organizational culture?",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Increased coordination"
+    },
+    {
+     "id": "b",
+     "text": "Increased financial success"
+    },
+    {
+     "id": "c",
+     "text": "Ease of conflict resolution"
+    },
+    {
+     "id": "d",
+     "text": "Improved communication"
+    },
+    {
+     "id": "e",
+     "text": "Resistance to change"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Resistance to change** is a liability of strong cultures. The assets are coordination, conflict resolution, financial success and better communication."
+  },
+  {
+   "id": "tb8-q034",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Organizational Stories",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q34"
+   },
+   "prompt": "Stories about events in organizations",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "reflect several common themes across organizational cultures."
+    },
+    {
+     "id": "b",
+     "text": "are a poor source of information about an organization's culture."
+    },
+    {
+     "id": "c",
+     "text": "generally have a good version only."
+    },
+    {
+     "id": "d",
+     "text": "are not meant to communicate how things work."
+    },
+    {
+     "id": "e",
+     "text": "are of historical value but fail to capture the essence of the organization's current culture."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Stories reflect a few **common themes** across organizations, such as how the boss reacts to mistakes or whether the big boss is human. They are meant to convey how things work."
+  },
+  {
+   "id": "tb8-q035",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Culture Assets",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q35"
+   },
+   "prompt": "Which of the following is a benefit of developing and maintaining a strong organizational culture?",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Resistance to change."
+    },
+    {
+     "id": "b",
+     "text": "Pathological behaviours."
+    },
+    {
+     "id": "c",
+     "text": "Increased dissension."
+    },
+    {
+     "id": "d",
+     "text": "Culture clash."
+    },
+    {
+     "id": "e",
+     "text": "Conflict resolution."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Conflict resolution** is an asset: shared core values give people a way to settle disputes. The other options are liabilities or not benefits."
+  },
+  {
+   "id": "tb8-q036",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Cultures",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q36"
+   },
+   "prompt": "Organizational cultures that involve intense and pervasive beliefs, values, and assumptions are called __________ cultures.",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "strong"
+    },
+    {
+     "id": "b",
+     "text": "sub"
+    },
+    {
+     "id": "c",
+     "text": "pathological"
+    },
+    {
+     "id": "d",
+     "text": "symbolic"
+    },
+    {
+     "id": "e",
+     "text": "ritual"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A **strong culture** is one whose beliefs, values and assumptions are both intense and pervasive. Subcultures are smaller cultures within a larger one."
+  },
+  {
+   "id": "tb8-q037",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Cultures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q37"
+   },
+   "prompt": "Which of the following statements about strong organizational cultures is FALSE?",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "They can damage a firm's ability to innovate."
+    },
+    {
+     "id": "b",
+     "text": "They have a strong impact on organizational members."
+    },
+    {
+     "id": "c",
+     "text": "They can be pathological."
+    },
+    {
+     "id": "d",
+     "text": "They always contribute to organizational success."
+    },
+    {
+     "id": "e",
+     "text": "They engage in extensive socialization of organizational members."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Saying strong cultures **always** contribute to success is false: they can resist change, clash in mergers, or be pathological. The other statements are true."
+  },
+  {
+   "id": "tb8-q038",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Cultures and Socialization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q38"
+   },
+   "prompt": "A meticulous step-by-step socialization process is characteristic of organizations with",
+   "tags": [
+    "§8.6",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "mature cultures."
+    },
+    {
+     "id": "b",
+     "text": "individualized socialization."
+    },
+    {
+     "id": "c",
+     "text": "subcultures."
+    },
+    {
+     "id": "d",
+     "text": "pathological cultures."
+    },
+    {
+     "id": "e",
+     "text": "strong cultures."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Strong cultures expose employees to a careful **step-by-step socialization** process, while weak cultures have haphazard selection and random assignments."
+  },
+  {
+   "id": "tb8-q039",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Culture Clash",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q39"
+   },
+   "prompt": "Organizations with strong cultures tend NOT to",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "have symbols."
+    },
+    {
+     "id": "b",
+     "text": "have rituals."
+    },
+    {
+     "id": "c",
+     "text": "remember their founders."
+    },
+    {
+     "id": "d",
+     "text": "merge well with each other."
+    },
+    {
+     "id": "e",
+     "text": "use careful and protracted socialization practices."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Strong cultures can mix badly in mergers, so they tend **not to merge well** (culture clash). The other options are things strong cultures typically do."
+  },
+  {
+   "id": "tb8-q040",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Rites and Rituals",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q40"
+   },
+   "prompt": "Mary Kay Cosmetics gives top performers pink Cadillacs during sales meetings that have the flavour of a Hollywood premiere. This illustrates how",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "compliance is the truest motive for conformity."
+    },
+    {
+     "id": "b",
+     "text": "some strong cultures can become pathological."
+    },
+    {
+     "id": "c",
+     "text": "individual socialization can overpower collective socialization."
+    },
+    {
+     "id": "d",
+     "text": "rituals can shape an organization's culture."
+    },
+    {
+     "id": "e",
+     "text": "debasement can enhance the socialization process."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Elaborate seminars and pink Cadillacs for top sellers are examples of **rites and rituals** that reinforce the culture, at Mary Kay a rite of enhancement. They do not show pathology or the primacy of compliance."
+  },
+  {
+   "id": "tb8-q041",
+   "type": "mc",
+   "unit": 8,
+   "topic": "The Founder's Role",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q41"
+   },
+   "prompt": "Bill Gates's impact on Microsoft illustrates",
+   "tags": [
+    "§8.6",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "how the founder can shape an organizational culture."
+    },
+    {
+     "id": "b",
+     "text": "the limits of using socialization to mold the organizational culture."
+    },
+    {
+     "id": "c",
+     "text": "the dilemmas of organizational socialization."
+    },
+    {
+     "id": "d",
+     "text": "the liability of a strong organizational culture."
+    },
+    {
+     "id": "e",
+     "text": "how the values of an organization rarely reflect those of its founder."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Bill Gates's imprint on Microsoft shows how **the founder can shape an organizational culture**."
+  },
+  {
+   "id": "tb8-q042",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization Process",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q42"
+   },
+   "prompt": "Which of the following depicts the socialization process?",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Socialization methods → Encounter stage → Outcomes"
+    },
+    {
+     "id": "b",
+     "text": "Distal outcomes → Proximal outcomes → Socialization methods"
+    },
+    {
+     "id": "c",
+     "text": "Socialization methods → Distal outcomes → Proximal outcomes"
+    },
+    {
+     "id": "d",
+     "text": "Socialization methods → Proximal outcomes → Distal outcomes"
+    },
+    {
+     "id": "e",
+     "text": "Socialization methods → Anticipatory socialization → Encounter stage"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The model runs from **socialization methods to proximal outcomes to distal outcomes**: short-term outcomes such as learning come first and lead to longer-term outcomes such as turnover."
+  },
+  {
+   "id": "tb8-q043",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Person-Job Fit",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q43"
+   },
+   "prompt": "Person-job fit refers to the",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "match between an employee's personality and the requirements of a job."
+    },
+    {
+     "id": "b",
+     "text": "match between an employee's personality and the personality of the organization."
+    },
+    {
+     "id": "c",
+     "text": "match between an employee's personal values and the requirements of a job."
+    },
+    {
+     "id": "d",
+     "text": "match between an employee's previous work experience and new job."
+    },
+    {
+     "id": "e",
+     "text": "match between an employee's knowledge, skills, and abilities and the requirements of a job."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Person-job fit** is the match between an employee's knowledge, skills and abilities and the job's requirements. Value matching is person-organization fit."
+  },
+  {
+   "id": "tb8-q044",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Encounter Stage",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q44"
+   },
+   "prompt": "At what stage of the socialization process is the organization looking for an acceptable degree of conformity to organizational norms?",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Anticipatory stage and encounter stage."
+    },
+    {
+     "id": "b",
+     "text": "Role management stage."
+    },
+    {
+     "id": "c",
+     "text": "It depends on the organization."
+    },
+    {
+     "id": "d",
+     "text": "Encounter stage."
+    },
+    {
+     "id": "e",
+     "text": "Anticipatory stage."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "At the **encounter** stage the organization and its experienced members look for an acceptable degree of conformity to norms and gradual acquisition of role behaviour."
+  },
+  {
+   "id": "tb8-q045",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Orientation Programs",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q45"
+   },
+   "prompt": "What is the main content of most orientation programs?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Performance expectations, terms and conditions of employment, information about the organization."
+    },
+    {
+     "id": "b",
+     "text": "Health and safety, terms and conditions of employment, information about the career opportunities."
+    },
+    {
+     "id": "c",
+     "text": "Performance expectations, terms and conditions of employment, information about career opportunities."
+    },
+    {
+     "id": "d",
+     "text": "Health and safety, terms and conditions of employment, information about the organization."
+    },
+    {
+     "id": "e",
+     "text": "Health and safety, terms and conditions of employment, information about the socialization process."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The main content of orientation is **health and safety, terms and conditions of employment, and information about the organization**, such as its history and traditions."
+  },
+  {
+   "id": "tb8-q046",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Institutionalized Tactics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q46"
+   },
+   "prompt": "Institutionalized socialization tactics are especially effective in",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "inducing risk-taking behaviour."
+    },
+    {
+     "id": "b",
+     "text": "inducing ethical behaviour."
+    },
+    {
+     "id": "c",
+     "text": "inducing uniform behaviour."
+    },
+    {
+     "id": "d",
+     "text": "inducing creative behaviour."
+    },
+    {
+     "id": "e",
+     "text": "inducing individual behaviour."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Institutionalized tactics promote loyalty and **uniformity of behaviour**. Individualized socialization is what encourages innovative, individual approaches."
+  },
+  {
+   "id": "tb8-q047",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Psychosocial Functions of Mentoring",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q47"
+   },
+   "prompt": "Which of the following is a psychosocial function of mentoring?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Sponsorship"
+    },
+    {
+     "id": "b",
+     "text": "Developmental assignments"
+    },
+    {
+     "id": "c",
+     "text": "Exposure and visibility"
+    },
+    {
+     "id": "d",
+     "text": "Role modelling"
+    },
+    {
+     "id": "e",
+     "text": "Coaching and feedback"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Role modelling** is a psychosocial function. Sponsorship, exposure, coaching and developmental assignments are career functions."
+  },
+  {
+   "id": "tb8-q048",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Formal Mentoring Programs",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q48"
+   },
+   "prompt": "Research on formal mentoring programs indicates that",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "they are not nearly as beneficial as informal mentoring"
+    },
+    {
+     "id": "b",
+     "text": "they are most beneficial for women"
+    },
+    {
+     "id": "c",
+     "text": "they are more beneficial than informal mentoring"
+    },
+    {
+     "id": "d",
+     "text": "they rarely if ever result in beneficial outcomes"
+    },
+    {
+     "id": "e",
+     "text": "they are just as beneficial as informal mentoring"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Formal mentoring programs are **just as beneficial** as informal mentoring, and more beneficial than having no mentor."
+  },
+  {
+   "id": "tb8-q049",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Women and Mentoring",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q49"
+   },
+   "prompt": "Research on mentoring indicates that mentoring is",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "more critical to men's career success than it is to women's."
+    },
+    {
+     "id": "b",
+     "text": "not very critical for the career success of men or women."
+    },
+    {
+     "id": "c",
+     "text": "only critical to career success when it is informal."
+    },
+    {
+     "id": "d",
+     "text": "just as critical to men's career success as it is to women's."
+    },
+    {
+     "id": "e",
+     "text": "more critical to women's career success than it is to men's."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Mentoring is **more critical to women's career success** than men's, according to the research summarized in the text."
+  },
+  {
+   "id": "tb8-q050",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Race and Mentoring",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q50"
+   },
+   "prompt": "Which of the following best describes cross-race mentoring relationships?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "They focus more on psychosocial functions than career functions of mentoring."
+    },
+    {
+     "id": "b",
+     "text": "They focus mostly on diversity issues and overcoming discrimination."
+    },
+    {
+     "id": "c",
+     "text": "They focus on both psychosocial functions and career functions of mentoring."
+    },
+    {
+     "id": "d",
+     "text": "They focus more on career functions than psychosocial functions of mentoring."
+    },
+    {
+     "id": "e",
+     "text": "They do not focus on either psychosocial functions or career functions of mentoring."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "Cross-race mentoring focuses on **career (instrumental) functions** and offers fewer psychosocial functions than same-race pairs."
+  },
+  {
+   "id": "tb8-q051",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Proactive Socialization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q51"
+   },
+   "prompt": "What kind of information do newcomers tend to seek out the most?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Realistic information."
+    },
+    {
+     "id": "b",
+     "text": "Organization information."
+    },
+    {
+     "id": "c",
+     "text": "Task information."
+    },
+    {
+     "id": "d",
+     "text": "Group information"
+    },
+    {
+     "id": "e",
+     "text": "Role information."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Newcomers seek **task** information most, followed by role, group and organization information."
+  },
+  {
+   "id": "tb8-q052",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Proactive Socialization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q52"
+   },
+   "prompt": "What source do newcomers primarily rely on to acquire information?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "observation"
+    },
+    {
+     "id": "b",
+     "text": "supervisors"
+    },
+    {
+     "id": "c",
+     "text": "co-workers"
+    },
+    {
+     "id": "d",
+     "text": "written documents"
+    },
+    {
+     "id": "e",
+     "text": "mentors"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Newcomers rely mainly on **observation**, followed by interpersonal sources such as supervisors and co-workers."
+  },
+  {
+   "id": "tb8-q053",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Proactive Socialization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q53"
+   },
+   "prompt": "During the early period of socialization, what kind of information do newcomers seek from most to least?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "role, task, group, organization"
+    },
+    {
+     "id": "b",
+     "text": "task, organization, role, group"
+    },
+    {
+     "id": "c",
+     "text": "task, role, organization, group"
+    },
+    {
+     "id": "d",
+     "text": "task, group, role, organization"
+    },
+    {
+     "id": "e",
+     "text": "task, role, group, organization"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "In order from most to least sought: **task, role, group, organization**."
+  },
+  {
+   "id": "tb8-q054",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization Outcomes",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q54"
+   },
+   "prompt": "All of the following are proximal socialization outcomes except for",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "learning"
+    },
+    {
+     "id": "b",
+     "text": "role conflict"
+    },
+    {
+     "id": "c",
+     "text": "task mastery"
+    },
+    {
+     "id": "d",
+     "text": "social integration"
+    },
+    {
+     "id": "e",
+     "text": "organizational identification"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Organizational identification** is a distal outcome. Learning, role conflict and task mastery are proximal outcomes."
+  },
+  {
+   "id": "tb8-q055",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization Outcomes",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q55"
+   },
+   "prompt": "All of the following are distal socialization outcomes except for",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "organizational commitment"
+    },
+    {
+     "id": "b",
+     "text": "person-job fit"
+    },
+    {
+     "id": "c",
+     "text": "stress"
+    },
+    {
+     "id": "d",
+     "text": "organizational identification"
+    },
+    {
+     "id": "e",
+     "text": "organizational citizenship behaviour"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Person-job fit** is a proximal outcome. Commitment, stress, identification and citizenship behaviour are distal outcomes."
+  },
+  {
+   "id": "tb8-q056",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Organizational Identification",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q56"
+   },
+   "prompt": "Soon after starting a new job, Carman beings to define herself in terms of the organization and what it is perceived to represent. What is this called?",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "person-job fit"
+    },
+    {
+     "id": "b",
+     "text": "organizational identification"
+    },
+    {
+     "id": "c",
+     "text": "person-organization fit"
+    },
+    {
+     "id": "d",
+     "text": "social integration"
+    },
+    {
+     "id": "e",
+     "text": "internalization"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Defining oneself in terms of the organization and what it represents is **organizational identification**, a distal outcome reflecting acceptance of the culture."
+  },
+  {
+   "id": "tb8-q057",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Organizational Stories",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q57"
+   },
+   "prompt": "What issues underlie organizational stories?",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "honesty, security, and control"
+    },
+    {
+     "id": "b",
+     "text": "independence, safety, and security"
+    },
+    {
+     "id": "c",
+     "text": "fairness, safety, and honesty"
+    },
+    {
+     "id": "d",
+     "text": "equality, security, and control"
+    },
+    {
+     "id": "e",
+     "text": "integrity, honesty, and control"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Issues of **equality, security and control** underlie stories that pursue the common organizational themes."
+  },
+  {
+   "id": "tb8-q058",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Organizational Stories",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q58"
+   },
+   "prompt": "All of the following are common themes that underlie organizational stories except",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Will I get fired?"
+    },
+    {
+     "id": "b",
+     "text": "How will the boss react to mistakes?"
+    },
+    {
+     "id": "c",
+     "text": "Is the big boss human?"
+    },
+    {
+     "id": "d",
+     "text": "Will I get promoted?"
+    },
+    {
+     "id": "e",
+     "text": "How will the organization deal with obstacles"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The common themes include whether the big boss is human, whether you'll get fired, and how the boss reacts to mistakes. **Will I get promoted?** is not listed, although whether the little person can rise to the top is."
+  },
+  {
+   "id": "tb8-q059",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Rites and Rituals",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q59"
+   },
+   "prompt": "Flight Centre's monthly parties called \"buzz nights\" are a good example of",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "stories"
+    },
+    {
+     "id": "b",
+     "text": "symbols"
+    },
+    {
+     "id": "c",
+     "text": "the founder's role"
+    },
+    {
+     "id": "d",
+     "text": "rituals"
+    },
+    {
+     "id": "e",
+     "text": "subcultures"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Monthly **buzz nights** recognizing employees are rites and rituals that reflect a fun, energetic culture."
+  },
+  {
+   "id": "tb8-q060",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Rites and Rituals",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q60"
+   },
+   "prompt": "What does Disney, Flight Centre, and Mary Kay Cosmetics have in common?",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "subcultures"
+    },
+    {
+     "id": "b",
+     "text": "step-by-step socialization process"
+    },
+    {
+     "id": "c",
+     "text": "symbols"
+    },
+    {
+     "id": "d",
+     "text": "stories"
+    },
+    {
+     "id": "e",
+     "text": "rituals"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Disney picnics, Flight Centre buzz nights and Mary Kay seminars are all examples of **rites and rituals** that convey the essence of a culture."
+  },
+  {
+   "id": "tb8-q061",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization in Strong Cultures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q61"
+   },
+   "prompt": "All of the following are part of a careful step-by-step socialization process except",
+   "tags": [
+    "§8.6",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "exposure to core culture"
+    },
+    {
+     "id": "b",
+     "text": "reward and promotion"
+    },
+    {
+     "id": "c",
+     "text": "role models"
+    },
+    {
+     "id": "d",
+     "text": "mentoring"
+    },
+    {
+     "id": "e",
+     "text": "selecting employees"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The seven steps are selection, debasement, in-the-trenches training, reward and promotion, exposure to core culture, folklore and role models. **Mentoring** is not one of them."
+  },
+  {
+   "id": "tb8-q062",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Pathological Cultures",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q62"
+   },
+   "prompt": "What does Enron, WorldCom, and NASA have in common?",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "subcultures"
+    },
+    {
+     "id": "b",
+     "text": "financial success"
+    },
+    {
+     "id": "c",
+     "text": "culture clash"
+    },
+    {
+     "id": "d",
+     "text": "resistance to change"
+    },
+    {
+     "id": "e",
+     "text": "pathological cultures"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Enron, WorldCom and NASA are the text's examples of **pathological cultures**, strong cultures that threaten effectiveness."
+  },
+  {
+   "id": "tb8-q063",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Resistance to Change",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q63"
+   },
+   "prompt": "Which of the following provides a good example of resistance to change?",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Enron"
+    },
+    {
+     "id": "b",
+     "text": "Compaq"
+    },
+    {
+     "id": "c",
+     "text": "NASA"
+    },
+    {
+     "id": "d",
+     "text": "WorldCom"
+    },
+    {
+     "id": "e",
+     "text": "Oracle Corporation"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Oracle's aggressive sales culture, once an asset, became its own worst enemy when the industry changed: **resistance to change**."
+  },
+  {
+   "id": "tb8-q064",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Resistance to Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q64"
+   },
+   "prompt": "Which of the following is a good example of resistance to change and top management's role in shaping organizational culture?",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "IBM"
+    },
+    {
+     "id": "b",
+     "text": "Enron"
+    },
+    {
+     "id": "c",
+     "text": "WorldCom"
+    },
+    {
+     "id": "d",
+     "text": "Compaq"
+    },
+    {
+     "id": "e",
+     "text": "NASA"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "IBM's mainframe culture resisted change, and the text shows later CEO Gerstner reshaping the culture. Compaq is the culture-clash example, not resistance to change."
+  },
+  {
+   "id": "tb8-q065",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Culture Clash",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q65"
+   },
+   "prompt": "Which of the following is a good example of culture clash?",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Hewlett-Packard"
+    },
+    {
+     "id": "b",
+     "text": "NASA"
+    },
+    {
+     "id": "c",
+     "text": "WorldCom"
+    },
+    {
+     "id": "d",
+     "text": "Oracle Corporation"
+    },
+    {
+     "id": "e",
+     "text": "IBM"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The Hewlett-Packard and Compaq merger is the text's culture clash example, as is HBC's Towers acquisition."
+  },
+  {
+   "id": "tb8-q066",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Strong Cultures",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q66"
+   },
+   "prompt": "What company was ranked as having the most admired Canadian corporate culture in Canada?",
+   "tags": [
+    "§8.5",
+    "wk8",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Hilti (Canada) Corp."
+    },
+    {
+     "id": "b",
+     "text": "Suncor Energy Inc."
+    },
+    {
+     "id": "c",
+     "text": "WestJet Airlines"
+    },
+    {
+     "id": "d",
+     "text": "Flight Centre"
+    },
+    {
+     "id": "e",
+     "text": "Yellow Pages Group"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "WestJet is the intended answer: it is the airline usually cited for a strong, admired culture. The current text, however, names Coast Capital and Hilti for admired or top-ranked workplaces and mentions WestJet only in passing.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the ranking naming WestJet as Canada's most admired corporate culture; the current text cites Coast Capital and Hilti instead."
+  },
+  {
+   "id": "tb8-q067",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Psychological Contract",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q67"
+   },
+   "prompt": "Salma has just started a new job and is explaining the reciprocal obligations and promises between her and her organization. What is she talking about?",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "compliance"
+    },
+    {
+     "id": "b",
+     "text": "culture"
+    },
+    {
+     "id": "c",
+     "text": "norms"
+    },
+    {
+     "id": "d",
+     "text": "psychological contract"
+    },
+    {
+     "id": "e",
+     "text": "realistic job preview"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The reciprocal obligations and promises between employee and organization are the **psychological contract**."
+  },
+  {
+   "id": "tb8-q068",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Psychological Contract Breach",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q68"
+   },
+   "prompt": "Psychological contract breach can occur for the following reasons except for",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "restructuring"
+    },
+    {
+     "id": "b",
+     "text": "too many newcomers hired at the same time"
+    },
+    {
+     "id": "c",
+     "text": "recruiters promise more than the organization can provide"
+    },
+    {
+     "id": "d",
+     "text": "downsizing"
+    },
+    {
+     "id": "e",
+     "text": "newcomers lack sufficient information to form accurate perceptions"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Breach arises from over-promising recruiters, newcomers' limited information, and downsizing or restructuring. **Hiring many newcomers at once** is not a cause given."
+  },
+  {
+   "id": "tb8-q069",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Psychological Contract Breach",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q69"
+   },
+   "prompt": "If a recruiter promises you more than an organization can provide, what might happen after you join the organization?",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "individualized socialization"
+    },
+    {
+     "id": "b",
+     "text": "institutionalized socialization"
+    },
+    {
+     "id": "c",
+     "text": "downsizing"
+    },
+    {
+     "id": "d",
+     "text": "psychological contract breach"
+    },
+    {
+     "id": "e",
+     "text": "compliance"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "An over-promising recruiter sets up **psychological contract breach**, when the organization fails to deliver on promised obligations."
+  },
+  {
+   "id": "tb8-q070",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Realistic Job Previews",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q70"
+   },
+   "prompt": "If an organization wants to prevent newcomers from experiencing a reality shock when the join the organization, what should they do?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "provide a realistic job preview"
+    },
+    {
+     "id": "b",
+     "text": "use institutionalized socialization tactics"
+    },
+    {
+     "id": "c",
+     "text": "provide an orientation program"
+    },
+    {
+     "id": "d",
+     "text": "avoid psychological contract breach"
+    },
+    {
+     "id": "e",
+     "text": "have a formal mentoring program"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A **realistic job preview** corrects inflated expectations during recruitment, preventing reality shock. Orientation and mentoring act after entry."
+  },
+  {
+   "id": "tb8-q071",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Self-Selection",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q71"
+   },
+   "prompt": "What does \"self-selection\" refer to?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "choosing to withdraw from the selection process"
+    },
+    {
+     "id": "b",
+     "text": "proactive socialization"
+    },
+    {
+     "id": "c",
+     "text": "self-socialization"
+    },
+    {
+     "id": "d",
+     "text": "selecting the type of socialization program you want"
+    },
+    {
+     "id": "e",
+     "text": "selecting the type of mentor you want"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Self-selection** is applicants withdrawing from the process after a realistic preview shows a poor fit."
+  },
+  {
+   "id": "tb8-q072",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Collective Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q72"
+   },
+   "prompt": "All of the following are common examples of collective socialization except for",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "airline attendants"
+    },
+    {
+     "id": "b",
+     "text": "salespeople"
+    },
+    {
+     "id": "c",
+     "text": "apprenticeships"
+    },
+    {
+     "id": "d",
+     "text": "army boot camps"
+    },
+    {
+     "id": "e",
+     "text": "fraternity pledge classes"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Boot camps, flight attendant and sales training, and pledge classes are group-based. **Apprenticeships** are the text's example of individual socialization."
+  },
+  {
+   "id": "tb8-q073",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Sequential Tactics",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q73"
+   },
+   "prompt": "What socialization tactic involves a fixed sequence of steps leading to the assumption of the role?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "formal"
+    },
+    {
+     "id": "b",
+     "text": "fixed"
+    },
+    {
+     "id": "c",
+     "text": "collective"
+    },
+    {
+     "id": "d",
+     "text": "serial"
+    },
+    {
+     "id": "e",
+     "text": "sequential"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The **sequential** tactic involves a fixed sequence of steps leading to the role. The fixed tactic is about a timetable, which is the easily confused pair."
+  },
+  {
+   "id": "tb8-q074",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Sequential Tactics",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q74"
+   },
+   "prompt": "Your socialization will require you to attend two days of orientation followed by one week of classroom training, then one month of on-the-job training. You will then be assigned a mentor for the next six months. What is this called?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "serial socialization"
+    },
+    {
+     "id": "b",
+     "text": "fixed socialization"
+    },
+    {
+     "id": "c",
+     "text": "sequential socialization"
+    },
+    {
+     "id": "d",
+     "text": "investiture socialization"
+    },
+    {
+     "id": "e",
+     "text": "formal socialization"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A defined series of steps (orientation, classroom, on-the-job, mentor) is the **sequential** tactic. No timetable for role assumption is emphasized."
+  },
+  {
+   "id": "tb8-q075",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Fixed Tactics",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q75"
+   },
+   "prompt": "Kamal has begun a new job and his boss has told him what he can expect to happen during his first year on the job including when he will attend training, when he will be assigned a mentor, when he will be given various assignments, and so on. What is this called?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "serial socialization"
+    },
+    {
+     "id": "b",
+     "text": "fixed socialization"
+    },
+    {
+     "id": "c",
+     "text": "sequential socialization"
+    },
+    {
+     "id": "d",
+     "text": "formal socialization"
+    },
+    {
+     "id": "e",
+     "text": "individual socialization"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Telling Kamal when each step will happen gives a timetable, which is the **fixed** tactic. Sequential concerns the order of steps, not the timing."
+  },
+  {
+   "id": "tb8-q076",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Serial Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q76"
+   },
+   "prompt": "After beginning a new job following graduation, you are surprised to learn that there are so many experienced members of the organization who were once in your situation and are always willing and able to help you. What is this called?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "proactive socialization"
+    },
+    {
+     "id": "b",
+     "text": "collective socialization"
+    },
+    {
+     "id": "c",
+     "text": "mentoring"
+    },
+    {
+     "id": "d",
+     "text": "serial socialization"
+    },
+    {
+     "id": "e",
+     "text": "informal socialization"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Experienced members who groom newcomers and show them the ropes illustrate **serial** socialization."
+  },
+  {
+   "id": "tb8-q077",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Tactic Categories",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q77"
+   },
+   "prompt": "What tactics represent the context of socialization?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "collective-individual and sequential-random"
+    },
+    {
+     "id": "b",
+     "text": "fixed-variable and serial-disjunctive"
+    },
+    {
+     "id": "c",
+     "text": "formal-informal and serial-disjunctive"
+    },
+    {
+     "id": "d",
+     "text": "collective-individual and formal-informal"
+    },
+    {
+     "id": "e",
+     "text": "fixed-variable and formal-informal"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Context tactics are **collective-individual and formal-informal**. Content is sequential-random and fixed-variable, and social is serial-disjunctive and investiture-divestiture."
+  },
+  {
+   "id": "tb8-q078",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Tactic Categories",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q78"
+   },
+   "prompt": "What tactics represent the content of socialization?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "formal-informal and fixed-variable"
+    },
+    {
+     "id": "b",
+     "text": "sequential-random and investiture-divestiture"
+    },
+    {
+     "id": "c",
+     "text": "serial-disjunctive and sequential-random"
+    },
+    {
+     "id": "d",
+     "text": "collective-individual and formal-informal"
+    },
+    {
+     "id": "e",
+     "text": "sequential-random and fixed-variable"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Content tactics are **sequential-random and fixed-variable**."
+  },
+  {
+   "id": "tb8-q079",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Tactic Categories",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q79"
+   },
+   "prompt": "What tactics represent the social aspects of socialization?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "formal-informal and serial-disjunctive"
+    },
+    {
+     "id": "b",
+     "text": "serial-disjunctive and sequential-random"
+    },
+    {
+     "id": "c",
+     "text": "serial-disjunctive and investiture-divestiture"
+    },
+    {
+     "id": "d",
+     "text": "collective-individual and serial-disjunctive"
+    },
+    {
+     "id": "e",
+     "text": "collective-individual and investiture-divestiture"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The social tactics are **serial-disjunctive and investiture-divestiture**."
+  },
+  {
+   "id": "tb8-q080",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Tactic Categories",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q80"
+   },
+   "prompt": "What socialization tactics have been found to be most strongly related to socialization outcomes?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "social tactics"
+    },
+    {
+     "id": "b",
+     "text": "content tactics"
+    },
+    {
+     "id": "c",
+     "text": "collective tactics"
+    },
+    {
+     "id": "d",
+     "text": "context tactics"
+    },
+    {
+     "id": "e",
+     "text": "formal tactics"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Of the three groups, the **social tactics** are most strongly related to socialization outcomes."
+  },
+  {
+   "id": "tb8-q081",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q81"
+   },
+   "prompt": "Research on mentoring has found that mentored individuals have",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "higher objective and subjective outcomes"
+    },
+    {
+     "id": "b",
+     "text": "higher objective outcomes but lower subjective outcomes"
+    },
+    {
+     "id": "c",
+     "text": "lower subjective and objective outcomes"
+    },
+    {
+     "id": "d",
+     "text": "higher subjective outcomes but not higher objective outcomes"
+    },
+    {
+     "id": "e",
+     "text": "higher objective outcomes but not higher subjective outcomes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Mentored individuals report higher **objective and subjective** career outcomes, though subjective gains are stronger."
+  },
+  {
+   "id": "tb8-q082",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q82"
+   },
+   "prompt": "Joan and Tabatha started new jobs after graduation. Joan has had a mentor since she began but Tabatha has not been able to find a mentor. What are the likely career consequences of this?",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Joan is more likely to be promoted but Tabatha is more likely to be satisfied with her job"
+    },
+    {
+     "id": "b",
+     "text": "Joan is more likely to be satisfied with her career but Tabatha is more likely to be satisfied with her job"
+    },
+    {
+     "id": "c",
+     "text": "Joan is more likely to be promoted and to be more satisfied with her job"
+    },
+    {
+     "id": "d",
+     "text": "Joan is more likely to be promoted but Tabatha is more likely to be committed to her career"
+    },
+    {
+     "id": "e",
+     "text": "Joan is more likely to get paid more but Tabatha is more likely to be satisfied with her job"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Having a mentor is linked to **more promotions and higher job and career satisfaction**, so Joan should do better on both."
+  },
+  {
+   "id": "tb8-q083",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q83"
+   },
+   "prompt": "Research on mentoring has found that",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the psychosocial function is more strongly related to positive attitudes towards one's career"
+    },
+    {
+     "id": "b",
+     "text": "the psychosocial function is more strongly related to positive attitudes towards one's job"
+    },
+    {
+     "id": "c",
+     "text": "the career function is more strongly related to satisfaction with the mentoring relationship"
+    },
+    {
+     "id": "d",
+     "text": "the psychosocial function is more strongly related to satisfaction with the mentoring relationship"
+    },
+    {
+     "id": "e",
+     "text": "the career function is more strongly related to positive attitudes towards one's job"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The psychosocial function is more strongly tied to **satisfaction with the mentoring relationship**, while the career function is tied to compensation and advancement."
+  },
+  {
+   "id": "tb8-q084",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q84"
+   },
+   "prompt": "Research on mentoring has found that",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the career function is more strongly related to compensation and the psychosocial function is more strongly related to advancement"
+    },
+    {
+     "id": "b",
+     "text": "the career function is more strongly related to compensation and advancement"
+    },
+    {
+     "id": "c",
+     "text": "the psychosocial function is more strongly related compensation and advancement"
+    },
+    {
+     "id": "d",
+     "text": "the career function is more strongly related to advancement and the psychosocial function is more strongly related to compensation"
+    },
+    {
+     "id": "e",
+     "text": "the psychosocial and career functions are similarly related to compensation and advancement"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The **career function** is more strongly related to compensation and advancement than the psychosocial function."
+  },
+  {
+   "id": "tb8-q085",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Formal Mentoring Programs",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q85"
+   },
+   "prompt": "Formal mentoring programs are most effective when",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the mentor and organization determine the matching process"
+    },
+    {
+     "id": "b",
+     "text": "the mentor has input into the matching process"
+    },
+    {
+     "id": "c",
+     "text": "the mentor and protege have input into the matching process"
+    },
+    {
+     "id": "d",
+     "text": "the protege has input into the matching process"
+    },
+    {
+     "id": "e",
+     "text": "the organization determines the matching process"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Formal programs work best when **both mentor and protege have input** into matching, and when they receive prior training."
+  },
+  {
+   "id": "tb8-q086",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Top Management and Culture",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q86"
+   },
+   "prompt": "Top management strongly shapes the organization's culture.",
+   "tags": [
+    "§8.6",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Most experts agree top management strongly shapes culture, as culture tends to follow what leaders pay attention to."
+  },
+  {
+   "id": "tb8-q087",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Formal Mentoring Programs",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q87"
+   },
+   "prompt": "Formal mentoring programs are most effective when the organization determines the matching process.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Programs work best when the mentor and protege have input into matching, not when the organization decides alone."
+  },
+  {
+   "id": "tb8-q088",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Race and Mentoring",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q88"
+   },
+   "prompt": "Cross-race mentoring relationships focus on the psychosocial function of mentoring.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Cross-race relationships emphasize career functions and offer fewer psychosocial functions."
+  },
+  {
+   "id": "tb8-q089",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q89"
+   },
+   "prompt": "Mentoring tends to be more strongly related to objective career outcomes than to subjective outcomes.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Mentoring relates more strongly to subjective outcomes (satisfaction, commitment) than to objective ones such as pay and promotions."
+  },
+  {
+   "id": "tb8-q090",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q90"
+   },
+   "prompt": "The psychosocial function of mentoring is more strongly related to satisfaction with the mentoring relationship than the career function.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** The psychosocial function is more strongly tied to satisfaction with the relationship; the career function is tied to compensation and advancement."
+  },
+  {
+   "id": "tb8-q091",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q91"
+   },
+   "prompt": "The psychosocial function of mentoring is more strongly related to compensation and advancement than the career function.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** It is the **career** function that is more strongly related to compensation and advancement."
+  },
+  {
+   "id": "tb8-q092",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q92"
+   },
+   "prompt": "Both the psychosocial and career functions of mentoring are just as important in generating positive attitudes towards one's job and career.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Both functions are equally important in generating positive job and career attitudes."
+  },
+  {
+   "id": "tb8-q093",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Individualized Tactics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q93"
+   },
+   "prompt": "Individualized tactics are especially effective in inducing uniform behaviour.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Institutionalized tactics induce uniform behaviour; individualized ones reduce uniformity."
+  },
+  {
+   "id": "tb8-q094",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Tactic Categories",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q94"
+   },
+   "prompt": "Content tactics have been found to be the most strongly related to socialization outcomes.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** The **social** tactics, not content tactics, are most strongly related to socialization outcomes."
+  },
+  {
+   "id": "tb8-q095",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Investiture and Divestiture",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q95"
+   },
+   "prompt": "Organizations that carefully select new members for certain attributes and characteristics are more likely to use the divestiture tactic than the investiture tactic.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Organizations that carefully select for certain attributes tend to use **investiture**, which affirms the newcomer's identity."
+  },
+  {
+   "id": "tb8-q096",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Realistic Job Previews",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q96"
+   },
+   "prompt": "Evidence shows that realistic job previews are effective in reducing inflated expectations and turnover but not for improving job performance.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Evidence shows realistic previews reduce inflated expectations and turnover **and** improve job performance."
+  },
+  {
+   "id": "tb8-q097",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Psychological Contract Breach",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q97"
+   },
+   "prompt": "Psychological contract breach is a common occurrence.",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Breach is described as a common occurrence; one study found 55 percent of MBA graduates reported a broken contract."
+  },
+  {
+   "id": "tb8-q098",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Top Management and Culture",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q98"
+   },
+   "prompt": "The culture of IBM became more people-friendly as a result of the CEO.",
+   "tags": [
+    "§8.6",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Under CEO Louis Gerstner, IBM's culture became more people-friendly, valuing diversity and individual contributions."
+  },
+  {
+   "id": "tb8-q099",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Organizational Stories",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q99"
+   },
+   "prompt": "Organizational stories often have a good version in which things turn out well and a bad version in which things go sour.",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Stories often have a good version where things turn out well and a bad version where they go sour."
+  },
+  {
+   "id": "tb8-q100",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Unrealistic Expectations",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q100"
+   },
+   "prompt": "Inflated positive expectations are common among people before they begin a new job.",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Newcomers' expectations are often inaccurate and unrealistically high, which sets up reality shock."
+  },
+  {
+   "id": "tb8-q101",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Collective Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q101"
+   },
+   "prompt": "The Canadian Armed Forces relies heavily upon collective socialization to break in new soldiers.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Military recruits are socialized in groups, as in boot camp, which is a collective tactic."
+  },
+  {
+   "id": "tb8-q102",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Stages of Socialization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q102"
+   },
+   "prompt": "The following socialization sequence is portrayed in the text: Anticipatory socialization -> Role management -> encounter.",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** The order is anticipatory socialization, **encounter**, then role management."
+  },
+  {
+   "id": "tb8-q103",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Divestiture and Debasement",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q103"
+   },
+   "prompt": "An example of debasement would be giving a new recruit a challenging task in his area of expertise.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Debasement humbles newcomers; giving them a challenging task in their area of expertise does not."
+  },
+  {
+   "id": "tb8-q104",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Institutionalized Tactics",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 8 · Q104"
+   },
+   "prompt": "Individualized socialization is always followed up by some institutionalized socialization.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** The reverse is stated: **institutionalized** socialization is followed by some individualized socialization once the person joins the work unit."
+  },
+  {
+   "id": "tb8-q105",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Strong Culture Liabilities",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q105"
+   },
+   "prompt": "Strong cultures consistently lead to organizational effectiveness.",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Strong cultures carry liabilities (resistance to change, culture clash, pathology), so they do not consistently produce effectiveness."
+  },
+  {
+   "id": "tb8-q106",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Organizational Stories",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q106"
+   },
+   "prompt": "Research shows that stories and folklore about particular organizations are unique and that they reveal few common themes across organizations.",
+   "tags": [
+    "§8.7",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Stories reflect uniqueness but share a few common themes across organizations."
+  },
+  {
+   "id": "tb8-q107",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Effect Dependence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q107"
+   },
+   "prompt": "Bob is very afraid that his boss will fire him. This is an example of effect dependence.",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Fear of being fired is about punishments controlled by others, which is effect dependence."
+  },
+  {
+   "id": "tb8-q108",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Internalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q108"
+   },
+   "prompt": "Internalization is a stronger and deeper motive for conformity to organizational norms than is identification.",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Internalization, true acceptance of the underlying values, is deeper than identification or compliance."
+  },
+  {
+   "id": "tb8-q109",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Compliance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q109"
+   },
+   "prompt": "Compliance with organizational norms and goals is clear evidence that these norms and goals have been internalized.",
+   "tags": [
+    "§8.1",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Complying people adjust behaviour for rewards or to avoid punishment without accepting the underlying beliefs."
+  },
+  {
+   "id": "tb8-q110",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Realistic Job Previews",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q110"
+   },
+   "prompt": "Providing realistic job previews can help prevent psychological contract violations.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** There is some evidence that realistic previews help prevent perceptions of psychological contract breach."
+  },
+  {
+   "id": "tb8-q111",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Orientation Programs",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q111"
+   },
+   "prompt": "Most orientation programs take place during the first day of entry and last one to two days.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Most orientation programs occur in the first week and last from one day to one week."
+  },
+  {
+   "id": "tb8-q112",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Orientation Programs",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q112"
+   },
+   "prompt": "One of the purposes of employee orientation programs is to teach newcomers how to cope with stressful work situations.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Orientation also conveys the psychological contract and teaches newcomers to cope with stressful work situations."
+  },
+  {
+   "id": "tb8-q113",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Socialization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q113"
+   },
+   "prompt": "Socialization is the process by which people learn the norms and roles necessary to function in a group or organization.",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Socialization is the process of learning the attitudes, knowledge and behaviours needed to function in a group or organization."
+  },
+  {
+   "id": "tb8-q114",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Divestiture and Debasement",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q114"
+   },
+   "prompt": "Investiture tactics are also known as debasement and hazing.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** It is **divestiture** that is also called debasement; investiture affirms the newcomer."
+  },
+  {
+   "id": "tb8-q115",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Collective Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q115"
+   },
+   "prompt": "In collective socialization, one's peers are especially important sources of information.",
+   "tags": [
+    "§8.4",
+    "wk8",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Collective socialization has newcomers going through the same experiences together, so peers are a natural information source.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the claim that peers are an especially important information source under collective socialization."
+  },
+  {
+   "id": "tb8-q116",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Strong Culture Liabilities",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q116"
+   },
+   "prompt": "Strong cultures consistently promote organizational effectiveness.",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Strong cultures can promote effectiveness but not consistently; they can also hinder change or become pathological."
+  },
+  {
+   "id": "tb8-q117",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Unrealistic Expectations",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q117"
+   },
+   "prompt": "When people join organizations, they usually have unrealistically low expectations about what the organization will be like.",
+   "tags": [
+    "§8.3",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Expectations are typically unrealistically **high**, not low."
+  },
+  {
+   "id": "tb8-q118",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Anticipatory Socialization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q118"
+   },
+   "prompt": "Anticipatory socialization occurs before a person actually joins an organization.",
+   "tags": [
+    "§8.2",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Anticipatory socialization occurs before the person formally joins the organization."
+  },
+  {
+   "id": "tb8-q119",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Realistic Job Previews",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 8 · Q119"
+   },
+   "prompt": "Realistic job previews are used during the role management stage of socialization.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Previews are used in recruitment, at the anticipatory stage, not role management."
+  },
+  {
+   "id": "tb8-q120",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Divestiture and Debasement",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q120"
+   },
+   "prompt": "Debasement is an aspect of socialization that may prove unpleasant or embarrassing to the person being socialized.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Debasement is designed to humble newcomers and can be unpleasant or embarrassing."
+  },
+  {
+   "id": "tb8-q121",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Formal Mentoring Programs",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q121"
+   },
+   "prompt": "Although mentoring is often an informal process, some organizations have developed formal mentoring programs.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Mentoring has often been informal, but formal organization-sponsored programs are increasingly popular."
+  },
+  {
+   "id": "tb8-q122",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Mentoring Research",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q122"
+   },
+   "prompt": "Having a mentor contributes to individual career success.",
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Mentored people have higher objective and subjective career outcomes."
+  },
+  {
+   "id": "tb8-q123",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Strong Culture Liabilities",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q123"
+   },
+   "prompt": "Strong cultures are always good for the organization.",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "answer": false,
+   "explanation": "**False.** Strong cultures can be liabilities, so they are not always good."
+  },
+  {
+   "id": "tb8-q124",
+   "type": "tf",
+   "unit": 8,
+   "topic": "Subcultures",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 8 · Q124"
+   },
+   "prompt": "An organization can have more than one culture.",
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "answer": true,
+   "explanation": "**True.** Organizations can have several cultures, such as subcultures by department or occupation."
+  }
+ ]
+}

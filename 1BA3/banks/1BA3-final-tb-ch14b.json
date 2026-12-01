@@ -1,0 +1,3605 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch14b",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 14 (Environment & Strategy)",
+ "description": "Johns & Saks chapter test bank (Environment, Strategy, and Structure: the old test bank's Environment, Strategy, and Technology chapter): multiple-choice and true/false items, each key re-checked against the 13th-edition text.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 14,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb14e-q001",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Open Systems",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q1"
+   },
+   "prompt": "By definition, open systems",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "provide an open forum for interest groups."
+    },
+    {
+     "id": "b",
+     "text": "provide easy information access to outsiders."
+    },
+    {
+     "id": "c",
+     "text": "have no barriers against membership."
+    },
+    {
+     "id": "d",
+     "text": "interact with their environments."
+    },
+    {
+     "id": "e",
+     "text": "All of the above."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "Open systems take inputs from the **external environment**, transform them and return outputs, so by definition they interact with their environments. The other options describe openness of membership or access, which is not what the term means."
+  },
+  {
+   "id": "tb14e-q002",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Environmental Components",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q2"
+   },
+   "prompt": "A regulatory agency is most likely a part of which environmental component faced by a business firm?",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Supplier component"
+    },
+    {
+     "id": "b",
+     "text": "Social/political component"
+    },
+    {
+     "id": "c",
+     "text": "Competitor component"
+    },
+    {
+     "id": "d",
+     "text": "Technological component"
+    },
+    {
+     "id": "e",
+     "text": "Customer component"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Laws and regulations come from public attitudes expressed through politics, so a regulatory agency belongs to the **social/political** component."
+  },
+  {
+   "id": "tb14e-q003",
+   "type": "mc",
+   "unit": 14,
+   "topic": "External Environment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q3"
+   },
+   "prompt": "Which of the following statements concerning the external environment is true?",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Different parts of an organization will often be concerned with different components of its environment."
+    },
+    {
+     "id": "b",
+     "text": "Different interest groups seldom make conflicting demands on organizations."
+    },
+    {
+     "id": "c",
+     "text": "Different interest groups use identical criteria to evaluate organizational effectiveness."
+    },
+    {
+     "id": "d",
+     "text": "The smaller an organization, the more control it is likely to have over its environment."
+    },
+    {
+     "id": "e",
+     "text": "Customers, suppliers and employees are all components of an organization's external environment."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Different parts of an organization attend to different environmental components, e.g. marketing watches customers while legal watches regulation. Interest groups often make conflicting demands and judge effectiveness by different criteria, and employees are inside the organization, not part of its external environment."
+  },
+  {
+   "id": "tb14e-q004",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Computer-Aided Design",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q4"
+   },
+   "prompt": "The organization that has adopted CAD",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "relies extensively upon a mediating technology."
+    },
+    {
+     "id": "b",
+     "text": "uses advanced accounting principles to aid management decisions."
+    },
+    {
+     "id": "c",
+     "text": "effectively maintains the traditional role differences between designers, engineers and drawing technicians."
+    },
+    {
+     "id": "d",
+     "text": "is vertically integrated."
+    },
+    {
+     "id": "e",
+     "text": "makes extensive use of computers in designing its products."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**CAD** means computer-aided design, so the organization makes extensive use of computers in designing its products. It says nothing about accounting methods or role differences.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q005",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Interest Groups",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q5"
+   },
+   "prompt": "As defined and described in the text, interest groups do not",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "have some vested interest in how an organization is managed."
+    },
+    {
+     "id": "b",
+     "text": "exist within an organization's environment."
+    },
+    {
+     "id": "c",
+     "text": "have different criteria for evaluating organizational effectiveness."
+    },
+    {
+     "id": "d",
+     "text": "exist within an organization."
+    },
+    {
+     "id": "e",
+     "text": "make competing demands on an organization."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Interest groups** are parties in the environment (other than direct competitors) with a stake in how the organization is run, so they do not exist inside the organization. They can hold different effectiveness criteria and make competing demands."
+  },
+  {
+   "id": "tb14e-q006",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Dynamic Environment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q6"
+   },
+   "prompt": "The components of a highly dynamic environment",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "contain a large number of dissimilar factors that affect an organization."
+    },
+    {
+     "id": "b",
+     "text": "remain fairly stable over time."
+    },
+    {
+     "id": "c",
+     "text": "are in a constant state of unpredictable and irregular change."
+    },
+    {
+     "id": "d",
+     "text": "are in a static state of unpredictable complexity."
+    },
+    {
+     "id": "e",
+     "text": "are in a constant state of cyclical change."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A **dynamic** environment is in constant change that is unpredictable and irregular, not cyclical. Stability over time describes a static environment, and many dissimilar factors describes a complex one."
+  },
+  {
+   "id": "tb14e-q007",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Environmental Uncertainty",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q7"
+   },
+   "prompt": "Other things equal, which of the following organizational environments is most uncertain?",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Simple and static"
+    },
+    {
+     "id": "b",
+     "text": "Complex and static"
+    },
+    {
+     "id": "c",
+     "text": "Static and dynamic"
+    },
+    {
+     "id": "d",
+     "text": "Simple and dynamic"
+    },
+    {
+     "id": "e",
+     "text": "Complex and dynamic"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Uncertainty depends on complexity and rate of change, and a **complex and dynamic** environment is the most uncertain cell. Simple and static is the least uncertain."
+  },
+  {
+   "id": "tb14e-q008",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Resource Dependence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q8"
+   },
+   "prompt": "What is the relationship between resource dependence and environmental uncertainty?",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Uncertainty causes dependence."
+    },
+    {
+     "id": "b",
+     "text": "More uncertainty is correlated with more dependence."
+    },
+    {
+     "id": "c",
+     "text": "They mean precisely the same thing."
+    },
+    {
+     "id": "d",
+     "text": "Less uncertainty is correlated with more dependence."
+    },
+    {
+     "id": "e",
+     "text": "They are fairly independent concepts."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The chapter says **resource dependence** can be fairly independent of environmental uncertainty, e.g. biotech is resource rich but uncertain, while mature small businesses are certain but dependent. So the two concepts are fairly independent, not identical or causally linked. Watch out: Week 11 slide 35 says resource dependency “is a function of environmental uncertainty”, which contradicts the text. Answer textbook-style questions with the text."
+  },
+  {
+   "id": "tb14e-q009",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organic Structures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q9"
+   },
+   "prompt": "Other factors equal, which of the following organizational characteristics suggests that an organic structure should be adopted?",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Routine technology"
+    },
+    {
+     "id": "b",
+     "text": "Uncertain environment"
+    },
+    {
+     "id": "c",
+     "text": "Undifferentiated market"
+    },
+    {
+     "id": "d",
+     "text": "Static environment"
+    },
+    {
+     "id": "e",
+     "text": "Mass technology"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Organic structures work better when the environment is **uncertain**. Routine technology and a static environment point toward mechanistic structures."
+  },
+  {
+   "id": "tb14e-q010",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Interlocking Directorates",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q10"
+   },
+   "prompt": "Which of the following is an example of a director interlock?",
+   "tags": [
+    "§14.8",
+    "wk11",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Jane is on the board of Ajax Company and her husband Sam is on the board of Acme Company."
+    },
+    {
+     "id": "b",
+     "text": "Jane is on the boards of Ajax Company and Acme Company."
+    },
+    {
+     "id": "c",
+     "text": "Jane is on the board of Ajax Company and she owns shares in Acme Company."
+    },
+    {
+     "id": "d",
+     "text": "Jane is on the board of Ajax Company and Sam is on the board of Acme Company. Ajax and Acme are in the same industry."
+    },
+    {
+     "id": "e",
+     "text": "Jane and Sam are both directors of Ajax Company."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "A **director interlock** exists when one person sits on the boards of two or more organizations. Spouses on separate boards, share ownership or being in the same industry do not create one. Lecture content: Week 11 slide 40 lists interlocking directorates among the strategies for managing environmental dependencies. The 13th-edition chapter text no longer covers them."
+  },
+  {
+   "id": "tb14e-q011",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Interlocking Directorates",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q11"
+   },
+   "prompt": "I'm on the board of directors of Vulcan Inc., and you are on the board of directors of Zeus Ltd. What are the minimum conditions to claim that an interlock of directors exists here?",
+   "tags": [
+    "§14.8",
+    "wk11",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Vulcan and Zeus are in the same industry."
+    },
+    {
+     "id": "b",
+     "text": "You are also on the Vulcan board, and I am also on the Zeus board."
+    },
+    {
+     "id": "c",
+     "text": "You also own shares in Vulcan Inc."
+    },
+    {
+     "id": "d",
+     "text": "You are also on the Vulcan board."
+    },
+    {
+     "id": "e",
+     "text": "You and I are very good friends."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The minimum condition for an **interlock** is a shared director linking two boards, here you also sitting on the Vulcan board. Same industry, share ownership or friendship are not required. Lecture content: Week 11 slide 40 lists interlocking directorates among the strategies for managing environmental dependencies. The 13th-edition chapter text no longer covers them."
+  },
+  {
+   "id": "tb14e-q012",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Vertical Integration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q12"
+   },
+   "prompt": "Which of the following is an example of vertical integration?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A hotel chain adds a level to its organizational structure."
+    },
+    {
+     "id": "b",
+     "text": "A diamond mine starts to market diamond rings."
+    },
+    {
+     "id": "c",
+     "text": "A diamond mine improves its labour/management relations."
+    },
+    {
+     "id": "d",
+     "text": "A hotel chain buys a diamond mine."
+    },
+    {
+     "id": "e",
+     "text": "A hotel chain restructures so that its regional managers now report to the director of operations."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Vertical integration** is taking control of sources of supply or distribution, so a mine marketing its own rings fits. Buying an unrelated firm or changing the hierarchy does not."
+  },
+  {
+   "id": "tb14e-q013",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Technology and Structure",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q13"
+   },
+   "prompt": "Theoretically, which combination of technological characteristics requires the most organic structure?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Nonroutine; low interdependence"
+    },
+    {
+     "id": "b",
+     "text": "Nonroutine; high interdependence"
+    },
+    {
+     "id": "c",
+     "text": "Routine; high interdependence"
+    },
+    {
+     "id": "d",
+     "text": "Routine; mediating"
+    },
+    {
+     "id": "e",
+     "text": "Routine; low interdependence"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The most organic structure fits technology that is **nonroutine** and highly interdependent, because the work needs constant mutual adjustment. Routine or low-interdependence work can be handled mechanistically.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: technology routineness (exceptions and problem analyzability) and its link to structure beyond the general routine-technology/mechanistic idea."
+  },
+  {
+   "id": "tb14e-q014",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Technological Interdependence",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q14"
+   },
+   "prompt": "Which form of technological interdependence poses the greatest coordination, communication, and decision-making problems?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Sequential"
+    },
+    {
+     "id": "b",
+     "text": "Low"
+    },
+    {
+     "id": "c",
+     "text": "Pooled"
+    },
+    {
+     "id": "d",
+     "text": "Vertical"
+    },
+    {
+     "id": "e",
+     "text": "Reciprocal"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Reciprocal** interdependence has units feeding work back and forth, so it demands the most coordination and joint decision making. Pooled and sequential forms need less.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q015",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Intensive Technology",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q15"
+   },
+   "prompt": "Which technology poses the greatest problems of coordination, communication, and decision-making?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Vertical"
+    },
+    {
+     "id": "b",
+     "text": "Intensive"
+    },
+    {
+     "id": "c",
+     "text": "Mass"
+    },
+    {
+     "id": "d",
+     "text": "Long-linked"
+    },
+    {
+     "id": "e",
+     "text": "Mediating"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Intensive** technology brings varied expertise to bear on a problem with reciprocal interdependence, creating the heaviest coordination demands. Mass and long-linked technologies are sequential and more routine.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q016",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mass Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q16"
+   },
+   "prompt": "Which technology will perform best under a mechanistic structure?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Mass"
+    },
+    {
+     "id": "b",
+     "text": "Intensive"
+    },
+    {
+     "id": "c",
+     "text": "Process"
+    },
+    {
+     "id": "d",
+     "text": "Unit"
+    },
+    {
+     "id": "e",
+     "text": "Nonroutine"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Mass** (assembly-line) production is routine and standardized, so it performs best under a mechanistic structure. Unit and process technologies were found to need organic structures.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q017",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategy Formulation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q17"
+   },
+   "prompt": "Strategy formulation follows directly from",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "organizational effectiveness."
+    },
+    {
+     "id": "b",
+     "text": "the objective environment."
+    },
+    {
+     "id": "c",
+     "text": "the perceived environment."
+    },
+    {
+     "id": "d",
+     "text": "strategy implementation."
+    },
+    {
+     "id": "e",
+     "text": "managerial experience and personality."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Executives respond to what they perceive, so strategy formulation follows from the **perceived environment**. The objective environment reaches strategy only after being filtered through perception."
+  },
+  {
+   "id": "tb14e-q018",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategy Implementation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q18"
+   },
+   "prompt": "In the text, organizational structure, degree of vertical integration, and the composition of a board of directors were examples of",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "strategy implementation."
+    },
+    {
+     "id": "b",
+     "text": "strategy formulation."
+    },
+    {
+     "id": "c",
+     "text": "organizational effectiveness."
+    },
+    {
+     "id": "d",
+     "text": "the perceived organizational environment."
+    },
+    {
+     "id": "e",
+     "text": "the objective organizational environment."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Structure, vertical integration and similar responses are ways of carrying out a chosen strategy, so they are examples of **strategy implementation**, not formulation."
+  },
+  {
+   "id": "tb14e-q019",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mergers and Acquisitions",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q19"
+   },
+   "prompt": "What strategic reason might prompt an organization in one industry to acquire a firm in a completely different industry?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "To reduce differentiation"
+    },
+    {
+     "id": "b",
+     "text": "To reduce competition"
+    },
+    {
+     "id": "c",
+     "text": "To obtain a flatter structure"
+    },
+    {
+     "id": "d",
+     "text": "To reduce resource dependence"
+    },
+    {
+     "id": "e",
+     "text": "To increase environmental uncertainty"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Buying a firm in a different industry (diversification) creates a portfolio so the organization is less dependent on any one part of the environment, i.e. it reduces **resource dependence**. Same-industry deals are the ones aimed at competition."
+  },
+  {
+   "id": "tb14e-q020",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Vertical Integration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q20"
+   },
+   "prompt": "Which of the following is an example of vertical integration?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A steel company removes two levels from its organizational hierarchy."
+    },
+    {
+     "id": "b",
+     "text": "Two banks agree to merge."
+    },
+    {
+     "id": "c",
+     "text": "Zeke is on the boards of directors of an oil exploration company and a gasoline retailer."
+    },
+    {
+     "id": "d",
+     "text": "An automobile company introduces computer aided design."
+    },
+    {
+     "id": "e",
+     "text": "A newsprint manufacturer owns a forestry company."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "A newsprint maker owning a forestry company is **vertical integration**, taking control of a source of supply. Removing levels, merging banks or adopting CAD are different things."
+  },
+  {
+   "id": "tb14e-q021",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Environment and Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q21"
+   },
+   "prompt": "The Lawrence and Lorsch study is important because",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "it demonstrated how structure generally determines strategy."
+    },
+    {
+     "id": "b",
+     "text": "it proved that organic structures are superior to mechanistic structures."
+    },
+    {
+     "id": "c",
+     "text": "it demonstrated a close connection between environment, structure, and effectiveness."
+    },
+    {
+     "id": "d",
+     "text": "it proved that mechanistic structures are superior to organic structures."
+    },
+    {
+     "id": "e",
+     "text": "it demonstrated a close connection between human relations and physical technology."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The study's importance was linking **environment, structure and effectiveness**: fit between them mattered, and neither structure type was best in every setting.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Lawrence and Lorsch container/plastics firm study (it appears only in an exhibit source note)."
+  },
+  {
+   "id": "tb14e-q022",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Environment and Structure",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q22"
+   },
+   "prompt": "In the Lawrence and Lorsch study, the most successful container manufacturing firms adopted mechanistic structures because",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "they faced a fairly certain environment and were highly undifferentiated."
+    },
+    {
+     "id": "b",
+     "text": "decision-making power was already decentralized to be where the appropriate knowledge existed."
+    },
+    {
+     "id": "c",
+     "text": "their managers felt that this was the most sensible way to deal with an uncertain environment and high differentiation."
+    },
+    {
+     "id": "d",
+     "text": "organic structures were too costly to implement."
+    },
+    {
+     "id": "e",
+     "text": "they utilized nonroutine and intensive technologies."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Successful container firms faced a fairly certain environment with little differentiation, so a **mechanistic** structure suited them. The plastics firms faced uncertainty and needed more organic structures.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Lawrence and Lorsch container/plastics firm study (it appears only in an exhibit source note)."
+  },
+  {
+   "id": "tb14e-q023",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategic Alliances",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q23"
+   },
+   "prompt": "Which of the following would not be classed as a strategic alliance?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Company A buys company B."
+    },
+    {
+     "id": "b",
+     "text": "Company A engages in a joint venture with company B."
+    },
+    {
+     "id": "c",
+     "text": "Company A enters into a close arrangement with its unique supplier, company B."
+    },
+    {
+     "id": "d",
+     "text": "Company A enters into a research consortium with company B."
+    },
+    {
+     "id": "e",
+     "text": "Company A enters into a close arrangement with the union representing its workers."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A **strategic alliance** is a cooperative relationship between legally separate organizations, each keeping its own identity. An acquisition merges ownership, so it is not an alliance."
+  },
+  {
+   "id": "tb14e-q024",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategic Alliances",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q24"
+   },
+   "prompt": "By definition, a strategic alliance would not occur between",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a company and a union."
+    },
+    {
+     "id": "b",
+     "text": "two departments in the same company."
+    },
+    {
+     "id": "c",
+     "text": "a company and one of its suppliers."
+    },
+    {
+     "id": "d",
+     "text": "two competing organizations."
+    },
+    {
+     "id": "e",
+     "text": "three companies who combine efforts to support common research goals."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Alliances are between legally separate organizations, so two departments inside one company cannot form a **strategic alliance**. Alliances with unions, suppliers and competitors are all described."
+  },
+  {
+   "id": "tb14e-q025",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Vertical Integration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q25"
+   },
+   "prompt": "A jewelry company buys a gold mine. This is an example of",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "interlocking interdependence."
+    },
+    {
+     "id": "b",
+     "text": "vertical integration."
+    },
+    {
+     "id": "c",
+     "text": "pooled interdependence."
+    },
+    {
+     "id": "d",
+     "text": "a strategic alliance."
+    },
+    {
+     "id": "e",
+     "text": "reciprocal interdependence."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A jewelry company buying a gold mine is taking control of its supply, which is **vertical integration**."
+  },
+  {
+   "id": "tb14e-q026",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategic Alliances",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q26"
+   },
+   "prompt": "Which of the following is an example of a strategic alliance?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Bloggs Corporation and Sigma Limited join an R&D consortium."
+    },
+    {
+     "id": "b",
+     "text": "Bloggs Corporation merges with Sigma Limited."
+    },
+    {
+     "id": "c",
+     "text": "Bloggs Corporation acquires Sigma Limited."
+    },
+    {
+     "id": "d",
+     "text": "Bloggs Corporation vertically integrates."
+    },
+    {
+     "id": "e",
+     "text": "Bloggs Corporation and Sigma Limited have interlocking directorates."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A joint **R&D consortium** is a standard alliance between competitors. Mergers and acquisitions combine ownership, so they are not alliances."
+  },
+  {
+   "id": "tb14e-q027",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Engineering Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q27"
+   },
+   "prompt": "Which of the following technologies is characterized by many exceptions which are easy to analyze?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Craft technology"
+    },
+    {
+     "id": "b",
+     "text": "Intensive"
+    },
+    {
+     "id": "c",
+     "text": "Routine technology"
+    },
+    {
+     "id": "d",
+     "text": "Engineering technology"
+    },
+    {
+     "id": "e",
+     "text": "Nonroutine technology"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Engineering** technology has many exceptions, but they can be analyzed with established methods. Craft work has few exceptions that are hard to analyze, and nonroutine work has many that are hard to analyze.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Perrow's craft/engineering/routine/nonroutine technology classification."
+  },
+  {
+   "id": "tb14e-q028",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Technology Types",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q28"
+   },
+   "prompt": "Which of the following statements concerning technologies is false?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Craft technologies typically deal with fairly standard inputs and outputs."
+    },
+    {
+     "id": "b",
+     "text": "Technology becomes less routine as exceptions increase."
+    },
+    {
+     "id": "c",
+     "text": "Technology becomes less routine as problems become more difficult to analyze."
+    },
+    {
+     "id": "d",
+     "text": "Intensive technologies operate under reciprocal interdependence."
+    },
+    {
+     "id": "e",
+     "text": "An assembly line operation is an example of engineering technology."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "An assembly line is routine, standardized work (mass technology), not **engineering** technology, so that statement is the false one. The rest correctly describe routineness and intensive technology.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Perrow's craft/engineering/routine/nonroutine technology classification."
+  },
+  {
+   "id": "tb14e-q029",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Pooled Interdependence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q29"
+   },
+   "prompt": "Which is the best example of pooled interdependence?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A surgical team"
+    },
+    {
+     "id": "b",
+     "text": "An assembly line"
+    },
+    {
+     "id": "c",
+     "text": "An insurance claims department"
+    },
+    {
+     "id": "d",
+     "text": "A taxi company"
+    },
+    {
+     "id": "e",
+     "text": "A baseball team"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Under **pooled** interdependence units work independently and each contributes to the whole, as with a taxi company's separate cabs. A surgical team is reciprocal and an assembly line is sequential.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q030",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Process Technology",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q30"
+   },
+   "prompt": "According to Joan Woodward's findings, which technology has the smoothest production process and the most impersonal task requirements?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Mass"
+    },
+    {
+     "id": "b",
+     "text": "Mediating"
+    },
+    {
+     "id": "c",
+     "text": "Unit"
+    },
+    {
+     "id": "d",
+     "text": "Process"
+    },
+    {
+     "id": "e",
+     "text": "Nonroutine"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Process** (continuous-flow) technology, such as a refinery, has the smoothest production and most impersonal task requirements.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q031",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Woodward Technologies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q31"
+   },
+   "prompt": "According to Joan Woodward's findings, which technologies successfully rely on organic structures?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Mass and unit"
+    },
+    {
+     "id": "b",
+     "text": "Mediating and mass"
+    },
+    {
+     "id": "c",
+     "text": "Process and mass"
+    },
+    {
+     "id": "d",
+     "text": "Mediating and long-linked"
+    },
+    {
+     "id": "e",
+     "text": "Unit and process"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Woodward found successful **unit** and **process** firms used organic structures, while mass producers did best mechanistically.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q032",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Unit Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q32"
+   },
+   "prompt": "A tailor shop that sews its suits to customer specifications has which kind of technology?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Process"
+    },
+    {
+     "id": "b",
+     "text": "Mass"
+    },
+    {
+     "id": "c",
+     "text": "Long-linked"
+    },
+    {
+     "id": "d",
+     "text": "Batch"
+    },
+    {
+     "id": "e",
+     "text": "Unit"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Making items to individual customer specification is **unit** (custom) production, as in a tailor shop.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q033",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structures",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q33"
+   },
+   "prompt": "Which organization is likely to have an extremely mechanistic structure?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "One of Lawrence and Lorch's successful plastic firms."
+    },
+    {
+     "id": "b",
+     "text": "One that uses unit or process production in an uncertain environment."
+    },
+    {
+     "id": "c",
+     "text": "Ford's Oakville Assembly Complex."
+    },
+    {
+     "id": "d",
+     "text": "One that employs extensive advanced technology."
+    },
+    {
+     "id": "e",
+     "text": "A mass production firm in a very certain environment."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "A mass-production firm in a very certain environment is the best fit for an **extremely mechanistic** structure, since routine work and stability both favour it. Uncertain environments and unit or process production favour organic forms.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q034",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Information Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q34"
+   },
+   "prompt": "The \"two faces\" of advanced information technology refers to",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the idea that some people are very comfortable with technology while others don't adapt well to it."
+    },
+    {
+     "id": "b",
+     "text": "the idea that the availability of too much information can result in reduced performance."
+    },
+    {
+     "id": "c",
+     "text": "hardware and software."
+    },
+    {
+     "id": "d",
+     "text": "the idea that the same technology can have opposite effects depending upon how it is applied."
+    },
+    {
+     "id": "e",
+     "text": "manufacturing technology and office technology."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The **two faces** of advanced information technology means the same technology can have opposite effects depending on how it is applied.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q035",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Sequential Interdependence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q35"
+   },
+   "prompt": "Which is the best example of sequential interdependence?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The ties between branch outlets of a retail store"
+    },
+    {
+     "id": "b",
+     "text": "A hockey team"
+    },
+    {
+     "id": "c",
+     "text": "The ties between branches offices of a bank"
+    },
+    {
+     "id": "d",
+     "text": "Any technology that requires a highly organic structure"
+    },
+    {
+     "id": "e",
+     "text": "An automobile assembly line"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Sequential** interdependence is work passing in one direction from unit to unit, as on an automobile assembly line.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q036",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Technology and Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q36"
+   },
+   "prompt": "Other things equal, more __________ technologies call for more __________ structures.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "nonroutine; mechanistic"
+    },
+    {
+     "id": "b",
+     "text": "intensive; organic"
+    },
+    {
+     "id": "c",
+     "text": "interdependent; mechanistic"
+    },
+    {
+     "id": "d",
+     "text": "routine; organic"
+    },
+    {
+     "id": "e",
+     "text": "advanced; mechanistic"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "More **intensive** technologies, with their need for mutual adjustment, call for more organic structures.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q037",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mass Technology",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q37"
+   },
+   "prompt": "According to Joan Woodward's findings, which technologies successfully rely on mechanistic structures?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Unit"
+    },
+    {
+     "id": "b",
+     "text": "Process"
+    },
+    {
+     "id": "c",
+     "text": "Mass"
+    },
+    {
+     "id": "d",
+     "text": "Mass and process"
+    },
+    {
+     "id": "e",
+     "text": "Process and unit"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Woodward found **mass** production firms succeeded with mechanistic structures. Unit and process firms did better with organic ones.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q038",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Advanced Manufacturing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q38"
+   },
+   "prompt": "Enriched jobs and self-managed work teams are usually prescribed for __________ technology.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "advanced manufacturing"
+    },
+    {
+     "id": "b",
+     "text": "pooled"
+    },
+    {
+     "id": "c",
+     "text": "routine"
+    },
+    {
+     "id": "d",
+     "text": "mediating"
+    },
+    {
+     "id": "e",
+     "text": "mass"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Advanced manufacturing** technology was said to call for enriched jobs and self-managed teams rather than simplified routine jobs.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q039",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Establishing Legitimacy",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q39"
+   },
+   "prompt": "Copying another firm's management practices is an example of which strategic response?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Interlocking directorate"
+    },
+    {
+     "id": "b",
+     "text": "Strategic alliance"
+    },
+    {
+     "id": "c",
+     "text": "Establishment of legitimacy"
+    },
+    {
+     "id": "d",
+     "text": "Vertical integration"
+    },
+    {
+     "id": "e",
+     "text": "Acquisition"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Copying other firms' institutionalized practices is the most common way of **establishing legitimacy**, since it makes the organization look normal and proper."
+  },
+  {
+   "id": "tb14e-q040",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Information Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q40"
+   },
+   "prompt": "Advanced information technology has the capacity to __________ an organization.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "decentralize"
+    },
+    {
+     "id": "b",
+     "text": "centralize"
+    },
+    {
+     "id": "c",
+     "text": "reduce the need for integration in"
+    },
+    {
+     "id": "d",
+     "text": "centralize or decentralize"
+    },
+    {
+     "id": "e",
+     "text": "neither centralize nor decentralize"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "Advanced information technology can either **centralize or decentralize**, because it does not determine structure.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q041",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Advanced Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q41"
+   },
+   "prompt": "When properly implemented, advanced technologies often call for",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "less financial commitment."
+    },
+    {
+     "id": "b",
+     "text": "less tall structures."
+    },
+    {
+     "id": "c",
+     "text": "less enriched jobs."
+    },
+    {
+     "id": "d",
+     "text": "less teamwork."
+    },
+    {
+     "id": "e",
+     "text": "less communication."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Well-implemented advanced technology tends to allow **less tall** (flatter) structures.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q042",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Advanced Manufacturing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q42"
+   },
+   "prompt": "Which characteristic of advanced manufacturing technology permits the exploitation of short-term market niches?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Customer orientation"
+    },
+    {
+     "id": "b",
+     "text": "Job simplification"
+    },
+    {
+     "id": "c",
+     "text": "Flexibility"
+    },
+    {
+     "id": "d",
+     "text": "Reliability"
+    },
+    {
+     "id": "e",
+     "text": "Differentiated structure"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Flexibility** lets advanced manufacturing switch products quickly and so serve short-term market niches.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q043",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Advanced Office Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q43"
+   },
+   "prompt": "The application of advanced office technology is generally expected to lead to __________.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "flatter organizational structures"
+    },
+    {
+     "id": "b",
+     "text": "an increase in middle management positions"
+    },
+    {
+     "id": "c",
+     "text": "taller organizational structures"
+    },
+    {
+     "id": "d",
+     "text": "more centralized decision making"
+    },
+    {
+     "id": "e",
+     "text": "advanced manufacturing technology"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Advanced office technology was expected to lead to **flatter** structures by reducing the need for middle managers.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q044",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Perceived Environment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q44"
+   },
+   "prompt": "At what point in the relationship between the environment and strategy does managerial experience and personality play a role?",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "between perceived environment and strategy implementation"
+    },
+    {
+     "id": "b",
+     "text": "between the objective environment and the percevied environment"
+    },
+    {
+     "id": "c",
+     "text": "between strategy formulation and strategy implementation"
+    },
+    {
+     "id": "d",
+     "text": "between perceived environment and strategy formulation"
+    },
+    {
+     "id": "e",
+     "text": "between strategy implementation and organizational effectiveness"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Managers' **personality and experience** colour how they perceive the objective environment, so they act between the objective and the perceived environment."
+  },
+  {
+   "id": "tb14e-q045",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategy Formulation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q45"
+   },
+   "prompt": "What comprises the basis for strategy formulation?",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "managerial objectives"
+    },
+    {
+     "id": "b",
+     "text": "objective environment"
+    },
+    {
+     "id": "c",
+     "text": "managerial personality"
+    },
+    {
+     "id": "d",
+     "text": "managerial experience"
+    },
+    {
+     "id": "e",
+     "text": "perceived environment"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Strategy formulation is based on the **perceived environment**, not the objective one, because the environment's impact is filtered through managers' perceptions. Corrected against the 13th edition: The text says it is the perceived (not the objective) environment that is the basis for strategy formulation, Section 14.2."
+  },
+  {
+   "id": "tb14e-q046",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Environment and Effectiveness",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q46"
+   },
+   "prompt": "Research on the environment, structure, and effectiveness has found that",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "mature organizations and new ventures with a more mechanistic structure are most effective"
+    },
+    {
+     "id": "b",
+     "text": "mature organizations with a more organic structure and new ventures with a more mechanistic structure are most effective"
+    },
+    {
+     "id": "c",
+     "text": "mature organizations with a more organic structure and new ventures with a either a mechanistic or organic structure are most effective"
+    },
+    {
+     "id": "d",
+     "text": "mature organizations and new ventures with a more organic structure are most effective"
+    },
+    {
+     "id": "e",
+     "text": "mature organizations with a more mechanistic structure and new ventures with a more organic structure are most effective"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The older claim is that mature organizations do best with organic structures while new ventures do best with mechanistic ones. The key follows that older research, which this edition does not present.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: this item rests on content the chapter no longer includes."
+  },
+  {
+   "id": "tb14e-q047",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Vertical Integration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q47"
+   },
+   "prompt": "After graduating from university, Joan is planning to start her own business. She wants to have her own chain of coffee bars. But that's not all. She plans to import, roast, and package her own brand of coffee. What is this a good example of?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "open systems"
+    },
+    {
+     "id": "b",
+     "text": "strategy"
+    },
+    {
+     "id": "c",
+     "text": "resource dependence"
+    },
+    {
+     "id": "d",
+     "text": "vertical integration"
+    },
+    {
+     "id": "e",
+     "text": "establishing legitimacy"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Importing, roasting and packaging her own coffee means controlling both supply and processing, which is **vertical integration** (the text cites Starbucks)."
+  },
+  {
+   "id": "tb14e-q048",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Network Organizations",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q48"
+   },
+   "prompt": "A network organization is a good example of",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a strategic alliance"
+    },
+    {
+     "id": "b",
+     "text": "establishing legitimacy"
+    },
+    {
+     "id": "c",
+     "text": "vertical integration"
+    },
+    {
+     "id": "d",
+     "text": "interlocking directorate"
+    },
+    {
+     "id": "e",
+     "text": "a merger or acquisition"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The text calls network organizations one form of **strategic alliance**, since the partners are legally separate but cooperate."
+  },
+  {
+   "id": "tb14e-q049",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Strategic Alliances",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q49"
+   },
+   "prompt": "When are strategic alliances most successful?",
+   "tags": [
+    "§14.8",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "when the organizations in question have been involved in other strategic alliances"
+    },
+    {
+     "id": "b",
+     "text": "when they are between newly formed organizations"
+    },
+    {
+     "id": "c",
+     "text": "when there is a director of strategic alliances with his/her own staff and resources"
+    },
+    {
+     "id": "d",
+     "text": "when they are among competitors"
+    },
+    {
+     "id": "e",
+     "text": "when they are among customers and suppliers"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Success is tied to having a dedicated alliance director with staff and resources. The chapter gives no conditions for alliance success.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: this item rests on content the chapter no longer includes."
+  },
+  {
+   "id": "tb14e-q050",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Establishing Legitimacy",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q50"
+   },
+   "prompt": "What strategic response helped WestJet get off the ground in its formative year?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "vertical integration"
+    },
+    {
+     "id": "b",
+     "text": "establishing legitimacy"
+    },
+    {
+     "id": "c",
+     "text": "interlocking directorates"
+    },
+    {
+     "id": "d",
+     "text": "mergers and acquisitions"
+    },
+    {
+     "id": "e",
+     "text": "organizational structure"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "WestJet put an experienced airline entrepreneur on its board and among its investors, which is a way of **establishing legitimacy**."
+  },
+  {
+   "id": "tb14e-q051",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Establishing Legitimacy",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q51"
+   },
+   "prompt": "What is the most common way of achieving legitimacy?",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "do good deeds in the community"
+    },
+    {
+     "id": "b",
+     "text": "Engage in corporate philanthropy and various charity activities."
+    },
+    {
+     "id": "c",
+     "text": "imitate management practices that other firms have institutionalized"
+    },
+    {
+     "id": "d",
+     "text": "make very visible responses to social trends and legal legislation"
+    },
+    {
+     "id": "e",
+     "text": "association with higher status individuals or organizations"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The most common route to legitimacy is **imitating** institutionalized practices of other firms. Association with high-status parties and good deeds are the second and third ways."
+  },
+  {
+   "id": "tb14e-q052",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Perrow",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q52"
+   },
+   "prompt": "Who was interested in the routineness of the transformation task that confronts the department or organization?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Woodward"
+    },
+    {
+     "id": "b",
+     "text": "Perrow"
+    },
+    {
+     "id": "c",
+     "text": "Lawrence and Lorsch"
+    },
+    {
+     "id": "d",
+     "text": "Thompson"
+    },
+    {
+     "id": "e",
+     "text": "Thompson and Perrow"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Perrow** focused on how routine the transformation task is. Thompson dealt with how activities are linked, and Woodward with production systems.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Perrow's craft/engineering/routine/nonroutine technology classification."
+  },
+  {
+   "id": "tb14e-q053",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Thompson",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q53"
+   },
+   "prompt": "Who was interested in the way in which activities are sequenced or \"put together\" during the transformation process?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Thompson"
+    },
+    {
+     "id": "b",
+     "text": "Woodward"
+    },
+    {
+     "id": "c",
+     "text": "Woodward and Thompson"
+    },
+    {
+     "id": "d",
+     "text": "Lawrence and Lorsch"
+    },
+    {
+     "id": "e",
+     "text": "Perrow"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Thompson** classified technologies by how activities are sequenced and linked, i.e. interdependence.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q054",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Woodward",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q54"
+   },
+   "prompt": "Who conducted the most famous study of the relationship between technology and structure?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Thompson"
+    },
+    {
+     "id": "b",
+     "text": "Woodward"
+    },
+    {
+     "id": "c",
+     "text": "Lawrence and Lorsch"
+    },
+    {
+     "id": "d",
+     "text": "Perrow"
+    },
+    {
+     "id": "e",
+     "text": "Zweig and Webster"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Woodward** ran the best-known study linking production technology to structure.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q055",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Technological Routineness",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q55"
+   },
+   "prompt": "Technological routiness is a function of",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "rate of change and problems"
+    },
+    {
+     "id": "b",
+     "text": "rate of change and complexity"
+    },
+    {
+     "id": "c",
+     "text": "exceptions and interdependence"
+    },
+    {
+     "id": "d",
+     "text": "exceptions and problems"
+    },
+    {
+     "id": "e",
+     "text": "exceptions and complexity"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Routineness depends on the number of **exceptions** and how hard the **problems** are to analyze.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Perrow's craft/engineering/routine/nonroutine technology classification."
+  },
+  {
+   "id": "tb14e-q056",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Perrow Classifications",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q56"
+   },
+   "prompt": "Which is the correct ordering of Perrow's four technological classifications from most routine to least routine?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "routine, nonroutine, craft, engineering"
+    },
+    {
+     "id": "b",
+     "text": "routine, engineering, nonroutine, craft"
+    },
+    {
+     "id": "c",
+     "text": "routine, engineering, craft, nonroutine"
+    },
+    {
+     "id": "d",
+     "text": "routine, craft, engineering, nonroutine"
+    },
+    {
+     "id": "e",
+     "text": "routine, nonroutine, engineering, craft"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "From most to least routine: routine, **engineering** (many exceptions, analyzable), **craft** (few exceptions, hard to analyze), then nonroutine.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Perrow's craft/engineering/routine/nonroutine technology classification."
+  },
+  {
+   "id": "tb14e-q057",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Woodward Technologies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q57"
+   },
+   "prompt": "According to Woodward, which of the following reflects increasing smoothness of production and increasing impersonalization of task requirements?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unit, process, mass"
+    },
+    {
+     "id": "b",
+     "text": "unit, mass, process"
+    },
+    {
+     "id": "c",
+     "text": "process, unit, mass"
+    },
+    {
+     "id": "d",
+     "text": "process, mass, unit"
+    },
+    {
+     "id": "e",
+     "text": "mass, unit, process"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Smoothness of production and impersonal task requirements rise from **unit** to **mass** to **process**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q058",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Technology Typologies",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q58"
+   },
+   "prompt": "Which of the following does Woodward's mass technology incorporate aspects of?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Perrow's engineering technology and Thompson's long-linked technology"
+    },
+    {
+     "id": "b",
+     "text": "Perrow's routine technology and Thompson's mediating technology"
+    },
+    {
+     "id": "c",
+     "text": "Perrow's routine technology and Thompson's long-linked technology"
+    },
+    {
+     "id": "d",
+     "text": "Perrow's nonroutine technology and Thompson's long-linked technology"
+    },
+    {
+     "id": "e",
+     "text": "Perrow's engineering technology and Thompson's mediating technology"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Mass technology combines Perrow's **routine** work and Thompson's **long-linked** (sequential) work.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q059",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Technology Typologies",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q59"
+   },
+   "prompt": "Which of the following does Woodward's unit technology incorporate aspects of?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Perrow's craft and engineering technologies and Thompson's intensive technology"
+    },
+    {
+     "id": "b",
+     "text": "Perrow's craft technology and Thompson's intensive technology"
+    },
+    {
+     "id": "c",
+     "text": "Perrow's engineering technology and Thompson's intensive technology"
+    },
+    {
+     "id": "d",
+     "text": "Perrow's craft and engineering technologies and Thompson's long-linked technology"
+    },
+    {
+     "id": "e",
+     "text": "Perrow's craft and engineering technologies"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Unit technology spans Perrow's **craft and engineering** technologies and Thompson's **intensive** technology.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q060",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Intensive Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q60"
+   },
+   "prompt": "Mutual adjustment and an organic structure are required by",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "routine technologies"
+    },
+    {
+     "id": "b",
+     "text": "mass production"
+    },
+    {
+     "id": "c",
+     "text": "intensive technologies"
+    },
+    {
+     "id": "d",
+     "text": "long-linked technologies"
+    },
+    {
+     "id": "e",
+     "text": "mediating technologies"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Intensive** technologies need mutual adjustment among specialists, which calls for an organic structure.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q061",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Woodward Technologies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q61"
+   },
+   "prompt": "Research on Woodward's production processes found that successful firms that relied on organic structures had what kind of technology?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unit and process"
+    },
+    {
+     "id": "b",
+     "text": "unit and mass"
+    },
+    {
+     "id": "c",
+     "text": "mass"
+    },
+    {
+     "id": "d",
+     "text": "unit"
+    },
+    {
+     "id": "e",
+     "text": "process"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The successful firms with organic structures used **unit and process** technology.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q062",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Woodward Technologies",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q62"
+   },
+   "prompt": "Research on Woodward's production processes found that successful firms that relied on mechanistic structures had what kind of technology?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unit"
+    },
+    {
+     "id": "b",
+     "text": "unit and mass"
+    },
+    {
+     "id": "c",
+     "text": "mass and process"
+    },
+    {
+     "id": "d",
+     "text": "process"
+    },
+    {
+     "id": "e",
+     "text": "mass"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The successful mechanistic firms used **mass** production.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q063",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Woodward",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q63"
+   },
+   "prompt": "Whose research is considered to be a landmark in demonstrating the general proposition that structure must be tailored to the technology that the organization adopts to achieve its strategic goals?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Lawrence and Lorsch"
+    },
+    {
+     "id": "b",
+     "text": "Woodward"
+    },
+    {
+     "id": "c",
+     "text": "Perrow"
+    },
+    {
+     "id": "d",
+     "text": "Zweig and Webster"
+    },
+    {
+     "id": "e",
+     "text": "Thompson"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Woodward**'s work is the landmark showing that structure must be tailored to technology.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q064",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Woodward",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q64"
+   },
+   "prompt": "Woodward's research is considered to be a landmark in demonstrating which proposition?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "technology must be tailored to the structure the organization adopts to achieve its strategic goals"
+    },
+    {
+     "id": "b",
+     "text": "strategy must be tailored to the structure the organization adopts to achieve its technological goals"
+    },
+    {
+     "id": "c",
+     "text": "technology must be tailored to the strategy the organization adopts to achieve its structural goals"
+    },
+    {
+     "id": "d",
+     "text": "structure must be tailored to the technology the organization adopts to achieve its strategic goals"
+    },
+    {
+     "id": "e",
+     "text": "structure must be tailored to the strategy the organization adopts to achieve its technological goals"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The proposition is that **structure** must be tailored to the **technology** adopted to meet strategic goals, not the reverse.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q065",
+   "type": "mc",
+   "unit": 14,
+   "topic": "IT Flexibility",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q65"
+   },
+   "prompt": "What is the meaning of the \"flexibility\" of information technology?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "different types of technologies can be used depending on organization structure and job design"
+    },
+    {
+     "id": "b",
+     "text": "it is not deterministic of a particular organization structure or job design"
+    },
+    {
+     "id": "c",
+     "text": "it can be used for any organization structure or job design"
+    },
+    {
+     "id": "d",
+     "text": "organizations can use it for both organization structure and job design"
+    },
+    {
+     "id": "e",
+     "text": "information technology can be used for different organization structures and job designs"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "**Flexibility** means information technology does not dictate any particular organization structure or job design.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q066",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Advanced Office Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q66"
+   },
+   "prompt": "Which of the following best represents the environmental and strategic concerns that have stimulated the adoption of advanced office technology?",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "flexibility, responsiveness, improved decision making"
+    },
+    {
+     "id": "b",
+     "text": "labour saving, flexibility, improved decision making"
+    },
+    {
+     "id": "c",
+     "text": "labour saving, integration, improved decision making"
+    },
+    {
+     "id": "d",
+     "text": "labour saving, responsiveness, improved decision making"
+    },
+    {
+     "id": "e",
+     "text": "labour saving, flexibility, integration"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The concerns behind office technology were **labour saving, responsiveness and improved decision making**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q067",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Woodward Technologies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q67"
+   },
+   "prompt": "According to Joan Woodward's findings, mass technologies and process technologies operate best under organic structures while unit technologies operate best under mechanistic structures.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Woodward found the reverse: unit and process firms used organic structures and mass firms mechanistic ones.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q068",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Interlocking Directorates",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q68"
+   },
+   "prompt": "An interlocking directorate exists when one person serves on two or more boards of directors.",
+   "tags": [
+    "§14.8",
+    "wk11",
+    "lecture"
+   ],
+   "answer": true,
+   "explanation": "**True.** An interlocking directorate links organizations through a person serving on two or more boards. Lecture content: Week 11 slide 40 lists interlocking directorates among the strategies for managing environmental dependencies. The 13th-edition chapter text no longer covers them."
+  },
+  {
+   "id": "tb14e-q069",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mediating Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q69"
+   },
+   "prompt": "Mediating technologies operate under reciprocal interdependence.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Mediating technologies work under **pooled** interdependence, not reciprocal.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q070",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mass Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q70"
+   },
+   "prompt": "Mass technologies are generally sequentially interdependent.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Mass production is sequentially interdependent: work flows from one stage to the next.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q071",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Advanced Manufacturing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q71"
+   },
+   "prompt": "Advanced manufacturing technologies call for simpler jobs and taller structures.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Advanced manufacturing calls for enriched jobs and flatter structures, not simpler jobs and taller ones.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q072",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Environment and Structure",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q72"
+   },
+   "prompt": "Lawrence and Lorsch's research showed that successful container manufacturing firms had a more differentiated structure than successful plastics firms.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Plastics firms faced the more uncertain environment and were more differentiated than container firms.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Lawrence and Lorsch container/plastics firm study (it appears only in an exhibit source note)."
+  },
+  {
+   "id": "tb14e-q073",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mechanistic vs Organic",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q73"
+   },
+   "prompt": "Both uncertain environments and routine technologies call for more organic structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Uncertain environments call for organic structures, but **routine technology** points toward mechanistic ones."
+  },
+  {
+   "id": "tb14e-q074",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Thompson Interdependence",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q74"
+   },
+   "prompt": "According to James Thompson, long-linked technologies are less interdependent than intensive technologies and more interdependent than mediating technologies.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Long-linked technology is sequential, which sits between pooled (mediating) and reciprocal (intensive).",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q075",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Environmental Uncertainty",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q75"
+   },
+   "prompt": "The most uncertain environments are complex and dynamic.",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** A **complex and dynamic** environment is the most uncertain."
+  },
+  {
+   "id": "tb14e-q076",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Strategy Process",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q76"
+   },
+   "prompt": "Under normal circumstances, strategy formulation precedes strategy implementation.",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Strategy is formulated first and then **implemented** through structure and other responses."
+  },
+  {
+   "id": "tb14e-q077",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Vertical Integration",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q77"
+   },
+   "prompt": "Vertical integration refers to good communication between the levels of an organizational hierarchy.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** **Vertical integration** is formally controlling sources of supply and distribution, not communication between hierarchy levels."
+  },
+  {
+   "id": "tb14e-q078",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Strategy Implementation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q78"
+   },
+   "prompt": "Mergers and acquisitions are examples of strategy implementation.",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Mergers and acquisitions are listed among the means of **strategy implementation**."
+  },
+  {
+   "id": "tb14e-q079",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Advanced Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q79"
+   },
+   "prompt": "Advanced technologies almost always result in less enriched jobs.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Advanced technologies were said to bring more enriched jobs, not less.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q080",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Resource Dependence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q80"
+   },
+   "prompt": "Resource dependency and environmental uncertainty mean the same thing.",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** **Resource dependence** (need for inputs and outlets) and uncertainty (vague, unpredictable environment) are different concepts and can vary independently."
+  },
+  {
+   "id": "tb14e-q081",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Strategic Alliances",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q81"
+   },
+   "prompt": "A merger between two organizations is a good example of a strategic alliance.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** A merger combines two firms into one, whereas a **strategic alliance** keeps them legally separate."
+  },
+  {
+   "id": "tb14e-q082",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Long-Linked Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q82"
+   },
+   "prompt": "An assembly line is an example of long-linked technology.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** An assembly line is the classic long-linked technology: sequential steps.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q083",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Environment and Structure",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q83"
+   },
+   "prompt": "In the Lawrence and Lorsch study, successful plastics firms had adopted organic structures and successful container firms had adopted mechanistic structures.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Plastics firms (uncertain) succeeded with organic structures and container firms (certain) with mechanistic ones.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Lawrence and Lorsch container/plastics firm study (it appears only in an exhibit source note)."
+  },
+  {
+   "id": "tb14e-q084",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mergers and Acquisitions",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q84"
+   },
+   "prompt": "The acquisition of one firm by another could be an example of vertical integration but not an example of a strategic alliance.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** An acquisition can be vertical integration (e.g. buying a supplier), but alliances need legally separate organizations, so an acquisition is never an alliance."
+  },
+  {
+   "id": "tb14e-q085",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Information Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q85"
+   },
+   "prompt": "The \"two faces\" of advanced information technology refer to office technology and manufacturing technology.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** The two faces refer to the same technology having opposite effects, not to office versus manufacturing.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q086",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Advanced Office Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q86"
+   },
+   "prompt": "It is frequently proposed that advanced office technology leads to taller organizational structures.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Advanced office technology was proposed to lead to flatter, not taller, structures.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q087",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Advanced Manufacturing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q87"
+   },
+   "prompt": "It is the flexibility of advanced manufacturing technology that permits the exploitation of short term market niches.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** **Flexibility** lets firms exploit short-term market niches.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q088",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Information Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q88"
+   },
+   "prompt": "Advanced information technology can be used to either centralize or decentralize an organization.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Information technology can be used to centralize or decentralize.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q089",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Structure and Speed",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q89"
+   },
+   "prompt": "The Wimpole Corporation hopes to reduce the development time for its new products. To do this, it might consider adopting a taller, less organic structure.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Speeding development calls for a flatter, more organic structure rather than a taller, less organic one.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: this item rests on content the chapter no longer includes."
+  },
+  {
+   "id": "tb14e-q090",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Interlocking Directorates",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q90"
+   },
+   "prompt": "Horace Telfarb is on the board of directors of four corporations. This is an example of an interlocking directorate.",
+   "tags": [
+    "§14.8",
+    "wk11",
+    "lecture"
+   ],
+   "answer": true,
+   "explanation": "**True.** One person sitting on several boards is an **interlocking directorate**. Lecture content: Week 11 slide 40 lists interlocking directorates among the strategies for managing environmental dependencies. The 13th-edition chapter text no longer covers them."
+  },
+  {
+   "id": "tb14e-q091",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Intensive Technology",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 14 · Environment Q91"
+   },
+   "prompt": "According to James Thompson, intensive technologies prompt reciprocal interdependence that is best achieved with an organic structure.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Intensive technology involves reciprocal interdependence, best coordinated by organic structure and mutual adjustment.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q092",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Resource Dependence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q92"
+   },
+   "prompt": "Environmental uncertainty and resource dependence are highly correlated—the more uncertain the environment, the more the firms facing this uncertainty are resource dependent.",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** The chapter says resource dependence can be fairly independent of uncertainty, so they need not be highly correlated. Watch out: Week 11 slide 35 says resource dependency “is a function of environmental uncertainty”, which contradicts the text. Answer textbook-style questions with the text."
+  },
+  {
+   "id": "tb14e-q093",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Strategy Formulation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q93"
+   },
+   "prompt": "Strategy formulation is defined in the text as the process of adopting a particular organizational structure.",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** **Strategy formulation** is determining mission, goals and objectives and the orientation to the environment. Adopting a structure is one way of implementing strategy."
+  },
+  {
+   "id": "tb14e-q094",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Vertical Integration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q94"
+   },
+   "prompt": "A paper manufacturer owns a forestry company. This is an example of vertical integration.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** A paper maker owning a forestry company controls its supply, which is **vertical integration**."
+  },
+  {
+   "id": "tb14e-q095",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Resource Dependence",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q95"
+   },
+   "prompt": "The concept of resource dependence shows how organizations are totally at the mercy of their environments.",
+   "tags": [
+    "§14.1",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Resource dependence does not leave organizations at the mercy of their environments; they develop strategies to manage it."
+  },
+  {
+   "id": "tb14e-q096",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Perceived Environment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q96"
+   },
+   "prompt": "Much of the impact that the environment has on organizations is indirect rather than direct.",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Environmental impact is largely **indirect**, filtered through members' perceptions. Corrected against the 13th edition: The text says much of the environment's impact is indirect rather than direct, Section 14.2."
+  },
+  {
+   "id": "tb14e-q097",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Strategy Formulation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q97"
+   },
+   "prompt": "The objective environment comprises the basis for strategy formulation.",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Strategy formulation rests on the **perceived** environment, not the objective one."
+  },
+  {
+   "id": "tb14e-q098",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Strategy and Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q98"
+   },
+   "prompt": "Strategy always determines structure.",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Structure is one common implementation of strategy, but \"always\" overstates it; structure is one response among several."
+  },
+  {
+   "id": "tb14e-q099",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Strategic Alliances",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q99"
+   },
+   "prompt": "Almost all strategic alliances fail.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** The text presents properly designed alliances as risk- and uncertainty-reducing and increasingly common, not as almost always failing."
+  },
+  {
+   "id": "tb14e-q100",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Vertical Integration",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q100"
+   },
+   "prompt": "Major oil companies are highly vertically integrated.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Major oil companies handle exploration through retail themselves, a standard example of **vertical integration**."
+  },
+  {
+   "id": "tb14e-q101",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Establishing Legitimacy",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q101"
+   },
+   "prompt": "The most common way of achieving legitimacy is by association with higher status individuals or organizations.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** The most common way is imitating institutionalized practices; association with high-status parties is second."
+  },
+  {
+   "id": "tb14e-q102",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Technology Choice",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q102"
+   },
+   "prompt": "Organizations choose their technologies.",
+   "tags": [
+    "§14.2",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** Technology is part of strategy implementation, so organizations choose their technologies."
+  },
+  {
+   "id": "tb14e-q103",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Technology Differences",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q103"
+   },
+   "prompt": "Different parts of the organization rely on the same technologies.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Different subunits often use different technologies.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: this item rests on content the chapter no longer includes."
+  },
+  {
+   "id": "tb14e-q104",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Establishing Legitimacy",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q104"
+   },
+   "prompt": "The most common way of achieving legitimacy is to be seen as doing good deeds in the community.",
+   "tags": [
+    "§14.8",
+    "wk11"
+   ],
+   "answer": false,
+   "explanation": "**False.** Good deeds in the community are only the third way of gaining legitimacy."
+  },
+  {
+   "id": "tb14e-q105",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Perrow",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q105"
+   },
+   "prompt": "Thompson was interested in the routineness of the transformation task that confronts various technologies.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** It was Perrow, not Thompson, who focused on routineness.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Perrow's craft/engineering/routine/nonroutine technology classification."
+  },
+  {
+   "id": "tb14e-q106",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Woodward",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q106"
+   },
+   "prompt": "Lawrence and Lorsch conducted the most famous study on the relationship between technology and structure.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Woodward, not Lawrence and Lorsch, did the famous technology-structure study.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Woodward's unit/mass/process technology classification and its link to structure."
+  },
+  {
+   "id": "tb14e-q107",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Technological Routineness",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q107"
+   },
+   "prompt": "The technology becomes more routine as exceptions increase.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Technology becomes less routine as exceptions increase.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: technology routineness (exceptions and problem analyzability) and its link to structure beyond the general routine-technology/mechanistic idea."
+  },
+  {
+   "id": "tb14e-q108",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Technological Routineness",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q108"
+   },
+   "prompt": "The technology becomes less routine as problems become more difficult to analyze.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Harder-to-analyze problems make technology less routine.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: technology routineness (exceptions and problem analyzability) and its link to structure beyond the general routine-technology/mechanistic idea."
+  },
+  {
+   "id": "tb14e-q109",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mediating Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q109"
+   },
+   "prompt": "Mediating technologies operate under pooled interdependence.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Mediating technologies link independent clients with pooled interdependence.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q110",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Pooled Interdependence",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 14 · Environment Q110"
+   },
+   "prompt": "A taxi company is an example of pooled interdependence.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** A taxi company's cabs work independently, which is **pooled** interdependence.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q111",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mediating Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q111"
+   },
+   "prompt": "Mass production assembly lines are the classic example of mediating technologies.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Assembly lines are long-linked, not mediating, technology.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: Thompson's technology and interdependence types (long-linked, mediating, intensive; pooled, sequential, reciprocal)."
+  },
+  {
+   "id": "tb14e-q112",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Mechanistic vs Organic",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q112"
+   },
+   "prompt": "Research has supported the notion that more routine technologies adopt more mechanistic structures.",
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "answer": true,
+   "explanation": "**True.** More mechanistic structures suit a stable environment and more routine technology."
+  },
+  {
+   "id": "tb14e-q113",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Information Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q113"
+   },
+   "prompt": "Information technology determines organizational structure.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Information technology is flexible and does not determine structure.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  },
+  {
+   "id": "tb14e-q114",
+   "type": "tf",
+   "unit": 14,
+   "topic": "Information Technology",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 14 · Environment Q114"
+   },
+   "prompt": "Information technology determines job design.",
+   "tags": [
+    "§14.6",
+    "wk11",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False.** Information technology does not determine job design.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: advanced manufacturing and advanced office/information technology and their effects on structure and jobs."
+  }
+ ]
+}

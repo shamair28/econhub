@@ -1,0 +1,4082 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch9",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 9",
+ "description": "Johns & Saks chapter test bank (Leadership): multiple-choice and true/false items, each key re-checked against the 13th-edition text.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 9,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb9-q001",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leadership Traits",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q1"
+   },
+   "prompt": "Which of the following is not a trait?",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Emergent leadership"
+    },
+    {
+     "id": "b",
+     "text": "Low intelligence"
+    },
+    {
+     "id": "c",
+     "text": "Honesty"
+    },
+    {
+     "id": "d",
+     "text": "Tallness"
+    },
+    {
+     "id": "e",
+     "text": "High energy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Emergent leadership** is a way of becoming a leader, not a personal characteristic. Low intelligence, honesty, tallness and energy are all personal characteristics of the sort studied as traits."
+  },
+  {
+   "id": "tb9-q002",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leadership Traits",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q2"
+   },
+   "prompt": "Which of the following is not a trait that might be investigated in leadership studies?",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Self-confidence"
+    },
+    {
+     "id": "b",
+     "text": "Emotional stability"
+    },
+    {
+     "id": "c",
+     "text": "Leader reward behaviour"
+    },
+    {
+     "id": "d",
+     "text": "Height"
+    },
+    {
+     "id": "e",
+     "text": "Need for achievement"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Leader reward behaviour** is something a leader does, so it is a behaviour rather than a trait. Self-confidence, emotional stability, height and need for achievement are all personal characteristics."
+  },
+  {
+   "id": "tb9-q003",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Trait Research History",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q3"
+   },
+   "prompt": "When did serious scientific research on leadership traits begin?",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "During World War II"
+    },
+    {
+     "id": "b",
+     "text": "During the Great Depression"
+    },
+    {
+     "id": "c",
+     "text": "During World War I"
+    },
+    {
+     "id": "d",
+     "text": "During the Trudeau years"
+    },
+    {
+     "id": "e",
+     "text": "During the lifetime of Charles Darwin"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Serious scientific study of traits began with the search for able officers during **World War I**; it then expanded through World War II."
+  },
+  {
+   "id": "tb9-q004",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Emergent Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q4"
+   },
+   "prompt": "Who is most likely to emerge as a task leader in a newly formed group?",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The most honest person"
+    },
+    {
+     "id": "b",
+     "text": "The oldest person"
+    },
+    {
+     "id": "c",
+     "text": "The person who is most humourous"
+    },
+    {
+     "id": "d",
+     "text": "The shortest person"
+    },
+    {
+     "id": "e",
+     "text": "The person who talks the most"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "In the older treatment, the group member who **talks the most** tends to emerge as the task leader of a new group. Honesty, age, humour or height do not predict this.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text does not discuss which member emerges as the task leader (the idea survives only in lecture slides on task vs. social-emotional leaders)."
+  },
+  {
+   "id": "tb9-q005",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Task and Social-Emotional Leaders",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q5"
+   },
+   "prompt": "Boris is the task leader of a group. Which of the following situations is least likely?",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Boris doesn't get along well with the social-emotional leader of the group."
+    },
+    {
+     "id": "b",
+     "text": "Boris is very interested in accomplishing the group's assigned tasks."
+    },
+    {
+     "id": "c",
+     "text": "Boris is also the social-emotional leader of the group."
+    },
+    {
+     "id": "d",
+     "text": "Boris is the person who talks the most in the group."
+    },
+    {
+     "id": "e",
+     "text": "Boris is perceived as having expertise relevant to the group's task."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Task and social-emotional leaders usually complement each other, so a task leader who **does not get along** with the social-emotional leader is the least typical situation. The other options (task interest, talking a lot, expertise, holding both roles) fit a task leader.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text no longer covers task leaders and social-emotional leaders in emerging groups (only lecture slides mention them)."
+  },
+  {
+   "id": "tb9-q006",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Social-Emotional Leader",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q6"
+   },
+   "prompt": "Suppose we ask group members the following four questions. Which question will tell us who the social-emotional leader of the group is?",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Which group member do you like the most?"
+    },
+    {
+     "id": "b",
+     "text": "Who is the most emotional and excitable group member?"
+    },
+    {
+     "id": "c",
+     "text": "Who is the most dominant group member?"
+    },
+    {
+     "id": "d",
+     "text": "Who is the smartest group member?"
+    },
+    {
+     "id": "e",
+     "text": "Who has the most relevant expertise?"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The social-emotional leader is the member **liked the most**, the one who keeps morale up, so a liking question identifies them. Dominance and expertise point to the task leader instead.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text no longer covers identifying task vs. social-emotional leaders (only lecture slides mention them)."
+  },
+  {
+   "id": "tb9-q007",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Formal vs Informal Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q7"
+   },
+   "prompt": "Which statement about leadership is true?",
+   "tags": [
+    "§9.1",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "There is a set of leadership traits that strongly and consistently predicts leader effectiveness across a broad range of situations."
+    },
+    {
+     "id": "b",
+     "text": "Initiating structure is a leadership trait."
+    },
+    {
+     "id": "c",
+     "text": "The most effective leader will exhibit high consideration and high initiating structure in all leadership situations."
+    },
+    {
+     "id": "d",
+     "text": "Leadership can be exhibited by persons other than those formally designated as leaders by the organization."
+    },
+    {
+     "id": "e",
+     "text": "Often the quietest member of a group emerges as the leader."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Leadership can come from people without a formal title**, because any member can exert influence. No set of traits strongly predicts effectiveness everywhere, and initiating structure is a behaviour, not a trait."
+  },
+  {
+   "id": "tb9-q008",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leadership Traits",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q8"
+   },
+   "prompt": "As discussed in the text, __________ are examples of potential leadership traits.",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "directive and supportive behaviours"
+    },
+    {
+     "id": "b",
+     "text": "task leadership and social-emotional leadership"
+    },
+    {
+     "id": "c",
+     "text": "neutralizers and substitutes"
+    },
+    {
+     "id": "d",
+     "text": "dominance and intelligence"
+    },
+    {
+     "id": "e",
+     "text": "consideration and initiating structure"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Dominance and intelligence** are on the list of traits linked to leadership. Directive/supportive behaviours, consideration and initiating structure are behaviours, and task or social-emotional leadership are not traits."
+  },
+  {
+   "id": "tb9-q009",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Initiating Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q9"
+   },
+   "prompt": "A leader who stresses standard procedures, schedules the work to be done, and assigns subordinates to particular tasks is high on",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "initiating structure."
+    },
+    {
+     "id": "b",
+     "text": "task structure."
+    },
+    {
+     "id": "c",
+     "text": "consideration."
+    },
+    {
+     "id": "d",
+     "text": "leader reward behaviour."
+    },
+    {
+     "id": "e",
+     "text": "supportive behaviour."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Stressing standard procedures, scheduling and assigning tasks is **initiating structure**. Consideration is about being approachable and showing concern; task structure is a feature of the job, not the leader."
+  },
+  {
+   "id": "tb9-q010",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path-Goal Situational Factors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q10"
+   },
+   "prompt": "If Mark's job is clear and certain, a leader is most likely to increase Mark's satisfaction by",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "being high on initiating structure."
+    },
+    {
+     "id": "b",
+     "text": "being moderate on both consideration and initiating structure."
+    },
+    {
+     "id": "c",
+     "text": "not being considerate and being low on initiating structure."
+    },
+    {
+     "id": "d",
+     "text": "being considerate."
+    },
+    {
+     "id": "e",
+     "text": "being considerate and high on initiating structure."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "When the job is clear and routine, extra direction is redundant, but **considerate (supportive) behaviour** helps satisfaction in routine or dull jobs. High initiating structure would just be an unnecessary imposition."
+  },
+  {
+   "id": "tb9-q011",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Consideration and Situation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q11"
+   },
+   "prompt": "Research shows that consideration on the part of a leader",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is effective when employees are experiencing external threat or pressure."
+    },
+    {
+     "id": "b",
+     "text": "is effective when job goals and methods are very clear."
+    },
+    {
+     "id": "c",
+     "text": "is viewed as a weakness by employees."
+    },
+    {
+     "id": "d",
+     "text": "is most important when employees lack basic knowledge and skills related to the job."
+    },
+    {
+     "id": "e",
+     "text": "is most likely employed by a task-oriented leader."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Considerate or supportive behaviour pays off most in **routine, clear jobs**, where structure is redundant. It is not tied to external threat or to employees lacking skills, which call more for direction."
+  },
+  {
+   "id": "tb9-q012",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q12"
+   },
+   "prompt": "Fiedler's Contingency Theory of leadership is most clearly a",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "trait theory."
+    },
+    {
+     "id": "b",
+     "text": "theory of leadership emergence."
+    },
+    {
+     "id": "c",
+     "text": "path-goal theory."
+    },
+    {
+     "id": "d",
+     "text": "theory of participation."
+    },
+    {
+     "id": "e",
+     "text": "situational theory."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Fiedler's contingency theory is a **situational theory**: the effectiveness of a leader orientation depends on how favourable the situation is. It is not a trait theory, path-goal theory or a theory of participation."
+  },
+  {
+   "id": "tb9-q013",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q13"
+   },
+   "prompt": "The task is unstructured, the group members hate the leader, and the leader has no position power. According to Fiedler, the leader will perform best if he or she",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is charismatic."
+    },
+    {
+     "id": "b",
+     "text": "uses participation."
+    },
+    {
+     "id": "c",
+     "text": "is task-oriented."
+    },
+    {
+     "id": "d",
+     "text": "is relationship-oriented."
+    },
+    {
+     "id": "e",
+     "text": "is social-emotional."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Unstructured task, poor relations and weak power is the least favourable octant, where a **task orientation (low LPC)** works best."
+  },
+  {
+   "id": "tb9-q014",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q14"
+   },
+   "prompt": "Fiedler's Contingency Theory of leadership predicts that relationship-oriented leadership will be most effective in",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "very unfavourable situations."
+    },
+    {
+     "id": "b",
+     "text": "virtually all situations."
+    },
+    {
+     "id": "c",
+     "text": "very favourable situations."
+    },
+    {
+     "id": "d",
+     "text": "very favourable and very unfavourable situations."
+    },
+    {
+     "id": "e",
+     "text": "situations of medium favourableness."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Relationship-oriented (high LPC) leaders do best in situations of **medium favourableness**; task-oriented leaders do best at the two extremes."
+  },
+  {
+   "id": "tb9-q015",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Situational Favourableness",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q15"
+   },
+   "prompt": "According to Fiedler, the most favourable situation for leadership involves good leader-member relations, a(n) __________ task, and __________ position power.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unstructured; strong"
+    },
+    {
+     "id": "b",
+     "text": "structured; strong"
+    },
+    {
+     "id": "c",
+     "text": "structured; weak"
+    },
+    {
+     "id": "d",
+     "text": "challenging; informal"
+    },
+    {
+     "id": "e",
+     "text": "unstructured; weak"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The most favourable situation has good relations, a **structured** task and **strong** position power."
+  },
+  {
+   "id": "tb9-q016",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LPC Score",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q16"
+   },
+   "prompt": "In Fiedler's Contingency Theory of leadership, an LPC score measures",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "position power."
+    },
+    {
+     "id": "b",
+     "text": "Least Personal Charisma"
+    },
+    {
+     "id": "c",
+     "text": "task structure."
+    },
+    {
+     "id": "d",
+     "text": "type of leadership orientation."
+    },
+    {
+     "id": "e",
+     "text": "leader-member relations."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The least-preferred co-worker score measures the leader's **orientation** (relationship vs. task), not the situation. Position power, task structure and leader-member relations are the situational factors."
+  },
+  {
+   "id": "tb9-q017",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LPC Score",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q17"
+   },
+   "prompt": "Nellie is a high LPC leader. According to Fiedler's Contingency Theory of leadership, she",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is more task-oriented than relationship-oriented."
+    },
+    {
+     "id": "b",
+     "text": "has high position power and low task structure."
+    },
+    {
+     "id": "c",
+     "text": "will be most effective in very unfavourable leadership situations."
+    },
+    {
+     "id": "d",
+     "text": "will be most effective in very favourable leadership situations."
+    },
+    {
+     "id": "e",
+     "text": "is more relationship-oriented than task-oriented."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "A high LPC score means the leader describes the difficult co-worker favourably, which marks a **relationship-oriented** leader. High-LPC leaders do best in medium-favourability situations."
+  },
+  {
+   "id": "tb9-q018",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q18"
+   },
+   "prompt": "What is the \"contingency\" variable in Fiedler's Contingency Theory of leadership?",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Situational favourableness"
+    },
+    {
+     "id": "b",
+     "text": "Task structure"
+    },
+    {
+     "id": "c",
+     "text": "Leadership orientation"
+    },
+    {
+     "id": "d",
+     "text": "Consideration"
+    },
+    {
+     "id": "e",
+     "text": "Position power"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The 'contingency' part of the theory is **situational favourableness**, which determines which orientation works. Task structure and position power are only two ingredients of favourableness."
+  },
+  {
+   "id": "tb9-q019",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q19"
+   },
+   "prompt": "Imagine that a military commander who is well liked and admired by his troops is leading them on a highly structured mission. According to Fiedler's Contingency Theory",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the situation is moderately favourable for the leader."
+    },
+    {
+     "id": "b",
+     "text": "the troops will perform best if the commander is relationship-oriented (high LPC)."
+    },
+    {
+     "id": "c",
+     "text": "the troops will perform best if the commander is task-oriented (low LPC)."
+    },
+    {
+     "id": "d",
+     "text": "task and relationship orientation are irrelevant to performance in this situation."
+    },
+    {
+     "id": "e",
+     "text": "the situation is very unfavourable for the leader."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Good relations and a structured task (with a military commander's position power) make the situation **very favourable**, where a task-oriented (low LPC) leader performs best."
+  },
+  {
+   "id": "tb9-q020",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path-Goal Leader Behaviours",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q20"
+   },
+   "prompt": "Directive behaviour is essentially the same as",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "participative behaviour."
+    },
+    {
+     "id": "b",
+     "text": "social-emotional leadership."
+    },
+    {
+     "id": "c",
+     "text": "initiating structure."
+    },
+    {
+     "id": "d",
+     "text": "consideration."
+    },
+    {
+     "id": "e",
+     "text": "achievement-oriented behaviour."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "In path-goal theory, **directive behaviour** is essentially the same as initiating structure; supportive behaviour corresponds to consideration."
+  },
+  {
+   "id": "tb9-q021",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Participative Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q21"
+   },
+   "prompt": "Participation may increase the motivation of employees by",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "allowing them to decide how work goals can be accomplished."
+    },
+    {
+     "id": "b",
+     "text": "enriching their jobs."
+    },
+    {
+     "id": "c",
+     "text": "adding some variety to the job."
+    },
+    {
+     "id": "d",
+     "text": "allowing them to contribute to the establishment of work goals."
+    },
+    {
+     "id": "e",
+     "text": "all of the above."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "Participation can raise motivation by letting employees help set goals and decide how to reach them, and by adding variety and autonomy to the job, so **all of the above** apply."
+  },
+  {
+   "id": "tb9-q022",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Participation Problems",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q22"
+   },
+   "prompt": "One of the problems with participative leadership is that participation",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "tends to reduce the intrinsic motivation of subordinates."
+    },
+    {
+     "id": "b",
+     "text": "requires a great deal of time and energy on the part of the leader."
+    },
+    {
+     "id": "c",
+     "text": "decreases subordinates' acceptance of decisions."
+    },
+    {
+     "id": "d",
+     "text": "tends to reduce the quality of decision-making."
+    },
+    {
+     "id": "e",
+     "text": "results in abdication of leadership, which is almost always ineffective."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Participation uses **time and energy** because it takes specific behaviours like consulting and calling meetings. Participation is not the same as abdication, so that option is not a built-in problem."
+  },
+  {
+   "id": "tb9-q023",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path-Goal vs Fiedler",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q23"
+   },
+   "prompt": "Path-Goal Theory differs from Fiedler's Contingency Theory in that",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Path-Goal Theory has aroused much more research controversy."
+    },
+    {
+     "id": "b",
+     "text": "only Path-Goal Theory takes account of the situation."
+    },
+    {
+     "id": "c",
+     "text": "only Path-Goal Theory considers the role of leadership orientation."
+    },
+    {
+     "id": "d",
+     "text": "Path-Goal Theory is an example of the trait approach to leadership."
+    },
+    {
+     "id": "e",
+     "text": "Path-Goal Theory is concerned with the effects of specific leader behaviour."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Path-goal theory is about the effects of **specific leader behaviours** (directive, supportive, participative, achievement-oriented), whereas Fiedler works with a general leadership orientation. Both theories take the situation into account."
+  },
+  {
+   "id": "tb9-q024",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path-Goal Predictions",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q24"
+   },
+   "prompt": "According to Path-Goal Theory, which of the following statements is true?",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Frustrating, dissatisfying jobs increase employee appreciation of directive leadership."
+    },
+    {
+     "id": "b",
+     "text": "Employees who are high need achievers work best under achievement-oriented leadership."
+    },
+    {
+     "id": "c",
+     "text": "Employees who prefer being told what to do respond best to a supportive leadership style."
+    },
+    {
+     "id": "d",
+     "text": "Employees who are high need achievers work best under participative-oriented leadership."
+    },
+    {
+     "id": "e",
+     "text": "When tasks are clear and routine, directive leadership is preferred."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "High need achievers should work well under **achievement-oriented** leadership. Frustrating jobs call for supportive behaviour, and employees who like being told what to do prefer directive leadership."
+  },
+  {
+   "id": "tb9-q025",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path-Goal Theory",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q25"
+   },
+   "prompt": "According to Path-Goal Theory, employee effort can be increased by",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "always using achievement-oriented leadership."
+    },
+    {
+     "id": "b",
+     "text": "clarifying the path to valued rewards."
+    },
+    {
+     "id": "c",
+     "text": "maximizing both consideration and initiating structure."
+    },
+    {
+     "id": "d",
+     "text": "using a leadership style that increases job satisfaction."
+    },
+    {
+     "id": "e",
+     "text": "strengthening leader-member relations."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "Effort rises when the leader makes rewards depend on performance and **clarifies the path** to those rewards."
+  },
+  {
+   "id": "tb9-q026",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path-Goal Predictions",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q26"
+   },
+   "prompt": "An extremely conscientious and experienced group of labourers is doing a hot, dirty, routine task. What leadership style does House's Path-Goal Theory suggest using here?",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Task"
+    },
+    {
+     "id": "b",
+     "text": "Directive"
+    },
+    {
+     "id": "c",
+     "text": "Supportive"
+    },
+    {
+     "id": "d",
+     "text": "Achievement-oriented"
+    },
+    {
+     "id": "e",
+     "text": "Participative"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A hot, dirty, frustrating job calls for **supportive** behaviour; capable, experienced workers on a routine task would find directive behaviour unnecessary."
+  },
+  {
+   "id": "tb9-q027",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Path-Goal Situational Factors",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q27"
+   },
+   "prompt": "What are the situational factors in House's Path-Goal Theory of leadership?",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Leader-member relations, task structure and position power"
+    },
+    {
+     "id": "b",
+     "text": "Situational favourableness"
+    },
+    {
+     "id": "c",
+     "text": "Employee characteristics and environmental factors"
+    },
+    {
+     "id": "d",
+     "text": "Neutralizers and substitutes"
+    },
+    {
+     "id": "e",
+     "text": "Individualized consideration"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Path-goal theory uses two situational factors: **employee characteristics and environmental factors**. Leader-member relations, task structure and position power belong to Fiedler."
+  },
+  {
+   "id": "tb9-q028",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom-Jago Decision Styles",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q28"
+   },
+   "prompt": "For reasons that were too complicated to explain to his employees, Louis had to figure out how long it would take to write a new computer program. He asked each individually, averaged their responses, and put this figure in his report. What leadership style is this?",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "GII"
+    },
+    {
+     "id": "b",
+     "text": "AI"
+    },
+    {
+     "id": "c",
+     "text": "GI"
+    },
+    {
+     "id": "d",
+     "text": "CII"
+    },
+    {
+     "id": "e",
+     "text": "AII"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Louis collected information from each employee separately and then decided alone, without asking for their ideas on solutions. That is **AII**, not a consultative style, because the employees only supplied information."
+  },
+  {
+   "id": "tb9-q029",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom-Jago Model",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q29"
+   },
+   "prompt": "Which theory or model of leadership discussed in the text explicitly involves a decision tree?",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Fiedler's Contingency Theory"
+    },
+    {
+     "id": "b",
+     "text": "House's Path-Goal Theory"
+    },
+    {
+     "id": "c",
+     "text": "Leader Member Exchange Theory"
+    },
+    {
+     "id": "d",
+     "text": "Vroom and Jago's situational model of participation"
+    },
+    {
+     "id": "e",
+     "text": "Bass' transformational leadership model"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The **Vroom and Jago model** uses a decision tree of questions (quality requirement, commitment requirement, and so on) to prescribe the degree of participation."
+  },
+  {
+   "id": "tb9-q030",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom-Jago Decision Styles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q30"
+   },
+   "prompt": "Rod, a middle manager, has to make a decision. Decision quality and acceptance are an issue, and Rod is not an expert on this problem. However, Rod wishes to reserve the final decision for his own judgment. According to the Vroom and Jago model of participation, this is time for a(n) __________ decision strategy.",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A"
+    },
+    {
+     "id": "b",
+     "text": "E"
+    },
+    {
+     "id": "c",
+     "text": "C"
+    },
+    {
+     "id": "d",
+     "text": "G"
+    },
+    {
+     "id": "e",
+     "text": "L"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Seeking input while keeping the final decision for oneself is a **consultative (C)** strategy; group (G) would hand the decision to the group."
+  },
+  {
+   "id": "tb9-q031",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom-Jago Model",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q31"
+   },
+   "prompt": "The Vroom and Jago decision tree model of leadership",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is a trait model."
+    },
+    {
+     "id": "b",
+     "text": "uses three situation factors to determine favourableness."
+    },
+    {
+     "id": "c",
+     "text": "allows for autocratic, consultative, and group decisions."
+    },
+    {
+     "id": "d",
+     "text": "is a model of emergent leadership."
+    },
+    {
+     "id": "e",
+     "text": "always specifies using the maximum degree of participation possible."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The model allows **autocratic, consultative and group** strategies. It is a situational model that uses a series of questions, and it does not always call for maximum participation."
+  },
+  {
+   "id": "tb9-q032",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Vroom-Jago Model",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q32"
+   },
+   "prompt": "According to Vroom and Jago, the leader's goal should be to",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "make high quality, acceptable decisions without undue delay."
+    },
+    {
+     "id": "b",
+     "text": "use leader reward and punishment behaviour effectively."
+    },
+    {
+     "id": "c",
+     "text": "use persuasion and negotiation rather than formal power to achieve commitment."
+    },
+    {
+     "id": "d",
+     "text": "clarify the path to employee goal achievement."
+    },
+    {
+     "id": "e",
+     "text": "seek the best match between the leader's personality and the group."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The leader's goal is **high-quality decisions with adequate commitment and without undue delay**."
+  },
+  {
+   "id": "tb9-q033",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q33"
+   },
+   "prompt": "According to Bernard Bass's theory of transformational leadership, the distinctive qualities of transformational leaders are",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "leader reward behaviour, leader punishment behaviour, and task leadership."
+    },
+    {
+     "id": "b",
+     "text": "participation, initiating structure, and consideration."
+    },
+    {
+     "id": "c",
+     "text": "leader reward behaviour, leader punishment behaviour, and charisma."
+    },
+    {
+     "id": "d",
+     "text": "individualized consideration, inspirational motivation, charisma, and intellectual stimulation."
+    },
+    {
+     "id": "e",
+     "text": "honesty, dominance and need for achievement."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The four dimensions are **intellectual stimulation, individualized consideration, inspirational motivation and charisma**. Reward/punishment and management by exception are transactional."
+  },
+  {
+   "id": "tb9-q034",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Charisma",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q34"
+   },
+   "prompt": "What is the most important component of transformational leadership?",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Intellectual stimulation"
+    },
+    {
+     "id": "b",
+     "text": "Inspirational motivation"
+    },
+    {
+     "id": "c",
+     "text": "Individualized consideration"
+    },
+    {
+     "id": "d",
+     "text": "Charisma"
+    },
+    {
+     "id": "e",
+     "text": "Participation"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Charisma** (idealized influence) is described as by far the most important dimension of transformational leadership."
+  },
+  {
+   "id": "tb9-q035",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transactional Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q35"
+   },
+   "prompt": "An especially effective transactional leader probably",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "experiences many leadership neutralizers."
+    },
+    {
+     "id": "b",
+     "text": "rewards employees for good performance."
+    },
+    {
+     "id": "c",
+     "text": "uses leader punishment behaviour extensively."
+    },
+    {
+     "id": "d",
+     "text": "has charisma."
+    },
+    {
+     "id": "e",
+     "text": "uses intellectual stimulation extensively."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Transactional leadership is based on exchange, so an effective transactional leader **rewards good performance** (contingent reward). Charisma and intellectual stimulation are transformational."
+  },
+  {
+   "id": "tb9-q036",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational vs Transactional",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q36"
+   },
+   "prompt": "Transformational leadership is to transactional leadership as",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "charm is to charisma."
+    },
+    {
+     "id": "b",
+     "text": "low LPC is to high LPC."
+    },
+    {
+     "id": "c",
+     "text": "boss centred is to subordinate centred."
+    },
+    {
+     "id": "d",
+     "text": "change is to exchange."
+    },
+    {
+     "id": "e",
+     "text": "intelligence is to emotional intelligence."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Transformational leaders **change** followers' beliefs and attitudes; transactional leaders deal in straightforward **exchange** of rewards for performance."
+  },
+  {
+   "id": "tb9-q037",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Charisma",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q37"
+   },
+   "prompt": "Sonya needed to find a transformational leader to deal with the failing division. To shorten her search, she began by looking for someone with",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "charisma."
+    },
+    {
+     "id": "b",
+     "text": "an AI leadership style."
+    },
+    {
+     "id": "c",
+     "text": "a GII leadership style."
+    },
+    {
+     "id": "d",
+     "text": "low LPC."
+    },
+    {
+     "id": "e",
+     "text": "low initiating structure."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Charisma** is the most important component of transformational leadership, so it is the best starting point when searching for a transformational leader."
+  },
+  {
+   "id": "tb9-q038",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Charisma",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q38"
+   },
+   "prompt": "What role does charisma play in transformational leadership?",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A legal role"
+    },
+    {
+     "id": "b",
+     "text": "An intellectual role"
+    },
+    {
+     "id": "c",
+     "text": "No role"
+    },
+    {
+     "id": "d",
+     "text": "An emotional role"
+    },
+    {
+     "id": "e",
+     "text": "A task role"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Charisma supplies the **emotional** aspect of transformational leadership, as followers trust, identify with and internalize the leader's values."
+  },
+  {
+   "id": "tb9-q039",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Charismatic Leaders",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q39"
+   },
+   "prompt": "Which of the following statements about charismatic leaders is least accurate?",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "They express confidence in their follower's capabilities."
+    },
+    {
+     "id": "b",
+     "text": "They are usually good at transactional aspects of leadership as well."
+    },
+    {
+     "id": "c",
+     "text": "They can emerge in business as well as politics."
+    },
+    {
+     "id": "d",
+     "text": "They tend to lack self-confidence and dominance."
+    },
+    {
+     "id": "e",
+     "text": "Their goals often have a moral or ideological character."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Charismatic leaders are marked by **self-confidence and dominance**, so saying they lack these is the inaccurate statement. They express confidence in followers and set goals with a moral or ideological flavour."
+  },
+  {
+   "id": "tb9-q040",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Global Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q40"
+   },
+   "prompt": "Canadian companies are way ahead of most organizations in big countries like the United States when it comes to",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "global leadership."
+    },
+    {
+     "id": "b",
+     "text": "transformational leadership."
+    },
+    {
+     "id": "c",
+     "text": "ethical leadership."
+    },
+    {
+     "id": "d",
+     "text": "strategic leadership."
+    },
+    {
+     "id": "e",
+     "text": "participative leadership."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Canadian companies are said to be way ahead of those in big countries like the United States in **global leadership**, since Canadians learn early to take other perspectives."
+  },
+  {
+   "id": "tb9-q041",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Gender and Leadership Style",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q41"
+   },
+   "prompt": "Which of the following statements is the most appropriate statement concerning leadership styles?",
+   "tags": [
+    "§9.8",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Men have less freedom in choosing the leadership style appropriate to the situation."
+    },
+    {
+     "id": "b",
+     "text": "Women tend toward a more autocratic leadership style than men."
+    },
+    {
+     "id": "c",
+     "text": "Men and women rely on exactly similar leadership styles."
+    },
+    {
+     "id": "d",
+     "text": "Women tend toward a more participative leadership style than men."
+    },
+    {
+     "id": "e",
+     "text": "None of the above."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "Reviews find that women tend to be more **participative or democratic** than men. They do not find women more autocratic, and styles are not identical."
+  },
+  {
+   "id": "tb9-q042",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Gender and Leadership Style",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q42"
+   },
+   "prompt": "Research on the leadership styles of men and women has found that",
+   "tags": [
+    "§9.8",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "women leaders were more transformational than men and men engaged in more of the contingent reward behaviours of transactional leadership."
+    },
+    {
+     "id": "b",
+     "text": "men leaders were more transformational than women and women engaged in more of the contingent reward behaviours of transactional leadership."
+    },
+    {
+     "id": "c",
+     "text": "men leaders were more transformational than women and also engaged in more of the contingent reward behaviours of transactional leadership."
+    },
+    {
+     "id": "d",
+     "text": "women leaders were more transformational than men and also engaged in more of a laissez-faire style of leadership."
+    },
+    {
+     "id": "e",
+     "text": "women leaders were more transformational than men and also engaged in more of the contingent reward behaviours of transactional leadership."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Women were found to be more **transformational** and to use more contingent reward. Men engaged in more management by exception and laissez-faire leadership."
+  },
+  {
+   "id": "tb9-q043",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Developing Global Leaders",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q43"
+   },
+   "prompt": "What is the most powerful strategy for developing global leaders?",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Formal training programs."
+    },
+    {
+     "id": "b",
+     "text": "Learning to speak foreign languages."
+    },
+    {
+     "id": "c",
+     "text": "Transfers and overseas assignments."
+    },
+    {
+     "id": "d",
+     "text": "Travel to foreign countries."
+    },
+    {
+     "id": "e",
+     "text": "Teamwork with members of diverse backgrounds."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The most powerful strategy for developing global leaders is **work experience, transfers and international assignments**, especially long-term ones."
+  },
+  {
+   "id": "tb9-q044",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leader-Member Exchange",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q44"
+   },
+   "prompt": "Which of the following is an example of Leader-Member Exchange:",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A leader who consults with employees about work-related matters."
+    },
+    {
+     "id": "b",
+     "text": "A leader who provides employees with a new vision that instills true commitment."
+    },
+    {
+     "id": "c",
+     "text": "A leader who is concerned about maintaining high-quality social exchange relationships."
+    },
+    {
+     "id": "d",
+     "text": "A leader who is concerned with accomplishing a task by organizing others."
+    },
+    {
+     "id": "e",
+     "text": "A leader who is concerned with reducing tension and maintaining morale."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "LMX is about the **quality of social exchange relationships** between leader and employee. Consulting is participative, a new vision is transformational, and organizing tasks or easing tension are behaviours."
+  },
+  {
+   "id": "tb9-q045",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leader-Member Exchange",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q45"
+   },
+   "prompt": "The focus of Leader-Member Exchange Theory is",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the favourableness of the situation for influence."
+    },
+    {
+     "id": "b",
+     "text": "forming a connection between employee goals and organizational goals."
+    },
+    {
+     "id": "c",
+     "text": "the extent to which a leader is approachable and shows personal concern for employees."
+    },
+    {
+     "id": "d",
+     "text": "the dyadic relationship between a leader and an employee."
+    },
+    {
+     "id": "e",
+     "text": "involving employees in making work-related decisions."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "LMX theory focuses on the **relationship between a leader and an individual employee**, and the quality of that relationship."
+  },
+  {
+   "id": "tb9-q046",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Strategic Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q46"
+   },
+   "prompt": "Which of the following is a component of strategic leadership?",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "emphasizing ethical practices."
+    },
+    {
+     "id": "b",
+     "text": "Unbridled inquisitiveness."
+    },
+    {
+     "id": "c",
+     "text": "Personal character."
+    },
+    {
+     "id": "d",
+     "text": "Savvy."
+    },
+    {
+     "id": "e",
+     "text": "Duality."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "In the older treatment, components of strategic leadership included purpose or vision, core competencies, human capital, culture, **ethical practices** and controls. The other options are characteristics of global leaders.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text defines strategic leadership by the ability to anticipate, envision and initiate change, and does not list these components."
+  },
+  {
+   "id": "tb9-q047",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Global Leader Characteristics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q47"
+   },
+   "prompt": "Which of the following is a characteristic of global leadership?",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Establishing balanced organizational controls."
+    },
+    {
+     "id": "b",
+     "text": "Unbridled inquisitiveness."
+    },
+    {
+     "id": "c",
+     "text": "Determining the firm's purpose or vision."
+    },
+    {
+     "id": "d",
+     "text": "Exploiting and maintaining core competencies."
+    },
+    {
+     "id": "e",
+     "text": "Developing human capital."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Unbridled inquisitiveness** is one of four global leader characteristics (with personal character, duality and savvy). The other options are older strategic-leadership components."
+  },
+  {
+   "id": "tb9-q048",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Global Leader Characteristics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q48"
+   },
+   "prompt": "The following are characteristics of global leaders except",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unbridled inquisitiveness"
+    },
+    {
+     "id": "b",
+     "text": "duality"
+    },
+    {
+     "id": "c",
+     "text": "emphasizing ethical practices"
+    },
+    {
+     "id": "d",
+     "text": "personal character"
+    },
+    {
+     "id": "e",
+     "text": "savvy"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The four characteristics are inquisitiveness, personal character, duality and savvy. **Emphasizing ethical practices** is not one of them (integrity sits inside personal character)."
+  },
+  {
+   "id": "tb9-q049",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Strategic Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q49"
+   },
+   "prompt": "The following are characteristics of strategic leadership except",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unbridled inquisitiveness"
+    },
+    {
+     "id": "b",
+     "text": "determining the firm's purpose or vision"
+    },
+    {
+     "id": "c",
+     "text": "emphasizing ethical practices"
+    },
+    {
+     "id": "d",
+     "text": "sustaining an effective organizational culture"
+    },
+    {
+     "id": "e",
+     "text": "developing human capital"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Unbridled inquisitiveness belongs to **global** leadership; the other options were components of strategic leadership in the older treatment.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text no longer lists components of strategic leadership."
+  },
+  {
+   "id": "tb9-q050",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Global Leader Characteristics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q50"
+   },
+   "prompt": "The personal character component of global leadership consists of which two components?",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "an emotional connection and high ethical standards"
+    },
+    {
+     "id": "b",
+     "text": "uncompromising integrity and unbridled inquisitiveness"
+    },
+    {
+     "id": "c",
+     "text": "an emotional connection and uncompromising integrity"
+    },
+    {
+     "id": "d",
+     "text": "business savvy and organizational savvy"
+    },
+    {
+     "id": "e",
+     "text": "an emotional connection and unbridled inquisitiveness"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Personal character has two components: an **emotional connection** with people from other cultures and **uncompromising integrity**."
+  },
+  {
+   "id": "tb9-q051",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Global Leader Characteristics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q51"
+   },
+   "prompt": "Being able to manage uncertainty and balance global and local tensions is an example of",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "duality."
+    },
+    {
+     "id": "b",
+     "text": "strategic leadership."
+    },
+    {
+     "id": "c",
+     "text": "personal character."
+    },
+    {
+     "id": "d",
+     "text": "unbridled inquisitiveness."
+    },
+    {
+     "id": "e",
+     "text": "savvy."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Managing uncertainty and balancing global and local tensions is **duality**."
+  },
+  {
+   "id": "tb9-q052",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Big Five and Leadership",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q52"
+   },
+   "prompt": "Which dimensions of the \"Big Five\" have been found to be related to leadership behaviours?",
+   "tags": [
+    "§9.2",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "agreeableness, conscientiousness, and emotional stability"
+    },
+    {
+     "id": "b",
+     "text": "agreeableness, conscientiousness, and openness to experience"
+    },
+    {
+     "id": "c",
+     "text": "agreeableness, extraversion, and conscientiousness"
+    },
+    {
+     "id": "d",
+     "text": "agreeableness, extraversion, and openness to experience"
+    },
+    {
+     "id": "e",
+     "text": "conscientiousness, extraversion, and openness to experience"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The older treatment tied three specific Big Five dimensions to leadership, and the key reflects that list.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: all five Big Five dimensions are related to leadership emergence and success, with extraversion and conscientiousness the most consistent predictors, so no single option is clearly right."
+  },
+  {
+   "id": "tb9-q053",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Consideration Behaviour",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q53"
+   },
+   "prompt": "Co-operators president and CEO Kathy Bardswick is a good example of",
+   "tags": [
+    "§9.3",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "leader consideration behaviour"
+    },
+    {
+     "id": "b",
+     "text": "leader initiating structure behaviour"
+    },
+    {
+     "id": "c",
+     "text": "leader reward behaviour"
+    },
+    {
+     "id": "d",
+     "text": "leader punishment behaviour"
+    },
+    {
+     "id": "e",
+     "text": "transformational leadership"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Concern for people's welfare and approachability illustrate **consideration**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Kathy Bardswick (Co-operators) example is no longer in the text."
+  },
+  {
+   "id": "tb9-q054",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Consideration vs Initiating Structure",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q54"
+   },
+   "prompt": "Research on consideration and initiating structure has found that",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "consideration is more strongly related to leader job performance and initiating structure is more strongly related to group performance"
+    },
+    {
+     "id": "b",
+     "text": "initiating structure is more strongly related to leader job performance and group performance"
+    },
+    {
+     "id": "c",
+     "text": "initiating structure is more strongly related to leader job performance and consideration is more strongly related to group performance"
+    },
+    {
+     "id": "d",
+     "text": "consideration and initiating structure are similarly related to leader job performance and group performance"
+    },
+    {
+     "id": "e",
+     "text": "consideration is more strongly related to leader job performance and group performance"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Initiating structure is slightly more strongly related to **leader job performance and group performance**; consideration is more strongly related to satisfaction, motivation and leader effectiveness."
+  },
+  {
+   "id": "tb9-q055",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Consideration vs Initiating Structure",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q55"
+   },
+   "prompt": "Compared to initiating structure, consideration is more strongly related to",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "leader satisfaction, leader job performance, and group performance"
+    },
+    {
+     "id": "b",
+     "text": "leader job performance, job satisfaction, and motivation"
+    },
+    {
+     "id": "c",
+     "text": "job satisfaction, leader job performance, and group performance"
+    },
+    {
+     "id": "d",
+     "text": "leader satisfaction, job satisfaction, and motivation"
+    },
+    {
+     "id": "e",
+     "text": "leader satisfaction, job satisfaction, and leader job performance"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Consideration is more strongly related to **follower satisfaction (leader and job) and motivation**; initiating structure leads on performance."
+  },
+  {
+   "id": "tb9-q056",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leader Reward Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q56"
+   },
+   "prompt": "If you have a boss who provides you with compliments, tangible benefits, and special attention, then what kind of leadership does your boss exhibit?",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "transactional leader behaviour"
+    },
+    {
+     "id": "b",
+     "text": "considerate leader behaviour"
+    },
+    {
+     "id": "c",
+     "text": "participative leader behaviour"
+    },
+    {
+     "id": "d",
+     "text": "transformational leader behaviour"
+    },
+    {
+     "id": "e",
+     "text": "leader reward behaviour"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Compliments, tangible benefits and special treatment define **leader reward behaviour**."
+  },
+  {
+   "id": "tb9-q057",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Reward and Punishment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q57"
+   },
+   "prompt": "Leader reward and punishment behaviour are related to employee attitudes and behaviours because it",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "leads to more positive perceptions of justice and lower role conflict"
+    },
+    {
+     "id": "b",
+     "text": "leads to more positive perceptions of the leader and lower stress"
+    },
+    {
+     "id": "c",
+     "text": "leads to more positive perceptions of justice and lower role ambiguity"
+    },
+    {
+     "id": "d",
+     "text": "leads to more positive perceptions of justice and lower stress"
+    },
+    {
+     "id": "e",
+     "text": "leads to more positive perceptions of the leader and lower role ambiguity"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Contingent reward and punishment work partly by producing more positive **justice perceptions and lower role ambiguity**."
+  },
+  {
+   "id": "tb9-q058",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Management by Exception",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q58"
+   },
+   "prompt": "One of the things Jack really likes about his boss is that he monitors his behaviour, anticipates problems, and takes corrective actions before the behaviour creates serious problems. What is this called?",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "contingent reward behaviour"
+    },
+    {
+     "id": "b",
+     "text": "management by exception"
+    },
+    {
+     "id": "c",
+     "text": "inspirational motivation"
+    },
+    {
+     "id": "d",
+     "text": "laissez-faire leadership"
+    },
+    {
+     "id": "e",
+     "text": "contingent punishment behaviour"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Monitoring behaviour, anticipating problems and correcting them early is **management by exception**; contingent reward concerns rewarding goal attainment."
+  },
+  {
+   "id": "tb9-q060",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational Leaders",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q60"
+   },
+   "prompt": "What do these leaders have in common? Herb Kelleher, Michael Eisner, and Steven Jobs",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "they are global leaders"
+    },
+    {
+     "id": "b",
+     "text": "they are transformational leaders"
+    },
+    {
+     "id": "c",
+     "text": "they are strategic leaders"
+    },
+    {
+     "id": "d",
+     "text": "they are ethical leaders"
+    },
+    {
+     "id": "e",
+     "text": "they are transactional leaders"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Kelleher, Eisner and Jobs are the text's examples of **transformational leaders**."
+  },
+  {
+   "id": "tb9-q061",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q61"
+   },
+   "prompt": "What are the key dimensions of transformational leadership?",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "intellectual stimulation, individualized consideration, participation, and charisma"
+    },
+    {
+     "id": "b",
+     "text": "intellectual stimulation, management by exception, individualized consideration, and charisma"
+    },
+    {
+     "id": "c",
+     "text": "intellectual stimulation, individualized consideration, inspirational motivation, and charisma"
+    },
+    {
+     "id": "d",
+     "text": "individualized consideration, charisma, management by exception, and inspirational motivation"
+    },
+    {
+     "id": "e",
+     "text": "contingent reward behaviour, management by exception, individualized consideration, and charisma"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The four dimensions are intellectual stimulation, individualized consideration, **inspirational motivation** and charisma. Participation and management by exception are not among them."
+  },
+  {
+   "id": "tb9-q062",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Individualized Consideration",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q62"
+   },
+   "prompt": "Cory thought all bosses were alike until he began a new job and his manager was interested in his concerns and needs and made himself available to coach him when necessary. What is Cory's boss displaying?",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "intellectual stimulation"
+    },
+    {
+     "id": "b",
+     "text": "consideration"
+    },
+    {
+     "id": "c",
+     "text": "individualized consideration"
+    },
+    {
+     "id": "d",
+     "text": "participation"
+    },
+    {
+     "id": "e",
+     "text": "management by exception"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Treating an employee as an individual, caring about their needs and coaching them is **individualized consideration**, a transformational behaviour. Plain consideration is the Ohio State behaviour about being approachable."
+  },
+  {
+   "id": "tb9-q063",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Charisma",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q63"
+   },
+   "prompt": "What dimension of transformational leadership has been treated as a distinct theory of leadership?",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "inspirational motivation"
+    },
+    {
+     "id": "b",
+     "text": "intellectual stimulation"
+    },
+    {
+     "id": "c",
+     "text": "management by exception"
+    },
+    {
+     "id": "d",
+     "text": "charisma"
+    },
+    {
+     "id": "e",
+     "text": "individualized consideration"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Many authors simply talk about **charismatic leadership** as a theory in its own right, though a person could have charisma without leading."
+  },
+  {
+   "id": "tb9-q064",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational Leadership Research",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q64"
+   },
+   "prompt": "Comparisons between transformational leadership and contingent reward behaviour indicate that",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "transformational leadership is more strongly related to follower satisfaction and contingent reward behaviour is more strongly related to follower satisfaction with the leader"
+    },
+    {
+     "id": "b",
+     "text": "transformational leadership is more strongly related to leader job performance and contingent reward behaviour is more strongly related to leader effectiveness"
+    },
+    {
+     "id": "c",
+     "text": "transformational leadership is more strongly related to follower satisfaction with the leader and contingent reward behaviour is more strongly related to follower job satisfaction"
+    },
+    {
+     "id": "d",
+     "text": "transformational leadership is more strongly related to follower satisfaction with the leader and contingent reward behaviour is more strongly related to leader effectiveness"
+    },
+    {
+     "id": "e",
+     "text": "transformational leadership is more strongly related to follower job satisfaction and contingent reward behaviour is more strongly related to leader job performance"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Transformational leadership relates more strongly to **satisfaction with the leader** and leader effectiveness; contingent reward relates more strongly to **job satisfaction** and leader job performance."
+  },
+  {
+   "id": "tb9-q065",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Ethical Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q65"
+   },
+   "prompt": "What leadership theories emphasize ethical principles and standards?",
+   "tags": [
+    "§9.7",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "transformational and transactional leadership"
+    },
+    {
+     "id": "b",
+     "text": "global and transformational leadership"
+    },
+    {
+     "id": "c",
+     "text": "strategic and transformational leadership"
+    },
+    {
+     "id": "d",
+     "text": "transformational and participative leadership"
+    },
+    {
+     "id": "e",
+     "text": "strategic and global leadership"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The older treatment grouped strategic and global leadership as the theories stressing ethics.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: ethical leadership is now its own positive-leadership theory, and none of the options names it."
+  },
+  {
+   "id": "tb9-q066",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Strategic Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q66"
+   },
+   "prompt": "If your leader emphasizes organizational controls and formal procedures that guide work and organizational activities toward the achievement of performance objectives, what kind of leader is he or she?",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "participative leader"
+    },
+    {
+     "id": "b",
+     "text": "strategic leader"
+    },
+    {
+     "id": "c",
+     "text": "transformational leader"
+    },
+    {
+     "id": "d",
+     "text": "global leader"
+    },
+    {
+     "id": "e",
+     "text": "transactional leader"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Emphasis on organizational controls and formal procedures was part of the older view of **strategic leadership**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text no longer describes strategic leadership in terms of organizational controls."
+  },
+  {
+   "id": "tb9-q067",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Implicit Leadership Theory",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q67"
+   },
+   "prompt": "What is an implicit leadership theory?",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a theory of leadership based on common sense and people's own experience as leaders"
+    },
+    {
+     "id": "b",
+     "text": "a theory of leadership that integrates aspects of the various theories of leadership"
+    },
+    {
+     "id": "c",
+     "text": "a theory of leadership that has its basis in one's actual work experiences"
+    },
+    {
+     "id": "d",
+     "text": "individuals hold a set of beliefs about the kinds of attributes, personality characteristics, skills, and behaviours that contribute to or impede outstanding leadership"
+    },
+    {
+     "id": "e",
+     "text": "individuals hold theories of leadership that are based on common sense and their own observations and perceptions"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Implicit leadership theory is that individuals hold **beliefs about the attributes and behaviours that contribute to or impede outstanding leadership**."
+  },
+  {
+   "id": "tb9-q068",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Implicit Leadership Theory",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q68"
+   },
+   "prompt": "Jack and Clarice have just begun work at ACME Insurance Co. They work for different managers and they disagree on whose manager is the better leader. Jack does not respond well to his manager and does not want to accept him as his leader. Clarice responds very well to her manager and believes she has the qualities of a good leader. What does this demonstrate?",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "gender differences in leadership"
+    },
+    {
+     "id": "b",
+     "text": "implicit leadership theory"
+    },
+    {
+     "id": "c",
+     "text": "ethical leadership"
+    },
+    {
+     "id": "d",
+     "text": "situational theories of leadership"
+    },
+    {
+     "id": "e",
+     "text": "cultural differences in leadership"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Jack and Clarice differ in how well their managers fit their beliefs about what a leader is like, which is **implicit leadership theory**."
+  },
+  {
+   "id": "tb9-q069",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Culturally Endorsed Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q69"
+   },
+   "prompt": "What is the meaning of a culturally endorsed implicit leadership theory?",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "theories of leadership that are acceptable in common cultures"
+    },
+    {
+     "id": "b",
+     "text": "belief systems about leadership theories that are shared among individuals in common cultures"
+    },
+    {
+     "id": "c",
+     "text": "theories of leadership that are specific to common cultures"
+    },
+    {
+     "id": "d",
+     "text": "belief systems about the characteristics associated with leadership that are shared among individuals in different cultures"
+    },
+    {
+     "id": "e",
+     "text": "belief systems about the characteristics associated with leadership that are shared among individuals in common cultures"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Culturally endorsed implicit leadership theory is **shared beliefs about the characteristics of leadership among people in a common culture**."
+  },
+  {
+   "id": "tb9-q070",
+   "type": "mc",
+   "unit": 9,
+   "topic": "GLOBE Leadership Dimensions",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q70"
+   },
+   "prompt": "All of the following are global leadership dimensions except",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "charismatic/value-based"
+    },
+    {
+     "id": "b",
+     "text": "task-oriented"
+    },
+    {
+     "id": "c",
+     "text": "team-oriented"
+    },
+    {
+     "id": "d",
+     "text": "humane-oriented"
+    },
+    {
+     "id": "e",
+     "text": "participative"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "GLOBE's six dimensions are charismatic/value-based, team-oriented, participative, humane-oriented, autonomous and self-protective. **Task-oriented** is not one."
+  },
+  {
+   "id": "tb9-q071",
+   "type": "mc",
+   "unit": 9,
+   "topic": "GLOBE Leadership Profiles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q71"
+   },
+   "prompt": "Compared to other culture clusters, what global leadership dimensions does Canada and the United States score high on?",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "participative, autonomous, and self-protective"
+    },
+    {
+     "id": "b",
+     "text": "charismatic/value-based, participative, and autonomous"
+    },
+    {
+     "id": "c",
+     "text": "self-protective, team-oriented, and autonomous"
+    },
+    {
+     "id": "d",
+     "text": "participative, team-oriented, and humane-oriented"
+    },
+    {
+     "id": "e",
+     "text": "charismatic/value-based, participative, and humane-oriented"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Canada and the United States score high on **charismatic/value-based, participative and humane-oriented** dimensions."
+  },
+  {
+   "id": "tb9-q072",
+   "type": "mc",
+   "unit": 9,
+   "topic": "GLOBE Leadership Profiles",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q72"
+   },
+   "prompt": "Compared to other culture clusters, what global leadership dimension does Canada and the United States score low on?",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "humane-oriented"
+    },
+    {
+     "id": "b",
+     "text": "charismatic/value-based"
+    },
+    {
+     "id": "c",
+     "text": "self-protective"
+    },
+    {
+     "id": "d",
+     "text": "team-oriented"
+    },
+    {
+     "id": "e",
+     "text": "participative"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Canada and the United States score low on the **self-protective** dimension."
+  },
+  {
+   "id": "tb9-q073",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Global Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q73"
+   },
+   "prompt": "SNC-Lavalin Group's CEO Jacques Lamarre is a good example of",
+   "tags": [
+    "§9.10",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "transformational leadership"
+    },
+    {
+     "id": "b",
+     "text": "ethical leadership"
+    },
+    {
+     "id": "c",
+     "text": "global leadership"
+    },
+    {
+     "id": "d",
+     "text": "strategic leadership"
+    },
+    {
+     "id": "e",
+     "text": "participative leadership"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The example was meant to illustrate **global leadership**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the SNC-Lavalin / Jacques Lamarre example is no longer in the text (Linda Hasenfratz of Linamar is the current global leader example)."
+  },
+  {
+   "id": "tb9-q074",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Ethical Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q74"
+   },
+   "prompt": "Suncor Energy Inc. CEO Rick George is a good example of",
+   "tags": [
+    "§9.7",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "strategic leadership"
+    },
+    {
+     "id": "b",
+     "text": "global leadership"
+    },
+    {
+     "id": "c",
+     "text": "ethical leadership"
+    },
+    {
+     "id": "d",
+     "text": "participative leadership"
+    },
+    {
+     "id": "e",
+     "text": "transformational leadership"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The example was meant to illustrate **ethical leadership**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Suncor / Rick George example is no longer in the text."
+  },
+  {
+   "id": "tb9-q075",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Global Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q75"
+   },
+   "prompt": "What do these countries have in common: Canada, Belgium, and Sweden",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "they produce more transformational leaders than other countries"
+    },
+    {
+     "id": "b",
+     "text": "they produce more participative leaders than other countries"
+    },
+    {
+     "id": "c",
+     "text": "they produce more ethical leaders than other countries"
+    },
+    {
+     "id": "d",
+     "text": "they produce more strategic leaders than other countries"
+    },
+    {
+     "id": "e",
+     "text": "they produce more global leaders than other countries"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "These middle-economy trading countries produce more than their share of **global leaders**, since they depend on foreign trade and must understand other cultures."
+  },
+  {
+   "id": "tb9-q076",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Ethical Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q76"
+   },
+   "prompt": "Soon after starting a new job, Lili was pleased and surprised to learn that her new boss was very supportive and involved in environmentally friendly programs and policies. What does this say about Lili's boss?",
+   "tags": [
+    "§9.7",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "he/she is a transactional leader"
+    },
+    {
+     "id": "b",
+     "text": "he/she is a transformational leader"
+    },
+    {
+     "id": "c",
+     "text": "he/she is a global leader"
+    },
+    {
+     "id": "d",
+     "text": "he/she is a strategic leader"
+    },
+    {
+     "id": "e",
+     "text": "he/she is an ethical leader"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Caring about the broader society and doing the right thing marks an **ethical leader**; support for environmentally friendly policies fits this better than transformational or strategic leadership."
+  },
+  {
+   "id": "tb9-q078",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Laissez-Faire Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q78"
+   },
+   "prompt": "What is laissez-faire leadership?",
+   "tags": [
+    "§9.8",
+    "wk9-lead"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a relaxed and fair-minded style of leadership"
+    },
+    {
+     "id": "b",
+     "text": "leadership styles in foreign countries"
+    },
+    {
+     "id": "c",
+     "text": "an open and participative style of leadership"
+    },
+    {
+     "id": "d",
+     "text": "the avoidance or absence of leadership"
+    },
+    {
+     "id": "e",
+     "text": "leaders who are lazy"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Laissez-faire leadership** is a passive form that involves the avoidance or absence of leadership; it is negatively related to effectiveness."
+  },
+  {
+   "id": "tb9-q079",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Charisma Research",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q79"
+   },
+   "prompt": "Charisma has been studied most intensively among business leaders.",
+   "tags": [
+    "§9.6",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False** as keyed: the text treats charisma as a feature of leaders in many settings and does not single out business leaders as the main group studied.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text does not say where charisma has been studied most."
+  },
+  {
+   "id": "tb9-q080",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Transformational Leadership and LMX",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q80"
+   },
+   "prompt": "Transformational leaders develop high-quality LMX relationships.",
+   "tags": [
+    "§9.6",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True** as keyed: transformational leaders are usually seen as building strong, trusting relationships with followers.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text does not link transformational leadership to high-quality LMX relationships."
+  },
+  {
+   "id": "tb9-q081",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Transactional Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q81"
+   },
+   "prompt": "Transactional leaders enhance employees' perceptions of the five core job characteristics of the Job Characteristics Model.",
+   "tags": [
+    "§9.6",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False** as keyed: transactional leadership is about exchange, and the text does not say it enhances the core job characteristics.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text does not link transactional leadership to the Job Characteristics Model's core job characteristics."
+  },
+  {
+   "id": "tb9-q082",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Ethical Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q82"
+   },
+   "prompt": "Strategic and global leadership both emphasize ethical principles and standards.",
+   "tags": [
+    "§9.7",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True** as keyed in the older treatment, which grouped strategic and global leadership as stressing ethics.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: ethical leadership is now a separate theory, and the text no longer says strategic or global leadership emphasize ethical standards."
+  },
+  {
+   "id": "tb9-q083",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Charisma",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q83"
+   },
+   "prompt": "Charisma has been studied as a distinct theory of leadership.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Many authors simply talk about charismatic leadership, and the text reports research on it separately from transformational leadership."
+  },
+  {
+   "id": "tb9-q084",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Charisma and Firm Performance",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q84"
+   },
+   "prompt": "Most studies have found that CEO charisma is related to firm performance.",
+   "tags": [
+    "§9.6",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False** as keyed in the older treatment.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: the text reports CEO transformational leadership is positively related to organizational performance, and says nothing specific on CEO charisma."
+  },
+  {
+   "id": "tb9-q085",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Transactional Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q85"
+   },
+   "prompt": "In the last two decades, there have been more published studies on transactional leadership than all other popular theories of leadership.",
+   "tags": [
+    "§9.6",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False** as keyed: the text calls transactional leadership the most common style in organizations, which is not the same as the most studied.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the current text does not compare how many studies exist on each leadership theory."
+  },
+  {
+   "id": "tb9-q086",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Intellectual Stimulation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q86"
+   },
+   "prompt": "Individualized consideration contributes to the \"new vision\" aspect of transformational leadership.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Intellectual stimulation, not individualized consideration, supplies the 'new vision' aspect by getting followers to think in new ways."
+  },
+  {
+   "id": "tb9-q087",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Formal vs Informal Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q87"
+   },
+   "prompt": "Any organizational member can exert influence and engage in leadership.",
+   "tags": [
+    "§9.1",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** In theory any organizational member can exert influence and so engage in leadership."
+  },
+  {
+   "id": "tb9-q088",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Reward and Punishment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q88"
+   },
+   "prompt": "Leader reward and punishment behaviour lead to more positive perceptions of justice and lower role ambiguity.",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** They produce more positive justice perceptions and lower role ambiguity."
+  },
+  {
+   "id": "tb9-q089",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Consideration vs Initiating Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q89"
+   },
+   "prompt": "Initiating structure is more strongly related to leader job performance and group performance than consideration.",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Initiating structure is slightly more strongly related to leader job performance and group performance than consideration is."
+  },
+  {
+   "id": "tb9-q090",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Consideration vs Initiating Structure",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q90"
+   },
+   "prompt": "Consideration and initiating structure both contribute positively to employees' motivation, job satisfaction, and leader effectiveness.",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Both contribute positively to motivation, job satisfaction and leader effectiveness."
+  },
+  {
+   "id": "tb9-q091",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Intelligence and Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q91"
+   },
+   "prompt": "There is a significant and strong relationship between intelligence and leadership.",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** The relationship is significant but considerably lower than previously thought, so it is not strong."
+  },
+  {
+   "id": "tb9-q092",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Emotional Intelligence",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q92"
+   },
+   "prompt": "The most effective leaders have high levels of emotional intelligence.",
+   "tags": [
+    "§9.2",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True** as keyed: emotional intelligence is usually treated as a strength of effective leaders.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: emotional intelligence and leadership is not covered in the current text (only in lecture slides)."
+  },
+  {
+   "id": "tb9-q093",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Intelligence and Leadership",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q93"
+   },
+   "prompt": "The most effective leaders have high levels of intelligence.",
+   "tags": [
+    "§9.2",
+    "wk9-lead",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False** as keyed: the intelligence-leadership link is real but modest.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: intelligence now appears on the list of traits tied to effectiveness, with a significant but weaker relationship, so a flat true/false is ambiguous."
+  },
+  {
+   "id": "tb9-q094",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Trait Assessments",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q94"
+   },
+   "prompt": "Many prominent firms use personality tests and assessment centres to measure leadership traits when making hiring and promotion decisions.",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Many organizations use trait-based assessments in hiring and promotion decisions."
+  },
+  {
+   "id": "tb9-q095",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Transactional Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q95"
+   },
+   "prompt": "Transformational leadership is leadership that is based on a fairly straightforward exchange between the leader and the followers.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** A straightforward exchange between leader and followers describes **transactional** leadership; transformational leaders change followers' beliefs and attitudes."
+  },
+  {
+   "id": "tb9-q096",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Transactional Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q96"
+   },
+   "prompt": "Transactional leadership behaviour involves contingent reward behaviour and management by exception.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** The two types of behaviour are contingent reward and management by exception."
+  },
+  {
+   "id": "tb9-q097",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Transactional Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q97"
+   },
+   "prompt": "Transactional leadership behaviour involves contingent reward behaviour and laissez-faire leadership.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Laissez-faire is not part of transactional leadership in the text; the second component is management by exception."
+  },
+  {
+   "id": "tb9-q098",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Charisma",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q98"
+   },
+   "prompt": "Charisma is a critical characteristic of transformational leaders.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Charisma is the fourth and most important dimension of transformational leadership."
+  },
+  {
+   "id": "tb9-q099",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Leadership Traits",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q99"
+   },
+   "prompt": "In recent years, there has been little interest in the study of leadership traits.",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** There has been renewed interest in leadership traits in recent years."
+  },
+  {
+   "id": "tb9-q100",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Situational Theories",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q100"
+   },
+   "prompt": "House's Path-Goal Theory and Fiedler's Contingency Theory are examples of transformational leadership theories.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Path-goal and Fiedler's theories are **situational** theories, not transformational."
+  },
+  {
+   "id": "tb9-q101",
+   "type": "tf",
+   "unit": 9,
+   "topic": "GLOBE Project",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q101"
+   },
+   "prompt": "Research conducted by the GLOBE project found many attributes to be universally desirable and believed to facilitate outstanding leadership in all countries.",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** GLOBE found many attributes (honest, decisive, motivational, dynamic) universally desirable."
+  },
+  {
+   "id": "tb9-q102",
+   "type": "tf",
+   "unit": 9,
+   "topic": "GLOBE Project",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q102"
+   },
+   "prompt": "Some leadership attributes are effective in some cultures but are either ineffective or even dysfunctional in others.",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Some attributes are culturally contingent: effective in some cultures but not in others."
+  },
+  {
+   "id": "tb9-q103",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Charismatic Leaders",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q103"
+   },
+   "prompt": "One negative aspect to charismatic leaders is that they invariably damage the self-esteem of followers.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Charismatic leaders express confidence in followers, which tends to **enhance** follower self-esteem."
+  },
+  {
+   "id": "tb9-q104",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Path-Goal Predictions",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q104"
+   },
+   "prompt": "Calvin is supervising workers who are doing a simple, hot, boring, dirty job, such as collecting refuse. Research suggests that consideration is a more appropriate leadership style than initiating structure for this job.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** For routine, frustrating or dissatisfying jobs, considerate or supportive behaviour is most beneficial."
+  },
+  {
+   "id": "tb9-q105",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q105"
+   },
+   "prompt": "According to Fiedler's Contingency Theory, relationship-oriented leaders perform best when the situation for leaders is neither extremely favourable nor extremely unfavourable. That is, they do best in situations of medium favourableness.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Relationship-oriented leaders do best in situations of medium favourability."
+  },
+  {
+   "id": "tb9-q106",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Vroom-Jago Decision Styles",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q106"
+   },
+   "prompt": "In the Vroom and Jago situational model of participation, a \"GII\" strategy can be rather time consuming.",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** GII involves the group generating and evaluating alternatives to reach consensus, which takes time."
+  },
+  {
+   "id": "tb9-q107",
+   "type": "tf",
+   "unit": 9,
+   "topic": "GLOBE Project",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q107"
+   },
+   "prompt": "Research conducted by the GLOBE project found that the ten culture clusters differ significantly on all six of the global leadership dimensions.",
+   "tags": [
+    "§9.9",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** GLOBE found the culture clusters differ significantly on all six global leadership dimensions."
+  },
+  {
+   "id": "tb9-q108",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Vroom-Jago Decision Styles",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 9 · Q108"
+   },
+   "prompt": "Celine, a middle manager, has to make a decision. Decision quality and employee commitment are not at issue, and Celine has good information about the problem. According to the Vroom and Jago model of participation, this is the time for a \"CII\" strategy.",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** When quality and commitment are not at issue and the leader has good information, the tree prescribes the fastest, autocratic approach (**AI**), not CII."
+  },
+  {
+   "id": "tb9-q109",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Task and Social-Emotional Leaders",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q109"
+   },
+   "prompt": "The emergent task leader of a group patches up disagreements among members and maintains a pleasant interpersonal climate.",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "lecture"
+   ],
+   "answer": false,
+   "explanation": "**False.** Patching up disagreements and keeping a pleasant climate is the social-emotional leader's role, not the task leader's. Lecture content: Week 9A slide 10 pairs initiating structure with the task leader (organizing, planning, dividing labour) and consideration with the social-emotional leader (reducing tension, resolving disagreements, maintaining morale). The 13th-edition text no longer discusses emergent task and social-emotional leaders."
+  },
+  {
+   "id": "tb9-q110",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Path-Goal Theory",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q110"
+   },
+   "prompt": "House's Path-Goal leadership theory prescribes matching leadership style to leadership situation.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Path-goal theory says the effectiveness of each leader behaviour depends on the situation, so style should match it."
+  },
+  {
+   "id": "tb9-q111",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Limits of Trait Theory",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q111"
+   },
+   "prompt": "Trait theories of leadership have the strongest, most supportive research base.",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** The text lists several limitations of the trait approach, and behaviours have a greater impact on effectiveness than traits."
+  },
+  {
+   "id": "tb9-q112",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Vroom-Jago Decision Styles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q112"
+   },
+   "prompt": "In the Vroom and Jago situational model of participation, \"C\"-type decision strategies involve employees but do not give them final say over a decision.",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** In consultative (C) strategies employees give ideas, but the leader makes the final decision."
+  },
+  {
+   "id": "tb9-q113",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q113"
+   },
+   "prompt": "In Fiedler's Contingency Theory, the \"contingency variable\" is the leader's orientation toward relationships versus tasks.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** The leader's orientation is the LPC measure; the contingency variable is **situational favourableness**."
+  },
+  {
+   "id": "tb9-q114",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Leadership Traits",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q114"
+   },
+   "prompt": "Intelligence is an example of a trait.",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Intelligence is a personal characteristic, and appears on the list of leadership traits."
+  },
+  {
+   "id": "tb9-q115",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Consideration vs Initiating Structure",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q115"
+   },
+   "prompt": "A leader who is high on initiating structure can also be high on consideration.",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** The two are not incompatible; a leader can be high or low on either or both."
+  },
+  {
+   "id": "tb9-q116",
+   "type": "tf",
+   "unit": 9,
+   "topic": "LPC Score",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q116"
+   },
+   "prompt": "Fiedler's LPC score is a measure of task structure.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** The LPC score measures leadership orientation, not task structure."
+  },
+  {
+   "id": "tb9-q117",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Limits of Trait Theory",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q117"
+   },
+   "prompt": "Research has isolated a large number of leadership traits that are highly associated with effective leadership.",
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Many traits are not associated with leadership, and the ones that are connected only weakly."
+  },
+  {
+   "id": "tb9-q118",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Shared Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q118"
+   },
+   "prompt": "More than one leader can emerge in a newly formed group.",
+   "tags": [
+    "§9.1",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Multiple members can emerge as informal leaders, which the text calls shared leadership."
+  },
+  {
+   "id": "tb9-q119",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Path-Goal Predictions",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q119"
+   },
+   "prompt": "Consideration is the preferred leadership behaviour when job methods are unclear and stress is high.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** For ambiguous, unstructured jobs, directive or structuring behaviour is the most effective; consideration is more useful in routine, frustrating jobs."
+  },
+  {
+   "id": "tb9-q120",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Task and Social-Emotional Leaders",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q120"
+   },
+   "prompt": "Social-emotional leadership is similar to consideration on the part of a leader.",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "lecture"
+   ],
+   "answer": true,
+   "explanation": "**True.** The social-emotional leader attends to morale and relationships, much like a considerate leader. Lecture content: Week 9A slide 10 pairs initiating structure with the task leader (organizing, planning, dividing labour) and consideration with the social-emotional leader (reducing tension, resolving disagreements, maintaining morale). The 13th-edition text no longer discusses emergent task and social-emotional leaders."
+  },
+  {
+   "id": "tb9-q121",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Charismatic Leaders",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q121"
+   },
+   "prompt": "Charismatic leaders are dominant and self-confident.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Prominent traits of charismatic leaders include self-confidence, dominance and strong conviction."
+  },
+  {
+   "id": "tb9-q122",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Task and Social-Emotional Leaders",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q122"
+   },
+   "prompt": "The emergent social-emotional leader of a group is usually the first person to plan and organize.",
+   "tags": [
+    "§9.1",
+    "wk9-lead",
+    "lecture"
+   ],
+   "answer": false,
+   "explanation": "**False.** Planning and organizing is the task leader's pattern, not the social-emotional leader's. Lecture content: Week 9A slide 10 pairs initiating structure with the task leader (organizing, planning, dividing labour) and consideration with the social-emotional leader (reducing tension, resolving disagreements, maintaining morale). The 13th-edition text no longer discusses emergent task and social-emotional leaders."
+  },
+  {
+   "id": "tb9-q123",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Fiedler's Contingency Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q123"
+   },
+   "prompt": "According to Fiedler's Contingency Theory, task-oriented leaders perform best when the situation for leaders is either very favourable or very unfavourable.",
+   "tags": [
+    "§9.4",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Task-oriented (low LPC) leaders do best in very favourable or very unfavourable situations."
+  },
+  {
+   "id": "tb9-q124",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Participative Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q124"
+   },
+   "prompt": "The term participative leadership is restricted to cases in which a leader brings employees together in a group and allows them to make a decision with the leader's guidance.",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Participation can involve individuals or the whole group and varies in degree, so it is not restricted to group decision making."
+  },
+  {
+   "id": "tb9-q125",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Leader-Member Exchange",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q125"
+   },
+   "prompt": "Leader Member Exchange Theory focuses on the quality of the relationship that develops between a leader and an employee.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** LMX theory focuses on the quality of the relationship between a leader and an employee."
+  },
+  {
+   "id": "tb9-q126",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Vroom-Jago Decision Styles",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q126"
+   },
+   "prompt": "The Vroom and Jago situational model of participation sometimes recommends that the leader make an autocratic decision.",
+   "tags": [
+    "§9.5",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** The tree sometimes prescribes AI or AII, which are autocratic."
+  },
+  {
+   "id": "tb9-q127",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Transformational and Transactional",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q127"
+   },
+   "prompt": "The best leaders are both transformational and transactional.",
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Research indicates the best leaders are both transformational and transactional."
+  },
+  {
+   "id": "tb9-q128",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Global Leadership",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q128"
+   },
+   "prompt": "Canadian organizations are way ahead of the United States in global leadership.",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Canadian companies like Bombardier are said to be way ahead of most organizations in big countries like the United States."
+  },
+  {
+   "id": "tb9-q129",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Developing Global Leaders",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q129"
+   },
+   "prompt": "Most companies do not have enough global leaders.",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Many organizations report they do not have enough global leaders now or for the future."
+  },
+  {
+   "id": "tb9-q130",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Developing Global Leaders",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q130"
+   },
+   "prompt": "Most companies have a system in place for developing global leaders.",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Many organizations report they lack a system for developing global leaders."
+  },
+  {
+   "id": "tb9-q131",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Gender and Leadership Style",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q131"
+   },
+   "prompt": "Women leaders have been found to be more transformational than men leaders.",
+   "tags": [
+    "§9.8",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Female leaders were found to be more transformational than male leaders."
+  },
+  {
+   "id": "tb9-q132",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Reward and Punishment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q132"
+   },
+   "prompt": "Contingent leader reward behaviour is positively related to employees' perceptions, attitudes, and behaviour while contingent leader punishment behaviour is negatively related.",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Contingent punishment is also positively related to favourable perceptions, attitudes and behaviour; only non-contingent punishment is related to unfavourable outcomes."
+  },
+  {
+   "id": "tb9-q133",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Reward and Punishment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q133"
+   },
+   "prompt": "Contingent leader punishment behaviour is positively related to employees' perceptions, attitudes, and behaviour while noncontingent leader punishment behaviour is negatively related.",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Contingent punishment relates positively to employee outcomes, while non-contingent punishment relates to unfavourable ones."
+  },
+  {
+   "id": "tb9-q134",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Ethical Leadership",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q134"
+   },
+   "prompt": "Supporting environmentally friendly programs and policies is an example of ethical leadership.",
+   "tags": [
+    "§9.7",
+    "wk9-lead"
+   ],
+   "answer": true,
+   "explanation": "**True.** Environmental programs reflect ethical leaders' care for the broader society and doing the right thing."
+  },
+  {
+   "id": "tb9-q135",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Reward and Punishment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Q135"
+   },
+   "prompt": "Leader punishment behaviour is ineffective regardless of whether it is contingent or noncontingent.",
+   "tags": [
+    "§9.3",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Contingent punishment is effective; only non-contingent punishment backfires."
+  },
+  {
+   "id": "tb9-q136",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Developing Global Leaders",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Q136"
+   },
+   "prompt": "Global leaders are born.",
+   "tags": [
+    "§9.10",
+    "wk9-lead"
+   ],
+   "answer": false,
+   "explanation": "**False.** Global leaders are developed through experience, travel, teamwork and formal training, so they are made, not simply born."
+  }
+ ]
+}

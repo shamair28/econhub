@@ -6,14 +6,14 @@
 <title>COMM 1BA3 &mdash; Test Bank Answer Key</title>
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/site/icon.svg?v=18" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/site/apple-touch-icon.png?v=18">
+<link rel="icon" href="/site/icon.svg?v=19" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/site/apple-touch-icon.png?v=19">
 <script>try{var d=document.documentElement,t=localStorage.getItem('hub:theme');if(t)d.setAttribute('data-theme',t);if(localStorage.getItem('hub:nav')==='closed')d.classList.add('nav-collapsed')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site/site.css?v=18">
-<link rel="stylesheet" href="/site/lesson.css?v=18">
+<link rel="stylesheet" href="/site/site.css?v=19">
+<link rel="stylesheet" href="/site/lesson.css?v=19">
 <style>
   /* Test-bank answer key: tokens only, so light/dark both work */
   /* jump grid (chapters or weeks) */
@@ -96,12 +96,12 @@
   <header class="lesson-hero">
   <div class="course-tag">COMM 1BA3 &nbsp;&middot;&nbsp; Organizational Behaviour</div>
   <h1 class="lesson-title">Test Bank Answer Key</h1>
-  <p class="subtitle">Every chapter test-bank question on the site, with its answer and explanation &middot; by chapter or by teaching week &middot; Midterm: Thursday October 29, 2026, 7:30&ndash;9:30pm</p>
+  <p class="subtitle" id="tbSub">Every chapter test-bank question on the site, with its answer and explanation &middot; by chapter or by teaching week</p>
   </header>
 
   <div class="callout tip">
     <strong>How to use this page</strong>
-    These are the same publisher test-bank questions the <a href="/1BA3/midterm">midterm practice test</a> draws from. 14 of Dr. Kassaye&rsquo;s 15 sample questions come word-for-word from this bank. Every key was re-checked against the 12th-edition text, and corrected keys say so in the explanation. Switch off <b>Show answers</b> to turn the list into a self-test: answer in your head, then press &ldquo;Show answer&rdquo; on each question. Questions on content the current text dropped, or on final-exam sections, are hidden unless you switch on <b>Not on midterm</b>.
+    <span id="tbIntro"></span> Switch off <b>Show answers</b> to turn the list into a self-test: answer in your head, then press &ldquo;Show answer&rdquo; on each question. Questions on content the current text dropped are hidden unless you switch on <b id="tbOOSName">Not on this exam</b>.
   </div>
 
   <nav class="tb-jump" aria-labelledby="tbJumpH">
@@ -111,46 +111,80 @@
 
   <div class="tb-panel" role="region" aria-label="List options">
     <div class="tb-row">
+      <div class="tb-seg"><span class="tb-seg-lbl">Exam</span>
+        <span class="tb-seg-btns"><a href="?exam=final" id="exFinal">Final</a><a href="?exam=midterm" id="exMid">Midterm</a></span></div>
       <div class="tb-seg"><span class="tb-seg-lbl">Group by</span>
         <span class="tb-seg-btns"><a href="?by=chapter" id="byCh">Chapter</a><a href="?by=week" id="byWk">Week</a></span></div>
-      <input type="search" class="tb-search" id="tbSearch" placeholder="Search questions, options and explanations (e.g. MBO, equity, halo)" aria-label="Search questions">
+    </div>
+    <div class="tb-row">
+      <input type="search" class="tb-search" id="tbSearch" placeholder="Search questions, options and explanations (e.g. groupthink, LPC, matrix)" aria-label="Search questions">
     </div>
     <div class="tb-row">
       <label class="tb-sw"><input type="checkbox" id="tbAns" checked><span class="tb-sw-track"></span><span class="tb-sw-lbl">Show answers</span></label>
       <label class="tb-sw"><input type="checkbox" id="tbTF" checked><span class="tb-sw-track"></span><span class="tb-sw-lbl">True / false</span></label>
-      <label class="tb-sw"><input type="checkbox" id="tbOOS"><span class="tb-sw-track"></span><span class="tb-sw-lbl">Not on midterm</span></label>
-      <a class="tb-link" href="/1BA3/midterm">✎ Practice test →</a>
+      <label class="tb-sw"><input type="checkbox" id="tbOOS"><span class="tb-sw-track"></span><span class="tb-sw-lbl" id="tbOOSLbl">Not on this exam</span></label>
+      <a class="tb-link" id="tbPractice" href="/1BA3/final">✎ Practice test →</a>
     </div>
     <p class="tb-total" id="tbTotal"></p>
   </div>
 
   <div id="tbMount"><p class="tb-loading">Loading questions…</p></div>
 
-  <p class="footer-note">Questions: Johns &amp; Saks chapter test bank (publisher, written for an older edition). Keys re-checked and explanations written for this hub against Johns &amp; Saks, <em>Organizational Behaviour</em>, 12th ed. Check anything surprising against your own notes and the slides.</p>
+  <p class="footer-note" id="tbFoot"></p>
 </main>
 </div>
 <div class="scrim" id="scrim" hidden></div>
 <script>
 (function () {
   'use strict';
-  var CHAPTERS = [1, 2, 3, 4, 5, 6, 10, 11];
-  var CH_NAME = { 1: 'OB and Management', 2: 'Personality and Learning', 3: 'Perception, Attribution & Diversity', 4: 'Values, Attitudes & Work Behaviour',
-    5: 'Theories of Work Motivation', 6: 'Motivation in Practice', 10: 'Communication', 11: 'Decision Making' };
-  /* Dr. Kassaye's teaching weeks and his midterm question counts (same tags as the practice test's blueprint) */
-  var WEEKS = [
-    { tag: 'wk1', id: 'week1', title: 'Introduction to OB', label: 'Week 1', covers: 'Ch. 1', n: 13 },
-    { tag: 'wk2', id: 'week2', title: 'Abilities, Personality, Values & Attitudes', label: 'Week 2', covers: 'Ch. 2 §2.1–2.3 · Ch. 4 · §5.2', n: 21 },
-    { tag: 'wk3', id: 'week3', title: 'Perception', label: 'Week 3', covers: 'Ch. 3', n: 18 },
-    { tag: 'wk4', id: 'week4', title: 'Motivation', label: 'Week 4', covers: 'Ch. 2 §2.4–2.8 · Ch. 5 · Ch. 6', n: 19 },
-    { tag: 'wk5-dm', id: 'week5-dm', title: 'Individual Decision-Making', label: 'Week 5', covers: 'Ch. 11 §11.1–11.5', n: 15 },
-    { tag: 'wk5-comm', id: 'week5-comm', title: 'Communication', label: 'Week 5', covers: 'Ch. 10', n: 14 }
-  ];
+  /* Two exams, each with its own banks, chapters and Dr. Kassaye's weekly topic split (same week tags as the practice tests' blueprints) */
+  var EXAMS = {
+    midterm: {
+      name: 'midterm', practice: '/1BA3/midterm', date: 'Midterm: Thursday October 29, 2026, 7:30–9:30pm', ed: '12th',
+      banks: [1, 2, 3, 4, 5, 6, 10, 11].map(function (c) { return '1BA3-mt-tb-ch' + c; }),
+      chapters: [1, 2, 3, 4, 5, 6, 10, 11],
+      chName: { 1: 'OB and Management', 2: 'Personality and Learning', 3: 'Perception, Attribution & Diversity', 4: 'Values, Attitudes & Work Behaviour',
+        5: 'Theories of Work Motivation', 6: 'Motivation in Practice', 10: 'Communication', 11: 'Decision Making' },
+      intro: 'These are the same publisher test-bank questions the <a href="/1BA3/midterm">midterm practice test</a> draws from. 14 of Dr. Kassaye’s 15 sample questions come word-for-word from this bank. Every key was re-checked against the 12th-edition text, and corrected keys say so in the explanation. §11.6–11.7 is on the final, so it is listed under the final.',
+      weeks: [
+        { tag: 'wk1', id: 'week1', title: 'Introduction to OB', label: 'Week 1', covers: 'Ch. 1', n: 13 },
+        { tag: 'wk2', id: 'week2', title: 'Abilities, Personality, Values & Attitudes', label: 'Week 2', covers: 'Ch. 2 §2.1–2.3 · Ch. 4 · §5.2', n: 21 },
+        { tag: 'wk3', id: 'week3', title: 'Perception', label: 'Week 3', covers: 'Ch. 3', n: 18 },
+        { tag: 'wk4', id: 'week4', title: 'Motivation', label: 'Week 4', covers: 'Ch. 2 §2.4–2.8 · Ch. 5 · Ch. 6', n: 19 },
+        { tag: 'wk5-dm', id: 'week5-dm', title: 'Individual Decision-Making', label: 'Week 5', covers: 'Ch. 11 §11.1–11.5', n: 15, both: true },
+        { tag: 'wk5-comm', id: 'week5-comm', title: 'Communication', label: 'Week 5', covers: 'Ch. 10', n: 14, both: true }
+      ],
+      /* the midterm's Ch 11 bank also holds the §11.6–11.7 items: those belong to the final */
+      skip: function (q) { return q.unit === 11 && /^§11\.[67]$/.test(secOf(q) || ''); }
+    },
+    final: {
+      name: 'final', practice: '/1BA3/final', date: 'Final: Friday December 18, 2026, 7:30–9:30pm', ed: '13th',
+      banks: ['1BA3-final-tb-ch7', '1BA3-final-tb-ch11', '1BA3-final-tb-ch8', '1BA3-final-tb-ch9', '1BA3-final-tb-ch12', '1BA3-final-tb-ch13',
+        '1BA3-final-tb-ch14a', '1BA3-final-tb-ch14b', '1BA3-final-ch15'],
+      chapters: [7, 11, 8, 9, 12, 13, 14, 15],
+      chName: { 7: 'Groups and Teamwork', 11: 'Group Decision Making (§11.6–11.7)', 8: 'Social Influence, Socialization & Culture', 9: 'Leadership',
+        12: 'Power, Politics & Ethics', 13: 'Conflict and Stress', 14: 'Environment, Strategy & Structure', 15: 'Organizational Change, Development & Innovation' },
+      intro: 'These are the same publisher test-bank questions the <a href="/1BA3/final">final exam practice test</a> draws from (14 of Dr. Kassaye’s 15 midterm sample questions came word-for-word from this bank). Every key was re-checked against the 13th-edition text, and corrected keys say so in the explanation. The old bank splits today’s Ch. 14 in two (structure; environment and strategy) and has no organizational-change chapter, so the Ch. 15 questions were written for this hub from the 13th-edition text and the Week 12 slides; they are marked “Hub-written”.',
+      weeks: [
+        { tag: 'wk7', id: 'week7', title: 'Group Dynamics & Teams', label: 'Week 7', covers: 'Ch. 7 · §11.6–11.7', n: 12 },
+        { tag: 'wk8', id: 'week8', title: 'Culture & Socialization', label: 'Week 8', covers: 'Ch. 8', n: 12 },
+        { tag: 'wk9-lead', id: 'week9-lead', title: 'Leadership', label: 'Week 9', covers: 'Ch. 9', n: 14, both: true },
+        { tag: 'wk9-power', id: 'week9-power', title: 'Power, Politics & Ethics', label: 'Week 9', covers: 'Ch. 12', n: 14, both: true },
+        { tag: 'wk10', id: 'week10', title: 'Conflict & Stress', label: 'Week 10', covers: 'Ch. 13', n: 19 },
+        { tag: 'wk11', id: 'week11', title: 'Environment, Strategy & Structure', label: 'Week 11', covers: 'Ch. 14', n: 18 },
+        { tag: 'wk12', id: 'week12', title: 'Organizational Change', label: 'Week 12', covers: 'Ch. 15', n: 11 }
+      ],
+      skip: function () { return false; }
+    }
+  };
   var KEY = 'hub:1ba3-testbank';
   var prefs = {};
   try { prefs = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { prefs = {}; }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(prefs)); } catch (e) {} }
-  var qp = new URLSearchParams(location.search).get('by');
+  var params = new URLSearchParams(location.search), qp = params.get('by'), qe = params.get('exam');
   if (qp === 'week' || qp === 'chapter') { prefs.by = qp; save(); }
+  if (qe === 'final' || qe === 'midterm') { prefs.exam = qe; save(); }
+  var EX = EXAMS[prefs.exam === 'midterm' ? 'midterm' : 'final'], WEEKS = EX.weeks, CHAPTERS = EX.chapters;
   var byWeek = prefs.by === 'week';
   var showTF = prefs.tf !== false, showOOS = !!prefs.oos, showAns = prefs.ans !== false;
 
@@ -158,18 +192,34 @@
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var md = function (s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>'); };
   var num = function (q) { return +(q.id.match(/q(\d+)$/) || [0, 0])[1]; };
+  function secOf(q) { return q.tags.filter(function (t) { return t.charAt(0) === '§'; })[0]; }
+  /* question label: the bank's own ref without the leading "Ch N · " (Ch 14 has two old test-bank chapters, so its refs say which) */
+  var qLabel = function (q) { var r = (q.source && q.source.ref) || ('Q' + num(q)); return r.replace(/^Ch \d+ · /, ''); };
   var weekOf = function (q) { for (var i = 0; i < WEEKS.length; i++) if (q.tags.indexOf(WEEKS[i].tag) >= 0) return i; return WEEKS.length; };
+  var chIdx = function (q) { var i = CHAPTERS.indexOf(q.unit); return i < 0 ? 99 : i; };
 
+  /* page chrome for the chosen exam; links keep the other choice */
   $(byWeek ? '#byWk' : '#byCh').setAttribute('aria-current', 'page');
+  $(EX.name === 'final' ? '#exFinal' : '#exMid').setAttribute('aria-current', 'page');
+  $('#byCh').href = '?exam=' + EX.name + '&by=chapter'; $('#byWk').href = '?exam=' + EX.name + '&by=week';
+  $('#exFinal').href = '?exam=final&by=' + (byWeek ? 'week' : 'chapter'); $('#exMid').href = '?exam=midterm&by=' + (byWeek ? 'week' : 'chapter');
   $('#tbJumpH').textContent = byWeek ? 'Jump to a teaching week' : 'Jump to a chapter';
+  $('#tbSub').textContent = 'Every chapter test-bank question on the site, with its answer and explanation · by chapter or by teaching week · ' + EX.date;
+  $('#tbIntro').innerHTML = EX.intro;
+  $('#tbOOSLbl').textContent = $('#tbOOSName').textContent = 'Not on the ' + EX.name;
+  $('#tbPractice').href = EX.practice;
+  $('#tbFoot').innerHTML = 'Questions: Johns &amp; Saks chapter test bank (publisher, written for an older edition)' + (EX.name === 'final' ? ', plus hub-written Ch. 15 questions' : '') +
+    '. Keys re-checked and explanations written for this hub against Johns &amp; Saks, <em>Organizational Behaviour</em>, ' + EX.ed + ' ed. Check anything surprising against your own notes and the slides.';
+  document.title = 'COMM 1BA3 — Test Bank Answer Key (' + (EX.name === 'final' ? 'Final' : 'Midterm') + ')';
 
   function card(q) {
-    var oos = q.tags.indexOf('out-of-scope') >= 0, wk = WEEKS[weekOf(q)], sec = q.tags.filter(function (t) { return t.charAt(0) === '§'; })[0];
-    var head = '<div class="tb-head"><span class="tb-num">' + (byWeek ? 'Ch ' + q.unit + ' · ' : '') + 'Q' + num(q) + '</span>' +
+    var oos = q.tags.indexOf('out-of-scope') >= 0, wk = WEEKS[weekOf(q)], sec = secOf(q), hub = q.tags.indexOf('hub-written') >= 0;
+    var head = '<div class="tb-head"><span class="tb-num">' + esc((byWeek ? 'Ch ' + q.unit + ' · ' : '') + qLabel(q)) + '</span>' +
       '<span>' + esc([sec, q.topic].filter(Boolean).join(' · ')) + '</span>' +
       '<span class="tb-pill">' + (q.type === 'tf' ? 'True / false' : 'MC') + '</span>' +
-      (!byWeek && wk ? '<span class="tb-pill">' + esc(wk.label + (wk.tag.indexOf('wk5') === 0 ? ' · ' + wk.title : '')) + '</span>' : '') +
-      (oos ? '<span class="tb-pill is-oos">Not on midterm</span>' : '') + '</div>';
+      (!byWeek && wk ? '<span class="tb-pill">' + esc(wk.label + (wk.both ? ' · ' + wk.title : '')) + '</span>' : '') +
+      (hub ? '<span class="tb-pill">Hub-written</span>' : '') +
+      (oos ? '<span class="tb-pill is-oos">Not on the ' + EX.name + '</span>' : '') + '</div>';
     var body = '<p class="tb-q">' + md(q.prompt) + '</p>', keyText;
     if (q.type === 'tf') keyText = q.answer ? 'True' : 'False';
     else {
@@ -188,10 +238,12 @@
 
   var groups = [];
   function render(all) {
-    all.sort(function (a, b) { return byWeek ? (weekOf(a) - weekOf(b) || a.unit - b.unit || num(a) - num(b)) : (a.unit - b.unit || num(a) - num(b)); });
-    if (byWeek) groups = WEEKS.map(function (w, i) { return { id: w.id, kicker: w.label + ' · ' + w.covers + ' · ' + w.n + ' questions on the midterm', title: w.title,
+    all = all.filter(function (q) { return !EX.skip(q); });
+    all.forEach(function (q, i) { q._i = i; });   // bank order (Ch 14's two old chapters stay in sequence)
+    all.sort(function (a, b) { return byWeek ? (weekOf(a) - weekOf(b) || chIdx(a) - chIdx(b) || a._i - b._i) : (chIdx(a) - chIdx(b) || a._i - b._i); });
+    if (byWeek) groups = WEEKS.map(function (w, i) { return { id: w.id, kicker: w.label + ' · ' + w.covers + ' · ' + w.n + ' questions on the ' + EX.name, title: w.title,
       badge: ['Week', w.label.replace('Week ', '')], sub: w.covers, examN: w.n, items: all.filter(function (q) { return weekOf(q) === i; }) }; });
-    else groups = CHAPTERS.map(function (c) { return { id: 'ch' + c, kicker: 'Chapter ' + c, title: CH_NAME[c],
+    else groups = CHAPTERS.map(function (c) { return { id: 'ch' + c, kicker: 'Chapter ' + c, title: EX.chName[c],
       badge: ['Ch', c], sub: '', items: all.filter(function (q) { return q.unit === c; }) }; });
     var mount = $('#tbMount'), main = mount.parentNode;
     groups.forEach(function (g) {
@@ -228,7 +280,7 @@
       var tile = document.querySelector('.tb-tile[data-g="' + g.id + '"]');
       if (tile) {
         tile.hidden = n === 0;
-        tile.querySelector('.tb-tile-sub').textContent = [g.sub, n + ' question' + (n === 1 ? '' : 's'), g.examN ? g.examN + ' on the midterm' : ''].filter(Boolean).join(' · ');
+        tile.querySelector('.tb-tile-sub').textContent = [g.sub, n + ' question' + (n === 1 ? '' : 's'), g.examN ? g.examN + ' on the ' + EX.name : ''].filter(Boolean).join(' · ');
       }
     });
     $('#tbTotal').textContent = total + ' question' + (total === 1 ? '' : 's') + ' shown' + (words.length ? ' matching “' + words.join(' ') + '”' : '');
@@ -247,13 +299,13 @@
   }
   /* the shell (site.js) reads the page's <section>s when it loads, so it is loaded after they exist */
   function loadShell() {
-    ['/site/courses.js?v=18', '/site/site.js?v=18'].forEach(function (src) {
+    ['/site/courses.js?v=19', '/site/site.js?v=19'].forEach(function (src) {
       var s = document.createElement('script'); s.src = src; s.async = false; document.body.appendChild(s);
       if (/site\.js/.test(src)) s.onload = jumpToHash;   // the shell shifts the layout, so jump once it is drawn
     });
   }
-  Promise.all(CHAPTERS.map(function (c) {
-    return fetch('/1BA3/banks/1BA3-mt-tb-ch' + c + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  Promise.all(EX.banks.map(function (b) {
+    return fetch('/1BA3/banks/' + b + '.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
   })).then(function (banks) {
     render([].concat.apply([], banks.map(function (b) { return b.questions; })));
   }).catch(function () {

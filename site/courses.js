@@ -107,6 +107,12 @@ window.HUB_SITE = {
       ],
       tools: [
         {
+          href: '/1BA3/final', icon: '✎', kind: 'Practice test',
+          title: 'Final Exam Practice',
+          desc: 'Ch. 7–9, 11.6–11.7, 12–15 · the chapter test bank (re-checked against the 13th ed.) + hub-written Ch. 15 + SME self-quiz · 100-question exam mode weighted like the real final',
+          chapters: [7, 8, 9, 11, 12, 13, 14, 15]
+        },
+        {
           href: '/1BA3/midterm', icon: '✎', kind: 'Practice test',
           title: 'Midterm Practice',
           desc: 'Ch. 1–6, 10, 11.1–11.5 · Dr. Kassaye’s sample questions + the chapter test bank (re-checked against the 12th ed.) + SME self-quiz · 100-question exam mode weighted like the real midterm',
@@ -133,10 +139,15 @@ window.HUB_SITE = {
           href: '/1BA3/testbank', icon: '☰', kind: 'Answer key',
           title: 'Test Bank Answer Key',
           short: 'Answer key',
-          desc: 'Every chapter test-bank question with its answer and explanation · group by chapter or teaching week · search · hide answers to self-test',
+          desc: 'Every chapter test-bank question with its answer and explanation · midterm or final · group by chapter or teaching week · search · hide answers to self-test',
           chapters: {
-            1: [['?by=chapter#ch1', 'Ch. 1']], 2: [['?by=chapter#ch2', 'Ch. 2']], 3: [['?by=chapter#ch3', 'Ch. 3']], 4: [['?by=chapter#ch4', 'Ch. 4']],
-            5: [['?by=chapter#ch5', 'Ch. 5']], 6: [['?by=chapter#ch6', 'Ch. 6']], 10: [['?by=chapter#ch10', 'Ch. 10']], 11: [['?by=chapter#ch11', 'Ch. 11']]
+            1: [['?exam=midterm&by=chapter#ch1', 'Ch. 1']], 2: [['?exam=midterm&by=chapter#ch2', 'Ch. 2']], 3: [['?exam=midterm&by=chapter#ch3', 'Ch. 3']],
+            4: [['?exam=midterm&by=chapter#ch4', 'Ch. 4']], 5: [['?exam=midterm&by=chapter#ch5', 'Ch. 5']], 6: [['?exam=midterm&by=chapter#ch6', 'Ch. 6']],
+            7: [['?exam=final&by=chapter#ch7', 'Ch. 7']], 8: [['?exam=final&by=chapter#ch8', 'Ch. 8']], 9: [['?exam=final&by=chapter#ch9', 'Ch. 9']],
+            10: [['?exam=midterm&by=chapter#ch10', 'Ch. 10']],
+            11: [['?exam=midterm&by=chapter#ch11', 'Midterm · §11.1–11.5'], ['?exam=final&by=chapter#ch11', 'Final · §11.6–11.7']],
+            12: [['?exam=final&by=chapter#ch12', 'Ch. 12']], 13: [['?exam=final&by=chapter#ch13', 'Ch. 13']],
+            14: [['?exam=final&by=chapter#ch14', 'Ch. 14']], 15: [['?exam=final&by=chapter#ch15', 'Ch. 15']]
           }
         },
         {
@@ -182,6 +193,7 @@ window.HUB_SITE = {
     { course: '1B03', title: 'Midterm Test 1', start: '2026-10-03T12:30', scope: 'Units 1–4 (Ch. 1–4)', tool: '/1B03/midterm1' },
     { course: '1BA3', title: 'Midterm', start: '2026-10-29T19:30', end: '2026-10-29T21:30', scope: 'Ch. 1–6, 10, 11.1–11.5', tool: '/1BA3/midterm' },
     { course: '1BB3', title: 'Term Test 2', start: '2026-11-07T09:00', end: '2026-11-07T10:20', scope: 'Ch. 4–8', tool: '/1BB3/test2' },
-    { course: '1B03', title: 'Midterm Test 2', start: '2026-11-07T12:30', scope: 'Units 5–8 (Ch. 6, 8, 9, 10)', tool: '/1B03/midterm2' }
+    { course: '1B03', title: 'Midterm Test 2', start: '2026-11-07T12:30', scope: 'Units 5–8 (Ch. 6, 8, 9, 10)', tool: '/1B03/midterm2' },
+    { course: '1BA3', title: 'Final Exam', start: '2026-12-18T19:30', end: '2026-12-18T21:30', scope: 'Ch. 7–9, 11.6–11.7, 12–15', tool: '/1BA3/final' }
   ]
 };

@@ -1,0 +1,4055 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch7",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 7",
+ "description": "Johns & Saks chapter test bank (Groups and Teamwork): multiple-choice and true/false items, each key re-checked against the 13th-edition text.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 7,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb7-q001",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Formal Groups",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q1"
+   },
+   "prompt": "Temporarily organized groups that are formed to achieve particular goals or solve particular problems are called",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "task forces."
+    },
+    {
+     "id": "b",
+     "text": "work groups."
+    },
+    {
+     "id": "c",
+     "text": "self-managed teams."
+    },
+    {
+     "id": "d",
+     "text": "informal groups."
+    },
+    {
+     "id": "e",
+     "text": "committees."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Task forces** (and project teams) are temporary formal groups set up to reach a particular goal or solve a particular problem. Committees, by contrast, are usually permanent."
+  },
+  {
+   "id": "tb7-q002",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Defining a Group",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q2"
+   },
+   "prompt": "According to behavioural scientists,",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "groups have at least five members."
+    },
+    {
+     "id": "b",
+     "text": "group members must interact face-to-face."
+    },
+    {
+     "id": "c",
+     "text": "group members have a common goal and interact with each other."
+    },
+    {
+     "id": "d",
+     "text": "members of larger groups tend to report higher levels of satisfaction."
+    },
+    {
+     "id": "e",
+     "text": "informal groups are shown on organizational charts."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "A **group** is two or more people who interact interdependently to achieve a common goal. Interaction need not be face to face, and informal groups do not appear on organizational charts."
+  },
+  {
+   "id": "tb7-q003",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Size",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q3"
+   },
+   "prompt": "As a group size increases",
+   "tags": [
+    "§7.2",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "members become less inhibited about participating in group activities."
+    },
+    {
+     "id": "b",
+     "text": "the group becomes more socially elaborate."
+    },
+    {
+     "id": "c",
+     "text": "members become more satisfied with group membership."
+    },
+    {
+     "id": "d",
+     "text": "performance on conjunctive tasks improves."
+    },
+    {
+     "id": "e",
+     "text": "the group consistently performs better."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Larger groups tend to become more complex and socially elaborate, while satisfaction falls and process losses rise. They do not consistently perform better, and members do not become less inhibited or more satisfied.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the idea that a larger group becomes more socially elaborate; the text only says satisfaction falls and process losses rise."
+  },
+  {
+   "id": "tb7-q004",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Stages of Development",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q4"
+   },
+   "prompt": "Identify the proper sequence of group development activities.",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Forming, storming, norming, performing, adjourning."
+    },
+    {
+     "id": "b",
+     "text": "Norming, forming, storming, performing, adjourning."
+    },
+    {
+     "id": "c",
+     "text": "Storming, forming, norming, performing, adjourning."
+    },
+    {
+     "id": "d",
+     "text": "Forming, norming, storming, performing, adjourning."
+    },
+    {
+     "id": "e",
+     "text": "Forming, storming, performing, norming, adjourning."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The stage model runs **forming, storming, norming, performing, adjourning**, in that order."
+  },
+  {
+   "id": "tb7-q005",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Stages of Development",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q5"
+   },
+   "prompt": "During which stage of group development is conflict likely to develop?",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Performing"
+    },
+    {
+     "id": "b",
+     "text": "Forming"
+    },
+    {
+     "id": "c",
+     "text": "Norming"
+    },
+    {
+     "id": "d",
+     "text": "Adjourning"
+    },
+    {
+     "id": "e",
+     "text": "Storming"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Conflict and criticism typically surface in the **storming** stage, when members sort out roles and decide whether to accept the way the group is developing."
+  },
+  {
+   "id": "tb7-q006",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q6"
+   },
+   "prompt": "Which of the following equations is accurate?",
+   "tags": [
+    "§7.2",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Process losses= potential performance+ actual performance"
+    },
+    {
+     "id": "b",
+     "text": "Potential performance = actual performance+ process losses"
+    },
+    {
+     "id": "c",
+     "text": "Potential performance = actual performance - process losses"
+    },
+    {
+     "id": "d",
+     "text": "Actual performance= potential performance - process losses"
+    },
+    {
+     "id": "e",
+     "text": "Process performance= actual performance - process losses"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Actual performance is what remains after **process losses** are subtracted from the group's potential performance.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the potential-minus-process-losses equation; the text defines process losses but gives no formula."
+  },
+  {
+   "id": "tb7-q007",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Disjunctive Tasks",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q7"
+   },
+   "prompt": "A group performing a disjunctive task will perform at the level of",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the relative process loss."
+    },
+    {
+     "id": "b",
+     "text": "its worst member."
+    },
+    {
+     "id": "c",
+     "text": "the average performance of all its members."
+    },
+    {
+     "id": "d",
+     "text": "the member who is most friendly to other members."
+    },
+    {
+     "id": "e",
+     "text": "its best member."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "On a **disjunctive task** group performance depends on the best member, so one strong performer carries the group."
+  },
+  {
+   "id": "tb7-q008",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Size",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q8"
+   },
+   "prompt": "One reason for members reporting less satisfaction in larger groups is",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "people are less inhibited about participating in larger groups."
+    },
+    {
+     "id": "b",
+     "text": "they have more time to develop friendships with other group members."
+    },
+    {
+     "id": "c",
+     "text": "conflict and dissension are less likely in larger groups."
+    },
+    {
+     "id": "d",
+     "text": "opportunities for participation increase in larger groups."
+    },
+    {
+     "id": "e",
+     "text": "individual members can identify less easily with the success of the group."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "In larger groups it is harder for an individual to see how their own contribution connects to the group's success, so satisfaction drops. Larger groups also bring more conflict and subgrouping."
+  },
+  {
+   "id": "tb7-q009",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q9"
+   },
+   "prompt": "Which of the following is a primary feature of virtual teams?",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Diversity of members."
+    },
+    {
+     "id": "b",
+     "text": "Small group size."
+    },
+    {
+     "id": "c",
+     "text": "Team member stability."
+    },
+    {
+     "id": "d",
+     "text": "Superordinate goals."
+    },
+    {
+     "id": "e",
+     "text": "Lack of face-to-face contact."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The defining feature of **virtual teams** is the lack of face-to-face contact because members are geographically dispersed and work through technology."
+  },
+  {
+   "id": "tb7-q010",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Reward Allocation Norms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q10"
+   },
+   "prompt": "A manager recommends an employee for a promotion because the employee stood up for the manager during a leadership crisis. Which reward allocation norm led the superior to recommend this employee for promotion?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Social responsibility"
+    },
+    {
+     "id": "b",
+     "text": "Reciprocity"
+    },
+    {
+     "id": "c",
+     "text": "Equity"
+    },
+    {
+     "id": "d",
+     "text": "Equality"
+    },
+    {
+     "id": "e",
+     "text": "Performance"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Rewarding someone because they did something for you is the **reciprocity** norm: reward people the way they reward you. Equity would reward inputs such as performance."
+  },
+  {
+   "id": "tb7-q011",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Conjunctive Tasks",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q11"
+   },
+   "prompt": "On which task is the presence of only one poor performer most likely to damage group performance?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Additive"
+    },
+    {
+     "id": "b",
+     "text": "Disjunctive"
+    },
+    {
+     "id": "c",
+     "text": "Conjunctive"
+    },
+    {
+     "id": "d",
+     "text": "Reflexive"
+    },
+    {
+     "id": "e",
+     "text": "Complexive"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "On a **conjunctive task** performance is limited by the poorest member, so a single weak performer drags the whole group down."
+  },
+  {
+   "id": "tb7-q012",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Conjunctive Tasks",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q12"
+   },
+   "prompt": "A television news team consists of a reporter, a camera operator, and a sound technician. Their job is to get good news reports to the station in time to make the evening news. A bad story, a bad picture, or bad sound means they have failed. This is a(n) __________ task.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "complexive"
+    },
+    {
+     "id": "b",
+     "text": "additive"
+    },
+    {
+     "id": "c",
+     "text": "reflexive"
+    },
+    {
+     "id": "d",
+     "text": "disjunctive"
+    },
+    {
+     "id": "e",
+     "text": "conjunctive"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "A failure by any one of the reporter, camera operator or sound technician sinks the report, so the result is limited by the weakest link. That is a **conjunctive task**."
+  },
+  {
+   "id": "tb7-q013",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q13"
+   },
+   "prompt": "Which of the following statements is most indicative of a process loss?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Carly was clearly the star of the group and they could not have completed the project on time without her participation."
+    },
+    {
+     "id": "b",
+     "text": "As the task force got bigger, it encountered more coordination problems."
+    },
+    {
+     "id": "c",
+     "text": "Nan experienced role conflict when her boss told her to do something that she felt was unethical."
+    },
+    {
+     "id": "d",
+     "text": "Bill forgot how to program FORTRAN computer language because he hadn't used it in ten years."
+    },
+    {
+     "id": "e",
+     "text": "Zeke worked harder when his colleagues were present than when he was alone."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "More coordination problems as a task force grows is a classic **process loss**. The other statements describe a star performer, role conflict, forgetting a skill, and working harder with an audience, none of which are process losses."
+  },
+  {
+   "id": "tb7-q014",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Size",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q14"
+   },
+   "prompt": "The relationship between group size and group __________ is particularly complex and highly contingent upon the task being performed.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "member satisfaction"
+    },
+    {
+     "id": "b",
+     "text": "cohesiveness"
+    },
+    {
+     "id": "c",
+     "text": "performance"
+    },
+    {
+     "id": "d",
+     "text": "norms"
+    },
+    {
+     "id": "e",
+     "text": "member participation"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Group size does not affect **performance** in one simple way: complex tasks call for bigger groups, but larger groups also suffer process losses. The outcome therefore depends on the task."
+  },
+  {
+   "id": "tb7-q015",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q15"
+   },
+   "prompt": "Which of the following is an example of process loss?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The source of the quality problems could have originated in any one of three separate departments."
+    },
+    {
+     "id": "b",
+     "text": "After they failed to land the big contract, the status of the sales staff decreased."
+    },
+    {
+     "id": "c",
+     "text": "Because the group was so large, communication became a problem."
+    },
+    {
+     "id": "d",
+     "text": "After losing the game, the team was much less cohesive."
+    },
+    {
+     "id": "e",
+     "text": "No one in the group could remember how to work the video machine."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Communication problems caused by sheer size are a coordination difficulty, which is a **process loss**. The other examples describe status, cohesiveness or forgetting."
+  },
+  {
+   "id": "tb7-q016",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Additive Tasks",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q16"
+   },
+   "prompt": "As a group performing an additive task gets bigger",
+   "tags": [
+    "§7.2",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "potential group productivity decreases."
+    },
+    {
+     "id": "b",
+     "text": "process losses decrease."
+    },
+    {
+     "id": "c",
+     "text": "the average productivity per member decreases."
+    },
+    {
+     "id": "d",
+     "text": "group cohesiveness should increase."
+    },
+    {
+     "id": "e",
+     "text": "the performance of the best member becomes more critical to group success."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "On an additive task each added member contributes, but coordination and motivation problems grow with size, so the **average productivity per member** falls.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the claim that average productivity per member falls as an additive group grows; the text only defines additive tasks."
+  },
+  {
+   "id": "tb7-q017",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Additive Tasks",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q17"
+   },
+   "prompt": "Which of the following is an additive task for a group?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Looking for a single error in a complicated computer program."
+    },
+    {
+     "id": "b",
+     "text": "Passing water buckets along a human chain."
+    },
+    {
+     "id": "c",
+     "text": "Picking grapes at harvest."
+    },
+    {
+     "id": "d",
+     "text": "Working in a self-managed group."
+    },
+    {
+     "id": "e",
+     "text": "Writing a short story."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "On an **additive task** the group's output is the sum of individual outputs, as when each person picks their own grapes. Passing buckets along a chain is closer to a conjunctive task."
+  },
+  {
+   "id": "tb7-q018",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Diversity",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q18"
+   },
+   "prompt": "Diverse groups tend to develop more __________ than less diverse groups.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "poorly"
+    },
+    {
+     "id": "b",
+     "text": "loyalty norms"
+    },
+    {
+     "id": "c",
+     "text": "quickly"
+    },
+    {
+     "id": "d",
+     "text": "slowly"
+    },
+    {
+     "id": "e",
+     "text": "roles"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Diverse groups communicate less easily and take longer to do their forming, storming and norming, so they develop more **slowly**."
+  },
+  {
+   "id": "tb7-q019",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Disjunctive Tasks",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q19"
+   },
+   "prompt": "Tasks that depend on the performance of the best group member's performance are",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "disjunctive."
+    },
+    {
+     "id": "b",
+     "text": "conjunctive."
+    },
+    {
+     "id": "c",
+     "text": "complexive."
+    },
+    {
+     "id": "d",
+     "text": "injunctive."
+    },
+    {
+     "id": "e",
+     "text": "reflexive."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Tasks whose outcome depends on the best group member are **disjunctive**. Conjunctive tasks depend on the poorest member."
+  },
+  {
+   "id": "tb7-q020",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q20"
+   },
+   "prompt": "Which of the following is an example of a process loss?",
+   "tags": [
+    "§7.4",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "reduced status"
+    },
+    {
+     "id": "b",
+     "text": "performance norm"
+    },
+    {
+     "id": "c",
+     "text": "loyalty norm"
+    },
+    {
+     "id": "d",
+     "text": "social loafing"
+    },
+    {
+     "id": "e",
+     "text": "disjunctive task"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Process losses can come from coordination or motivation problems, and **social loafing** is the motivation kind. A disjunctive task or a performance norm is not itself a loss."
+  },
+  {
+   "id": "tb7-q021",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q21"
+   },
+   "prompt": "The group had trouble coordinating its efforts because it was so big. This is an example of",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a conjunctive task."
+    },
+    {
+     "id": "b",
+     "text": "punctuated equilibrium."
+    },
+    {
+     "id": "c",
+     "text": "a process loss."
+    },
+    {
+     "id": "d",
+     "text": "role ambiguity."
+    },
+    {
+     "id": "e",
+     "text": "social loafing."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Trouble coordinating because of group size is a **process loss**. It is a coordination problem, not social loafing, which is about withheld effort."
+  },
+  {
+   "id": "tb7-q022",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q22"
+   },
+   "prompt": "In the punctuated equilibrium model of group development, a critical point occurs",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "when the group enters the storming stage."
+    },
+    {
+     "id": "b",
+     "text": "toward the end of Phase 2."
+    },
+    {
+     "id": "c",
+     "text": "at the midpoint of the group's allotted time until deadline."
+    },
+    {
+     "id": "d",
+     "text": "at the midpoint of the volume of work that has to be accomplished."
+    },
+    {
+     "id": "e",
+     "text": "at the middle of Phase 1."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "In the punctuated equilibrium model the critical **midpoint transition** falls at the halfway point of the time available before the deadline, not halfway through the work."
+  },
+  {
+   "id": "tb7-q023",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q23"
+   },
+   "prompt": "In the punctuated equilibrium model of group development, the midpoint transition occurs",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "at the beginning of Phase 1."
+    },
+    {
+     "id": "b",
+     "text": "as the group enters the storming stage."
+    },
+    {
+     "id": "c",
+     "text": "at the end of Phase 2."
+    },
+    {
+     "id": "d",
+     "text": "when half the group's work is done."
+    },
+    {
+     "id": "e",
+     "text": "when half the group's time is elapsed."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The **midpoint transition** occurs when about half of the group's allotted time has passed, which marks the shift from Phase 1 to Phase 2."
+  },
+  {
+   "id": "tb7-q024",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Stages of Development",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q24"
+   },
+   "prompt": "In the stage model of group development, conflict is a particular problem",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "in the stage after norming."
+    },
+    {
+     "id": "b",
+     "text": "in the forming stage."
+    },
+    {
+     "id": "c",
+     "text": "in the stage before norming."
+    },
+    {
+     "id": "d",
+     "text": "in the performing stage."
+    },
+    {
+     "id": "e",
+     "text": "in the adjourning stage."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Conflict is a particular problem in **storming**, the stage that comes just before norming. Norming is where the issues behind the conflict get resolved."
+  },
+  {
+   "id": "tb7-q025",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Person-Role Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q25"
+   },
+   "prompt": "Lisa is a very religious person whose boss tells her to offer an illegal bribe to a government official to obtain a lucrative contract. What kind of role conflict is she experiencing?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Interrole"
+    },
+    {
+     "id": "b",
+     "text": "Intersender"
+    },
+    {
+     "id": "c",
+     "text": "Intrasender"
+    },
+    {
+     "id": "d",
+     "text": "Person-role"
+    },
+    {
+     "id": "e",
+     "text": "Role ambiguity"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "A role demand that clashes with the occupant's own values, such as an unethical bribe request, is **person-role conflict**."
+  },
+  {
+   "id": "tb7-q026",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Interrole Conflict",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q26"
+   },
+   "prompt": "Darlene is a physician who is employed as the director of research for a large drug company. She often worries that her actions as a manager could possibly violate the physicians' code of professional conduct. This is most clearly an example of __________ conflict.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "intersender"
+    },
+    {
+     "id": "b",
+     "text": "interrole"
+    },
+    {
+     "id": "c",
+     "text": "intrasender"
+    },
+    {
+     "id": "d",
+     "text": "role ambiguity"
+    },
+    {
+     "id": "e",
+     "text": "person-role"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Being both a physician and a corporate manager means holding two roles whose expectations clash, which is **interrole conflict**."
+  },
+  {
+   "id": "tb7-q027",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Interrole Conflict",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q27"
+   },
+   "prompt": "Who is experiencing interrole conflict?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The plant manager debated in his mind whether he should open the valve and risk polluting the environment."
+    },
+    {
+     "id": "b",
+     "text": "Jack is vice-president of sales and marketing."
+    },
+    {
+     "id": "c",
+     "text": "The head of engineering told Jan to do one thing and the head of design told her to do the opposite."
+    },
+    {
+     "id": "d",
+     "text": "Michael's boss told him to relax as he handed him another report to finish by the end of the day."
+    },
+    {
+     "id": "e",
+     "text": "The straw boss on the construction job was unsure if he was a worker or a supervisor."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "A person unsure whether they are a worker or a supervisor faces clashing expectations from two roles they occupy, which is **interrole conflict**. Two bosses giving opposite orders would be intersender conflict."
+  },
+  {
+   "id": "tb7-q028",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Norms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q28"
+   },
+   "prompt": "The members of a work group are paid a group bonus according to the productivity of the group. Because of this, each member expects the other to perform at the highest level. This expectation is an example of which aspect of group structure?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A role"
+    },
+    {
+     "id": "b",
+     "text": "A norm"
+    },
+    {
+     "id": "c",
+     "text": "Cohesiveness"
+    },
+    {
+     "id": "d",
+     "text": "Status"
+    },
+    {
+     "id": "e",
+     "text": "A disjunctive task"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Each member's expectation about how the others will behave is a **norm**, a collective expectation about behaviour. A role is a position with a package of expected behaviours, not the expectation itself."
+  },
+  {
+   "id": "tb7-q029",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Norms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q29"
+   },
+   "prompt": "Which of the following statements about norms is true?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Norms are generally unrelated to attitudes."
+    },
+    {
+     "id": "b",
+     "text": "Roles are made up of \"packages\" of norms."
+    },
+    {
+     "id": "c",
+     "text": "Norms cannot be targeted at a specific individual."
+    },
+    {
+     "id": "d",
+     "text": "A person can have his or her own private, personal norm."
+    },
+    {
+     "id": "e",
+     "text": "Norms are not an aspect of group structure."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Roles** are packages of norms. Norms are collective, so there is no such thing as a purely personal norm, and they are part of group structure."
+  },
+  {
+   "id": "tb7-q030",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Reward Allocation Norms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q30"
+   },
+   "prompt": "The workforce petitioned management to be paid on an individual piece rate basis. Which reward allocation norm do the workers favour?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Loyalty"
+    },
+    {
+     "id": "b",
+     "text": "Social responsibility"
+    },
+    {
+     "id": "c",
+     "text": "Equality"
+    },
+    {
+     "id": "d",
+     "text": "Reciprocity"
+    },
+    {
+     "id": "e",
+     "text": "Equity"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Pay by individual piece rate rewards each person's own output, which is the **equity** norm."
+  },
+  {
+   "id": "tb7-q031",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Role Ambiguity",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q31"
+   },
+   "prompt": "The boss who constantly changes his mind can cause uncertainty for an employee. To put this another way,",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "role ambiguity can cause interrole conflict."
+    },
+    {
+     "id": "b",
+     "text": "role ambiguity can cause intersender role conflict."
+    },
+    {
+     "id": "c",
+     "text": "intersender role conflict can cause interrole conflict."
+    },
+    {
+     "id": "d",
+     "text": "intrasender role conflict can cause role ambiguity."
+    },
+    {
+     "id": "e",
+     "text": "person-role conflict can cause role ambiguity."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "A boss who keeps changing their mind sends incompatible expectations, which is **intrasender conflict**, and that kind of conflict is especially likely to provoke role ambiguity."
+  },
+  {
+   "id": "tb7-q032",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Status",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q32"
+   },
+   "prompt": "Which aspect of group structure most closely reflects the way members evaluate each other?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Roles"
+    },
+    {
+     "id": "b",
+     "text": "Diversity"
+    },
+    {
+     "id": "c",
+     "text": "Norms"
+    },
+    {
+     "id": "d",
+     "text": "Status"
+    },
+    {
+     "id": "e",
+     "text": "Size"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Status** is the group's evaluation of a member's prominence, prestige and respect."
+  },
+  {
+   "id": "tb7-q033",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Status",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q33"
+   },
+   "prompt": "Higher status group members __________ than lower status members.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "have more influence"
+    },
+    {
+     "id": "b",
+     "text": "communicate more"
+    },
+    {
+     "id": "c",
+     "text": "are addressed more frequently"
+    },
+    {
+     "id": "d",
+     "text": "participate more"
+    },
+    {
+     "id": "e",
+     "text": "all of the above"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "Higher-status members talk more, are communicated with more and have more influence, so all of the listed effects apply."
+  },
+  {
+   "id": "tb7-q034",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Status and Communication",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q34"
+   },
+   "prompt": "Which of the following statements about status and communication is true?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Most people like to communicate with others at their own status or lower."
+    },
+    {
+     "id": "b",
+     "text": "People can be inhibited from communicating upward if status differences are large."
+    },
+    {
+     "id": "c",
+     "text": "Communication has a tendency to move down the status hierarchy."
+    },
+    {
+     "id": "d",
+     "text": "Lower-status members do more talking."
+    },
+    {
+     "id": "e",
+     "text": "Status has very little relation to communication in organizations."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "People prefer to communicate with their own status or higher, but large status gaps can **inhibit upward communication**."
+  },
+  {
+   "id": "tb7-q035",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Role Ambiguity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q35"
+   },
+   "prompt": "Janice thought that her summer job as a municipal garbage collector would be easy. Unfortunately, her supervisor tells her to do one thing one day and the exact opposite the next day. Janice's role ambiguity",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is inherent in the job she performs."
+    },
+    {
+     "id": "b",
+     "text": "stems from a role sender."
+    },
+    {
+     "id": "c",
+     "text": "is a function of person-role conflict."
+    },
+    {
+     "id": "d",
+     "text": "is a function of intersender role conflict."
+    },
+    {
+     "id": "e",
+     "text": "stems from the social facilitation effect."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The ambiguity here comes from the supervisor, who is the **role sender** giving unclear and shifting expectations. It is not inherent in the job itself."
+  },
+  {
+   "id": "tb7-q036",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Status Systems",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q36"
+   },
+   "prompt": "Which of the following statements about status is true?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "All organizations have both formal and informal status systems."
+    },
+    {
+     "id": "b",
+     "text": "In organizations, status symbols are more a part of the informal status system than the formal status system."
+    },
+    {
+     "id": "c",
+     "text": "In most organizations, formal and informal status systems are equivalent."
+    },
+    {
+     "id": "d",
+     "text": "Most organizations try not to tie status symbols to assigned roles."
+    },
+    {
+     "id": "e",
+     "text": "Informal status in the organization is more likely than formal status to carry over into the community."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false,
+   "explanation": "Every organization has both **formal and informal status systems**. Status symbols belong chiefly to the formal one."
+  },
+  {
+   "id": "tb7-q037",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Roles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q37"
+   },
+   "prompt": "Which of the following statements is true?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Equity norms allocate rewards equally to everyone in the group."
+    },
+    {
+     "id": "b",
+     "text": "People with similar attitudes are less likely to form a group than those with different attitudes."
+    },
+    {
+     "id": "c",
+     "text": "The \"class clown\" fills an emergent role in his or her school."
+    },
+    {
+     "id": "d",
+     "text": "A group has at least three members."
+    },
+    {
+     "id": "e",
+     "text": "Moving a heavy crate is a disjunctive task."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The class clown fills an **emergent role**, one that arises naturally to meet social-emotional needs. Equity is not equal allocation, a group needs only two members, and moving a heavy crate is not disjunctive."
+  },
+  {
+   "id": "tb7-q038",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Roles",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q38"
+   },
+   "prompt": "Positions in a group that have attached to them a set of expected behaviours are called",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "norms."
+    },
+    {
+     "id": "b",
+     "text": "roles."
+    },
+    {
+     "id": "c",
+     "text": "status symbols."
+    },
+    {
+     "id": "d",
+     "text": "conjunctive tasks."
+    },
+    {
+     "id": "e",
+     "text": "attributes."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Roles** are positions in a group that have a set of expected behaviours attached."
+  },
+  {
+   "id": "tb7-q039",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Interrole Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q39"
+   },
+   "prompt": "Robin is a member of a task force that may do away with her own department. Robin is most obviously experiencing",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "person-role conflict."
+    },
+    {
+     "id": "b",
+     "text": "intrasender role conflict."
+    },
+    {
+     "id": "c",
+     "text": "interrole conflict."
+    },
+    {
+     "id": "d",
+     "text": "intersender role conflict."
+    },
+    {
+     "id": "e",
+     "text": "role ambiguity."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Robin's roles as task force member and department member now make incompatible demands, which is **interrole conflict**."
+  },
+  {
+   "id": "tb7-q040",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Role Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q40"
+   },
+   "prompt": "Which of the following types of role conflict is most likely to provoke role ambiguity?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Interrole conflict"
+    },
+    {
+     "id": "b",
+     "text": "Intrasender role conflict"
+    },
+    {
+     "id": "c",
+     "text": "Status-role conflict"
+    },
+    {
+     "id": "d",
+     "text": "Intersender role conflict"
+    },
+    {
+     "id": "e",
+     "text": "Person-role conflict"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Intrasender** conflict, where one sender gives incompatible expectations, is especially likely to provoke role ambiguity as well."
+  },
+  {
+   "id": "tb7-q041",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Intersender Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q41"
+   },
+   "prompt": "The first-line supervisor who serves as the interface between \"management\" and \"the workers\" is most likely to experience __________ role conflict when labour relations are poor.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "intersender"
+    },
+    {
+     "id": "b",
+     "text": "boundary"
+    },
+    {
+     "id": "c",
+     "text": "status"
+    },
+    {
+     "id": "d",
+     "text": "intrasender"
+    },
+    {
+     "id": "e",
+     "text": "person-role"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A supervisor between management and workers is pulled by two or more senders with different expectations, which is **intersender conflict**."
+  },
+  {
+   "id": "tb7-q042",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Formal Status",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q42"
+   },
+   "prompt": "Which of the following factors is most influential in achieving formal organizational status?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Assigned role in the organization"
+    },
+    {
+     "id": "b",
+     "text": "Nationality and religion"
+    },
+    {
+     "id": "c",
+     "text": "Ability to perform disjunctive tasks"
+    },
+    {
+     "id": "d",
+     "text": "Age"
+    },
+    {
+     "id": "e",
+     "text": "Loyalty norms"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "One's assigned role (job) matters even more than seniority for **formal status**."
+  },
+  {
+   "id": "tb7-q043",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cohesiveness Factors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q43"
+   },
+   "prompt": "The task force is large, successful, and experiencing moderate threat. Which factor would most likely prevent the task force from being cohesive?",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The threat"
+    },
+    {
+     "id": "b",
+     "text": "Its tough initiation procedures"
+    },
+    {
+     "id": "c",
+     "text": "Its homogeneous makeup"
+    },
+    {
+     "id": "d",
+     "text": "Its success"
+    },
+    {
+     "id": "e",
+     "text": "Its size"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Threat, success, tough initiation and homogeneity all raise cohesiveness, but a large **size** makes it harder to achieve."
+  },
+  {
+   "id": "tb7-q044",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cohesiveness Consequences",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q44"
+   },
+   "prompt": "Highly cohesive work groups almost always",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "accomplish their own goals effectively."
+    },
+    {
+     "id": "b",
+     "text": "produce more than less cohesive groups."
+    },
+    {
+     "id": "c",
+     "text": "accomplish the goals of the organization effectively."
+    },
+    {
+     "id": "d",
+     "text": "produce less than less cohesive groups."
+    },
+    {
+     "id": "e",
+     "text": "have high levels of turnover."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Cohesive groups are especially good at reaching **their own goals**, which may or may not match the organization's goals."
+  },
+  {
+   "id": "tb7-q045",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cohesiveness Factors",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q45"
+   },
+   "prompt": "Which factor is least likely to promote group cohesiveness?",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Small group size"
+    },
+    {
+     "id": "b",
+     "text": "Losing a contest"
+    },
+    {
+     "id": "c",
+     "text": "Competing in a contest"
+    },
+    {
+     "id": "d",
+     "text": "Experiencing a tough initiation into the group"
+    },
+    {
+     "id": "e",
+     "text": "Winning a contest"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Losing a contest** lowers cohesiveness, while competing, winning, small size and tough initiation raise it."
+  },
+  {
+   "id": "tb7-q046",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cohesiveness Consequences",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q46"
+   },
+   "prompt": "Highly cohesive groups tend to be __________ than less cohesive groups.",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "larger"
+    },
+    {
+     "id": "b",
+     "text": "more or less productive"
+    },
+    {
+     "id": "c",
+     "text": "more conflict-ridden"
+    },
+    {
+     "id": "d",
+     "text": "less productive"
+    },
+    {
+     "id": "e",
+     "text": "more productive"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Cohesive groups are **more or less productive** than less cohesive ones depending on whether they accept organizational norms."
+  },
+  {
+   "id": "tb7-q047",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cohesiveness Factors",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q47"
+   },
+   "prompt": "Which of the following statements concerning group cohesiveness is false?",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Smaller groups generally have a more difficult time becoming and staying cohesive."
+    },
+    {
+     "id": "b",
+     "text": "Under extreme threat or loss of a contest, group cohesiveness is likely to suffer."
+    },
+    {
+     "id": "c",
+     "text": "Groups that are tough to get into should be more attractive than those that are easy to join."
+    },
+    {
+     "id": "d",
+     "text": "Voluntary turnover from highly cohesive groups should be low."
+    },
+    {
+     "id": "e",
+     "text": "A group becomes more attractive to its members when it has successfully accomplished some important goal."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The false statement is that smaller groups have more difficulty becoming cohesive; it is **larger** groups that do. The other statements are accurate."
+  },
+  {
+   "id": "tb7-q048",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Reward Allocation Norms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q48"
+   },
+   "prompt": "Organizations that allocate rewards to those who truly need the rewards have adopted a reward system that is based on a(n) __________ norm.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "loyalty"
+    },
+    {
+     "id": "b",
+     "text": "social responsibility"
+    },
+    {
+     "id": "c",
+     "text": "reciprocity"
+    },
+    {
+     "id": "d",
+     "text": "equity"
+    },
+    {
+     "id": "e",
+     "text": "equality"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Rewarding those who truly need the reward is the **social responsibility** norm."
+  },
+  {
+   "id": "tb7-q049",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Social Loafing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q49"
+   },
+   "prompt": "Social loafing is an example of",
+   "tags": [
+    "§7.4",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "punctuated equilibrium."
+    },
+    {
+     "id": "b",
+     "text": "a disjunctive task"
+    },
+    {
+     "id": "c",
+     "text": "role ambiguity."
+    },
+    {
+     "id": "d",
+     "text": "a process loss."
+    },
+    {
+     "id": "e",
+     "text": "role conflict."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Social loafing is a motivation problem and therefore a type of **process loss**."
+  },
+  {
+   "id": "tb7-q050",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q50"
+   },
+   "prompt": "Conventional specialized __________ usually disappear when effective self-managed teams are used by organizations.",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "tasks"
+    },
+    {
+     "id": "b",
+     "text": "aspirations"
+    },
+    {
+     "id": "c",
+     "text": "roles"
+    },
+    {
+     "id": "d",
+     "text": "values"
+    },
+    {
+     "id": "e",
+     "text": "norms"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Self-managed teams break down traditional, narrow **specialized roles**; members adopt whatever roles make the group effective."
+  },
+  {
+   "id": "tb7-q051",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q51"
+   },
+   "prompt": "A successful self-managed work team would probably not be",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "high in expertise."
+    },
+    {
+     "id": "b",
+     "text": "high in social skills."
+    },
+    {
+     "id": "c",
+     "text": "performing an interesting task."
+    },
+    {
+     "id": "d",
+     "text": "extremely large."
+    },
+    {
+     "id": "e",
+     "text": "highly cohesive."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Teams should be as small as feasible, so an **extremely large** team is unlikely to succeed."
+  },
+  {
+   "id": "tb7-q052",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q52"
+   },
+   "prompt": "Which factor is most important in leading to the success of a self-managed work team?",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Large size"
+    },
+    {
+     "id": "b",
+     "text": "An interesting task"
+    },
+    {
+     "id": "c",
+     "text": "Great similarity of members"
+    },
+    {
+     "id": "d",
+     "text": "Extra pay"
+    },
+    {
+     "id": "e",
+     "text": "Great diversity of members"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A challenging, **interesting task** matters most; boring tasks invite social loafing and there must be something worth self-managing."
+  },
+  {
+   "id": "tb7-q053",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q53"
+   },
+   "prompt": "Self-managed work groups typically",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "are used only for white-collar work."
+    },
+    {
+     "id": "b",
+     "text": "suffer from the free rider effect."
+    },
+    {
+     "id": "c",
+     "text": "have highly specialized, carefully defined roles within the group."
+    },
+    {
+     "id": "d",
+     "text": "must have stable membership to be effective."
+    },
+    {
+     "id": "e",
+     "text": "perform best when assigned to very routine tasks."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Self-managed teams need **stable membership** to build trust and cohesiveness."
+  },
+  {
+   "id": "tb7-q054",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q54"
+   },
+   "prompt": "What kind of tasks are most appropriate for self-managed work groups?",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Conjunctive"
+    },
+    {
+     "id": "b",
+     "text": "Blue-collar"
+    },
+    {
+     "id": "c",
+     "text": "Complex and challenging"
+    },
+    {
+     "id": "d",
+     "text": "Routine and boring"
+    },
+    {
+     "id": "e",
+     "text": "White-collar"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Tasks for self-managed teams should be **complex and challenging**, with high interdependence."
+  },
+  {
+   "id": "tb7-q055",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cross-Functional Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q55"
+   },
+   "prompt": "All relevant specialties should be included when designing",
+   "tags": [
+    "§7.7",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "virtual teams."
+    },
+    {
+     "id": "b",
+     "text": "self-managed teams."
+    },
+    {
+     "id": "c",
+     "text": "cross-functional teams."
+    },
+    {
+     "id": "d",
+     "text": "task forces."
+    },
+    {
+     "id": "e",
+     "text": "any kind of team."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Including all relevant specialties is the key composition principle for **cross-functional teams**."
+  },
+  {
+   "id": "tb7-q056",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q56"
+   },
+   "prompt": "The technologies used by virtual teams tend to be",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "asynchronous ones."
+    },
+    {
+     "id": "b",
+     "text": "synchronous ones."
+    },
+    {
+     "id": "c",
+     "text": "chat and groupware."
+    },
+    {
+     "id": "d",
+     "text": "email, faxes, and voice mail."
+    },
+    {
+     "id": "e",
+     "text": "either asynchronous or synchronous ones."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Virtual teams use both **asynchronous and synchronous** communication technologies."
+  },
+  {
+   "id": "tb7-q057",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q57"
+   },
+   "prompt": "Virtual teams are",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "groups that use technology to communicate and collaborate across time, space, and organizational boundaries."
+    },
+    {
+     "id": "b",
+     "text": "groups of individuals who are always available when the organization needs to form a team."
+    },
+    {
+     "id": "c",
+     "text": "groups that use technology to accomplish their tasks and communicate with other groups in the organization."
+    },
+    {
+     "id": "d",
+     "text": "groups of people who have expertise in technology and are always available when needed to complete a task."
+    },
+    {
+     "id": "e",
+     "text": "groups that exist throughout an organization and include customers and suppliers."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Virtual teams** use technology to collaborate across space, time and organizational boundaries."
+  },
+  {
+   "id": "tb7-q058",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q58"
+   },
+   "prompt": "Which of the following is the most accurate statement about virtual teams?",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Although the were once a dream, it now appears that they will never deliver the benefits that many had hoped for."
+    },
+    {
+     "id": "b",
+     "text": "Although they were once a dream, they are now being used by a small and select group of companies."
+    },
+    {
+     "id": "c",
+     "text": "Although they still remain a dream, some companies plan to begin using them in the next five to ten years."
+    },
+    {
+     "id": "d",
+     "text": "Although they still remain a dream, some companies are now experimenting with them."
+    },
+    {
+     "id": "e",
+     "text": "Although the were once a dream, they are now spreading and are used by numerous companies."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Virtual teams have emerged as critical for organizational success and are now widely used across organizations."
+  },
+  {
+   "id": "tb7-q059",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q59"
+   },
+   "prompt": "Which one of the following is not an advantage of virtual teams?",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Reduced travel time."
+    },
+    {
+     "id": "b",
+     "text": "Trust."
+    },
+    {
+     "id": "c",
+     "text": "Around-the-clock work."
+    },
+    {
+     "id": "d",
+     "text": "Larger talent pool."
+    },
+    {
+     "id": "e",
+     "text": "Reduced cost."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Trust** is a challenge for virtual teams, not an advantage. Around-the-clock work, lower travel time and cost, and a larger talent pool are the listed advantages."
+  },
+  {
+   "id": "tb7-q060",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q60"
+   },
+   "prompt": "Research on virtual teams has found that they reduced instances of",
+   "tags": [
+    "§7.8",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "discrimination."
+    },
+    {
+     "id": "b",
+     "text": "personality conflicts."
+    },
+    {
+     "id": "c",
+     "text": "stereotyping."
+    },
+    {
+     "id": "d",
+     "text": "the formation of cliques."
+    },
+    {
+     "id": "e",
+     "text": "All of the above."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "Older research credited virtual teams with reducing discrimination, personality conflicts, stereotyping and cliques. The current text does not make this claim.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the claim that virtual teams reduce discrimination, personality conflicts, stereotyping and cliques; the text lists trust, miscommunication, isolation and management issues as challenges."
+  },
+  {
+   "id": "tb7-q061",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q61"
+   },
+   "prompt": "A major disadvantage of virtual teams is that they increase",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "personality conflicts."
+    },
+    {
+     "id": "b",
+     "text": "instances of discrimination."
+    },
+    {
+     "id": "c",
+     "text": "miscommunication."
+    },
+    {
+     "id": "d",
+     "text": "stereotyping."
+    },
+    {
+     "id": "e",
+     "text": "the formation of cliques."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Miscommunication** is a major challenge of virtual teams, because non-verbal cues and richness are lost."
+  },
+  {
+   "id": "tb7-q062",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cross-Functional Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q62"
+   },
+   "prompt": "Work groups that bring people with different functional specialties together to better invent, design, or deliver a product or service are called",
+   "tags": [
+    "§7.7",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "virtual teams."
+    },
+    {
+     "id": "b",
+     "text": "task forces."
+    },
+    {
+     "id": "c",
+     "text": "self-managed teams."
+    },
+    {
+     "id": "d",
+     "text": "cross-functional teams."
+    },
+    {
+     "id": "e",
+     "text": "formal teams."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Teams that bring together people with different functional specialties are **cross-functional teams**."
+  },
+  {
+   "id": "tb7-q063",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cross-Functional Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q63"
+   },
+   "prompt": "What does Rubbermaid, Thermos, Ford, and Rolls-Royce have in common?",
+   "tags": [
+    "§7.7",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "They have all used task forces."
+    },
+    {
+     "id": "b",
+     "text": "They have all used self-managed teams."
+    },
+    {
+     "id": "c",
+     "text": "They have all used virtual teams."
+    },
+    {
+     "id": "d",
+     "text": "They have all had bad experiences with teams."
+    },
+    {
+     "id": "e",
+     "text": "They have all used cross-functional teams."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Rubbermaid and Ford are cited as users of **cross-functional teams**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Thermos and Rolls-Royce examples; only Rubbermaid and Ford appear in the text."
+  },
+  {
+   "id": "tb7-q064",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Cross-Functional Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q64"
+   },
+   "prompt": "Superordinate goals are an important factor that contribute to the effectiveness of",
+   "tags": [
+    "§7.7",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "informal groups."
+    },
+    {
+     "id": "b",
+     "text": "virtual teams."
+    },
+    {
+     "id": "c",
+     "text": "cohesive groups."
+    },
+    {
+     "id": "d",
+     "text": "cross-functional teams."
+    },
+    {
+     "id": "e",
+     "text": "self-managed teams."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Superordinate goals** are listed among the principles for effective **cross-functional teams**."
+  },
+  {
+   "id": "tb7-q065",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Norms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q65"
+   },
+   "prompt": "What is the most important function of norms?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "to provide regularity and predictability of behaviour"
+    },
+    {
+     "id": "b",
+     "text": "to prevent social loafing"
+    },
+    {
+     "id": "c",
+     "text": "to increase group cohesiveness"
+    },
+    {
+     "id": "d",
+     "text": "to prevent intersender role conflict"
+    },
+    {
+     "id": "e",
+     "text": "to prevent interrole conflict"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The most important function of **norms** is to give behaviour regularity and predictability."
+  },
+  {
+   "id": "tb7-q066",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q66"
+   },
+   "prompt": "Connie Gersick's research resulted in which of the following?",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "model of group cohesiveness"
+    },
+    {
+     "id": "b",
+     "text": "punctuated equilibrium model"
+    },
+    {
+     "id": "c",
+     "text": "typical stages of group development"
+    },
+    {
+     "id": "d",
+     "text": "model of factors that influence work group effectiveness"
+    },
+    {
+     "id": "e",
+     "text": "model of the role assumption process"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Connie Gersick's research produced the **punctuated equilibrium model** of group development for groups working toward a deadline."
+  },
+  {
+   "id": "tb7-q067",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q67"
+   },
+   "prompt": "What did Connie Gersick study to learn about the development of groups?",
+   "tags": [
+    "§7.1",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "workers at Federal Express improving billing accuracy and reducing lost packages"
+    },
+    {
+     "id": "b",
+     "text": "student groups doing class projects"
+    },
+    {
+     "id": "c",
+     "text": "teams at Rubbermaid that invent and design innovative household products"
+    },
+    {
+     "id": "d",
+     "text": "a team at Thermos that invented an ecologically friendly electric barbecue grill"
+    },
+    {
+     "id": "e",
+     "text": "sales teams at UPS that sell and deliver products and services"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The textbook links Gersick's model to **class project groups**, asking whether the pattern sounds familiar from doing group class projects. The company examples in the other options are not tied to her work.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: the text does not say what groups Gersick studied; it only links her model to group class projects."
+  },
+  {
+   "id": "tb7-q068",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q68"
+   },
+   "prompt": "You have been assigned a group project in your organizational behaviour course. You have six weeks to complete it. When will the midpoint transition occur?",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "at about three weeks"
+    },
+    {
+     "id": "b",
+     "text": "at about five weeks"
+    },
+    {
+     "id": "c",
+     "text": "at about one week"
+    },
+    {
+     "id": "d",
+     "text": "at about two weeks"
+    },
+    {
+     "id": "e",
+     "text": "at about four weeks"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The midpoint transition comes at roughly half the time available, so a six-week project reaches it at about **three weeks**."
+  },
+  {
+   "id": "tb7-q069",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Diversity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q69"
+   },
+   "prompt": "Diverse groups are least likely to perform better when",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the task is routine"
+    },
+    {
+     "id": "b",
+     "text": "the task is creativity-demanding"
+    },
+    {
+     "id": "c",
+     "text": "the task is cognitive"
+    },
+    {
+     "id": "d",
+     "text": "the task involves problem solving"
+    },
+    {
+     "id": "e",
+     "text": "all of the above"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false,
+   "explanation": "Diversity helps most on creativity-demanding, cognitive and problem-solving tasks, so diverse groups are least likely to excel on **routine** work."
+  },
+  {
+   "id": "tb7-q070",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Types of Roles",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q70"
+   },
+   "prompt": "What kinds of roles develop in organizations?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "designated roles and informal roles"
+    },
+    {
+     "id": "b",
+     "text": "formal roles and informal roles"
+    },
+    {
+     "id": "c",
+     "text": "designated roles and emergent roles"
+    },
+    {
+     "id": "d",
+     "text": "assigned roles and informal roles"
+    },
+    {
+     "id": "e",
+     "text": "designated roles and assigned roles"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The two kinds of roles are **designated (assigned)** roles and **emergent** roles."
+  },
+  {
+   "id": "tb7-q071",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Types of Roles",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q71"
+   },
+   "prompt": "Selma and Sam have just started new jobs at the same company. After one month, Selma has become known by her coworkers as the new software engineer and Sam has become known as the office gossip. What kind of roles are these?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Selma's role is assigned and Sam's role is designated"
+    },
+    {
+     "id": "b",
+     "text": "Selma's role is designated and Sam's role is assigned"
+    },
+    {
+     "id": "c",
+     "text": "Selma's role is designated and Sam's role is emergent"
+    },
+    {
+     "id": "d",
+     "text": "Selma's role is designated and Sam's role is designated"
+    },
+    {
+     "id": "e",
+     "text": "Selma's role is emergent and Sam's role is emergent"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Selma's role as software engineer was formally assigned, so it is **designated**. Sam's gossip role arose informally, so it is **emergent**."
+  },
+  {
+   "id": "tb7-q072",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Role Ambiguity",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q72"
+   },
+   "prompt": "What elements can lead to role ambiguity?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "organizational factors, role senders, focal person"
+    },
+    {
+     "id": "b",
+     "text": "organizational factors, individual factors, role senders,"
+    },
+    {
+     "id": "c",
+     "text": "organizational factors, individual factors, focal person"
+    },
+    {
+     "id": "d",
+     "text": "individual factors, group factors, organizational factors"
+    },
+    {
+     "id": "e",
+     "text": "individual factors, role senders, focal person"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Ambiguity can stem from **organizational factors, role senders and the focal person**."
+  },
+  {
+   "id": "tb7-q073",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Role Ambiguity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q73"
+   },
+   "prompt": "All of the following are frequent outcomes of role ambiguity except",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "absenteeism"
+    },
+    {
+     "id": "b",
+     "text": "dissatisfaction"
+    },
+    {
+     "id": "c",
+     "text": "intentions to quit"
+    },
+    {
+     "id": "d",
+     "text": "reduced organizational commitment"
+    },
+    {
+     "id": "e",
+     "text": "job stress"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Role ambiguity most often leads to stress, dissatisfaction, lower commitment, lowered performance and intentions to quit; **absenteeism** is not on the list."
+  },
+  {
+   "id": "tb7-q074",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Intersender Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q74"
+   },
+   "prompt": "Employees who straddle the boundary between the organization and its clients or customers are especially likely to encounter what form of role conflict?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "interrole conflict"
+    },
+    {
+     "id": "b",
+     "text": "intrasender role conflict"
+    },
+    {
+     "id": "c",
+     "text": "intersender role conflict"
+    },
+    {
+     "id": "d",
+     "text": "person-role conflict"
+    },
+    {
+     "id": "e",
+     "text": "all of the above"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false,
+   "explanation": "Boundary-spanning employees are pulled by both the organization and its clients, which is **intersender conflict**."
+  },
+  {
+   "id": "tb7-q075",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Person-Role Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q75"
+   },
+   "prompt": "Whistle-blowing is often a signal of what form of role conflict?",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "intrasender role conflict"
+    },
+    {
+     "id": "b",
+     "text": "person-role conflict"
+    },
+    {
+     "id": "c",
+     "text": "intersender role conflict"
+    },
+    {
+     "id": "d",
+     "text": "interrole conflict"
+    },
+    {
+     "id": "e",
+     "text": "none of the above"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "Whistle-blowing often signals **person-role conflict**: the organization demands behaviour the person considers unethical."
+  },
+  {
+   "id": "tb7-q076",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Reducing Status Barriers",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q76"
+   },
+   "prompt": "The executive team at Levi Strauss & Co. wears examples of its own informal clothing line in order to",
+   "tags": [
+    "§7.2",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "lower role ambiguity"
+    },
+    {
+     "id": "b",
+     "text": "create group cohesiveness"
+    },
+    {
+     "id": "c",
+     "text": "lower role conflict"
+    },
+    {
+     "id": "d",
+     "text": "communicate dress norms"
+    },
+    {
+     "id": "e",
+     "text": "reduce status barriers"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Executives dressing like everyone else is a way to **reduce status barriers**, which otherwise inhibit communication.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Levi Strauss executive-clothing example; the text discusses reducing status barriers with other examples such as Vancity."
+  },
+  {
+   "id": "tb7-q077",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Social Loafing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q77"
+   },
+   "prompt": "What are the two forms of social loafing?",
+   "tags": [
+    "§7.4",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the free rider effect and the sucker effect"
+    },
+    {
+     "id": "b",
+     "text": "the free rider effect and the loafer effect"
+    },
+    {
+     "id": "c",
+     "text": "the free loader effect and the sucker effect"
+    },
+    {
+     "id": "d",
+     "text": "the free loader effect and the free rider effect"
+    },
+    {
+     "id": "e",
+     "text": "the free rider effect and the solo effect"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The two forms are the **free rider effect** and the **sucker effect**."
+  },
+  {
+   "id": "tb7-q078",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Social Loafing",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q78"
+   },
+   "prompt": "All of the following are ways to counteract social loafing except",
+   "tags": [
+    "§7.4",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "establish a superordinate goal"
+    },
+    {
+     "id": "b",
+     "text": "increase feelings of indispensability"
+    },
+    {
+     "id": "c",
+     "text": "make sure that the work is interesting"
+    },
+    {
+     "id": "d",
+     "text": "increase performance feedback"
+    },
+    {
+     "id": "e",
+     "text": "make individual performance more visible"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Superordinate goals are a principle for cross-functional teams, not a remedy for social loafing. Indispensability, interesting work, feedback and visibility are all listed remedies."
+  },
+  {
+   "id": "tb7-q079",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q79"
+   },
+   "prompt": "What do 3M, Federal Express, Kodak, and General Mills have in common?",
+   "tags": [
+    "§7.6",
+    "wk7",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "they make extensive use of cross-functional teams"
+    },
+    {
+     "id": "b",
+     "text": "they make extensive use of virtual teams"
+    },
+    {
+     "id": "c",
+     "text": "they downplay status barriers"
+    },
+    {
+     "id": "d",
+     "text": "they make extensive use of self-managed teams"
+    },
+    {
+     "id": "e",
+     "text": "they have strong group norms"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "General Mills is the text's example of a company making extensive use of **self-managed teams**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the 3M, Federal Express and Kodak examples; only General Mills appears in the text."
+  },
+  {
+   "id": "tb7-q080",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q80"
+   },
+   "prompt": "All of the following are common areas of training for self-managed teams except for",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "technical training"
+    },
+    {
+     "id": "b",
+     "text": "language skills training"
+    },
+    {
+     "id": "c",
+     "text": "business training"
+    },
+    {
+     "id": "d",
+     "text": "social skills training"
+    },
+    {
+     "id": "e",
+     "text": "quality control training"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Common training areas are technical, social skills, language skills and business training; **quality control** is not listed."
+  },
+  {
+   "id": "tb7-q081",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q81"
+   },
+   "prompt": "The punctuated equilibrium model only works for groups that successfully manage the midpoint transition.",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** The model describes groups working toward a deadline, and it shows groups that handle the midpoint transition well and groups that handle it poorly."
+  },
+  {
+   "id": "tb7-q082",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q82"
+   },
+   "prompt": "Self-managed work teams are most effective when the tasks that they are required to perform are simple rather than complex.",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Self-managed teams work best on complex, challenging tasks, not simple ones."
+  },
+  {
+   "id": "tb7-q083",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Group Norms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q83"
+   },
+   "prompt": "The most important function that norms serve is to increase group cohesiveness.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** The most important function of norms is to provide regularity and predictability to behaviour, not to build cohesiveness."
+  },
+  {
+   "id": "tb7-q084",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q84"
+   },
+   "prompt": "Self-managed work teams are most effective when the members develop a very high degree of role specialization.",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Self-managed teams break down narrow **role specialization**."
+  },
+  {
+   "id": "tb7-q085",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Intersender Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q85"
+   },
+   "prompt": "The production manager tells Louis to do one thing and the sales manager says to do the opposite. Louis is experiencing intersender role conflict.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** Two different managers giving incompatible instructions is **intersender** role conflict."
+  },
+  {
+   "id": "tb7-q086",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Additive Tasks",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q86"
+   },
+   "prompt": "On an additive task, the presence of an especially strong group member can compensate for a weak group member.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** On an additive task performance is the sum of members' contributions, so a strong member's extra output can offset a weak member's shortfall."
+  },
+  {
+   "id": "tb7-q087",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Conjunctive Tasks",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q87"
+   },
+   "prompt": "On a conjunctive task, the presence of an especially strong group member can compensate for a weak group member.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** On a **conjunctive task** performance is limited by the poorest member, so a strong member cannot make up for a weak one."
+  },
+  {
+   "id": "tb7-q088",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q88"
+   },
+   "prompt": "Potential group performance minus process losses equals actual group performance.",
+   "tags": [
+    "§7.2",
+    "wk7",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True.** Actual performance is the group's potential minus what is lost to **process losses**.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the potential-minus-process-losses equation; the text defines process losses but gives no formula."
+  },
+  {
+   "id": "tb7-q089",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q89"
+   },
+   "prompt": "One of the members of Jim's self-managed work team had forgotten how to use Excel. This is an example of a process loss.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Process losses come from coordination or motivation problems. Someone simply forgetting a skill is a gap in ability, not a coordination or motivation failure."
+  },
+  {
+   "id": "tb7-q090",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Group Norms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q90"
+   },
+   "prompt": "According to the text, norms are personal, individual standards of conduct.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Norms are collective expectations that depend on two or more people; it makes no sense to talk about a personal norm."
+  },
+  {
+   "id": "tb7-q091",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Formal Status",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q91"
+   },
+   "prompt": "Seniority is the most important criterion in a formal status system.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Seniority is one criterion, but one's assigned role or job is even more important for formal status."
+  },
+  {
+   "id": "tb7-q092",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Intrasender Conflict",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q92"
+   },
+   "prompt": "The boss who is constantly changing his mind is likely to provoke intrasender role conflict in employees.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** A single boss whose instructions keep contradicting each other creates **intrasender** conflict."
+  },
+  {
+   "id": "tb7-q093",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Self-Managed Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q93"
+   },
+   "prompt": "Self-managed work teams are most effective when they experience a fairly high degree of member turnover. This prevents the team from becoming \"stale.\"",
+   "tags": [
+    "§7.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** They need stable membership; turnover damages cohesion and the team's ability to learn."
+  },
+  {
+   "id": "tb7-q094",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Intersender Conflict",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q94"
+   },
+   "prompt": "The controller told Jan to do one thing and the controller's secretary told Jan to do the opposite. Jan is experiencing interrole conflict.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Two different senders (the controller and the secretary) disagree, so this is **intersender** conflict, not interrole conflict."
+  },
+  {
+   "id": "tb7-q095",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q95"
+   },
+   "prompt": "The self-managed work teams at Excelsior Widgets were so large that confusion and poor coordination existed within every team. This is an example of a process loss.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** Confusion and poor coordination caused by team size are a textbook **process loss**."
+  },
+  {
+   "id": "tb7-q096",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Toughness of Initiation",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q96"
+   },
+   "prompt": "Tough initiation into a group increases group cohesiveness.",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** Groups that are hard to get into become more attractive and cohesive."
+  },
+  {
+   "id": "tb7-q097",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Role Conflict",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q97"
+   },
+   "prompt": "Role conflict is defined as a lack of clarity of job goals or methods.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Role conflict is incompatible role expectations; a lack of clarity about job goals or methods is role ambiguity."
+  },
+  {
+   "id": "tb7-q098",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Person-Role Conflict",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q98"
+   },
+   "prompt": "Jim is quiet and shy. He takes a job as a bouncer in a nightclub. This may provoke person-role conflict.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** A job that demands behaviour at odds with the person's personality may produce **person-role conflict**."
+  },
+  {
+   "id": "tb7-q099",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Disjunctive Tasks",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q99"
+   },
+   "prompt": "On disjunctive tasks, potential group performance should depend on the performance of the best member.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** On a **disjunctive task** the group can do only as well as its best member."
+  },
+  {
+   "id": "tb7-q100",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Cohesiveness Consequences",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q100"
+   },
+   "prompt": "The performance of cohesive groups is consistently better than that of uncohesive groups.",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Cohesive groups are more or less productive than other groups depending on their norms, not consistently better."
+  },
+  {
+   "id": "tb7-q101",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Status Systems",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q101"
+   },
+   "prompt": "The informal status system of an organization involves status symbols such as company cars, large offices, and first class air travel.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Status symbols such as titles, offices and perks belong to the **formal** status system."
+  },
+  {
+   "id": "tb7-q102",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Group Size",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q102"
+   },
+   "prompt": "Large groups promote greater member satisfaction than small groups.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Members of larger groups report **less** satisfaction than members of smaller ones."
+  },
+  {
+   "id": "tb7-q103",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Conjunctive Tasks",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q103"
+   },
+   "prompt": "A sequential assembly line type of task is an example of a conjunctive task.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** On a sequential assembly line every step depends on the one before, so the weakest link limits output. That is a **conjunctive task**."
+  },
+  {
+   "id": "tb7-q104",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Toughness of Initiation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q104"
+   },
+   "prompt": "To increase group cohesiveness, make the group extremely difficult to get into.",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** A tough initiation makes a group more attractive to its members and so raises cohesiveness."
+  },
+  {
+   "id": "tb7-q105",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Role Ambiguity",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q105"
+   },
+   "prompt": "Role ambiguity is defined as the presence of incompatible role expectations.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Incompatible expectations describe role conflict. **Role ambiguity** is a lack of clarity about job goals or methods."
+  },
+  {
+   "id": "tb7-q106",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Intrasender Conflict",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 7 · Q106"
+   },
+   "prompt": "The manager who can't make up her mind will likely cause her employee to experience intrasender role conflict.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** A single manager sending contradictory messages causes **intrasender** conflict."
+  },
+  {
+   "id": "tb7-q107",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q107"
+   },
+   "prompt": "Virtual teams are often cross-functional in nature.",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** Virtual teams are often cross-functional."
+  },
+  {
+   "id": "tb7-q108",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Reward Allocation Norms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q108"
+   },
+   "prompt": "Reward allocation norms, such as equity norms, means that all group members expect to be treated equally.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** The **equity** norm rewards according to inputs such as effort or performance. Rewarding everyone equally is the equality norm."
+  },
+  {
+   "id": "tb7-q109",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Threat and Competition",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q109"
+   },
+   "prompt": "Up to a point, threat promotes group cohesiveness.",
+   "tags": [
+    "§7.3",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** Threat and competition raise cohesiveness, except under extreme threat."
+  },
+  {
+   "id": "tb7-q110",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Status and Communication",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q110"
+   },
+   "prompt": "High status persons tend to initiate and receive less communication than low status persons.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Higher-status people do more talking and have more influence, and people prefer to communicate with those of equal or higher status."
+  },
+  {
+   "id": "tb7-q111",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Group Size",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q111"
+   },
+   "prompt": "The performance of individual group members increases as group size gets bigger.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** As groups grow, process losses and weaker identification with group success tend to lower individual contribution rather than raise it."
+  },
+  {
+   "id": "tb7-q112",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Process Loss",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q112"
+   },
+   "prompt": "Process losses damage group performance.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** **Process losses** are performance difficulties that reduce what a group actually achieves."
+  },
+  {
+   "id": "tb7-q113",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Stages of Development",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q113"
+   },
+   "prompt": "The proper sequence of group development activities is forming, storming, norming, performing, adjourning.",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** The stages are forming, storming, norming, performing and adjourning."
+  },
+  {
+   "id": "tb7-q114",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Stages of Development",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q114"
+   },
+   "prompt": "Conflict is particularly likely to develop during the norming stage of group development.",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Conflict is most likely in the **storming** stage; norming is where members resolve the issues and reach consensus."
+  },
+  {
+   "id": "tb7-q115",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Punctuated Equilibrium",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q115"
+   },
+   "prompt": "The punctuated equilibrium theory of group development has five phases.",
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** The punctuated equilibrium model has two phases separated by a midpoint transition. The five-step sequence belongs to the forming-storming-norming-performing-adjourning model."
+  },
+  {
+   "id": "tb7-q116",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Group Diversity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q116"
+   },
+   "prompt": "Higher levels of diversity on a team will lead to higher cohesiveness.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** More diverse groups find it harder to communicate and become cohesive, so higher diversity does not produce higher cohesiveness."
+  },
+  {
+   "id": "tb7-q117",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Disjunctive Tasks",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q117"
+   },
+   "prompt": "Disjunctive tasks depend on the performance of the best group member.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** A **disjunctive task** is one where group performance is determined by its best member."
+  },
+  {
+   "id": "tb7-q118",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q118"
+   },
+   "prompt": "The technologies of virtual teams are usually just asynchronous ones.",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Virtual teams use both asynchronous and synchronous technologies."
+  },
+  {
+   "id": "tb7-q119",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q119"
+   },
+   "prompt": "Virtual teams reduce instances of discrimination.",
+   "tags": [
+    "§7.8",
+    "wk7",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True** under older research, which credited virtual teams with reducing discrimination. The current text does not say this and lists trust, miscommunication and isolation as challenges.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the claim that virtual teams reduce instances of discrimination; the text lists trust, miscommunication, isolation and management issues as challenges."
+  },
+  {
+   "id": "tb7-q120",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q120"
+   },
+   "prompt": "One of the primary features of virtual teams is the lack of face-to-face contact between team members.",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** Lack of face-to-face contact is a primary feature of virtual teams."
+  },
+  {
+   "id": "tb7-q121",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q121"
+   },
+   "prompt": "The recruitment of members for virtual teams should focus on good technical expertise rather than interpersonal skills.",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Recruit people with good interpersonal and intercultural skills, not just technical expertise."
+  },
+  {
+   "id": "tb7-q122",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q122"
+   },
+   "prompt": "An important characteristic of virtual teams is that the members do not need to get to know each other.",
+   "tags": [
+    "§7.8",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Personalization is a lesson for virtual teams: members should get to know one another."
+  },
+  {
+   "id": "tb7-q123",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Cross-Functional Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q123"
+   },
+   "prompt": "A cross-functional team can also be self-managed.",
+   "tags": [
+    "§7.7",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** A cross-functional team might be self-managed and permanent when the recurrent task is not too complex."
+  },
+  {
+   "id": "tb7-q124",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Superordinate Goals",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q124"
+   },
+   "prompt": "Superordinate goals are especially important for the effectiveness of self-managed teams.",
+   "tags": [
+    "§7.7",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Superordinate goals are listed among the principles for **cross-functional** teams, not self-managed ones."
+  },
+  {
+   "id": "tb7-q125",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Virtual Teams",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q125"
+   },
+   "prompt": "At Sabre, cooperation and interpersonal skills were rated much higher in importance than technical skills by virtual team members.",
+   "tags": [
+    "§7.8",
+    "wk7",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True** in the Sabre example, which matches the general lesson that virtual team members should be recruited for interpersonal skills, not just technical expertise.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Sabre example; the text only advises recruiting for interpersonal and intercultural skills, not just technical expertise."
+  },
+  {
+   "id": "tb7-q126",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Social Loafing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 7 · Q126"
+   },
+   "prompt": "Social loafing is a motivation problem.",
+   "tags": [
+    "§7.4",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "**True.** Process losses can be coordination or motivation problems; **social loafing** is the motivation problem."
+  },
+  {
+   "id": "tb7-q127",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Group Diversity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q127"
+   },
+   "prompt": "Diverse groups sometimes perform better when the task involves routine work.",
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**False.** Diverse groups tend to do better on creative, problem-solving tasks, not on routine work."
+  },
+  {
+   "id": "tb7-q128",
+   "type": "tf",
+   "unit": 7,
+   "topic": "Group Effectiveness",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 7 · Q128"
+   },
+   "prompt": "Group processes are the best predictors of group effectiveness.",
+   "tags": [
+    "§7.5",
+    "wk7",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True** in the sense that effort, knowledge and skill, and performance strategies (group processes) are the direct drivers of group effectiveness in the work-group model.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: group processes link directly to effectiveness in Exhibit 7.6, but the text does not call them the best predictors."
+  }
+ ]
+}

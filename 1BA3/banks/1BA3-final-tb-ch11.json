@@ -1,0 +1,1374 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch11",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 11 §11.6–11.7",
+ "description": "Johns & Saks chapter test bank, Ch. 11 group decision making and contemporary issues (§11.6–11.7, taught in Week 7): the same vetted items as the midterm bank, tagged for the final.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 11,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb11-q020",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Diffusion of Responsibility",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q20"
+   },
+   "prompt": "Which of the following is an example of diffusion of responsibility?",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The surgery team decided on a more conservative operating technique when they discussed the operation face-to-face."
+    },
+    {
+     "id": "b",
+     "text": "A firing squad of ten soldiers was used to execute the prisoner."
+    },
+    {
+     "id": "c",
+     "text": "After her boss's decision turned out to be wrong, Sally said she knew all along that it was wrong."
+    },
+    {
+     "id": "d",
+     "text": "Paul allows his secretary to make certain decisions without consulting him."
+    },
+    {
+     "id": "e",
+     "text": "As Douglas accepted the award on behalf of his department he made a point of acknowledging the contributions of his colleagues."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Diffusion of responsibility** means group members share the burden of a poor decision, so no single person is blamed; a ten-man firing squad spreads responsibility. Saying \"I knew all along\" is biased hindsight, not diffusion."
+  },
+  {
+   "id": "tb11-q031",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Group Polarization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q31"
+   },
+   "prompt": "After group discussion, group members tend to make decisions that are __________ the positions of individual members before discussion.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "more risky or more conservative than"
+    },
+    {
+     "id": "b",
+     "text": "equal to the average risk of"
+    },
+    {
+     "id": "c",
+     "text": "more risky than"
+    },
+    {
+     "id": "d",
+     "text": "less risky or less conservative than"
+    },
+    {
+     "id": "e",
+     "text": "more conservative than"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Group discussion tends to **polarize** members' initial positions, so groups can shift in either direction (**risky** or **conservative**). The group outcome is neither simply the average nor always riskier."
+  },
+  {
+   "id": "tb11-q032",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Diffusion and Risky Shift",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q32"
+   },
+   "prompt": "Diffusion of responsibility might contribute to",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "conservative shifts."
+    },
+    {
+     "id": "b",
+     "text": "information overload."
+    },
+    {
+     "id": "c",
+     "text": "confirmation bias."
+    },
+    {
+     "id": "d",
+     "text": "risky shifts."
+    },
+    {
+     "id": "e",
+     "text": "hindsight."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The text notes the argument that **diffusion of responsibility** (\"security in numbers\") encourages groups to take greater chances, which is the **risky shift**. Conservative shifts follow cautious initial positions instead."
+  },
+  {
+   "id": "tb11-q033",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Groupthink Symptoms",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q33"
+   },
+   "prompt": "Which of the following is not a characteristic of groupthink?",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Group members censor themselves from bringing up issues which are contrary to the group consensus."
+    },
+    {
+     "id": "b",
+     "text": "The group constructs unfavourable stereotypes of outsiders."
+    },
+    {
+     "id": "c",
+     "text": "Much conformity occurs in the group."
+    },
+    {
+     "id": "d",
+     "text": "The group experiences much dissension and argument."
+    },
+    {
+     "id": "e",
+     "text": "The group sees itself as morally correct."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Groupthink** involves pressure for conformity, self-censorship, illusions of unanimity and morality, and stereotyping outsiders. Open dissension and argument are the opposite: unanimity is stressed over quality."
+  },
+  {
+   "id": "tb11-q034",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Diffusion of Responsibility",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q34"
+   },
+   "prompt": "The manager who wishes to diffuse responsibility for a potentially incorrect decision should",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "use nonprogrammed decision-making."
+    },
+    {
+     "id": "b",
+     "text": "make the decision herself."
+    },
+    {
+     "id": "c",
+     "text": "be prepared to accept the sunk costs associated with the decision."
+    },
+    {
+     "id": "d",
+     "text": "use a group to make the decision."
+    },
+    {
+     "id": "e",
+     "text": "disregard the rational decision-making model."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Using a group lets members share the burden of a bad outcome so no one person is punished. This is the less admirable reason for using groups: **diffusion of responsibility**."
+  },
+  {
+   "id": "tb11-q035",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Devil's Advocate",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q35"
+   },
+   "prompt": "A devil's advocate is",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a group member that everyone dislikes."
+    },
+    {
+     "id": "b",
+     "text": "a group member who bullies other members into accepting the group consensus."
+    },
+    {
+     "id": "c",
+     "text": "a genuinely evil person."
+    },
+    {
+     "id": "d",
+     "text": "a person who intentionally stimulates controversy."
+    },
+    {
+     "id": "e",
+     "text": "a person who smoothes over conflict."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "A **devil's advocate** is a person appointed to identify and challenge the weaknesses of a proposed plan, deliberately stimulating **controversy** to improve decision quality. The role is not bullying or smoothing over conflict."
+  },
+  {
+   "id": "tb11-q036",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Groupthink Symptoms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q36"
+   },
+   "prompt": "According to the groupthink theory, group members who are overconfident and willing to assume great risks are suffering from",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the knew-it-all-along effect."
+    },
+    {
+     "id": "b",
+     "text": "an illusion of unanimity."
+    },
+    {
+     "id": "c",
+     "text": "the conservative shift phenomenon."
+    },
+    {
+     "id": "d",
+     "text": "an illusion of invulnerability."
+    },
+    {
+     "id": "e",
+     "text": "an escalation of commitment."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Illusion of invulnerability** means members are overconfident, willing to assume great risks and ready to ignore obvious danger signals. Illusion of unanimity is about believing everyone agrees."
+  },
+  {
+   "id": "tb11-q037",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Causes of Groupthink",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q37"
+   },
+   "prompt": "What is a strong cause of groupthink?",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Conflict exists within the group."
+    },
+    {
+     "id": "b",
+     "text": "The group contains a devil's advocate."
+    },
+    {
+     "id": "c",
+     "text": "The group leader favours a particular decision."
+    },
+    {
+     "id": "d",
+     "text": "The absence of mindguards."
+    },
+    {
+     "id": "e",
+     "text": "Group members feel too free to speak their minds."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The strongest cause of **groupthink** is the group leader promoting a particular decision. Janis blamed cohesiveness, but identification with the group, concern for approval and isolation now matter more; free dissent and devil's advocates help prevent it."
+  },
+  {
+   "id": "tb11-q038",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Conservative Shift",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 11 · Q38"
+   },
+   "prompt": "After meeting together, the members of the venture capital group decided not to fund any more projects for the year. Before the meeting, some members had been cautiously in favour of funding. What happened?",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Hindsight"
+    },
+    {
+     "id": "b",
+     "text": "Groupthink"
+    },
+    {
+     "id": "c",
+     "text": "Diffusion of responsibility"
+    },
+    {
+     "id": "d",
+     "text": "Risky shift"
+    },
+    {
+     "id": "e",
+     "text": "Conservative shift"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Members who start somewhat **conservative** tend to end up even more conservative after discussion: a **conservative shift**. Groupthink would involve conformity pressure and suppressed doubts, not a polarized initial lean."
+  },
+  {
+   "id": "tb11-q039",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Groupthink Symptoms",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q39"
+   },
+   "prompt": "Illusion of invulnerability, illusion of morality, and illusion of unanimity are all characteristics of",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "risky shift."
+    },
+    {
+     "id": "b",
+     "text": "maximization."
+    },
+    {
+     "id": "c",
+     "text": "hindsight."
+    },
+    {
+     "id": "d",
+     "text": "confirmation bias."
+    },
+    {
+     "id": "e",
+     "text": "groupthink."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Illusions of invulnerability, morality and unanimity are three of Janis's eight symptoms of **groupthink**; others include rationalization, stereotypes of outsiders, pressure for conformity, self-censorship and mindguards."
+  },
+  {
+   "id": "tb11-q040",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Risky Shift",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 11 · Q40"
+   },
+   "prompt": "Which of the following is a potential example of the risky shift?",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Steve decided to take an elective course in statistics even though he wasn't very good at quantitative subjects."
+    },
+    {
+     "id": "b",
+     "text": "A manager quit her secure job in a large company to start her own business even though she had to mortgage her house."
+    },
+    {
+     "id": "c",
+     "text": "The board of directors voted to proceed with the expansion even though it would cost $10 million more than originally planned."
+    },
+    {
+     "id": "d",
+     "text": "Three partners were uncertain about expanding their business. After discussing the matter, they decided to expand even though the economy was bad."
+    },
+    {
+     "id": "e",
+     "text": "A drug company put a new drug on the market even though it was possible that the drug would provoke bad side effects."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Partners who were uncertain moved to a bolder choice after group discussion: a **risky shift**, where the group is riskier than members' initial positions. The other examples are individual or one-off choices with no before-and-after group comparison."
+  },
+  {
+   "id": "tb11-q041",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Conservative Shift",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 11 · Q41"
+   },
+   "prompt": "Which is an example of a conservative shift?",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The individual city councilors were moderately opposed to the expensive bond issue. During the council meeting, so many negative points were raised that the bond issue was soundly defeated."
+    },
+    {
+     "id": "b",
+     "text": "After reading an article about the economy in Business Week, Frank decided not to expand his small business."
+    },
+    {
+     "id": "c",
+     "text": "Because of the recession, the construction firm lowered its profit margin to get more of its bids accepted."
+    },
+    {
+     "id": "d",
+     "text": "Coach Smith decided to play it safe and kick a field goal rather than having the injured quarterback try a pass."
+    },
+    {
+     "id": "e",
+     "text": "Several board members were cautiously optimistic about the merger proposal before the meeting. During the board meeting, so many problems were cited that the proposal was unanimously defeated."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Council members who were moderately opposed ended up soundly rejecting the bond after discussion: a **conservative shift** (an initially cautious position exaggerated). Individual choices do not count, and the board members started from optimism, not caution."
+  },
+  {
+   "id": "tb11-q042",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Electronic Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q42"
+   },
+   "prompt": "When people can brainstorm electronically, entering their ideas at computer terminals,",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "group brainstorming is superior to individual brainstorming."
+    },
+    {
+     "id": "b",
+     "text": "brainstorming is superior to the nominal group technique."
+    },
+    {
+     "id": "c",
+     "text": "less flaming is likely to occur."
+    },
+    {
+     "id": "d",
+     "text": "individual brainstorming is superior to group brainstorming."
+    },
+    {
+     "id": "e",
+     "text": "group brainstorming works as well as individual brainstorming."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Older editions report that **electronic brainstorming** groups performed about as well as individuals working alone, avoiding face-to-face production losses. This technique is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q043",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Electronic Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q43"
+   },
+   "prompt": "A key advantage of the use of electronic brainstorming groups is that",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "as group size increases, so does flaming."
+    },
+    {
+     "id": "b",
+     "text": "as group size increases, so does the idea generation."
+    },
+    {
+     "id": "c",
+     "text": "as group size increases, so do individual inhibitions."
+    },
+    {
+     "id": "d",
+     "text": "as group size increases, so does social loafing."
+    },
+    {
+     "id": "e",
+     "text": "None of the above."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "Older editions say idea generation in **electronic brainstorming** groups rises as group size grows, which makes the publisher key look inconsistent with its own chapter. Either way, the technique is not covered in the 12th edition.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q044",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q44"
+   },
+   "prompt": "Conventional (i.e. nonelectronic) brainstorming",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is a decision-making technique in which the decision-makers do not meet face-to-face."
+    },
+    {
+     "id": "b",
+     "text": "is not a very effective technique for generating ideas."
+    },
+    {
+     "id": "c",
+     "text": "is more effective at generating ideas than the nominal group technique."
+    },
+    {
+     "id": "d",
+     "text": "is a method of training discussion leaders to help groups make more effective decisions."
+    },
+    {
+     "id": "e",
+     "text": "is a technique for evaluating solutions to problems."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Older editions describe conventional face-to-face **brainstorming** as a weak idea generator compared with individuals working alone. Brainstorming is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q045",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Delphi Technique",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q45"
+   },
+   "prompt": "If we employ __________ to improve decisions, the participants never meet face-to-face.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a devil's advocate"
+    },
+    {
+     "id": "b",
+     "text": "the nominal group technique"
+    },
+    {
+     "id": "c",
+     "text": "brainstorming"
+    },
+    {
+     "id": "d",
+     "text": "group discussion"
+    },
+    {
+     "id": "e",
+     "text": "the Delphi technique"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The **Delphi technique** collects judgments through waves of questionnaires, so participants never meet face-to-face. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q046",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Delphi Technique",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q46"
+   },
+   "prompt": "Which technique of improving decision-making involves the use of several waves of questionnaires and requires a lot of time?",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The nominal group technique"
+    },
+    {
+     "id": "b",
+     "text": "Brainstorming"
+    },
+    {
+     "id": "c",
+     "text": "Group discussion"
+    },
+    {
+     "id": "d",
+     "text": "The Delphi technique"
+    },
+    {
+     "id": "e",
+     "text": "Electronic brainstorming"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The **Delphi technique** uses several waves of questionnaires and is slow as a result. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q047",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Electronic Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q47"
+   },
+   "prompt": "Which of the following is a benefit of using electronic brainstorming systems?",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Less risky decisions than face-to-face groups."
+    },
+    {
+     "id": "b",
+     "text": "The ability to \"flame\" someone anonymously."
+    },
+    {
+     "id": "c",
+     "text": "Impulsive communication."
+    },
+    {
+     "id": "d",
+     "text": "People feel more accountable for electronic decisions."
+    },
+    {
+     "id": "e",
+     "text": "Participation is more equally distributed among members."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Older editions credit **electronic brainstorming** with more equal participation, since ideas are entered anonymously at terminals. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q068",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q68"
+   },
+   "prompt": "What does brainstorming focus on?",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the generation of ideas by individuals and evaluation of the ideas by groups"
+    },
+    {
+     "id": "b",
+     "text": "the generation of ideas rather than the evaluation of ideas"
+    },
+    {
+     "id": "c",
+     "text": "the generation and evaluation of ideas"
+    },
+    {
+     "id": "d",
+     "text": "the evaluation of ideas rather than the generation of ideas"
+    },
+    {
+     "id": "e",
+     "text": "the generation of ideas by groups and the evaluation of the ideas by individuals"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Older editions define **brainstorming** as a technique focused on generating ideas while withholding evaluation. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q069",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Brainstorming and NGT",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q69"
+   },
+   "prompt": "What does brainstorming and the nominal group technique (NGT) focus on?",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "brainstorming and NGT focus on the evaluation of ideas"
+    },
+    {
+     "id": "b",
+     "text": "brainstorming focuses on the generation of ideas; NGT focuses on the evaluation of ideas"
+    },
+    {
+     "id": "c",
+     "text": "brainstorming focuses on the generation of ideas; NGT focuses on the generation and evaluation of ideas"
+    },
+    {
+     "id": "d",
+     "text": "brainstorming and NGT focus on the generation of ideas"
+    },
+    {
+     "id": "e",
+     "text": "brainstorming and NGT focus on the generation and evaluation of ideas"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Older editions say **brainstorming** is for idea generation only, while the **nominal group technique** covers generation and evaluation. Neither is covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q070",
+   "type": "mc",
+   "unit": 11,
+   "topic": "NGT and Delphi",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q70"
+   },
+   "prompt": "Which of the following best describes the nominal group technique (NGT) and the Delphi technique?",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "participants engage in face-to-face interaction in both"
+    },
+    {
+     "id": "b",
+     "text": "participants do not engage in face-to-face interaction in both"
+    },
+    {
+     "id": "c",
+     "text": "participants engage in face-to-face interaction in the Delphi technique but not the NGT"
+    },
+    {
+     "id": "d",
+     "text": "participants engage in face-to-face interaction for idea generation but not evaluation in both"
+    },
+    {
+     "id": "e",
+     "text": "participants engage in face-to-face interaction in the NGT but not the Delphi technique"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Older editions say the **nominal group technique** has members meet face-to-face, whereas the **Delphi technique** does not. Neither is covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q071",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Electronic Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q71"
+   },
+   "prompt": "Which of the following represents the effectiveness of electronic brainstorming groups?",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "once over the size of two members, electronic brainstorming groups perform better than face-to-face groups in terms of quantity but not quality of ideas"
+    },
+    {
+     "id": "b",
+     "text": "once over the size of two members, electronic brainstorming groups perform worse than face-to-face groups in terms of quantity but not quality of ideas"
+    },
+    {
+     "id": "c",
+     "text": "once over the size of two members, electronic brainstorming groups perform better than face-to-face groups in terms of both quantity and quality of ideas"
+    },
+    {
+     "id": "d",
+     "text": "once over the size of two members, electronic brainstorming groups perform the same as face-to-face groups in terms of both the quantity and quality of ideas"
+    },
+    {
+     "id": "e",
+     "text": "once over the size of two members, electronic brainstorming groups perform better than face-to-face groups in terms of quality but not quantity of ideas"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false,
+   "explanation": "Older editions report electronic brainstorming groups beating face-to-face groups on both quantity and quality of ideas once past a small size. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q072",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Electronic Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q72"
+   },
+   "prompt": "Which of the following is most accurate about electronic brainstorming groups?",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "as they get larger, they tend to produce more ideas, but the ideas-per-person remains stable"
+    },
+    {
+     "id": "b",
+     "text": "as they get larger, they tend to produce less ideas and the ideas-per-person remains stable"
+    },
+    {
+     "id": "c",
+     "text": "as they get larger, they tend to produce more ideas, and the ideas-per-person increases"
+    },
+    {
+     "id": "d",
+     "text": "as they get larger, they tend to produce more ideas, but the ideas-per-person decreases"
+    },
+    {
+     "id": "e",
+     "text": "as they get larger, they tend to produce less ideas, and the ideas-per-person decreases"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Older editions say larger electronic brainstorming groups produce more ideas in total while ideas per person stay stable. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q076",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Group Decision Quality",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q76"
+   },
+   "prompt": "Individual decision making generally results in higher quality decisions than group decision-making.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Groups usually produce more and better solutions than individuals working alone, given an appropriate problem. Corrected: group decision making generally yields higher-quality decisions, though it is slower."
+  },
+  {
+   "id": "tb11-q077",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Devil's Advocate",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q77"
+   },
+   "prompt": "Devil's advocates are people who have a difficult time making a decision and sticking to it.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "A **devil's advocate** is appointed to identify and challenge the weaknesses of a proposed plan. It is not someone who cannot make up their mind."
+  },
+  {
+   "id": "tb11-q078",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Delphi Technique",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q78"
+   },
+   "prompt": "The Delphi technique is a form of face-to-face group decision-making.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "The **Delphi technique** is not face-to-face: participants answer waves of questionnaires without meeting. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q081",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Group Polarization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q81"
+   },
+   "prompt": "Individuals who prefer a conservative solution to a problem will probably make an even more conservative decision when they meet as a group.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Group discussion **polarizes** the initial position: members who lean conservative tend to end up even more conservative (a **conservative shift**), and risk-leaning members become more risky."
+  },
+  {
+   "id": "tb11-q082",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q82"
+   },
+   "prompt": "Brainstorming groups are very effective in generating ideas compared to people working alone.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Older editions report that face-to-face **brainstorming** groups generate fewer ideas than the same people working alone. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q083",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Nominal Group Technique",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q83"
+   },
+   "prompt": "Participants in nominal decision-making groups actually meet face-to-face.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "In the **nominal group technique** members do meet face-to-face, though they first write ideas independently. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q084",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Group Risk Taking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q84"
+   },
+   "prompt": "Groups almost always make riskier decisions than individuals.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Groups do not almost always take bigger risks: both **risky shifts** and **conservative shifts** occur, depending on members' initial positions. Corrected: groups can make riskier or more conservative decisions than individuals."
+  },
+  {
+   "id": "tb11-q088",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Groupthink",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q88"
+   },
+   "prompt": "Groupthink is a common phenomenon when groups are riddled with conflict and dissension.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**Groupthink** stresses unanimity over quality, so it flourishes when there is a lack of controversy, not when a group is riddled with conflict. Corrected: groupthink is a danger when dissent is suppressed."
+  },
+  {
+   "id": "tb11-q091",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Risky Shift",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 11 · Q91"
+   },
+   "prompt": "As individuals, the five partners who own a business tend to favour a risky investment. When they meet as a group to discuss the investment, we can expect a less risky course of action to be adopted.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Members who initially favour a risky investment will likely end up even riskier after discussion (a **risky shift**), not less risky. Discussion polarizes the initial position."
+  },
+  {
+   "id": "tb11-q092",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q92"
+   },
+   "prompt": "Participation is equally distributed with regular brainstorming techniques.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Older editions say participation is **unequal** in regular face-to-face brainstorming (some members dominate), while electronic systems even it out. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q093",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Electronic Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q93"
+   },
+   "prompt": "Electronic brainstorming increases the number of ideas generated as group size increases.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Older editions say **electronic brainstorming** produces more ideas as group size increases, because members do not block or inhibit one another. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q094",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Groupthink Definition",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q94"
+   },
+   "prompt": "Groupthink is defined as the tendency for a group to reach a unanimous decision.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "**Groupthink** is the capacity of group pressure to damage a decision-making group's mental efficiency, reality testing and moral judgment. Unanimity is stressed over quality, but reaching unanimity is not the definition."
+  },
+  {
+   "id": "tb11-q097",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Risky Shift",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 11 · Q97"
+   },
+   "prompt": "Sally tended to make a more risky decision about investing in her small business after reading an article in Fortune. This is an example of the risky shift phenomenon.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "A **risky shift** is a *group* deciding on a riskier option than members' average initial position after discussing it. One person becoming bolder after reading an article is an individual change, not a shift."
+  },
+  {
+   "id": "tb11-q100",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Diffusion of Responsibility",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q100"
+   },
+   "prompt": "Tom excused his poor judgment in choosing the wording for the contract by saying that he was under medication for an ulcer at the time. This is an example of diffusion of responsibility.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Blaming his medication is an individual excuse. **Diffusion of responsibility** means group members share the burden of a poor decision so no one person is singled out."
+  },
+  {
+   "id": "tb11-q101",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Delphi and NGT",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q101"
+   },
+   "prompt": "The decision process using the Delphi technique will normally require more time than using the nominal group technique (NGT).",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Older editions say the **Delphi technique** takes longer than the **nominal group technique** because of its several rounds of questionnaires. Neither is covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q102",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Devil's Advocate",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q102"
+   },
+   "prompt": "Appointing a devil's advocate might be a way to prevent groupthink from occurring in a decision-making group.",
+   "tags": [
+    "§11.6",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "A **devil's advocate** stimulates controversy by challenging the plan's weaknesses. Lack of controversy partly causes **groupthink**, so the role can help prevent it, alongside rewarding dissent and consulting outside experts."
+  },
+  {
+   "id": "tb11-q123",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q123"
+   },
+   "prompt": "Brainstorming was originally conceived as a group technique.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Older editions note that **brainstorming** was originally conceived as a group technique. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q124",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q124"
+   },
+   "prompt": "Individuals working alone generate more ideas than when in groups.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Older editions report that individuals working alone generate more ideas than the same people in face-to-face groups. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q125",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q125"
+   },
+   "prompt": "Four people working independently will usually generate less ideas than the same people working as a team.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Older editions report that individuals working independently generate *more* ideas than the same people working as a team. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q126",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q126"
+   },
+   "prompt": "Face-to-face interaction usually reduces individual brainstorming performance.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Older editions say face-to-face interaction hurts brainstorming performance (production blocking, evaluation apprehension). It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q127",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Brainstorming",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Q127"
+   },
+   "prompt": "As face-to-face brainstorming groups get bigger, fewer and fewer ideas per person are generated.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Older editions say bigger face-to-face brainstorming groups produce fewer ideas per person. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q128",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Electronic Brainstorming",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q128"
+   },
+   "prompt": "Some organizations have done electronic brainstorming with up to 50-member groups.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": false,
+   "explanation": "Older editions cite electronic brainstorming sessions with large groups. The 12th edition does not cover electronic brainstorming at all.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  },
+  {
+   "id": "tb11-q129",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Nominal Group Technique",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Q129"
+   },
+   "prompt": "The nominal group technique is concerned with the generation and evaluation of ideas.",
+   "tags": [
+    "§11.7",
+    "out-of-scope",
+    "wk7"
+   ],
+   "answer": true,
+   "explanation": "Older editions say the **nominal group technique** handles both generating and evaluating ideas. It is not covered in the 12th edition chapter.",
+   "scopeNote": "Written for an older edition: The 12th edition chapter no longer covers brainstorming, the nominal group technique, the Delphi technique or electronic brainstorming."
+  }
+ ]
+}

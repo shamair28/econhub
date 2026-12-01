@@ -1,0 +1,3684 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-tb-ch12",
+ "course": "COMM 1BA3",
+ "title": "Test Bank · Ch. 12",
+ "description": "Johns & Saks chapter test bank (Power, Politics, and Ethics): multiple-choice and true/false items, each key re-checked against the 13th-edition text.",
+ "defaultSource": {
+  "label": "Textbook Test Bank",
+  "kind": "textbook"
+ },
+ "defaultUnit": 12,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "tb12-q001",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Defining Power",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q1"
+   },
+   "prompt": "Power is defined as",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a process of antagonism that occurs when one person or organizational subunit frustrates the goal attainment of another."
+    },
+    {
+     "id": "b",
+     "text": "the joint occurrence of antagonism and blocked goals."
+    },
+    {
+     "id": "c",
+     "text": "using influence to obtain ends not sanctioned by the organization or to obtain sanctioned ends through nonsanctioned means."
+    },
+    {
+     "id": "d",
+     "text": "the capacity to influence others who are in a state of dependence."
+    },
+    {
+     "id": "e",
+     "text": "establishing good connections with key organizational members in order to achieve one's goals."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Power** is the capacity to influence others who are in a state of dependence. The other options describe conflict, politics and networking."
+  },
+  {
+   "id": "tb12-q002",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Legitimate Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q2"
+   },
+   "prompt": "Which base of individual power is most closely associated with one's position or job in the organization?",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Referent"
+    },
+    {
+     "id": "b",
+     "text": "Reward"
+    },
+    {
+     "id": "c",
+     "text": "Legitimate"
+    },
+    {
+     "id": "d",
+     "text": "Expert"
+    },
+    {
+     "id": "e",
+     "text": "Coercive"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Legitimate power** comes from the formal position or job a person holds, which is why it is often called authority."
+  },
+  {
+   "id": "tb12-q003",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Expert Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q3"
+   },
+   "prompt": "Which base of individual power is most consistently associated with employee effectiveness?",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Referent"
+    },
+    {
+     "id": "b",
+     "text": "Coercive"
+    },
+    {
+     "id": "c",
+     "text": "Legitimate"
+    },
+    {
+     "id": "d",
+     "text": "Reward"
+    },
+    {
+     "id": "e",
+     "text": "Expert"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Of the bases of managerial power, **expertise** is the one most consistently linked to employee effectiveness."
+  },
+  {
+   "id": "tb12-q004",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Bases of Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q4"
+   },
+   "prompt": "A military commander who is well liked and admired by his troops is leading them on a highly structured mission. We can be certain that the commander is high on two bases or power. What are they?",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Legitimate and referent"
+    },
+    {
+     "id": "b",
+     "text": "Reward and expert"
+    },
+    {
+     "id": "c",
+     "text": "Information and reward"
+    },
+    {
+     "id": "d",
+     "text": "Referent and coercive"
+    },
+    {
+     "id": "e",
+     "text": "Coercive and expert"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A commander has formal rank, so he holds **legitimate** power, and being liked and admired gives him **referent** power. Nothing in the scenario points to reward, coercion or expertise."
+  },
+  {
+   "id": "tb12-q005",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Nature of Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q5"
+   },
+   "prompt": "Which of the following statements concerning power is false?",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Power can flow in any direction in an organization."
+    },
+    {
+     "id": "b",
+     "text": "Because the target of power is dependent upon the powerholder, a poor relationship necessarily exists between the two."
+    },
+    {
+     "id": "c",
+     "text": "Power is not always exercised."
+    },
+    {
+     "id": "d",
+     "text": "Two individuals can have power over each other."
+    },
+    {
+     "id": "e",
+     "text": "Power is a broad concept that applies to individuals, groups, and subunits."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The false statement is that dependence means a poor relationship. A target can depend on the power holder (as with friends) and the relationship can still be good."
+  },
+  {
+   "id": "tb12-q006",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Legitimate Power",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q6"
+   },
+   "prompt": "Legitimate power",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is less important than the other power bases."
+    },
+    {
+     "id": "b",
+     "text": "is a function of one's formal organizational role."
+    },
+    {
+     "id": "c",
+     "text": "is perfectly correlated with coercive power."
+    },
+    {
+     "id": "d",
+     "text": "exists when the powerholder is well liked by others."
+    },
+    {
+     "id": "e",
+     "text": "is applied equally by all those who possess it."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Legitimate power** is a function of one's formal organizational role. It is not perfectly correlated with coercive power, and being well liked describes referent power."
+  },
+  {
+   "id": "tb12-q007",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Coercive Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q7"
+   },
+   "prompt": "Coercive power",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "is available when the powerholder can exert influence by providing positive outcomes."
+    },
+    {
+     "id": "b",
+     "text": "can only be applied by higher level organizational members to lower level members."
+    },
+    {
+     "id": "c",
+     "text": "is often associated with workgroup ineffectiveness."
+    },
+    {
+     "id": "d",
+     "text": "is perfectly correlated with legitimate power."
+    },
+    {
+     "id": "e",
+     "text": "is generally effective at reducing employee resistance."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Coercive power, based on punishment and threat, tends to be ineffective and to provoke **resistance**, so it is associated with ineffectiveness. Lower-level members can use it too, and it is not perfectly correlated with legitimate power."
+  },
+  {
+   "id": "tb12-q008",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Bases of Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q8"
+   },
+   "prompt": "A well-liked Nobel Prize winner has considerable influence among the members of his scientific research team. This person is high on which two bases of social power?",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Coercive and reward"
+    },
+    {
+     "id": "b",
+     "text": "Referent and expert"
+    },
+    {
+     "id": "c",
+     "text": "Reward and expert"
+    },
+    {
+     "id": "d",
+     "text": "Legitimate and referent"
+    },
+    {
+     "id": "e",
+     "text": "Legitimate and coercive"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Being well liked is **referent** power, and a Nobel laureate's special knowledge is **expert** power."
+  },
+  {
+   "id": "tb12-q009",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Legitimate Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q9"
+   },
+   "prompt": "Two army officers get into an argument, and one cites his rank in an attempt to settle the matter. To which power base is he resorting?",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Reward"
+    },
+    {
+     "id": "b",
+     "text": "Legitimate"
+    },
+    {
+     "id": "c",
+     "text": "Referent"
+    },
+    {
+     "id": "d",
+     "text": "Expert"
+    },
+    {
+     "id": "e",
+     "text": "Coercive"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Citing one's rank appeals to formal position, which is **legitimate** power."
+  },
+  {
+   "id": "tb12-q010",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Referent Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q10"
+   },
+   "prompt": "I have referent power over you. This means that",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "I know something you don't want made public."
+    },
+    {
+     "id": "b",
+     "text": "I have a skill that you admire."
+    },
+    {
+     "id": "c",
+     "text": "I like you."
+    },
+    {
+     "id": "d",
+     "text": "you dislike me."
+    },
+    {
+     "id": "e",
+     "text": "you like me."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Referent power** means the power holder is well liked, so it is you who like me."
+  },
+  {
+   "id": "tb12-q011",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Referent Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q11"
+   },
+   "prompt": "Referent power is especially potent because",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "it is perfectly correlated with coercive power."
+    },
+    {
+     "id": "b",
+     "text": "few people have it."
+    },
+    {
+     "id": "c",
+     "text": "its absence may lead to cognitive dissonance."
+    },
+    {
+     "id": "d",
+     "text": "it stems from identification with the powerholder."
+    },
+    {
+     "id": "e",
+     "text": "it is perfectly correlated with expert power."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Referent power is potent because it rests on **identification** with the power holder, a deeper base than reward or coercion, which only produce compliance."
+  },
+  {
+   "id": "tb12-q012",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Kanter's Activities",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q12"
+   },
+   "prompt": "Rosabeth Moss Kanter suggests that certain types of activities lead to power. Which of the following activities is not likely to lead to power acquisition?",
+   "tags": [
+    "§12.2",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Visible activities"
+    },
+    {
+     "id": "b",
+     "text": "Exceptional performance in nonroutine activities"
+    },
+    {
+     "id": "c",
+     "text": "Charitable activities"
+    },
+    {
+     "id": "d",
+     "text": "Relevant activities"
+    },
+    {
+     "id": "e",
+     "text": "Extraordinary activities"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Kanter says power comes from activities that are extraordinary, visible and relevant. **Charitable activities** are not among them."
+  },
+  {
+   "id": "tb12-q013",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Kanter's Activities",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q13"
+   },
+   "prompt": "Rosabeth Moss Kanter suggests that __________ activities lead to the acquisition of power.",
+   "tags": [
+    "§12.2",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "fiscal"
+    },
+    {
+     "id": "b",
+     "text": "extraordinary"
+    },
+    {
+     "id": "c",
+     "text": "Machiavellian"
+    },
+    {
+     "id": "d",
+     "text": "unethical"
+    },
+    {
+     "id": "e",
+     "text": "charitable"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Power flows from **extraordinary** (non-routine, risky, highly visible, relevant) activities according to Kanter."
+  },
+  {
+   "id": "tb12-q014",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Empowerment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q14"
+   },
+   "prompt": "Empowerment occurs when people are given __________ to take the initiative and solve organizational problems.",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "assertiveness training"
+    },
+    {
+     "id": "b",
+     "text": "orders"
+    },
+    {
+     "id": "c",
+     "text": "authority, opportunity, and motivation"
+    },
+    {
+     "id": "d",
+     "text": "excessive power"
+    },
+    {
+     "id": "e",
+     "text": "employees"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Empowerment** means giving people authority, opportunity and motivation to take initiative and solve problems."
+  },
+  {
+   "id": "tb12-q015",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Power and Performance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q15"
+   },
+   "prompt": "The relationship between performance and empowerment suggests which of the following relationships?",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Sufficient power → effective performance"
+    },
+    {
+     "id": "b",
+     "text": "High power → effective performance"
+    },
+    {
+     "id": "c",
+     "text": "Legitimate power → expert performance"
+    },
+    {
+     "id": "d",
+     "text": "Low power → effective performance"
+    },
+    {
+     "id": "e",
+     "text": "None of the above"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false,
+   "explanation": "Performance is best when people have **sufficient** power; too little or too much power produces ineffective performance."
+  },
+  {
+   "id": "tb12-q016",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q16"
+   },
+   "prompt": "Which of the following is not an influence tactic?",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Machiavellianism"
+    },
+    {
+     "id": "b",
+     "text": "coalition formation"
+    },
+    {
+     "id": "c",
+     "text": "assertiveness"
+    },
+    {
+     "id": "d",
+     "text": "rationality"
+    },
+    {
+     "id": "e",
+     "text": "ingratiation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Machiavellianism is a personality trait, not an influence tactic. Coalition formation, assertiveness, rationality and ingratiation are all **influence tactics**."
+  },
+  {
+   "id": "tb12-q017",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q17"
+   },
+   "prompt": "Behaviours that are used to convert power into actual influence are called",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "power bases."
+    },
+    {
+     "id": "b",
+     "text": "empowerment."
+    },
+    {
+     "id": "c",
+     "text": "authority."
+    },
+    {
+     "id": "d",
+     "text": "machiavellian tactics."
+    },
+    {
+     "id": "e",
+     "text": "influence tactics."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Influence tactics** are the specific behaviours that convert power into actual influence."
+  },
+  {
+   "id": "tb12-q018",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Empowerment",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q18"
+   },
+   "prompt": "An example of empowerment at work is approaching the service desk and hearing:",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "\"Sorry! I don't have the authority to solve that problem.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Let me refund your money in full.\""
+    },
+    {
+     "id": "c",
+     "text": "\"I just need to get my supervisor's signature.\""
+    },
+    {
+     "id": "d",
+     "text": "\"That's not my job.\""
+    },
+    {
+     "id": "e",
+     "text": "\"I'll tell my boss about this.\""
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "An **empowered** employee has the authority to solve the problem on the spot, such as refunding the money. The other replies show limited authority or opportunity."
+  },
+  {
+   "id": "tb12-q019",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Institutional Managers",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q19"
+   },
+   "prompt": "According to David McClelland, institutional managers",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "are very concerned with how much others like them."
+    },
+    {
+     "id": "b",
+     "text": "have a high need for power."
+    },
+    {
+     "id": "c",
+     "text": "adopt a directive and coercive leadership style."
+    },
+    {
+     "id": "d",
+     "text": "use their power to further their self-interests and work against organizational goals."
+    },
+    {
+     "id": "e",
+     "text": "are more likely to succeed in public sector organizations."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "McClelland's **institutional managers** have a high need for power and use it for organizational goals. They are not preoccupied with being liked and are not coercive."
+  },
+  {
+   "id": "tb12-q020",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Institutional Managers",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q20"
+   },
+   "prompt": "According to David McClelland, the most effective managers",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "use coercive power extensively."
+    },
+    {
+     "id": "b",
+     "text": "are institutional managers."
+    },
+    {
+     "id": "c",
+     "text": "have a high need for personal power."
+    },
+    {
+     "id": "d",
+     "text": "are concerned with being well-liked."
+    },
+    {
+     "id": "e",
+     "text": "have a high need for affiliation."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "McClelland found the most effective managers are **institutional managers**, not personal-power or affiliative ones."
+  },
+  {
+   "id": "tb12-q021",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Need for Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q21"
+   },
+   "prompt": "A manager with a high need for personal power",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "will avoid using organizational politics."
+    },
+    {
+     "id": "b",
+     "text": "might be rude."
+    },
+    {
+     "id": "c",
+     "text": "will avoid using that power to influence others."
+    },
+    {
+     "id": "d",
+     "text": "will not be concerned with status symbols."
+    },
+    {
+     "id": "e",
+     "text": "will be the most effective manager."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "People high in n Pow in its pure, uncontrolled form can be **rude**, exploitative and status-obsessed. They are not the most effective managers; institutional managers are."
+  },
+  {
+   "id": "tb12-q022",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Manager Types",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q22"
+   },
+   "prompt": "__________ managers use their power for self-interest, whereas __________ managers are more concerned with being liked than with exercising power.",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Personal power; institutional"
+    },
+    {
+     "id": "b",
+     "text": "Institutional; affiliative"
+    },
+    {
+     "id": "c",
+     "text": "Personal power; affiliative"
+    },
+    {
+     "id": "d",
+     "text": "Affiliative; personal power"
+    },
+    {
+     "id": "e",
+     "text": "Affiliative; institutional"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Personal power** managers use power for personal gain, whereas **affiliative** managers care more about being liked than about exercising power."
+  },
+  {
+   "id": "tb12-q023",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Institutional Managers",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Q23"
+   },
+   "prompt": "According to David McClelland, the most effective managers do not",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "show a high degree of concern about how much others like them."
+    },
+    {
+     "id": "b",
+     "text": "clarify organizational priorities for subordinates."
+    },
+    {
+     "id": "c",
+     "text": "have a high need for power."
+    },
+    {
+     "id": "d",
+     "text": "adopt a participative or coaching style of leadership."
+    },
+    {
+     "id": "e",
+     "text": "use their power to achieve organizational goals."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The most effective managers are relatively unconcerned with being liked, so they do not show high concern about it. The other options describe things they do."
+  },
+  {
+   "id": "tb12-q024",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q24"
+   },
+   "prompt": "Which of the following statements depicts a subunit controlling strategic contingencies?",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Last month, there was almost no absenteeism in the production department."
+    },
+    {
+     "id": "b",
+     "text": "The marketing department's success saved the company from bankruptcy."
+    },
+    {
+     "id": "c",
+     "text": "The finance department spoke strongly against reorganizing the company."
+    },
+    {
+     "id": "d",
+     "text": "The data processing department saved considerable money by contracting out certain services."
+    },
+    {
+     "id": "e",
+     "text": "The human resources manager recruited two new management trainees."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "A subunit controls strategic contingencies when other units' work depends on it. A department whose success saved the whole firm is critical to the organization's effectiveness."
+  },
+  {
+   "id": "tb12-q025",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q25"
+   },
+   "prompt": "The strategic contingencies view portrays the acquisition of power as a very __________ process.",
+   "tags": [
+    "§12.5",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "rational"
+    },
+    {
+     "id": "b",
+     "text": "ethical"
+    },
+    {
+     "id": "c",
+     "text": "long"
+    },
+    {
+     "id": "d",
+     "text": "fast"
+    },
+    {
+     "id": "e",
+     "text": "political"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The publisher frames the strategic contingencies view as a **rational**, structural account of how subunits gain power, in contrast to politics. The current text does not use this framing, but it is the only option consistent with it.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: describing the strategic contingencies view as a rational process."
+  },
+  {
+   "id": "tb12-q026",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Substitutability",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q26"
+   },
+   "prompt": "Which of the following conditions will not add to a subunit's power in the organization?",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The work it performs has an immediate impact on others."
+    },
+    {
+     "id": "b",
+     "text": "It can secure scarce resources."
+    },
+    {
+     "id": "c",
+     "text": "The work it performs is central to the organization's goals."
+    },
+    {
+     "id": "d",
+     "text": "It can reduce organizational uncertainty."
+    },
+    {
+     "id": "e",
+     "text": "The work it performs can be contracted out."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Work that can be **contracted out** is substitutable, which reduces a subunit's power. Immediacy, scarce resources, centrality and reducing uncertainty all add power."
+  },
+  {
+   "id": "tb12-q027",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Coercive Power",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q27"
+   },
+   "prompt": "What kind of power is most likely to be ineffective?",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Reward power"
+    },
+    {
+     "id": "b",
+     "text": "Expert power"
+    },
+    {
+     "id": "c",
+     "text": "Referent power"
+    },
+    {
+     "id": "d",
+     "text": "Coercive power"
+    },
+    {
+     "id": "e",
+     "text": "Legitimate power"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Coercive power** is generally ineffective and provokes resistance."
+  },
+  {
+   "id": "tb12-q028",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q28"
+   },
+   "prompt": "Which subunit controls strategic contingencies?",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The one that is most isolated from the other units."
+    },
+    {
+     "id": "b",
+     "text": "The one that can contract out the most work."
+    },
+    {
+     "id": "c",
+     "text": "The one that can obtain scarce resources."
+    },
+    {
+     "id": "d",
+     "text": "The one that is most peripheral to the workflow."
+    },
+    {
+     "id": "e",
+     "text": "The one that is most substitutable."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Subunits gain power by controlling strategic contingencies, such as securing **scarce resources** the organization needs. Isolation, peripheral work and substitutability reduce power."
+  },
+  {
+   "id": "tb12-q029",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Organizational Politics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q29"
+   },
+   "prompt": "Which of the following statements concerning organizational politics is true?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Political activity is solely an individual activity, not a group or subunit activity."
+    },
+    {
+     "id": "b",
+     "text": "Political activity is self-conscious and intentional."
+    },
+    {
+     "id": "c",
+     "text": "Political activity involves placing organizational interests before self-interest."
+    },
+    {
+     "id": "d",
+     "text": "Political activity cannot be countered by those with different agendas."
+    },
+    {
+     "id": "e",
+     "text": "Political activity cannot be beneficial to the organization."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Political activity is **self-conscious and intentional**. It can be individual or subunit activity, can be countered, and may sometimes benefit the organization."
+  },
+  {
+   "id": "tb12-q030",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Organizational Politics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q30"
+   },
+   "prompt": "The text defines organizational politics as the",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "pursuit of self-interest."
+    },
+    {
+     "id": "b",
+     "text": "capacity to influence others."
+    },
+    {
+     "id": "c",
+     "text": "changing of a culture."
+    },
+    {
+     "id": "d",
+     "text": "creation of a network."
+    },
+    {
+     "id": "e",
+     "text": "use of power to coerce others."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Organizational politics** is the pursuit of self-interest within an organization, whether or not it matches organizational goals."
+  },
+  {
+   "id": "tb12-q031",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Means and Ends",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q31"
+   },
+   "prompt": "Using nonsanctioned means to pursue nonsanctioned ends is an example of",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "organizational politics."
+    },
+    {
+     "id": "b",
+     "text": "networking."
+    },
+    {
+     "id": "c",
+     "text": "conflict resolution."
+    },
+    {
+     "id": "d",
+     "text": "the control of strategic contingencies."
+    },
+    {
+     "id": "e",
+     "text": "ethical behaviour."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Using not-sanctioned means for not-sanctioned ends is the most flagrant form of **organizational politics**."
+  },
+  {
+   "id": "tb12-q032",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Means and Ends",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q32"
+   },
+   "prompt": "The manager who agrees to recommend a raise for an employee if she increases her net sales 30 percent is using __________ means to achieve __________ ends.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "sanctioned; sanctioned"
+    },
+    {
+     "id": "b",
+     "text": "unethical; ethical"
+    },
+    {
+     "id": "c",
+     "text": "nonsanctioned; sanctioned"
+    },
+    {
+     "id": "d",
+     "text": "nonsanctioned; nonsanctioned"
+    },
+    {
+     "id": "e",
+     "text": "sanctioned; nonsanctioned"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A raise for hitting a sales target uses accepted means for approved ends, so it is **sanctioned means for sanctioned ends** and is not political."
+  },
+  {
+   "id": "tb12-q033",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Q33"
+   },
+   "prompt": "If you gain power by controlling strategic contingencies you are most likely",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "drawing new customers to the firm."
+    },
+    {
+     "id": "b",
+     "text": "similar to McClelland's personal power managers."
+    },
+    {
+     "id": "c",
+     "text": "exercising coercive power."
+    },
+    {
+     "id": "d",
+     "text": "exhibiting Machiavellianism."
+    },
+    {
+     "id": "e",
+     "text": "acting unethically."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Controlling strategic contingencies means securing something the organization needs, such as scarce resources, and drawing in new customers fits that. It does not imply coercion, Machiavellianism or unethical conduct."
+  },
+  {
+   "id": "tb12-q034",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Machiavellianism",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Q34"
+   },
+   "prompt": "The most effective strategy for neutralizing a \"high Mach\" co-worker is to",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "meet face-to-face."
+    },
+    {
+     "id": "b",
+     "text": "become highly emotional and thus unnerve her."
+    },
+    {
+     "id": "c",
+     "text": "expose her tactics and thus embarrass her."
+    },
+    {
+     "id": "d",
+     "text": "try to make him feel guilty."
+    },
+    {
+     "id": "e",
+     "text": "interact with him in a formal, structured manner."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "High Machs thrive in face-to-face, emotional, unstructured situations, so the best counter is a **formal, structured** interaction. Meeting face to face or getting emotional plays into their hands."
+  },
+  {
+   "id": "tb12-q035",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Machiavellianism",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q35"
+   },
+   "prompt": "\"High Machs\" tend to be",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "convincing liars."
+    },
+    {
+     "id": "b",
+     "text": "moralistic individuals."
+    },
+    {
+     "id": "c",
+     "text": "impractical people."
+    },
+    {
+     "id": "d",
+     "text": "low self-monitors."
+    },
+    {
+     "id": "e",
+     "text": "gullible individuals."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "High Machs are **convincing liars**, practical, and assume others are gullible. They are not moralistic or impractical."
+  },
+  {
+   "id": "tb12-q036",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Machiavellianism",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q36"
+   },
+   "prompt": "The ideal situation for \"high Machs\" is one where",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the interaction occurs under fairly emotional circumstances."
+    },
+    {
+     "id": "b",
+     "text": "the \"high Mach\" can deal with those to be influenced face-to-face."
+    },
+    {
+     "id": "c",
+     "text": "the situation is fairly unstructured."
+    },
+    {
+     "id": "d",
+     "text": "few guidelines for appropriate forms of interaction have been established."
+    },
+    {
+     "id": "e",
+     "text": "all of the above."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "High Machs do best in face-to-face, emotional and unstructured settings with few guidelines, so **all of the above** apply."
+  },
+  {
+   "id": "tb12-q037",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Machiavellianism",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q37"
+   },
+   "prompt": "\"High Machs\"",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "never assume that people are gullible."
+    },
+    {
+     "id": "b",
+     "text": "act in an exceedingly emotional manner."
+    },
+    {
+     "id": "c",
+     "text": "try to avoid face-to-face interactions as much as possible."
+    },
+    {
+     "id": "d",
+     "text": "are seldom guilty about their Machiavellian behaviour."
+    },
+    {
+     "id": "e",
+     "text": "tend to be loners and don't form coalitions with others."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "High Machs are cool and calculating and can insulate themselves from the consequences of their tactics, so they are **seldom guilty**. They readily form coalitions."
+  },
+  {
+   "id": "tb12-q038",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q38"
+   },
+   "prompt": "A political network could include",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "subordinates."
+    },
+    {
+     "id": "b",
+     "text": "superiors."
+    },
+    {
+     "id": "c",
+     "text": "peers."
+    },
+    {
+     "id": "d",
+     "text": "people outside one's organization."
+    },
+    {
+     "id": "e",
+     "text": "all of the above."
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "A political network can include **subordinates, superiors, peers and outsiders**, so all of the above."
+  },
+  {
+   "id": "tb12-q039",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Corporate Codes of Ethics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q39"
+   },
+   "prompt": "Research on corporate codes of business ethics reveals that",
+   "tags": [
+    "§12.7",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "whistle-blowing has the most consensus"
+    },
+    {
+     "id": "b",
+     "text": "sexual harassment has the most consensus"
+    },
+    {
+     "id": "c",
+     "text": "confidentiality of personal information has the most consensus"
+    },
+    {
+     "id": "d",
+     "text": "employee privacy has the most consensus"
+    },
+    {
+     "id": "e",
+     "text": "contractual and legally mandated issues has the most consensus"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "The older text reported that contractual and legally mandated issues had the most **consensus** across corporate codes of ethics. That survey is not in the current edition.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the survey of consensus across corporate codes of business ethics."
+  },
+  {
+   "id": "tb12-q040",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Defining Ethics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q40"
+   },
+   "prompt": "Ethical questions usually revolve around the impact of organizational politics on various",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "networks."
+    },
+    {
+     "id": "b",
+     "text": "stakeholders."
+    },
+    {
+     "id": "c",
+     "text": "subunits."
+    },
+    {
+     "id": "d",
+     "text": "managers."
+    },
+    {
+     "id": "e",
+     "text": "Machiavellians."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Ethics is about moral consequences for **stakeholders**, the people inside or outside the organization who can be affected by a decision."
+  },
+  {
+   "id": "tb12-q041",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Defining Ethics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q41"
+   },
+   "prompt": "The text defined ethics as",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "reactive politics in organizations."
+    },
+    {
+     "id": "b",
+     "text": "systematic thinking about the moral consequences of decisions."
+    },
+    {
+     "id": "c",
+     "text": "making decisions in such a way that the rights of all parties are considered."
+    },
+    {
+     "id": "d",
+     "text": "a major step in the rational decision-making model."
+    },
+    {
+     "id": "e",
+     "text": "acting morally."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "**Ethics** is defined as systematic thinking about the moral consequences of decisions."
+  },
+  {
+   "id": "tb12-q042",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Competition and Ethics",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Q42"
+   },
+   "prompt": "Behaviour is likely to be most ethical under conditions of __________ competition.",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "high"
+    },
+    {
+     "id": "b",
+     "text": "medium"
+    },
+    {
+     "id": "c",
+     "text": "low"
+    },
+    {
+     "id": "d",
+     "text": "high or low"
+    },
+    {
+     "id": "e",
+     "text": "friendly"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Stiff competition for scarce resources stimulates unethical behaviour, but so does the absence of competition because there are no market checks. Behaviour is therefore best at a **medium** level."
+  },
+  {
+   "id": "tb12-q043",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Managerial Ethics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q43"
+   },
+   "prompt": "Research indicates that",
+   "tags": [
+    "§12.7",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "business students have looser ethical standards than practicing managers."
+    },
+    {
+     "id": "b",
+     "text": "managers view themselves as having looser ethical standards than their peers."
+    },
+    {
+     "id": "c",
+     "text": "managers view themselves as having looser ethical standards than their superiors."
+    },
+    {
+     "id": "d",
+     "text": "managers feel that unethical practices are rare in business."
+    },
+    {
+     "id": "e",
+     "text": "pressure to compromise one's own ethical standards in business is actually very rare."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The older text said business students hold looser ethical standards than practicing managers. The current text instead compares undergraduates with MBA students and has managers rating themselves above their peers, so the other options are not supported either.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: the managers-versus-students comparison is no longer made."
+  },
+  {
+   "id": "tb12-q044",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Causes of Unethical Behaviour",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q44"
+   },
+   "prompt": "Research indicates that",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "managers view themselves as having looser ethical standards than their peers."
+    },
+    {
+     "id": "b",
+     "text": "people with strong economic values seem prone to unethical behaviour."
+    },
+    {
+     "id": "c",
+     "text": "business students have higher ethical standards than practicing managers."
+    },
+    {
+     "id": "d",
+     "text": "extreme competition reduces unethical behaviour."
+    },
+    {
+     "id": "e",
+     "text": "formal education in ethics has little impact on ethical attitudes."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "People with strong **economic values** are more likely to behave unethically. Extreme competition raises unethical behaviour, and ethics education does help."
+  },
+  {
+   "id": "tb12-q045",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Ethical Decision Making",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q45"
+   },
+   "prompt": "According to the text, ethical business decisions are more likely to occur",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "after some systematic thinking about a decision's moral consequences."
+    },
+    {
+     "id": "b",
+     "text": "if industry competition is weak or nonexistent."
+    },
+    {
+     "id": "c",
+     "text": "if a long-term orientation replaces a short-term orientation."
+    },
+    {
+     "id": "d",
+     "text": "if we treat others the way we expect to be treated."
+    },
+    {
+     "id": "e",
+     "text": "after managers are trained to satisfice rather than maximize."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Ethics is systematic thinking about moral consequences, and the text's ethical guidelines are about screening decisions in this way. The other options are not what the text claims."
+  },
+  {
+   "id": "tb12-q046",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Deaf Ear Syndrome",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q46"
+   },
+   "prompt": "What does the deaf ear syndrome refer to?",
+   "tags": [
+    "§12.8",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Organizational inaction in the face of nonsanctioned influence ends."
+    },
+    {
+     "id": "b",
+     "text": "Organizational inaction in the face of allegations of sexual harassment."
+    },
+    {
+     "id": "c",
+     "text": "Organizational inaction in the face of the abuse of power."
+    },
+    {
+     "id": "d",
+     "text": "Organizational inaction in the face of unethical behaviour."
+    },
+    {
+     "id": "e",
+     "text": "Organizational inaction in the face of nonsanctioned influence means."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The **deaf ear syndrome** is organizational inaction or complacency in the face of sexual harassment charges."
+  },
+  {
+   "id": "tb12-q047",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Sexual Harassment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q47"
+   },
+   "prompt": "The most severe forms of sexual harassment are committed by",
+   "tags": [
+    "§12.8",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "coworkers."
+    },
+    {
+     "id": "b",
+     "text": "supervisors."
+    },
+    {
+     "id": "c",
+     "text": "subordinates."
+    },
+    {
+     "id": "d",
+     "text": "customers."
+    },
+    {
+     "id": "e",
+     "text": "top management."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The most **severe** forms of sexual harassment come from supervisors, though co-workers are the most frequent perpetrators."
+  },
+  {
+   "id": "tb12-q048",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Sexual Harassment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q48"
+   },
+   "prompt": "The most frequent perpetrators of sexual harassment are",
+   "tags": [
+    "§12.8",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "supervisors"
+    },
+    {
+     "id": "b",
+     "text": "top management."
+    },
+    {
+     "id": "c",
+     "text": "coworkers."
+    },
+    {
+     "id": "d",
+     "text": "customers."
+    },
+    {
+     "id": "e",
+     "text": "subordinates."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "The most **frequent** perpetrators of sexual harassment are co-workers, even though supervisors commit the most severe forms."
+  },
+  {
+   "id": "tb12-q049",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Defensive Politics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q49"
+   },
+   "prompt": "Which of the following is a defensive behaviour used to avoid blame for the consequences of some behaviour?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Buck passing."
+    },
+    {
+     "id": "b",
+     "text": "Ingratiation."
+    },
+    {
+     "id": "c",
+     "text": "Stalling"
+    },
+    {
+     "id": "d",
+     "text": "Buffing."
+    },
+    {
+     "id": "e",
+     "text": "Overconforming."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Buffing** means documenting that proper procedures were followed, which helps avoid blame. Buck passing, stalling and overconforming are about avoiding action."
+  },
+  {
+   "id": "tb12-q050",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Defensive Politics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q50"
+   },
+   "prompt": "Which of the following is a defensive behaviour that is used to avoid taking action?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Ingratiation."
+    },
+    {
+     "id": "b",
+     "text": "Rationality."
+    },
+    {
+     "id": "c",
+     "text": "Overconforming."
+    },
+    {
+     "id": "d",
+     "text": "Buffing."
+    },
+    {
+     "id": "e",
+     "text": "Scapegoating."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Overconforming** (sticking to the letter of one's job or the rules) avoids action. Buffing and scapegoating are about avoiding blame."
+  },
+  {
+   "id": "tb12-q051",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q51"
+   },
+   "prompt": "Which of the following is an example of an influence tactic?",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Buffing."
+    },
+    {
+     "id": "b",
+     "text": "Stalling."
+    },
+    {
+     "id": "c",
+     "text": "Ingratiation."
+    },
+    {
+     "id": "d",
+     "text": "Overconforming."
+    },
+    {
+     "id": "e",
+     "text": "Buck passing."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "**Ingratiation** is one of the seven influence tactics. The others listed are defensive political behaviours."
+  },
+  {
+   "id": "tb12-q052",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q52"
+   },
+   "prompt": "The definition of political skills includes what two aspects?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "comprehending others and translating comprehension into influence"
+    },
+    {
+     "id": "b",
+     "text": "influencing others and translating influence into personal gain"
+    },
+    {
+     "id": "c",
+     "text": "influencing others and translating influence into self-interest"
+    },
+    {
+     "id": "d",
+     "text": "comprehending others and translating comprehension into action"
+    },
+    {
+     "id": "e",
+     "text": "comprehending others and translating comprehension into power"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Political skill has two aspects: **comprehending others** and translating that understanding into influence."
+  },
+  {
+   "id": "tb12-q053",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q53"
+   },
+   "prompt": "If you are able to understand your coworkers and to use that knowledge to influence them to act in ways that enhance your personal or organizational objectives, then what do you have?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "referent power"
+    },
+    {
+     "id": "b",
+     "text": "expert power"
+    },
+    {
+     "id": "c",
+     "text": "high need for power"
+    },
+    {
+     "id": "d",
+     "text": "a machiavellian personality"
+    },
+    {
+     "id": "e",
+     "text": "political skill"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Understanding others and using that knowledge to influence them is the definition of **political skill**."
+  },
+  {
+   "id": "tb12-q054",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q54"
+   },
+   "prompt": "Which of the following are facets of political skill?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "social astuteness and ingratiation"
+    },
+    {
+     "id": "b",
+     "text": "social astuteness and apparent sincerity"
+    },
+    {
+     "id": "c",
+     "text": "rationality and apparent sincerity"
+    },
+    {
+     "id": "d",
+     "text": "networking ability and assertiveness"
+    },
+    {
+     "id": "e",
+     "text": "social astuteness and ingratiation"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The four facets are social astuteness, interpersonal influence, apparent sincerity and networking ability, so social astuteness and **apparent sincerity** is the correct pair. Ingratiation, rationality and assertiveness are influence tactics."
+  },
+  {
+   "id": "tb12-q055",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q55"
+   },
+   "prompt": "You have a new friend at work who has impressed you. He seems to be very good at observing others and tuned into their needs and motives. He can \"read\" people and seems to have emotional intelligence and knows how to present himself to others. What skill does your new friend possess?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "assertiveness"
+    },
+    {
+     "id": "b",
+     "text": "networking ability"
+    },
+    {
+     "id": "c",
+     "text": "ingratiation"
+    },
+    {
+     "id": "d",
+     "text": "social astuteness"
+    },
+    {
+     "id": "e",
+     "text": "interpersonal influence"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Reading people's needs and motives and knowing how to present oneself describes **social astuteness**."
+  },
+  {
+   "id": "tb12-q056",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q56"
+   },
+   "prompt": "If you have political skill, this means you have the following except",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "interpersonal influence"
+    },
+    {
+     "id": "b",
+     "text": "networking ability"
+    },
+    {
+     "id": "c",
+     "text": "apparent sincerity"
+    },
+    {
+     "id": "d",
+     "text": "assertiveness"
+    },
+    {
+     "id": "e",
+     "text": "social astuteness"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "Assertiveness is an influence tactic, not a facet of political skill. The four facets are social astuteness, interpersonal influence, apparent sincerity and networking ability."
+  },
+  {
+   "id": "tb12-q058",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q58"
+   },
+   "prompt": "What do general managers do to bolster their political networks?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "meetings and informal small talk"
+    },
+    {
+     "id": "b",
+     "text": "face-to-face encounters and informal small talk"
+    },
+    {
+     "id": "c",
+     "text": "social activities and informal small talk"
+    },
+    {
+     "id": "d",
+     "text": "face-to-face encounters and social activities"
+    },
+    {
+     "id": "e",
+     "text": "attend conferences and informal small talk"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "General managers built their networks through **face-to-face encounters and informal small talk**, plus favours and obligations."
+  },
+  {
+   "id": "tb12-q059",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q59"
+   },
+   "prompt": "If you do favours for others and stress the obligations of others to you, what are you doing?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "coalition formation"
+    },
+    {
+     "id": "b",
+     "text": "bolstering your political network"
+    },
+    {
+     "id": "c",
+     "text": "increasing your referent power"
+    },
+    {
+     "id": "d",
+     "text": "assertiveness"
+    },
+    {
+     "id": "e",
+     "text": "buffing"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Doing favours and stressing others' obligations to you were ways managers **bolstered their political networks**."
+  },
+  {
+   "id": "tb12-q060",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q60"
+   },
+   "prompt": "The following are aspects to networking except",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "maintaining contacts"
+    },
+    {
+     "id": "b",
+     "text": "socializing"
+    },
+    {
+     "id": "c",
+     "text": "engaging in professional activities"
+    },
+    {
+     "id": "d",
+     "text": "upward appeal"
+    },
+    {
+     "id": "e",
+     "text": "participating in community activities"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The five aspects of networking are maintaining contacts, socializing, professional activities, community activities and internal visibility. **Upward appeal** is an influence tactic."
+  },
+  {
+   "id": "tb12-q061",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q61"
+   },
+   "prompt": "Soon after Liam began his new job, he started to observe his coworkers to learn about the organization and how people get things done. One thing he noticed was that some of his coworkers would try very hard to get high-profile work projects and to also sit on important committees and task forces. What is Liam observing?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "ingratiation"
+    },
+    {
+     "id": "b",
+     "text": "assertiveness"
+    },
+    {
+     "id": "c",
+     "text": "increasing internal visibility"
+    },
+    {
+     "id": "d",
+     "text": "upward appeal"
+    },
+    {
+     "id": "e",
+     "text": "maintaining contacts"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true,
+   "explanation": "Seeking high-profile projects and important committees is **increasing internal visibility**."
+  },
+  {
+   "id": "tb12-q062",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q62"
+   },
+   "prompt": "Owen is a long time friend of Simon who has been working for a very prestigious law firm for several years. Simon admires Owen for how successful he has become and asks him how he has managed to become so successful. Owen tells Simon that he always gives his business card out and makes a point of sending gifts and thank you notes to people. What does Owen do?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "engage in professional activities"
+    },
+    {
+     "id": "b",
+     "text": "maintain contacts"
+    },
+    {
+     "id": "c",
+     "text": "socialize"
+    },
+    {
+     "id": "d",
+     "text": "increase internal visibility"
+    },
+    {
+     "id": "e",
+     "text": "participate in community activities"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Handing out business cards and sending gifts and thank-you notes is **maintaining contacts**."
+  },
+  {
+   "id": "tb12-q063",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q63"
+   },
+   "prompt": "What personality types are most likely to engage in networking behaviours?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "high need for power and high machiavellianism"
+    },
+    {
+     "id": "b",
+     "text": "high self-esteem and extraversion"
+    },
+    {
+     "id": "c",
+     "text": "high self-esteem and high machiavellianism"
+    },
+    {
+     "id": "d",
+     "text": "high need for power and extraversion"
+    },
+    {
+     "id": "e",
+     "text": "high need for power and self-esteem"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "People high in **self-esteem and extraversion** are more likely to network."
+  },
+  {
+   "id": "tb12-q064",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q64"
+   },
+   "prompt": "What networking activities are most associated with career success?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "maintaining contacts and increasing internal visibility"
+    },
+    {
+     "id": "b",
+     "text": "maintaining contacts and socializing"
+    },
+    {
+     "id": "c",
+     "text": "engaging in professional activities and participating in community activities"
+    },
+    {
+     "id": "d",
+     "text": "maintaining contacts and engaging in professional activities"
+    },
+    {
+     "id": "e",
+     "text": "engaging in professional activities and increasing internal visibility"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "**Professional activities and increasing internal visibility** were the networking activities most associated with career success."
+  },
+  {
+   "id": "tb12-q065",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Q65"
+   },
+   "prompt": "You have three friends who are doing the same job in the same company. Jill trys to be assigned to high-profile projects and also sits on important committees and task forces. She also gives workshops and speaking engagements whenever she can. Cara spends time having drinks with coworkers after work, participating in company sports leagues, and also participates in community activities. Sally takes the time to send gifts and thank you notes to people and gives out her business card whenever she can. Who will have a more successful career?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Jill and Cara"
+    },
+    {
+     "id": "b",
+     "text": "Cara"
+    },
+    {
+     "id": "c",
+     "text": "Jill and Sally"
+    },
+    {
+     "id": "d",
+     "text": "Sally"
+    },
+    {
+     "id": "e",
+     "text": "Jill"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Jill combines internal visibility (high-profile projects, committees) with professional activities (workshops, speaking), the two activities most tied to career success."
+  },
+  {
+   "id": "tb12-q067",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Whistle-Blowing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q67"
+   },
+   "prompt": "What is Dr. Jeffrey Wigand known for?",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "whistle-blowing"
+    },
+    {
+     "id": "b",
+     "text": "high need for power"
+    },
+    {
+     "id": "c",
+     "text": "sexual harassment"
+    },
+    {
+     "id": "d",
+     "text": "networking"
+    },
+    {
+     "id": "e",
+     "text": "unethical behaviour"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Jeffrey Wigand, the former tobacco executive, is the text's example of a **whistle-blower**."
+  },
+  {
+   "id": "tb12-q068",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Whistle-Blowing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q68"
+   },
+   "prompt": "What do Sherron Watkins, Cynthia Cooper, and Coleen Rowley have in common?",
+   "tags": [
+    "§12.7",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "high need for power"
+    },
+    {
+     "id": "b",
+     "text": "calling attention to sexual harassment"
+    },
+    {
+     "id": "c",
+     "text": "networking"
+    },
+    {
+     "id": "d",
+     "text": "unethical behaviour"
+    },
+    {
+     "id": "e",
+     "text": "whistle-blowing"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "All three people are known for **whistle-blowing**, which is the concept the 13th edition does cover with other examples.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the Watkins, Cooper and Rowley examples (the 13th edition uses Wigand, Galliford, Shultz and Cheung)."
+  },
+  {
+   "id": "tb12-q070",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political Climate",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q70"
+   },
+   "prompt": "What is the effect of politics on job performance?",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "it has a positive effect on older workers and a negative effect on younger workers"
+    },
+    {
+     "id": "b",
+     "text": "it has a negative effect on older workers but not younger workers"
+    },
+    {
+     "id": "c",
+     "text": "it has a positive effect on younger workers and a negative effect on older workers"
+    },
+    {
+     "id": "d",
+     "text": "it has a negative effect on younger workers but not older workers"
+    },
+    {
+     "id": "e",
+     "text": "it has a negative effect on all workers"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Politics lowers performance for **older workers** but less so for younger workers."
+  },
+  {
+   "id": "tb12-q071",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q71"
+   },
+   "prompt": "What is the relation between the bases of power and influence tactics?",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "coercive power uses ingratiation"
+    },
+    {
+     "id": "b",
+     "text": "referent power uses upward appeal"
+    },
+    {
+     "id": "c",
+     "text": "expert power uses exchange"
+    },
+    {
+     "id": "d",
+     "text": "coercive power uses assertiveness"
+    },
+    {
+     "id": "e",
+     "text": "referent power uses rationality"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "People with **coercive power** tend toward assertiveness. Referent power goes with ingratiation and expert power with rationality or self-promotion."
+  },
+  {
+   "id": "tb12-q072",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q72"
+   },
+   "prompt": "What influence tactic do people report using very frequently?",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "ingratiation"
+    },
+    {
+     "id": "b",
+     "text": "exchange"
+    },
+    {
+     "id": "c",
+     "text": "assertiveness"
+    },
+    {
+     "id": "d",
+     "text": "rationality"
+    },
+    {
+     "id": "e",
+     "text": "upward appeal"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "**Rationality** is one of the most frequently reported tactics because it is viewed positively and rarely causes negative side effects."
+  },
+  {
+   "id": "tb12-q073",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q73"
+   },
+   "prompt": "What group(s) is most likely to be the recipients of the assertiveness influence tactic?",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "superiors"
+    },
+    {
+     "id": "b",
+     "text": "subordinates, peers, and superiors"
+    },
+    {
+     "id": "c",
+     "text": "subordinates and peers"
+    },
+    {
+     "id": "d",
+     "text": "peers"
+    },
+    {
+     "id": "e",
+     "text": "subordinates"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": true,
+   "explanation": "Assertiveness is aimed mainly at **subordinates**, more than at peers or superiors."
+  },
+  {
+   "id": "tb12-q074",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q74"
+   },
+   "prompt": "Rationality is most likely to be directed toward",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "peers"
+    },
+    {
+     "id": "b",
+     "text": "superiors"
+    },
+    {
+     "id": "c",
+     "text": "subordinates"
+    },
+    {
+     "id": "d",
+     "text": "women"
+    },
+    {
+     "id": "e",
+     "text": "men"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "Rationality (like ingratiation) is most often directed toward **superiors**."
+  },
+  {
+   "id": "tb12-q075",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Q75"
+   },
+   "prompt": "What influence tactics are most favoured for influencing peers and subordinates?",
+   "tags": [
+    "§12.3",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "upward appeal, ingratiation, and rationality"
+    },
+    {
+     "id": "b",
+     "text": "exchange, ingratiation, and upward appeal"
+    },
+    {
+     "id": "c",
+     "text": "exchange, assertiveness, and ingratiation"
+    },
+    {
+     "id": "d",
+     "text": "ingratiation, rationality, and exchange"
+    },
+    {
+     "id": "e",
+     "text": "assertiveness, ingratiation, and rationality"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true,
+   "explanation": "The older text listed the tactics favoured for peers and subordinates; the key reflects that listing. The current text only says assertiveness targets subordinates, while rationality and ingratiation go mostly to superiors.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the list of tactics most favoured for influencing peers and subordinates."
+  },
+  {
+   "id": "tb12-q076",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Influence Tactics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q76"
+   },
+   "prompt": "What influence tactic is associated with better performance evaluations for men?",
+   "tags": [
+    "§12.3",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "assertiveness"
+    },
+    {
+     "id": "b",
+     "text": "upward appeal"
+    },
+    {
+     "id": "c",
+     "text": "exchange"
+    },
+    {
+     "id": "d",
+     "text": "rationality"
+    },
+    {
+     "id": "e",
+     "text": "ingratiation"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true,
+   "explanation": "The older text tied **rationality** to better performance evaluations for men. The current text does not report gender differences in tactic effectiveness.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: a gender-specific link between an influence tactic and performance evaluations."
+  },
+  {
+   "id": "tb12-q077",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Expert Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q77"
+   },
+   "prompt": "The more critical and unusual an individual's expertise, the more referent power she has.",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Critical, unusual expertise gives more **expert** power, not referent power, which comes from being liked."
+  },
+  {
+   "id": "tb12-q078",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Political Climate",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q78"
+   },
+   "prompt": "Political activity is most common at middle and upper management levels.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Managers report that most political manoeuvring occurs at middle and upper levels of management."
+  },
+  {
+   "id": "tb12-q079",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q79"
+   },
+   "prompt": "Superordinate goals are defined as the organization's most important strategic contingencies.",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Strategic contingencies are critical factors that affect organizational effectiveness and on which other subunits depend, not superordinate goals."
+  },
+  {
+   "id": "tb12-q080",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q80"
+   },
+   "prompt": "Networking can be an example of organizational politics.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Networking is one of the political tactics, since it involves building contacts to accomplish one's goals."
+  },
+  {
+   "id": "tb12-q081",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Institutional Managers",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q81"
+   },
+   "prompt": "According to McClelland, the most effective managers have a high need for power and want others to like them.",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** The most effective managers have high n Pow but are relatively unconcerned with whether others like them."
+  },
+  {
+   "id": "tb12-q082",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Defining Ethics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q82"
+   },
+   "prompt": "The text defines ethics as treating others the way you or your organization would expect to be treated.",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Ethics is systematic thinking about the moral consequences of decisions, not the golden rule."
+  },
+  {
+   "id": "tb12-q083",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Managerial Ethics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q83"
+   },
+   "prompt": "Managers tend to see themselves as having higher ethical standards than their peers.",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Managers tend to see themselves as having higher ethical standards than their peers."
+  },
+  {
+   "id": "tb12-q084",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Expert Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q84"
+   },
+   "prompt": "A leader's legitimate power is the power base most consistently associated with employee effectiveness.",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** It is **expertise**, not legitimate power, that is most consistently associated with employee effectiveness."
+  },
+  {
+   "id": "tb12-q085",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q85"
+   },
+   "prompt": "A department that controls strategic contingencies has a strong effect on the activities of other departments.",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Controlling strategic contingencies means other departments' work depends on yours."
+  },
+  {
+   "id": "tb12-q086",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Managerial Ethics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q86"
+   },
+   "prompt": "Research using written descriptions of ethical dilemmas suggests that students have higher ethical standards than practicing managers.",
+   "tags": [
+    "§12.7",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False** in the older edition because it said students had looser standards than managers. The current text no longer makes the comparison, so this is a keyed answer from the old text.",
+   "scopeNote": "Written for an older edition: The 13th edition changed this: no student versus manager comparison from written dilemmas."
+  },
+  {
+   "id": "tb12-q087",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Machiavellianism",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q87"
+   },
+   "prompt": "Even though they feel very guilty about their tactics, Machiavellians will do almost anything to get their own way.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** High Machs are cool and calculating and seem able to insulate themselves from the tactics' consequences, so they are not very guilty."
+  },
+  {
+   "id": "tb12-q088",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Competition and Ethics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q88"
+   },
+   "prompt": "Average or mid-range levels of business competition seem to stimulate the most unethical behaviour in organizations.",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Both great competition and no competition promote unethical behaviour, so mid-range levels are not the most unethical."
+  },
+  {
+   "id": "tb12-q089",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Corporate Codes of Ethics",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q89"
+   },
+   "prompt": "A survey of corporate codes of business ethics found the most consensus for issues pertaining to discrimination/equal opportunity and human rights.",
+   "tags": [
+    "§12.7",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "answer": false,
+   "explanation": "**False** according to the older survey, which found the most consensus on contractual and legally mandated issues. The survey is no longer in the text.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: the survey of consensus across corporate codes of business ethics."
+  },
+  {
+   "id": "tb12-q090",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Machiavellianism",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q90"
+   },
+   "prompt": "Machiavellians tend to be active organizational politicians.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** High Machs are likely to be enthusiastic organizational politicians."
+  },
+  {
+   "id": "tb12-q091",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Nature of Power",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q91"
+   },
+   "prompt": "Power can exist in a relationship even though it is not used or exercised.",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Power is a capacity and is not always perceived or exercised."
+  },
+  {
+   "id": "tb12-q092",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Need for Power",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q92"
+   },
+   "prompt": "More men than women have a high need for power.",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Just as many women as men have a high need for power."
+  },
+  {
+   "id": "tb12-q093",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q93"
+   },
+   "prompt": "The strategic contingencies idea views the acquisition of power as a very rational process rather than as a highly political process.",
+   "tags": [
+    "§12.5",
+    "wk9-power",
+    "out-of-scope"
+   ],
+   "answer": true,
+   "explanation": "**True** in the older framing, which treated strategic contingencies as a rational rather than political route to subunit power. The current text does not describe it this way.",
+   "scopeNote": "Written for an older edition: Not covered in the 13th edition: describing the strategic contingencies view as rational rather than political."
+  },
+  {
+   "id": "tb12-q094",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Organizational Politics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q94"
+   },
+   "prompt": "Organizational politics is defined as the intentional damaging of the interests of other organizational members.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Politics is the pursuit of self-interest, not necessarily the intentional damaging of others' interests."
+  },
+  {
+   "id": "tb12-q095",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Machiavellianism",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q95"
+   },
+   "prompt": "Machiavellians are consistent social loners who avoid forming alliances with others.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** High Machs readily form alliances and coalitions with powerful people and with others to defeat opponents."
+  },
+  {
+   "id": "tb12-q096",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Causes of Unethical Behaviour",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q96"
+   },
+   "prompt": "Some personality dimensions seem to contribute to unethical behaviour.",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Cynicism, external locus of control, low agreeableness or conscientiousness, and high personal power need are linked to unethical decisions."
+  },
+  {
+   "id": "tb12-q097",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Uncertainty",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q97"
+   },
+   "prompt": "Being able to cope with environmental uncertainty can be a strong source of power within an organization.",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Subunits that cope best with uncertainty gain power."
+  },
+  {
+   "id": "tb12-q098",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Subunit Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q98"
+   },
+   "prompt": "The human resources department is an example of an organizational subunit.",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** A subunit is usually a department, and HR is one."
+  },
+  {
+   "id": "tb12-q099",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Centrality",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q99"
+   },
+   "prompt": "Centrality in the work flow reduces the power of an organizational subunit.",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Being central to the workflow raises a subunit's power."
+  },
+  {
+   "id": "tb12-q100",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Coercive Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q100"
+   },
+   "prompt": "Effective managers are generally viewed as being high in coercive power.",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Coercive power tends to be ineffective, so effective managers are not generally seen as high in it."
+  },
+  {
+   "id": "tb12-q101",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Expert Power",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q101"
+   },
+   "prompt": "Of the various bases of individual managerial power, expertise is most consistently associated with employee effectiveness.",
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Expertise is the base of managerial power most consistently associated with employee effectiveness."
+  },
+  {
+   "id": "tb12-q102",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Institutional Managers",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q102"
+   },
+   "prompt": "According to David McClelland, institutional managers are more effective than personal power managers.",
+   "tags": [
+    "§12.4",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** McClelland found institutional managers more effective than personal power and affiliative managers."
+  },
+  {
+   "id": "tb12-q103",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Strategic Contingencies",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q103"
+   },
+   "prompt": "The strategic contingencies view of power portrays power acquisition as a highly political and Machiavellian process.",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Subunit power through strategic contingencies rests on dependence and structural conditions like scarcity and centrality, not on politicking or Machiavellian manoeuvres."
+  },
+  {
+   "id": "tb12-q104",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Substitutability",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q104"
+   },
+   "prompt": "Subunits whose work is highly substitutable by other sources acquire substantial power by virtue of their flexibility and adaptability.",
+   "tags": [
+    "§12.5",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Highly substitutable subunits have little power, since others can do their work."
+  },
+  {
+   "id": "tb12-q105",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Managerial Ethics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q105"
+   },
+   "prompt": "The large majority of managers agree that unethical practices occur in business.",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** A large majority of managers agree that unethical practices occur in business."
+  },
+  {
+   "id": "tb12-q106",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Sexual Harassment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q106"
+   },
+   "prompt": "The most severe forms of sexual harassment are committed by supervisors.",
+   "tags": [
+    "§12.8",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** The most severe forms are committed by supervisors."
+  },
+  {
+   "id": "tb12-q107",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Sexual Harassment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q107"
+   },
+   "prompt": "The most frequent perpetrators of sexual harassment are supervisors.",
+   "tags": [
+    "§12.8",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Co-workers, not supervisors, are the most frequent perpetrators."
+  },
+  {
+   "id": "tb12-q108",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q108"
+   },
+   "prompt": "Political skill is positively related to job performance.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Political skill is positively related to job performance, job satisfaction and career success."
+  },
+  {
+   "id": "tb12-q109",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Political Skill",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q109"
+   },
+   "prompt": "Skilled politicians are more inclined to feel stressed in response to role conflict.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Political skill is negatively related to burnout and perceptions of stressors, so skilled politicians feel less stress."
+  },
+  {
+   "id": "tb12-q110",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q110"
+   },
+   "prompt": "General managers use informal small talk to bolster their political networks.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** General managers used face-to-face encounters and informal small talk to bolster networks."
+  },
+  {
+   "id": "tb12-q111",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q111"
+   },
+   "prompt": "Men and women engage in networking equally except for socializing.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Men and women networked equally except for socializing, where men had an edge."
+  },
+  {
+   "id": "tb12-q112",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q112"
+   },
+   "prompt": "Men engage in more socializing activities than women.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Men had perhaps the edge in socializing."
+  },
+  {
+   "id": "tb12-q113",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q113"
+   },
+   "prompt": "Those high in self-esteem and extraversion are more likely to engage in networking behaviours.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** High self-esteem and extraversion predict more networking."
+  },
+  {
+   "id": "tb12-q114",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q114"
+   },
+   "prompt": "The relationship between networking activities and career success only applies to men.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** The link between networking (professional activities, visibility) and career success applied only to men in the study."
+  },
+  {
+   "id": "tb12-q115",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Networking",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q115"
+   },
+   "prompt": "Maintaining contacts and increasing internal visibility are most associated with career success.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Engaging in professional activities and increasing internal visibility, not maintaining contacts, were most associated with career success."
+  },
+  {
+   "id": "tb12-q116",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Whistle-Blowing",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q116"
+   },
+   "prompt": "Dr. Jeffrey Wigand is best known for his unethical behaviour.",
+   "tags": [
+    "§12.7",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Wigand is known as a **whistle-blower** who leaked evidence about nicotine."
+  },
+  {
+   "id": "tb12-q117",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Political Climate",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Q117"
+   },
+   "prompt": "Politics can take a toll on the performance of older workers but not younger workers.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": true,
+   "explanation": "**True.** Politics takes a toll on older workers' performance but less so on younger workers."
+  },
+  {
+   "id": "tb12-q119",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Empowerment",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q119"
+   },
+   "prompt": "Empowerment fosters job satisfaction but not performance.",
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Empowerment fosters job satisfaction, commitment, citizenship behaviour and high performance."
+  },
+  {
+   "id": "tb12-q120",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Organizational Politics",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Q120"
+   },
+   "prompt": "All uses of power constitute politics.",
+   "tags": [
+    "§12.6",
+    "wk9-power"
+   ],
+   "answer": false,
+   "explanation": "**False.** Not all uses of power are politics; politics involves self-interest and not-sanctioned means or ends."
+  }
+ ]
+}

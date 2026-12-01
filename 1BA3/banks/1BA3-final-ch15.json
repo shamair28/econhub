@@ -1,0 +1,2956 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-ch15",
+ "course": "COMM 1BA3",
+ "title": "Ch. 15 · Organizational Change (hub-written)",
+ "description": "Questions on Ch. 15 (Organizational Change, Development, and Innovation) written for this hub from the 13th-edition text and the Week 12 slides; the publisher test bank on hand has no chapter on organizational change.",
+ "defaultSource": {
+  "label": "Hub-written (13th ed.)",
+  "kind": "custom"
+ },
+ "defaultUnit": 15,
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "hb15-q001",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Forces for Change",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q1"
+   },
+   "prompt": "Low productivity, strikes, sabotage, and high absenteeism and turnover are examples of",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "internal pressures for organizational change."
+    },
+    {
+     "id": "b",
+     "text": "external pressures for organizational change."
+    },
+    {
+     "id": "c",
+     "text": "symptoms of refreezing."
+    },
+    {
+     "id": "d",
+     "text": "barriers to the diffusion of innovations."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The text names two basic sources of pressure to change. **Internal** forces include low productivity, conflict, strikes, sabotage, high absenteeism and turnover (and employee opinion). External forces include global competition, deregulation and advanced technology."
+  },
+  {
+   "id": "hb15-q002",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Forces for Change",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q2"
+   },
+   "prompt": "Which of the following is the best example of an **external** force for organizational change?",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Deregulation that lets new competitors into the industry"
+    },
+    {
+     "id": "b",
+     "text": "A wave of grievances filed by employees"
+    },
+    {
+     "id": "c",
+     "text": "Rising absenteeism in one plant"
+    },
+    {
+     "id": "d",
+     "text": "Cultural conflict between two merged divisions"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**External** pressures come from the environment: increased competitiveness brought on by a global economy, **deregulation** and advanced technology. Grievances, absenteeism and post-merger culture clashes arise inside the organization, so they are internal forces."
+  },
+  {
+   "id": "hb15-q003",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Threat and Inertia",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q3"
+   },
+   "prompt": "According to the text, organizational inertia in the face of a threat is likely when",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the organization cannot invest resources or modify its routines and processes."
+    },
+    {
+     "id": "b",
+     "text": "the environment is fairly dynamic."
+    },
+    {
+     "id": "c",
+     "text": "top management uses a dramatic symbolic act."
+    },
+    {
+     "id": "d",
+     "text": "employees are surveyed about the problem."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Change almost always needs an **investment of resources** (money or management time) and some **modification of routines and processes**. If either is missing, **inertia** occurs. The text adds that some firms spend on PR campaigns that trumpet change without revising the routines that would carry it out."
+  },
+  {
+   "id": "hb15-q004",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Rate of Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q4"
+   },
+   "prompt": "Which statement best summarizes Exhibit 15.1 on environmental change, organizational change and effectiveness?",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Firms in dynamic environments need more change to be effective than firms in stable environments, and too much change hurts effectiveness in either."
+    },
+    {
+     "id": "b",
+     "text": "The more an organization changes, the more effective it becomes, whatever its environment."
+    },
+    {
+     "id": "c",
+     "text": "Firms in stable environments need more change than firms in dynamic environments."
+    },
+    {
+     "id": "d",
+     "text": "Rate of change has no relationship to effectiveness once the environment is controlled."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Both curves rise, peak and fall: change is not good in itself, and **too much change** stops a firm from establishing the routines it needs and makes employees cynical. The curve for a **dynamic environment** peaks at a higher rate of change than the curve for a stable one."
+  },
+  {
+   "id": "hb15-q005",
+   "type": "mc",
+   "unit": 15,
+   "topic": "What Organizations Can Change",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q5"
+   },
+   "prompt": "Which of the following is NOT one of the domains the text lists as things organizations can change?",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Industry regulation"
+    },
+    {
+     "id": "b",
+     "text": "Goals and strategies"
+    },
+    {
+     "id": "c",
+     "text": "Processes"
+    },
+    {
+     "id": "d",
+     "text": "Culture"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The text lists **goals and strategies, technology, job design, structure, processes, culture, branding and people**. Regulation is part of the external environment that pushes for change; the organization does not change it directly. (The Week 12 slide lists seven of these and leaves out branding.)"
+  },
+  {
+   "id": "hb15-q006",
+   "type": "mc",
+   "unit": 15,
+   "topic": "What Organizations Can Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q6"
+   },
+   "prompt": "A company moves several stages of its product-development project from one-after-the-other to running at the same time. In the text’s terms, the company has changed its",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "processes."
+    },
+    {
+     "id": "b",
+     "text": "structure."
+    },
+    {
+     "id": "c",
+     "text": "job design."
+    },
+    {
+     "id": "d",
+     "text": "goals and strategies."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Processes** are the basic ways work is accomplished; the text’s example is doing some stages of a project **concurrently rather than sequentially**. Structure would be, for example, moving from a functional to a product form or changing centralization."
+  },
+  {
+   "id": "hb15-q007",
+   "type": "mc",
+   "unit": 15,
+   "topic": "What Organizations Can Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q7"
+   },
+   "prompt": "According to the text, the main reason reported for the failure of organizational change programs is",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "failure to change the organization’s culture."
+    },
+    {
+     "id": "b",
+     "text": "failure to change the organization’s structure."
+    },
+    {
+     "id": "c",
+     "text": "a lack of new technology."
+    },
+    {
+     "id": "d",
+     "text": "too little attention to rebranding."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Culture** change is called one of the most important and difficult changes, and the main reported reason change programs fail is the **failure to change culture**. Culture is also a major source of competitive advantage, so changing it is treated as fundamental to organizational change."
+  },
+  {
+   "id": "hb15-q008",
+   "type": "mc",
+   "unit": 15,
+   "topic": "What Organizations Can Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q8"
+   },
+   "prompt": "A functionally organized chemical firm on the East Coast decides to expand to the West Coast. The text uses this example to show that",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a change in one area very often calls for changes in other areas."
+    },
+    {
+     "id": "b",
+     "text": "goals and strategies rarely need to change."
+    },
+    {
+     "id": "c",
+     "text": "structural change should always come before strategic change."
+    },
+    {
+     "id": "d",
+     "text": "people changes are never needed for strategic changes."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The strategy change (expansion) probably requires **structural** changes too, such as a more geographic form and decentralization. Failing to recognize the **systemic nature of change** causes serious problems. Week 12 slide 8 makes the same three points: one change calls for others, people need serious attention, and employees must learn new skills and attitudes."
+  },
+  {
+   "id": "hb15-q009",
+   "type": "mc",
+   "unit": 15,
+   "topic": "What Organizations Can Change",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q9"
+   },
+   "prompt": "Changing the *existing* membership of an organization in terms of skills and attitudes is done mainly through",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "training and development methods."
+    },
+    {
+     "id": "b",
+     "text": "the hiring process."
+    },
+    {
+     "id": "c",
+     "text": "rebranding."
+    },
+    {
+     "id": "d",
+     "text": "reengineering."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The text says **people** can be changed in two senses: the actual content of the membership can be changed through **hiring** (for example, new CEOs, “new blood”), and the existing membership can be changed in skills and attitudes through **training and development**."
+  },
+  {
+   "id": "hb15-q010",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Lewin's Change Model",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q10"
+   },
+   "prompt": "Kurt Lewin’s model of the change process consists of",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unfreezing, changing and refreezing."
+    },
+    {
+     "id": "b",
+     "text": "diagnosis, resistance and evaluation."
+    },
+    {
+     "id": "c",
+     "text": "idea generation, implementation and diffusion."
+    },
+    {
+     "id": "d",
+     "text": "forming, storming and norming."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Lewin described change as three basic stages: **unfreezing, changing and refreezing**. Diagnosis, resistance, evaluation and institutionalization are the *problems* that arise along those stages (Exhibit 15.2), and generation → implementation → diffusion is the innovation process."
+  },
+  {
+   "id": "hb15-q011",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Lewin's Change Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q11"
+   },
+   "prompt": "Samsung’s CEO burned 150,000 phones and fax machines in a bonfire, and IBM’s CEO removed the chairs from conference rooms. These dramatic symbolic acts were meant to help",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "unfreezing."
+    },
+    {
+     "id": "b",
+     "text": "refreezing."
+    },
+    {
+     "id": "c",
+     "text": "institutionalization."
+    },
+    {
+     "id": "d",
+     "text": "diffusion."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Unfreezing** happens when people recognize the current situation is unsatisfactory. Crises stimulate it, and executives sometimes use **dramatic symbolic acts** to underline the need for change. It can also happen without drama, through attitude surveys, customer surveys and financial data."
+  },
+  {
+   "id": "hb15-q012",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Lewin's Change Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q12"
+   },
+   "prompt": "According to the text, for change to occur, people must have",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the capability, the opportunity and the motivation to change."
+    },
+    {
+     "id": "b",
+     "text": "a crisis, a vision and a change agent."
+    },
+    {
+     "id": "c",
+     "text": "job security, rewards and training."
+    },
+    {
+     "id": "d",
+     "text": "a transformational leader and a learning organization."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Some degree of all three factors, **capability, opportunity and motivation**, must be present. In the text’s innovation example, creativity training builds capability, idea fairs and design competitions create opportunity, and aligned incentives (and not punishing failure) provide motivation."
+  },
+  {
+   "id": "hb15-q013",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Lewin's Change Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q13"
+   },
+   "prompt": "Which statement about **refreezing** is correct?",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "It means routines and policies are in place to support the change, not that the change is fixed in stone."
+    },
+    {
+     "id": "b",
+     "text": "It means the organization stops changing until the next crisis."
+    },
+    {
+     "id": "c",
+     "text": "It is the stage at which the problem is first recognized."
+    },
+    {
+     "id": "d",
+     "text": "It applies only to minor changes such as skills training."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "At **refreezing**, new behaviours, attitudes or structures become an ongoing part of the organization; the effectiveness of the change can be examined and further change considered. The text stresses that refreezing **does not mean fixed in stone**."
+  },
+  {
+   "id": "hb15-q014",
+   "type": "tf",
+   "unit": 15,
+   "topic": "Lewin's Change Model",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q14"
+   },
+   "prompt": "The text concludes that Lewin’s model cannot apply to firms in hyperturbulent environments, which must instead rely on constant, unplanned change.",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "answer": false,
+   "explanation": "**False.** The text says there is debate, but the model **probably applies**. Firms in hyperturbulent environments face special challenges and need to keep acquiring and disseminating information so change looks like seamless “morphing”, which requires the qualities of a learning organization."
+  },
+  {
+   "id": "hb15-q015",
+   "type": "tf",
+   "unit": 15,
+   "topic": "Change Success Rate",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q15"
+   },
+   "prompt": "In IBM’s *Making Change Work* study, most CEOs saw their organizations as poor at executing change.",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written"
+   ],
+   "answer": true,
+   "explanation": "**True.** Project leaders reported only a **41 percent success rate**; most reported budget, quality or time problems, and 15 percent of projects were complete failures."
+  },
+  {
+   "id": "hb15-q016",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Organizational Learning",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q16"
+   },
+   "prompt": "Organizations learn through knowledge **acquisition** and knowledge **development**. Knowledge development involves",
+   "tags": [
+    "§15.2",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "generating new knowledge internally through dialogue and experience."
+    },
+    {
+     "id": "b",
+     "text": "acquiring, distributing and interpreting knowledge that exists outside the organization."
+    },
+    {
+     "id": "c",
+     "text": "hiring experts from competitors."
+    },
+    {
+     "id": "d",
+     "text": "storing documents in a knowledge portal."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Knowledge development** generates new knowledge **internally** through dialogue and experience. **Knowledge acquisition** is the acquisition, distribution and interpretation of knowledge that exists **external** to the organization."
+  },
+  {
+   "id": "hb15-q017",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Learning Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q17"
+   },
+   "prompt": "According to research cited in the text, organizations learn most from",
+   "tags": [
+    "§15.2",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "failure, because it stimulates far more information search and acquisition."
+    },
+    {
+     "id": "b",
+     "text": "success, because it shows what to repeat."
+    },
+    {
+     "id": "c",
+     "text": "consultants’ prepackaged programs."
+    },
+    {
+     "id": "d",
+     "text": "formal market research on large samples."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Failure** (experienced directly or observed in other organizations) is a more potent driver of organizational learning than success. The paradox is that failure is often stigmatized, hidden or redefined as success. Coca-Cola created an innovation award that celebrates failure after 70 percent of employees said they expected negative outcomes for taking risks."
+  },
+  {
+   "id": "hb15-q018",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Learning Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q18"
+   },
+   "prompt": "Which of the following is NOT one of the four key dimensions of a learning organization?",
+   "tags": [
+    "§15.2",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A tall structure with clear chains of command"
+    },
+    {
+     "id": "b",
+     "text": "Vision and support"
+    },
+    {
+     "id": "c",
+     "text": "A culture that supports learning"
+    },
+    {
+     "id": "d",
+     "text": "Knowledge management and infrastructure"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The four dimensions are **vision/support, culture, learning systems/dynamics, and knowledge management/infrastructure**. Nothing in the list calls for a tall hierarchy; organic features such as cross-functional teams and job rotation support learning."
+  },
+  {
+   "id": "hb15-q019",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Learning Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q19"
+   },
+   "prompt": "A firm builds a knowledge portal holding records of past project successes and failures, reusable code and a catalogue of employees’ skills. Which learning-organization dimension is this?",
+   "tags": [
+    "§15.2",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Knowledge management/infrastructure"
+    },
+    {
+     "id": "b",
+     "text": "Vision/support"
+    },
+    {
+     "id": "c",
+     "text": "Culture"
+    },
+    {
+     "id": "d",
+     "text": "Learning systems/dynamics"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Knowledge management/infrastructure** means systems and structures to acquire, code, store and distribute information so it is available when needed, integrating people, processes and technology. Job rotation, cross-functional teams and post-project debriefings belong to learning systems/dynamics."
+  },
+  {
+   "id": "hb15-q020",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Learning Organization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q20"
+   },
+   "prompt": "The text contrasts Singapore Airlines with Sears Canada. Sears is used as an example of",
+   "tags": [
+    "§15.2",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a failure to transfer existing knowledge (its mail-catalogue experience) to a new setting (online shopping)."
+    },
+    {
+     "id": "b",
+     "text": "a successful learning organization."
+    },
+    {
+     "id": "c",
+     "text": "too much change in a stable environment."
+    },
+    {
+     "id": "d",
+     "text": "creative deviance."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Sears** had a long history of successful catalogue sales that should have helped it online, but it failed to translate that knowledge to ecommerce and closed all its Canadian stores. **Singapore Airlines** is the positive example: it systematically codifies customer complaints and suggestions to improve service."
+  },
+  {
+   "id": "hb15-q021",
+   "type": "tf",
+   "unit": 15,
+   "topic": "Learning Organization",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q21"
+   },
+   "prompt": "A learning organization is also adept at “unlearning” outdated or superseded routines.",
+   "tags": [
+    "§15.2",
+    "wk12",
+    "hub-written"
+   ],
+   "answer": true,
+   "explanation": "**True.** A learning organization has systems for creating, acquiring, retaining and transferring knowledge, and, as a corollary, it can **unlearn** outdated routines. That makes successful change much more likely."
+  },
+  {
+   "id": "hb15-q022",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Change Problems",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q22"
+   },
+   "prompt": "In Exhibit 15.2, which problems are linked to the **refreezing** stage?",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Evaluation and institutionalization"
+    },
+    {
+     "id": "b",
+     "text": "Diagnosis and resistance"
+    },
+    {
+     "id": "c",
+     "text": "Resistance only"
+    },
+    {
+     "id": "d",
+     "text": "Diagnosis only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Unfreezing points to **diagnosis and resistance**, changing points to **resistance**, and refreezing points to **evaluation and institutionalization**. Week 12 slide 16 shows the same map along a time line."
+  },
+  {
+   "id": "hb15-q023",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Diagnosis",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q23"
+   },
+   "prompt": "The systematic collection of information relevant to an impending organizational change is called",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "diagnosis."
+    },
+    {
+     "id": "b",
+     "text": "evaluation."
+    },
+    {
+     "id": "c",
+     "text": "institutionalization."
+    },
+    {
+     "id": "d",
+     "text": "survey feedback."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Diagnosis** can contribute to unfreezing by showing a problem exists, then clarify the problem and suggest what to change. Survey feedback is one OD technique that can supply diagnostic data, but it is not the general term."
+  },
+  {
+   "id": "hb15-q024",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Change Agents",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q24"
+   },
+   "prompt": "Experts in applying behavioural science knowledge to organizational diagnosis and change are called",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "change agents."
+    },
+    {
+     "id": "b",
+     "text": "idea champions."
+    },
+    {
+     "id": "c",
+     "text": "gatekeepers."
+    },
+    {
+     "id": "d",
+     "text": "intrapreneurs."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Change agents** (in-house or outside consultants) bring an independent, objective perspective to diagnosis, especially for complex, non-routine problems. Idea champions push innovations; gatekeepers import outside information."
+  },
+  {
+   "id": "hb15-q025",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Diagnosis",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q25"
+   },
+   "prompt": "According to the text, a symptom of poor diagnosis is when a firm",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "buys a prepackaged intervention from a consulting firm because competitors used it."
+    },
+    {
+     "id": "b",
+     "text": "brings in an outside change agent."
+    },
+    {
+     "id": "c",
+     "text": "uses interviews and questionnaires."
+    },
+    {
+     "id": "d",
+     "text": "surveys the intended targets of change."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Many firms imitate the change programs of competitors or visible firms without diagnosing their own needs; **buying a prepackaged intervention** is a symptom. Managers also confuse symptoms with underlying problems. Outside change agents, interviews, questionnaires and surveys of change targets are all sound diagnostic practice."
+  },
+  {
+   "id": "hb15-q026",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Causes of Resistance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q26"
+   },
+   "prompt": "When a flat, decentralized structure is centralized, individual department heads resist because they will lose power and autonomy. This cause of resistance is",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "politics and self-interest."
+    },
+    {
+     "id": "b",
+     "text": "low individual tolerance for change."
+    },
+    {
+     "id": "c",
+     "text": "different assessments of the situation."
+    },
+    {
+     "id": "d",
+     "text": "strong organizational identification."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Politics and self-interest**: people feel they will personally lose status, power or even their jobs. The text’s fix is to co-opt them with a special, desirable role in the change or negotiate special incentives (as firms did with IT directors when personal computers spread)."
+  },
+  {
+   "id": "hb15-q027",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Causes of Resistance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q27"
+   },
+   "prompt": "UPS managers saw bar-code scanning of packages as a way to help customers trace goods, while employees saw it as a way to spy on them. This illustrates which cause of resistance?",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Different assessments of the situation"
+    },
+    {
+     "id": "b",
+     "text": "Low individual tolerance for change"
+    },
+    {
+     "id": "c",
+     "text": "A resistant organizational culture"
+    },
+    {
+     "id": "d",
+     "text": "Multiple incompatible changes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Different assessments of the situation**: the targets of change sincerely see the situation differently from the advocates. Good communication is the recommended response to misunderstanding, lack of trust or different assessments."
+  },
+  {
+   "id": "hb15-q028",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Causes of Resistance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q28"
+   },
+   "prompt": "Employees who identify so strongly with a firm that they see themselves as guardians of its traditional values, and resist a merger for that reason, show resistance due to",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "strong organizational identification."
+    },
+    {
+     "id": "b",
+     "text": "lack of trust."
+    },
+    {
+     "id": "c",
+     "text": "politics and self-interest."
+    },
+    {
+     "id": "d",
+     "text": "low individual tolerance for change."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Strong organizational identification** leads people to resist change to protect the old organization’s values; much resistance to mergers and acquisitions comes from fear that the bond with the “old” organization will be broken. The text’s example is Ford’s move to electric propulsion challenging its combustion-engine roots."
+  },
+  {
+   "id": "hb15-q029",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Causes of Resistance",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q29 · slides"
+   },
+   "prompt": "Week 12 slide 17 lists seven causes of resistance. Which cause does the 13th-edition text add to that list?",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Multiple incompatible changes"
+    },
+    {
+     "id": "b",
+     "text": "Lack of trust"
+    },
+    {
+     "id": "c",
+     "text": "Strong emotions"
+    },
+    {
+     "id": "d",
+     "text": "A resistant organizational culture"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The text lists eight causes: politics and self-interest, low tolerance for change, lack of trust, different assessments, strong emotions, strong organizational identification, a resistant culture and **multiple incompatible changes** (disconnected or contradictory initiatives at the same time, which multiply resistance through cynicism). The slide stops at seven."
+  },
+  {
+   "id": "hb15-q030",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Identity Gap",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q30"
+   },
+   "prompt": "According to Exhibit 15.4, acceptance of change is most likely when the gap between the organization’s current and ideal identity is",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "moderate."
+    },
+    {
+     "id": "b",
+     "text": "very small."
+    },
+    {
+     "id": "c",
+     "text": "very large."
+    },
+    {
+     "id": "d",
+     "text": "zero."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "A **moderate identity gap** unfreezes people without provoking maximum resistance (the change acceptance zone). A small gap makes change seem **unnecessary** (high inertia); a very large gap makes it seem **unattainable** and threatening (high stress)."
+  },
+  {
+   "id": "hb15-q031",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Time and Resistance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q31"
+   },
+   "prompt": "An employee welcomes a restructuring at first but becomes resistant as it unfolds. In Exhibit 15.5, this employee is a",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "defector."
+    },
+    {
+     "id": "b",
+     "text": "convert."
+    },
+    {
+     "id": "c",
+     "text": "doubter."
+    },
+    {
+     "id": "d",
+     "text": "champion."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Defectors** start change-supportive and become resistant over time. **Converts** are the reverse (resistant, then supportive), **doubters** resist throughout, and **champions** support throughout."
+  },
+  {
+   "id": "hb15-q032",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Time and Resistance",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q32"
+   },
+   "prompt": "Research on reactions to change over time (champions, converts, doubters, defectors) found that",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "defectors show even less momentum for change than people who doubted it all along."
+    },
+    {
+     "id": "b",
+     "text": "converts end up with more momentum for change than champions."
+    },
+    {
+     "id": "c",
+     "text": "doubters eventually catch up with champions."
+    },
+    {
+     "id": "d",
+     "text": "early perceptions of change do not matter if later ones are positive."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Champions have more momentum than converts, and **defectors** have less momentum than **doubters**. So it is critical to foster positive perceptions of the change **early** and sustain them over time."
+  },
+  {
+   "id": "hb15-q033",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Dealing with Resistance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q33"
+   },
+   "prompt": "According to the text, resistance caused by low individual tolerance for change can often be overcome by",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "supportive, patient supervision."
+    },
+    {
+     "id": "b",
+     "text": "co-opting the person with a special role in the change."
+    },
+    {
+     "id": "c",
+     "text": "keeping the details of the change secret."
+    },
+    {
+     "id": "d",
+     "text": "a pay incentive tied to the change."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Low tolerance for change is mainly an individual matter, so **supportive, patient supervision** is the remedy. Co-optation and incentives target politics and self-interest; communication targets misunderstanding, lack of trust and different assessments."
+  },
+  {
+   "id": "hb15-q034",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Dealing with Resistance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q34"
+   },
+   "prompt": "Involving the targets of change in the change process is especially appropriate when",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "there is time for participation, true commitment is critical, and those affected have unique knowledge to offer."
+    },
+    {
+     "id": "b",
+     "text": "the change must be made immediately."
+    },
+    {
+     "id": "c",
+     "text": "the change involves secret layoffs."
+    },
+    {
+     "id": "d",
+     "text": "resistance comes only from low tolerance for change."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Participation** often reduces resistance, especially with **adequate time**, when **ownership** of the change is critical, and when the people affected have **unique knowledge**."
+  },
+  {
+   "id": "hb15-q035",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Dealing with Resistance",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q35"
+   },
+   "prompt": "Which of the following is NOT one of the unfreezing practices of transformational CEOs described in the text?",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Comparing the organization’s performance mainly with its own results from last year"
+    },
+    {
+     "id": "b",
+     "text": "Encouraging dissent, so disagreement is not seen as disloyalty"
+    },
+    {
+     "id": "c",
+     "text": "Scanning the environment for objective information about true performance"
+    },
+    {
+     "id": "d",
+     "text": "Sending members to other organizations and countries to see how things are done"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Transformational CEOs compare the organization against the **competition** on a wide range of criteria, *rather than* against last year’s performance, to avoid complacency. They also encourage dissent, scan for objective performance information and send people to see how others work."
+  },
+  {
+   "id": "hb15-q036",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Dealing with Resistance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q36"
+   },
+   "prompt": "The text’s example of Satya Nadella at Microsoft illustrates",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a transformational leader unfreezing a know-it-all culture into a learn-it-all culture."
+    },
+    {
+     "id": "b",
+     "text": "reengineering of Microsoft’s manufacturing processes."
+    },
+    {
+     "id": "c",
+     "text": "the diffuse-or-die principle."
+    },
+    {
+     "id": "d",
+     "text": "creative deviance by a project champion."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Nadella began **unfreezing** by having executives read a book on collaborating with empathy, aiming to reduce infighting and turn a **know-it-all** culture into a **learn-it-all** culture. Transformational leaders are adept at overcoming resistance to change."
+  },
+  {
+   "id": "hb15-q037",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Evaluating Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q37"
+   },
+   "prompt": "A firm evaluates a change program by measuring changes in productivity and absence. Which level of evaluation is this?",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Outcomes"
+    },
+    {
+     "id": "b",
+     "text": "Reactions"
+    },
+    {
+     "id": "c",
+     "text": "Learning"
+    },
+    {
+     "id": "d",
+     "text": "Behaviour"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The four variables are **reactions** (did participants like it?), **learning** (what knowledge was acquired?), **behaviour** (what changed on the job?) and **outcomes** (productivity, absence and so on). Reactions roughly measure resistance, learning reflects change, behaviour reflects refreezing, and outcomes show whether refreezing is useful."
+  },
+  {
+   "id": "hb15-q038",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Evaluating Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q38"
+   },
+   "prompt": "According to the text, many evaluations of change efforts never go beyond measuring",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "reactions."
+    },
+    {
+     "id": "b",
+     "text": "outcomes."
+    },
+    {
+     "id": "c",
+     "text": "behaviour."
+    },
+    {
+     "id": "d",
+     "text": "return on investment."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Organizations do a weak job of evaluating “soft” programs, and many evaluations stop at **reactions**, partly for political reasons: those who proposed the change fear reprisal if it fails."
+  },
+  {
+   "id": "hb15-q039",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Institutionalization",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q39"
+   },
+   "prompt": "Which of the following would most likely **inhibit** the institutionalization of a successful change?",
+   "tags": [
+    "§15.3",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Key management supporters of the change resign or are transferred."
+    },
+    {
+     "id": "b",
+     "text": "New hires are carefully socialized to the changed organization."
+    },
+    {
+     "id": "c",
+     "text": "Promised pay bonuses are delivered as planned."
+    },
+    {
+     "id": "d",
+     "text": "The change has hard proof of success."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Institutionalization** makes the change a permanent part of the system. It is inhibited when promised extrinsic rewards are not delivered, intrinsic rewards raise unmet expectations, new hires are not socialized, **key supporters leave**, or environmental pressures push management back to familiar behaviour."
+  },
+  {
+   "id": "hb15-q040",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Organizational Development",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q40"
+   },
+   "prompt": "Organizational development (OD) is best defined as",
+   "tags": [
+    "§15.4",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a planned, ongoing effort to change organizations to be more effective and more human."
+    },
+    {
+     "id": "b",
+     "text": "any change, planned or accidental, that occurs in an organization."
+    },
+    {
+     "id": "c",
+     "text": "a one-time restructuring designed by finance and engineering experts."
+    },
+    {
+     "id": "d",
+     "text": "the process by which innovations move through an organization."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**OD** is planned and ongoing, uses **behavioural science** knowledge, and emphasizes interpersonal and group processes to make organizations more effective and **more human**. Being planned distinguishes it from haphazard or routine change; diffusion is the movement of innovations."
+  },
+  {
+   "id": "hb15-q041",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Organizational Development",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q41"
+   },
+   "prompt": "What distinguishes OD from change strategies that rely solely on accounting, finance or engineering principles?",
+   "tags": [
+    "§15.4",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "OD uses behavioural science knowledge."
+    },
+    {
+     "id": "b",
+     "text": "OD never involves structural change."
+    },
+    {
+     "id": "c",
+     "text": "OD is always short term."
+    },
+    {
+     "id": "d",
+     "text": "OD focuses only on cost cutting."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "OD’s reliance on **behavioural science knowledge** sets it apart, though an OD intervention may incorporate accounting, finance or engineering principles. It is ongoing, not short term, and people-oriented rather than cost-cutting."
+  },
+  {
+   "id": "hb15-q042",
+   "type": "mc",
+   "unit": 15,
+   "topic": "OD Strategies",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q42"
+   },
+   "prompt": "Which four OD strategies does Chapter 15 discuss in detail?",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Team building, survey feedback, total quality management and reengineering"
+    },
+    {
+     "id": "b",
+     "text": "Job enrichment, MBO, diversity training and empowerment"
+    },
+    {
+     "id": "c",
+     "text": "Brainstorming, the Delphi technique, crowdsourcing and open innovation"
+    },
+    {
+     "id": "d",
+     "text": "Mentoring, orientation, realistic job previews and socialization tactics"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The chapter covers **team building, survey feedback, TQM and reengineering** (Week 12 slide 19 lists the same four). Job enrichment, MBO, diversity training, self-managed teams and empowerment are also OD efforts but were covered in earlier chapters."
+  },
+  {
+   "id": "hb15-q043",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Team Building",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q43"
+   },
+   "prompt": "Team building usually begins with",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a diagnostic session, often away from the workplace, in which the team explores its current functioning."
+    },
+    {
+     "id": "b",
+     "text": "a company-wide attitude survey."
+    },
+    {
+     "id": "c",
+     "text": "a radical redesign of the team’s processes."
+    },
+    {
+     "id": "d",
+     "text": "the removal of the team leader."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Team building** starts with **diagnosis** of the team’s strengths and weaknesses, producing a list of needed changes; later sessions are task-oriented (how to implement them). The change agent acts as catalyst and resource person."
+  },
+  {
+   "id": "hb15-q044",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Team Building",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q44"
+   },
+   "prompt": "According to research reviewed in the text, team building is especially effective for",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "affective outcomes such as cohesion and trust."
+    },
+    {
+     "id": "b",
+     "text": "cutting costs."
+    },
+    {
+     "id": "c",
+     "text": "radical process redesign."
+    },
+    {
+     "id": "d",
+     "text": "improving statistical process control."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Team building can be effective for goals and roles, and **especially for affective outcomes such as cohesion and trust**, provided every aspect is clearly focused. The text warns that outdoor adventure components can exclude people with limitations irrelevant to the job."
+  },
+  {
+   "id": "hb15-q045",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Survey Feedback",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q45"
+   },
+   "prompt": "In survey feedback, feedback is most effective when it is presented",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "to natural working units in face-to-face meetings."
+    },
+    {
+     "id": "b",
+     "text": "in a written report covering the whole organization."
+    },
+    {
+     "id": "c",
+     "text": "only to senior management."
+    },
+    {
+     "id": "d",
+     "text": "anonymously by email to each employee."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Survey feedback** collects data from members and feeds it back in meetings where they discuss it and formulate changes. It works best with **natural working units in face-to-face meetings**, often run by the unit’s own manager to show commitment, with the change agent facilitating."
+  },
+  {
+   "id": "hb15-q046",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Survey Feedback",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q46"
+   },
+   "prompt": "Data from a multinational consumer-products firm (Exhibit 15.6) show the most favourable survey responses where managers",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "shared the results with employees and took action on them."
+    },
+    {
+     "id": "b",
+     "text": "shared the results but took no action."
+    },
+    {
+     "id": "c",
+     "text": "took action without sharing the results."
+    },
+    {
+     "id": "d",
+     "text": "neither shared the results nor acted."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The most favourable responses (80 percent) came where results were **shared and action was taken**. The motto is **“Share and act.”**"
+  },
+  {
+   "id": "hb15-q047",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Survey Feedback",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q47"
+   },
+   "prompt": "Which statement about survey feedback is consistent with the text?",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "It is generally agreed that all members of a target group should be surveyed."
+    },
+    {
+     "id": "b",
+     "text": "Prepackaged surveys never neglect critical areas."
+    },
+    {
+     "id": "c",
+     "text": "Most efforts survey only the departments where problems exist."
+    },
+    {
+     "id": "d",
+     "text": "Feedback is best delivered in writing so it is consistent."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Surveying **all members** of the target group builds trust and confidence in the results, and most efforts try to cover the whole organization. Prepackaged surveys allow comparisons but may neglect critical areas, and written-only feedback is ruled out."
+  },
+  {
+   "id": "hb15-q048",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Total Quality Management",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q48"
+   },
+   "prompt": "A systematic attempt to achieve continuous improvement in the quality of an organization’s products or services is called",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "total quality management (TQM)."
+    },
+    {
+     "id": "b",
+     "text": "reengineering."
+    },
+    {
+     "id": "c",
+     "text": "survey feedback."
+    },
+    {
+     "id": "d",
+     "text": "open innovation."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**TQM** features an obsession with customer satisfaction, good supplier relations, **continuous improvement** of processes, error prevention, frequent measurement, extensive training, and high involvement and teamwork. Its three principles are customer focus, continuous improvement and teamwork."
+  },
+  {
+   "id": "hb15-q049",
+   "type": "mc",
+   "unit": 15,
+   "topic": "TQM Tools",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q49"
+   },
+   "prompt": "A hotel tallies the reasons guests phone housekeeping and finds two-thirds of calls are requests for irons. Which TQM tool is this?",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Pareto analysis"
+    },
+    {
+     "id": "b",
+     "text": "Fishbone diagram"
+    },
+    {
+     "id": "c",
+     "text": "Flowchart"
+    },
+    {
+     "id": "d",
+     "text": "Statistical process control"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Pareto analysis** collects **frequency data on causes** of problems to show where attention gives maximum improvement (the text’s Marriott example). A fishbone diagram groups possible causes into classes; a flowchart maps the steps of a process; statistical process control gives employees data on deviations in their own output."
+  },
+  {
+   "id": "hb15-q050",
+   "type": "mc",
+   "unit": 15,
+   "topic": "TQM Tools",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q50"
+   },
+   "prompt": "A team draws a diagram that sorts the possible causes of a quality problem into classes such as people, equipment, methods and materials. This is a",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "fishbone (cause-and-effect) diagram."
+    },
+    {
+     "id": "b",
+     "text": "Pareto analysis."
+    },
+    {
+     "id": "c",
+     "text": "flowchart."
+    },
+    {
+     "id": "d",
+     "text": "quality function deployment."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "In a **fishbone diagram**, specific causes (“small bones”) are grouped into logical classes (“large bones”) such as people, equipment, methods and materials."
+  },
+  {
+   "id": "hb15-q051",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Reengineering",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q51"
+   },
+   "prompt": "The radical redesign of organizational processes to achieve major improvements in time, cost, quality or service is called",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "reengineering."
+    },
+    {
+     "id": "b",
+     "text": "total quality management."
+    },
+    {
+     "id": "c",
+     "text": "team building."
+    },
+    {
+     "id": "d",
+     "text": "refreezing."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Reengineering** takes a “clean slate” approach (What business are we really in? If we were creating this organization today, what would it look like?). TQM, by contrast, usually seeks **incremental** improvements in existing processes."
+  },
+  {
+   "id": "hb15-q052",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Reengineering",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q52"
+   },
+   "prompt": "Which statement best contrasts TQM with reengineering?",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "TQM mainly seeks small gains in existing processes over a long period; reengineering makes radical revisions to processes."
+    },
+    {
+     "id": "b",
+     "text": "TQM is radical; reengineering is incremental."
+    },
+    {
+     "id": "c",
+     "text": "Both seek only incremental improvement."
+    },
+    {
+     "id": "d",
+     "text": "Reengineering fine-tunes existing jobs, while TQM redesigns them from a clean slate."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Although TQM allows for radical innovation, it is **mainly about small gains over a long time**, which can be hard to sustain if people expect quick results. **Reengineering** does not fine-tune; it radically redesigns processes."
+  },
+  {
+   "id": "hb15-q053",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Reengineering",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q53"
+   },
+   "prompt": "According to the text, reengineering is oriented toward which goals?",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Reducing the number of mediating steps in a process and enhancing collaboration among the people involved"
+    },
+    {
+     "id": "b",
+     "text": "Increasing checks and balances and adding bureaucratic controls"
+    },
+    {
+     "id": "c",
+     "text": "Automating existing processes without changing them"
+    },
+    {
+     "id": "d",
+     "text": "Making small, continuous improvements to error rates"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Reengineering aims to **reduce mediating steps** (efficiency, fewer errors, faster output) and **enhance collaboration** (simultaneous rather than sequential work). Simply **automating existing processes** is why early IT investments disappointed."
+  },
+  {
+   "id": "hb15-q054",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Reengineering",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q54"
+   },
+   "prompt": "Which of the following is a practice associated with reengineering?",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Removing unnecessary checks and balances"
+    },
+    {
+     "id": "b",
+     "text": "Adding layers of supervision to maintain order"
+    },
+    {
+     "id": "c",
+     "text": "Keeping each function’s work strictly sequential"
+    },
+    {
+     "id": "d",
+     "text": "Narrowing jobs so each worker does one step"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Reengineering practices: jobs are redesigned and usually **enriched** (often several combined), strong emphasis on (cross-functional) **teamwork**, work done by the people most logically suited to it, and **unnecessary checks and balances removed**."
+  },
+  {
+   "id": "hb15-q055",
+   "type": "tf",
+   "unit": 15,
+   "topic": "Reengineering",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q55"
+   },
+   "prompt": "Because reengineering aims at radical change, it requires strong CEO support and a clear overall strategy before it begins.",
+   "tags": [
+    "§15.5",
+    "wk12",
+    "hub-written"
+   ],
+   "answer": true,
+   "explanation": "**True.** Reengineering needs strong CEO support and transformational leadership, and the organization must first clarify its strategy (what business it is in, who its customers are, which core processes create value). Otherwise processes that do not matter to customers get reengineered."
+  },
+  {
+   "id": "hb15-q056",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Does OD Work?",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q56"
+   },
+   "prompt": "Which conclusion about the effectiveness of OD is supported by large-scale research reviews?",
+   "tags": [
+    "§15.6",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "OD seems to work better for supervisors or managers than for blue-collar workers."
+    },
+    {
+     "id": "b",
+     "text": "Changes that use one technique have more impact than those that combine several."
+    },
+    {
+     "id": "c",
+     "text": "Cost-cutting changes produce better results than people-oriented ones."
+    },
+    {
+     "id": "d",
+     "text": "OD has about the same success at every site."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The reviews found most OD techniques have a positive impact; OD works better for **supervisors or managers** than for blue-collar workers; **multiple techniques** have more impact; **cost-cutting** changes do worse than people-oriented ones; and success **varies greatly across sites**."
+  },
+  {
+   "id": "hb15-q057",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Does OD Work?",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q57"
+   },
+   "prompt": "Which of the following is NOT one of the methodological problems the text lists for research on OD?",
+   "tags": [
+    "§15.6",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "OD studies always rely on objective financial data."
+    },
+    {
+     "id": "b",
+     "text": "Novelty effects may produce short-term gains that do not last."
+    },
+    {
+     "id": "c",
+     "text": "Self-reports may reflect unconscious attempts to please the change agent."
+    },
+    {
+     "id": "d",
+     "text": "Organizations may be reluctant to publicize failures."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The listed problems: OD involves a **complex series of changes** so it is unclear which change caused what, **novelty effects**, **self-reports** that try to please the change agent, and reluctance to **publicize failures**. Reliance on objective financial data is not one of them."
+  },
+  {
+   "id": "hb15-q058",
+   "type": "tf",
+   "unit": 15,
+   "topic": "Does OD Work?",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q58"
+   },
+   "prompt": "Most OD efforts are carefully evaluated.",
+   "tags": [
+    "§15.6",
+    "wk12",
+    "hub-written"
+   ],
+   "answer": false,
+   "explanation": "**False.** The text re-emphasizes that most OD efforts are **not** carefully evaluated, and weak methodology has sometimes plagued the research, though it is improving."
+  },
+  {
+   "id": "hb15-q059",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Innovation vs Creativity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q59"
+   },
+   "prompt": "How does **innovation** differ from **creativity**?",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Creativity is producing novel but potentially useful ideas; innovation also involves implementing new ideas."
+    },
+    {
+     "id": "b",
+     "text": "They mean the same thing."
+    },
+    {
+     "id": "c",
+     "text": "Innovation is producing ideas; creativity is implementing them."
+    },
+    {
+     "id": "d",
+     "text": "Creativity applies only to products, innovation only to processes."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Innovation** is the process of developing **and implementing** new ideas. **Creativity** is the production of novel but potentially useful ideas, the “developing” part. Not every creative idea gets implemented."
+  },
+  {
+   "id": "hb15-q060",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Types of Innovation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q60"
+   },
+   "prompt": "A new management information system or new manufacturing technology that customers never see is an example of a",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "process innovation."
+    },
+    {
+     "id": "b",
+     "text": "product innovation."
+    },
+    {
+     "id": "c",
+     "text": "managerial innovation."
+    },
+    {
+     "id": "d",
+     "text": "service innovation."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Process innovations** are new ways of designing or making products or delivering services, often invisible to customers. **Product (and service) innovations** directly affect cost, quality, style or availability and are obvious to customers. **Managerial innovations** are new strategies, structures, HR systems and practices."
+  },
+  {
+   "id": "hb15-q061",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Types of Innovation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q61"
+   },
+   "prompt": "Job enrichment, participation, reengineering and quality programs are given in the text as examples of",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "managerial innovations."
+    },
+    {
+     "id": "b",
+     "text": "product innovations."
+    },
+    {
+     "id": "c",
+     "text": "process innovations."
+    },
+    {
+     "id": "d",
+     "text": "open innovations."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Managerial innovations** are new forms of strategy, structure, HR systems and managerial practices that help the organization change and adapt; the text’s examples are job enrichment, participation, reengineering and quality programs."
+  },
+  {
+   "id": "hb15-q062",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Innovation Process",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q62"
+   },
+   "prompt": "Which statement about the innovation process is consistent with the text?",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Innovation is frequently a highly political process."
+    },
+    {
+     "id": "b",
+     "text": "Because it involves science and technology, innovation is a purely rational process."
+    },
+    {
+     "id": "c",
+     "text": "Good ideas are almost always implemented and diffused."
+    },
+    {
+     "id": "d",
+     "text": "Most idea generation follows a grand plan."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Champions and resisters may both behave **politically** to secure resources, so generating good ideas is no guarantee of implementation. Much idea generation is **serendipitous** (IKEA’s flat-pack furniture came from a labour shortage)."
+  },
+  {
+   "id": "hb15-q063",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Pro-Innovation Bias",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q63"
+   },
+   "prompt": "Hertz bought thousands of electric cars, then faced weak customer demand, more accidents, higher repair costs and falling resale values. The text uses this to illustrate",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "pro-innovation bias."
+    },
+    {
+     "id": "b",
+     "text": "the knowing–doing gap."
+    },
+    {
+     "id": "c",
+     "text": "the not-invented-here bias."
+    },
+    {
+     "id": "d",
+     "text": "creative deviance."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Pro-innovation bias** is executives’ tendency to favour innovation over the status quo and ignore its possible negative consequences. Its optimism can help persevere, but it can preclude critical thinking."
+  },
+  {
+   "id": "hb15-q064",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Individual Creativity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q64"
+   },
+   "prompt": "According to the text, which of the following is part of what makes a person creative?",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Excellent technical understanding of their domain"
+    },
+    {
+     "id": "b",
+     "text": "A high need for social approval"
+    },
+    {
+     "id": "c",
+     "text": "Being a naïve outsider to the field"
+    },
+    {
+     "id": "d",
+     "text": "Mainly extrinsic motivation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Creative people have strong **domain expertise**, **creativity-relevant skills** (tolerating ambiguity, withholding early judgment, seeing things in new ways, openness) and **intrinsic motivation**. They tend to be socially skilled but **lower** than average in need for social approval; the “naïve genius” notion is discounted."
+  },
+  {
+   "id": "hb15-q065",
+   "type": "tf",
+   "unit": 15,
+   "topic": "Individual Creativity",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q65"
+   },
+   "prompt": "According to the text, intelligence is both necessary and sufficient for creativity.",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "answer": false,
+   "explanation": "**False.** Given technical expertise, more intelligent people are more likely to be creative, but intelligence is **necessary but not sufficient**: creativity-relevant skills and intrinsic motivation also matter."
+  },
+  {
+   "id": "hb15-q066",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Idea Champions",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q66"
+   },
+   "prompt": "People who see the kernel of an innovative idea and help guide it toward implementation are called",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "idea champions."
+    },
+    {
+     "id": "b",
+     "text": "gatekeepers."
+    },
+    {
+     "id": "c",
+     "text": "change agents."
+    },
+    {
+     "id": "d",
+     "text": "mindguards."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Idea champions** (also called intrapreneurs, project champions or product champions) talk the idea up, sell it to management, garner resources and protect it from political attack. The role is often **informal and emergent**, and its function is **sponsorship and support**."
+  },
+  {
+   "id": "hb15-q067",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Idea Champions",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q67"
+   },
+   "prompt": "Jane Howell’s research found that, compared with non-champions, project champions",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "presented the innovation as an opportunity rather than as a way to counter a threat."
+    },
+    {
+     "id": "b",
+     "text": "had narrow, specialized interests."
+    },
+    {
+     "id": "c",
+     "text": "avoided using many influence tactics."
+    },
+    {
+     "id": "d",
+     "text": "relied mainly on formal authority rather than transformational leadership."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Champions had **broad interests**, scouted widely for ideas, framed the innovation as an **opportunity** (“a whole new line of business”) rather than countering a threat, showed **transformational leadership**, and used a wide variety of influence tactics."
+  },
+  {
+   "id": "hb15-q068",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Creative Deviance",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q68"
+   },
+   "prompt": "An engineer keeps working on a project after management orders it stopped, using funds “bootlegged” from an approved project. This is",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "creative deviance."
+    },
+    {
+     "id": "b",
+     "text": "pro-innovation bias."
+    },
+    {
+     "id": "c",
+     "text": "open innovation."
+    },
+    {
+     "id": "d",
+     "text": "the knowing–doing gap."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Creative deviance** means defying management orders to stop work on a creative idea, sometimes bootlegging funds or camouflaging the work. It is often needed because of the **innovator’s paradox**: organizations say they want innovation but tend to reject creative ideas."
+  },
+  {
+   "id": "hb15-q069",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Gatekeepers",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q69"
+   },
+   "prompt": "Employees who span the boundary between the organization and its environment, importing new technical information, translating it and passing it to project members, are",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "gatekeepers."
+    },
+    {
+     "id": "b",
+     "text": "idea champions."
+    },
+    {
+     "id": "c",
+     "text": "change agents."
+    },
+    {
+     "id": "d",
+     "text": "single-threaded owners."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Gatekeepers** have strong ties to a sparse but diverse outside network, are seen as competent, read widely and tolerate ambiguity. Like idea champion, gatekeeping is an **informal, emergent** role; many are not supervisors."
+  },
+  {
+   "id": "hb15-q070",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Open Innovation",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q70"
+   },
+   "prompt": "Tesla made hundreds of its electric-vehicle patents public, and LEGO lets customers propose and vote on new product ideas. Both are examples of",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "open innovation."
+    },
+    {
+     "id": "b",
+     "text": "reengineering."
+    },
+    {
+     "id": "c",
+     "text": "creative deviance."
+    },
+    {
+     "id": "d",
+     "text": "the not-invented-here bias."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Open innovation** avoids secrecy and invites web-enabled input from many external sources: design competitions, crowdsourcing, open-sourcing features and making patents public. It requires in-house R&D to shift away from obsessive secrecy and to avoid the not-invented-here bias."
+  },
+  {
+   "id": "hb15-q071",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Structure and Innovation",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q71"
+   },
+   "prompt": "According to the text, which structural arrangement fits the innovation process best?",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Organic structures for idea generation and design; more mechanistic structures for implementation"
+    },
+    {
+     "id": "b",
+     "text": "Mechanistic structures throughout"
+    },
+    {
+     "id": "c",
+     "text": "Mechanistic structures for idea generation; organic structures for implementation"
+    },
+    {
+     "id": "d",
+     "text": "Organic structures throughout"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Organic** structures (decentralization, informality, little bureaucracy) foster the communication idea generation needs, but **more mechanistic** structures are often better for **implementing** innovations, such as marketing and distributing a new app. The text uses Japan’s success with US-pioneered recording technology to illustrate the transition."
+  },
+  {
+   "id": "hb15-q072",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Team Longevity",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q72"
+   },
+   "prompt": "Research on R&D project teams found that communication and performance were highest in teams whose members had worked together for",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "a medium length of time."
+    },
+    {
+     "id": "b",
+     "text": "a short time."
+    },
+    {
+     "id": "c",
+     "text": "a long time."
+    },
+    {
+     "id": "d",
+     "text": "any length of time, as longevity made no difference."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "New teams have not yet built the communication networks they need, and “old” teams get comfortable and isolate themselves from feedback. **Medium-longevity** teams communicated most and performed best (Exhibit 15.10)."
+  },
+  {
+   "id": "hb15-q073",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Resources and Rewards",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q73"
+   },
+   "prompt": "Which practice for resourcing and rewarding innovation is described in the text?",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Dual career ladders that reward scientists and engineers without moving them into management"
+    },
+    {
+     "id": "b",
+     "text": "Punishing failure to keep innovators focused"
+    },
+    {
+     "id": "c",
+     "text": "A single funding source so ideas are screened once"
+    },
+    {
+     "id": "d",
+     "text": "Requiring creative staff to move into management for raises"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Innovation funding should be framed as an investment and be **multisourced** (3M innovators can approach several sources). Organizations should **avoid punishing failure**, and many offer **dual career ladders**. Rewards clearly tied to creativity, with autonomy and positive feedback, increase creative behaviour."
+  },
+  {
+   "id": "hb15-q074",
+   "type": "tf",
+   "unit": 15,
+   "topic": "Resources and Rewards",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q74"
+   },
+   "prompt": "The text concludes that extrinsic rewards always undermine creativity, so innovators should be motivated only intrinsically.",
+   "tags": [
+    "§15.7",
+    "wk12",
+    "hub-written"
+   ],
+   "answer": false,
+   "explanation": "**False.** Intrinsic motivation is at the core of creativity, but extrinsic rewards **clearly tied to creativity** do increase creative behaviour, especially with autonomy and positive feedback (Hewlett-Packard’s patent incentive doubled filings). The two can be synergistic."
+  },
+  {
+   "id": "hb15-q075",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Diffusion",
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Q75"
+   },
+   "prompt": "The process by which innovations move through an organization is called",
+   "tags": [
+    "§15.8",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "diffusion."
+    },
+    {
+     "id": "b",
+     "text": "refreezing."
+    },
+    {
+     "id": "c",
+     "text": "institutionalization."
+    },
+    {
+     "id": "d",
+     "text": "idea generation."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Diffusion** is how innovations (often process innovations that began as pilot projects) spread to other parts of the organization. Walton found substantial diffusion in only one of eight successful pilot projects (Volvo)."
+  },
+  {
+   "id": "hb15-q076",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Diffusion",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q76"
+   },
+   "prompt": "Which of the following is NOT one of the reasons Richard Walton gave for the poor diffusion of successful pilot projects?",
+   "tags": [
+    "§15.8",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "The pilot projects received too little publicity."
+    },
+    {
+     "id": "b",
+     "text": "Lack of support and commitment from top management"
+    },
+    {
+     "id": "c",
+     "text": "Attempts to diffuse particular techniques rather than goals that could be tailored"
+    },
+    {
+     "id": "d",
+     "text": "Management reward systems focused on traditional performance measures"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "All the pilots were judged successful and received **substantial publicity**. The barriers included lack of top-management support, “it won’t work here” differences in technology or setting, diffusing **techniques rather than goals**, traditional reward systems, union resistance and conflict with bureaucratic structures."
+  },
+  {
+   "id": "hb15-q077",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Diffusion",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q77"
+   },
+   "prompt": "Walton’s “diffuse or die” principle means that",
+   "tags": [
+    "§15.8",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "if diffusion does not occur, the pilot project and its leaders become increasingly isolated and less able to proceed alone."
+    },
+    {
+     "id": "b",
+     "text": "innovations that cannot diffuse should be cancelled immediately."
+    },
+    {
+     "id": "c",
+     "text": "organizations that do not innovate will go bankrupt."
+    },
+    {
+     "id": "d",
+     "text": "only innovations that diffuse within a year survive."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Without diffusion, the pilot becomes isolated from the mainstream of the organization, another sign that innovation can be **highly political**."
+  },
+  {
+   "id": "hb15-q078",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Rate of Diffusion",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q78"
+   },
+   "prompt": "A new scheduling system can be tried out in one department for a month before anyone commits to it. Which determinant of the rate of diffusion does this improve?",
+   "tags": [
+    "§15.8",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Trialability"
+    },
+    {
+     "id": "b",
+     "text": "Observability"
+    },
+    {
+     "id": "c",
+     "text": "Compatibility"
+    },
+    {
+     "id": "d",
+     "text": "Relative advantage"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The five classic determinants are **relative advantage** (truly better), **compatibility** (with values, needs and practices), **complexity** (complex ideas diffuse less), **trialability** (a limited trial run helps) and **observability** (visible consequences help). The text adds **adaptability**."
+  },
+  {
+   "id": "hb15-q079",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Rate of Diffusion",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q79"
+   },
+   "prompt": "Which characteristic makes an innovation **less** likely to diffuse?",
+   "tags": [
+    "§15.8",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "It is complex and fairly difficult to understand and use."
+    },
+    {
+     "id": "b",
+     "text": "It fits the values and current practices of potential adopters."
+    },
+    {
+     "id": "c",
+     "text": "Its results are easy for others to see."
+    },
+    {
+     "id": "d",
+     "text": "It is clearly better than the idea it replaces."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "**Complexity** slows diffusion. Compatibility, observability and relative advantage all make diffusion more likely."
+  },
+  {
+   "id": "hb15-q080",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Knowing–Doing Gap",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q80"
+   },
+   "prompt": "Many firms have studied the Toyota Production System in books and plant tours yet struggle to copy it. Pfeffer and Sutton call this",
+   "tags": [
+    "§15.8",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "the knowing–doing gap."
+    },
+    {
+     "id": "b",
+     "text": "the innovator’s paradox."
+    },
+    {
+     "id": "c",
+     "text": "pro-innovation bias."
+    },
+    {
+     "id": "d",
+     "text": "the not-invented-here bias."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The **knowing–doing gap**: managers know what to do but have trouble turning that knowledge into action."
+  },
+  {
+   "id": "hb15-q081",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Knowing–Doing Gap",
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 15 · Q81"
+   },
+   "prompt": "Which of the following is NOT one of Pfeffer and Sutton’s reasons for the knowing–doing gap?",
+   "tags": [
+    "§15.8",
+    "wk12",
+    "hub-written"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Organizations lack access to research on best practices."
+    },
+    {
+     "id": "b",
+     "text": "Cultures that reward short-term talk rather than longer-term action"
+    },
+    {
+     "id": "c",
+     "text": "Internal competition that discourages the cooperation change requires"
+    },
+    {
+     "id": "d",
+     "text": "Adopting techniques without understanding their underlying philosophy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "The gap exists **despite** well-educated managers and plenty of research and best-practice advice, so lack of access is not the problem. The reasons: cultures that reward **talk over action** (worse when mistrust breeds fear of reprisal), **internal competition** instead of cooperation, and copying **techniques without their philosophy** (seeing only the TPS stop cords). Week 12 slide 24 lists the same three."
+  },
+  {
+   "id": "hb15-q082",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Change vs Transition",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q82 · slides"
+   },
+   "prompt": "Week 12 slide 10 contrasts **change** with **transition**. Which description fits **transition**?",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "Individual, internal and takes time"
+    },
+    {
+     "id": "b",
+     "text": "Organizational, external and immediate"
+    },
+    {
+     "id": "c",
+     "text": "Process or structural, with no resistance"
+    },
+    {
+     "id": "d",
+     "text": "A beginning rather than an ending"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "On the slide, **change** is organizational, external, immediate, process/structural, a beginning, with no resistance; **transition** is individual, internal, takes time, behavioural, an ending, with resistance. Slide 9 makes the same point: the important change is what happens inside a person’s head. This pairing is lecture content, not from the textbook."
+  },
+  {
+   "id": "hb15-q083",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Psychological Dynamics of Change",
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Q83 · slides"
+   },
+   "prompt": "Which of the following is NOT one of the psychological dynamics of change on Week 12 slide 11?",
+   "tags": [
+    "§15.1",
+    "wk12",
+    "hub-written",
+    "lecture"
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "A sense of opportunity"
+    },
+    {
+     "id": "b",
+     "text": "A sense of loss"
+    },
+    {
+     "id": "c",
+     "text": "Lack of clarity"
+    },
+    {
+     "id": "d",
+     "text": "Self-preservation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "explanation": "Slide 11 lists **sense of loss, lack of clarity, self-preservation, personal (felt in the gut, then the head) and loss in performance**. This list is lecture content, not from the textbook."
+  }
+ ]
+}
