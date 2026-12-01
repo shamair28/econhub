@@ -125,7 +125,7 @@ circle.c-d, circle.c-mr, circle.c-mc, circle.c-atc, circle.c-avc, circle.c-p, ci
 .gl-legend i { display: inline-block; width: 16px; height: 3px; border-radius: 2px; background: currentColor; }
 .gl-legend i.fill { height: 10px; width: 12px; border-radius: 2px; }
 .gl-legend i.f-cs { background: var(--gl-cs); } .gl-legend i.f-profit { background: var(--gl-profit); } .gl-legend i.f-dwl { background: var(--gl-dwl); }
-.gl-legend i.f-ps { background: var(--gl-ps); } .gl-legend i.f-loss { background: var(--gl-loss); } .gl-legend i.f-fee { background: var(--gl-fee); }
+.gl-legend i.f-ps { background: var(--gl-ps); } .gl-legend i.f-tax { background: var(--gl-tax); } .gl-legend i.f-loss { background: var(--gl-loss); } .gl-legend i.f-fee { background: var(--gl-fee); }
 
 /* ── recipe stepper ── */
 .gl-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 10px 0 0; }

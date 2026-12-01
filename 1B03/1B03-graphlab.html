@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ECON 1B03 — Graph Lab: Costs to Monopoly (Units 7–11)</title>
+<title>ECON 1B03 — Graph Lab: Costs to Public Economics (Units 7–12)</title>
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/site/icon.svg?v=19" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/site/apple-touch-icon.png?v=19">
+<link rel="icon" href="/site/icon.svg?v=20" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/site/apple-touch-icon.png?v=20">
 <script>try{var d=document.documentElement,t=localStorage.getItem('hub:theme');if(t)d.setAttribute('data-theme',t);if(localStorage.getItem('hub:nav')==='closed')d.classList.add('nav-collapsed')}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site/site.css?v=19">
-<link rel="stylesheet" href="/site/lesson.css?v=19">
-<link rel="stylesheet" href="/1B03/graphlab/lab.css?v=6">
+<link rel="stylesheet" href="/site/site.css?v=20">
+<link rel="stylesheet" href="/site/lesson.css?v=20">
+<link rel="stylesheet" href="/1B03/graphlab/lab.css?v=7">
 </head>
 <body class="lesson graphlab theme-sky">
 <a class="skip-link" href="#main">Skip to the lab</a>
@@ -25,7 +25,7 @@
   <header class="lesson-hero">
   <div class="course-tag">ECON 1B03 &nbsp;·&nbsp; Introductory Microeconomics</div>
   <h1 class="lesson-title">Graph Lab: From Cost Curves to Monopoly</h1>
-  <p class="subtitle">An interactive masterclass for Units 7–11 (Ch. 9, 10, 11, 12, 13) · drag the curves, watch the numbers move, then drill until it’s automatic · progress saves on this device</p>
+  <p class="subtitle">An interactive masterclass for Units 7–12 (Ch. 9, 10, 11, 12, 13, 5 and 15) · drag the curves, watch the numbers move, then drill until it’s automatic · progress saves on this device</p>
   </header>
 
   <div class="callout tip">
@@ -41,6 +41,7 @@
       <li><a href="#moncomp">Unit 9 · Monopolistic Competition</a></li>
       <li><a href="#oligopoly">Unit 10 · Oligopoly and Game Theory</a></li>
       <li><a href="#monopoly">Unit 11 · Monopoly and Regulation</a></li>
+      <li><a href="#public">Unit 12 · Public Economics</a></li>
       <li><a href="#compare">All Four Structures Side by Side</a></li>
       <li><a href="#gym">Graph Gym: Mixed Drills</a></li>
     </ol>
@@ -172,8 +173,30 @@
     <div id="drill-u11"></div>
   </section>
 
+  <section id="public">
+    <div class="section-number">Section 6 · Unit 12 (Ch. 5 and 15)</div>
+    <h2>Public Economics: Externalities, Public Goods, Taxes and Inequality</h2>
+    <p>The last unit asks when markets fail and what government can do about it. <strong>Externalities</strong> make the market produce the wrong quantity: too much when there’s an external cost (social cost above supply), too little when there’s an external benefit (social benefit above demand). A <strong>Pigouvian tax</strong> or a <strong>subsidy</strong> equal to the external cost or benefit per unit fixes it. Full write-ups: the <a href="/1B03/ch5">Chapter 5</a> and <a href="/1B03/ch15">Chapter 15</a> lessons.</p>
+    <div id="lab-externality"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — “Negative → too much → tax it; Positive → too little → pay for it”</strong>
+      <ul class="body-list">
+        <li>The right tax or subsidy = the vertical gap between the private and social curves (the external cost or benefit per unit).</li>
+        <li>The DWL triangle sits between Q* and Q<sub>E</sub> and points at the efficient point.</li>
+      </ul>
+      Self-test: in the lab, set the external cost to $30. What tax makes the market efficient, and what is Q<sub>E</sub>? ($30; 100 − Q = 40 + 0.5Q → Q<sub>E</sub> = 40.)
+    </div>
+    <p><strong>Public goods</strong> (non-rival, non-excludable) are underprovided because of free riders. Since everyone consumes the same units, the efficient quantity comes from adding willingness to pay <em>vertically</em>.</p>
+    <div id="lab-publicgood"></div>
+    <p>Every one of these fixes costs tax money, and taxes have an <strong>excess burden</strong> (Ch 15). It grows with the size of the tax and with the elasticities, and the <strong>less elastic</strong> side of the market bears more of the tax.</p>
+    <div id="lab-taxburden"></div>
+    <p>Finally, inequality: the <strong>Lorenz curve</strong> plots cumulative income against cumulative households, and the <strong>Gini coefficient</strong> = A ÷ (A + B) = 2A summarizes it from 0 (equal) to 1.</p>
+    <div id="lab-lorenz"></div>
+    <div id="drill-u12"></div>
+  </section>
+
   <section id="compare">
-    <div class="section-number">Section 6</div>
+    <div class="section-number">Section 7</div>
     <h2>All Four Structures Side by Side</h2>
     <p>Dr. Mang’s Lesson 11.2 ties the units together. The fewer close substitutes a firm’s product has, the less elastic (steeper) its demand. That means a bigger gap between MR and demand, a bigger markup over MC, and a bigger deadweight loss. Slide from many substitutes to none.</p>
     <div id="lab-compare"></div>
@@ -201,23 +224,25 @@
 </main>
 </div>
 <div class="scrim" id="scrim" hidden></div>
-<script src="/1B03/graphlab/core.js?v=6"></script>
+<script src="/1B03/graphlab/core.js?v=7"></script>
 <script src="/1B03/graphlab/labs.js?v=7"></script>
 <script src="/1B03/graphlab/games.js?v=8"></script>
 <script src="/1B03/graphlab/drills.js?v=6"></script>
+<script src="/1B03/graphlab/public.js?v=3"></script>
 <script>
 (function () {
   var L = GL.labs, $ = function (id) { return document.getElementById(id); };
   var mounts = [['lab-recipe', L.recipe], ['lab-production', L.production], ['lab-costs', L.costs], ['lab-longrun', L.longrun],
     ['lab-competition', L.competition], ['lab-moncomp', L.moncomp], ['lab-matrix', L.matrix], ['lab-repeated', L.repeated],
-    ['lab-sequential', L.sequential], ['lab-monopoly', L.monopoly], ['lab-compare', L.compare]];
+    ['lab-sequential', L.sequential], ['lab-monopoly', L.monopoly], ['lab-externality', L.externality], ['lab-publicgood', L.publicgood],
+    ['lab-taxburden', L.taxburden], ['lab-lorenz', L.lorenz], ['lab-compare', L.compare]];
   mounts.forEach(function (m) { try { m[1]($(m[0])); } catch (e) { console.error('Graph Lab: ' + m[0], e); } });
-  [['drill-u7', 'u7', 'Drill · Unit 7'], ['drill-u8', 'u8', 'Drill · Unit 8'], ['drill-u9', 'u9', 'Drill · Unit 9'], ['drill-u10', 'u10', 'Drill · Unit 10'], ['drill-u11', 'u11', 'Drill · Unit 11']]
+  [['drill-u7', 'u7', 'Drill · Unit 7'], ['drill-u8', 'u8', 'Drill · Unit 8'], ['drill-u9', 'u9', 'Drill · Unit 9'], ['drill-u10', 'u10', 'Drill · Unit 10'], ['drill-u11', 'u11', 'Drill · Unit 11'], ['drill-u12', 'u12', 'Drill · Unit 12']]
     .forEach(function (d) { try { GL.Drill($(d[0]), { title: d[2], units: [d[1]] }); } catch (e) { console.error('Graph Lab drill', e); } });
   GL.Drill($('drill-gym'), { title: 'Graph Gym', chips: true, mastery: true });
 })();
 </script>
-<script src="/site/courses.js?v=19"></script>
-<script src="/site/site.js?v=19"></script>
+<script src="/site/courses.js?v=20"></script>
+<script src="/site/site.js?v=20"></script>
 </body>
 </html>

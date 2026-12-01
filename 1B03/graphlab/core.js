@@ -358,7 +358,7 @@
    *   explain (html), work (plain text worked solution) } */
   GL.gens = [];
   GL.addGen = g => GL.gens.push(g);
-  GL.UNITS = { u7: 'Unit 7 · Costs', u8: 'Unit 8 · Perfect competition', u9: 'Unit 9 · Monopolistic competition', u10: 'Unit 10 · Oligopoly', u11: 'Unit 11 · Monopoly' };
+  GL.UNITS = { u7: 'Unit 7 · Costs', u8: 'Unit 8 · Perfect competition', u9: 'Unit 9 · Monopolistic competition', u10: 'Unit 10 · Oligopoly', u11: 'Unit 11 · Monopoly', u12: 'Unit 12 · Public economics' };
 
   const near = (v, ans, tol, rel) => {
     if (!isFinite(v)) return false;

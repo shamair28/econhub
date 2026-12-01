@@ -29,7 +29,9 @@ window.HUB_SITE = {
         { n: 10, title: 'Firms in Perfectly Competitive Markets', week: 8 },
         { n: 11, title: 'Monopolistic Competition: The Competitive Model in a More Realistic Setting', week: 9 },
         { n: 12, title: 'Oligopoly: Firms in Less Competitive Markets', week: 10 },
-        { n: 13, title: 'Monopoly and Competition Policy', week: 11 }
+        { n: 13, title: 'Monopoly and Competition Policy', week: 11 },
+        { n: 5, title: 'Externalities, Environmental Policy, and Public Goods', week: 12 },
+        { n: 15, title: 'Public Choice, Taxes, and the Distribution of Income', week: 12 }
       ],
       tools: [
         {
@@ -46,15 +48,17 @@ window.HUB_SITE = {
         },
         {
           href: '/1B03/graphs', icon: '↗', kind: 'Graph lab',
-          title: 'Graph Lab: Costs to Monopoly',
+          title: 'Graph Lab: Costs to Public Economics',
           short: 'Graph Lab',
-          desc: 'Units 7–11 · drag-the-curve labs for cost curves, perfect competition, monopolistic competition, game theory and monopoly regulation · randomized graph drills with worked answers',
+          desc: 'Units 7–12 · drag-the-curve labs for cost curves, perfect competition, monopolistic competition, game theory, monopoly regulation, externalities, public goods, tax burden and the Lorenz curve · randomized graph drills with worked answers',
           chapters: {
             9: [['#costs', 'Unit 7 · Costs']],
             10: [['#competition', 'Unit 8 · Perfect competition']],
             11: [['#moncomp', 'Unit 9 · Monopolistic competition']],
             12: [['#oligopoly', 'Unit 10 · Oligopoly']],
-            13: [['#monopoly', 'Unit 11 · Monopoly'], ['#compare', 'All four structures']]
+            13: [['#monopoly', 'Unit 11 · Monopoly'], ['#compare', 'All four structures']],
+            5: [['#public', 'Unit 12 · Externalities & public goods']],
+            15: [['#public', 'Unit 12 · Taxes & inequality']]
           }
         }
       ]
