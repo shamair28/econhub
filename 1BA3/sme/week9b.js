@@ -1,6 +1,6 @@
 /* Week 9B — Power, Politics & Ethics (Ch 12). Taught in the second half of Week 9 (deck "Week 9B", 26 slides).
    Sources: the Week 9B deck (read slide by slide), the full-course study guide's Ch 12 notes (13th ed.),
-   the publisher test bank's short-answer keys, and the Nov 2024 Assignment #3 (Q1). No lesson page exists for Ch 12. */
+   the publisher test bank's short-answer keys, and Assignment #3 (Q1; the Dec 2026 sheet = the Nov 2024 one). No lesson page exists for Ch 12. */
 SME.addWeek({
   id: 'w9b', num: '9B', ord: 9.5, title: 'Power, Politics & Ethics', dates: 'Nov 5 – Nov 6',
   chapterLine: 'Ch 12',
@@ -8,7 +8,7 @@ SME.addWeek({
     { c: 'Ch 12', t: 'Power, Politics, and Ethics', s: 'whole chapter', note: 'Assignment #3 Q1' },
     { c: 'Slides', t: 'Week 9B (26 slides)', s: 'power · five bases · continuum · obtaining power · empowerment · influence tactics · n Pow · strategic contingencies · politics · political skill · ethics · bounded ethicality · causes of unethical behaviour · CSR' }
   ],
-  sources: ['Textbook Ch 12 (13th ed., via the study guide)', 'Week 9B deck (26 slides)', 'Publisher test bank, Ch 12 short answers', 'Nov 2024 Assignment #3, Q1'],
+  sources: ['Textbook Ch 12 (13th ed., via the study guide)', 'Week 9B deck (26 slides)', 'Publisher test bank, Ch 12 short answers', 'Assignment #3 sheet (Dec 2026), Q1'],
   keys: ['Power & dependence', 'Five bases', 'Resistance → commitment', 'Kanter', 'Empowerment', 'Influence tactics', 'n Pow', 'Strategic contingencies', 'Politics matrix', 'Political skill', 'Bounded ethicality', 'Causes of unethical behaviour', 'CSR'],
 
   brief: [
@@ -18,7 +18,7 @@ SME.addWeek({
     '<b>Organizational politics</b> is the pursuit of self-interest, whether or not it matches organizational goals. It is self-conscious and intentional, and it would be countered if detected. The <b>means × ends matrix</b> separates non-political behaviour, dysfunctional politics and politics that can be functional (unsanctioned means used for sanctioned ends). <b>Political skill</b> has four facets: social astuteness, interpersonal influence, apparent sincerity and networking ability. Beware Machiavellianism and defensiveness.',
     '<b>Ethics</b> is a body’s standards of right and wrong (above the water line); <b>morals</b> are your internal compass (below it). <b>Bounded ethicality</b> explains how ordinary people violate their own standards through blind spots. The seven <b>causes of unethical behaviour</b> are gain, performance pressure, role conflict, strong organizational identification, competition, personality, and organizational/industry culture. The lecture closes with Carroll’s four components of <b>CSR</b>: economic, legal, ethical, philanthropic.'
   ],
-  split: 'If two people share Week 9B: <b>SME A: Power</b> (the definition, five bases and continuum, Kanter’s two strategies, empowerment and its degrees, influence tactics, n Pow, strategic contingencies). <b>SME B: Politics and ethics</b> (the politics matrix, political skill and networking, Machiavellianism and defensive behaviours, ethics vs morals, bounded ethicality, the seven causes, harassment, CSR). <b>Both</b> should know the five bases and the influence-tactic pairings, because the 2024 paper opened with exactly that.',
+  split: 'If two people share Week 9B: <b>SME A: Power</b> (the definition, five bases and continuum, Kanter’s two strategies, empowerment and its degrees, influence tactics, n Pow, strategic contingencies). <b>SME B: Politics and ethics</b> (the politics matrix, political skill and networking, Machiavellianism and defensive behaviours, ethics vs morals, bounded ethicality, the seven causes, harassment, CSR). <b>Both</b> should know the five bases and the influence-tactic pairings, because Assignment #3 opens with exactly that.',
   lens: 'Three classic setups. <b>“Describe tactics and link them to bases of power”</b>: name the tactic, define it, give the base it draws on (coercive → assertiveness, referent → ingratiation, reward → exchange, expert → rational persuasion). <b>“How might a person / department gain power?”</b>: Kanter for a person (extraordinary, visible, relevant; outsiders, subordinates, peers, superiors), strategic contingencies for a department (scarcity, uncertainty, centrality, low substitutability). <b>“Why are people behaving unethically here?”</b>: pick the causes that fit the scenario (bonus → gain; quota → performance pressure; engineer vs manager → role conflict), add bounded ethicality, and recommend a fix such as changing the reward system or enforcing a specific code.',
 
   sections: [

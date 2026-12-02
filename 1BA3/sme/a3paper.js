@@ -1,13 +1,14 @@
-/* The Nov 2024 Assignment #3 (Dr. McAteer's section): the question sheet + model answers.
-   This term's A#3 covers the same five topics in the same order (Kassaye's announcement).
+/* This term's Assignment #3 (December 2026, Dr. McAteer's sheet): the question sheet + model answers.
+   It is word for word the November 2024 sheet the page was first built from (only the date and Q5's
+   capital "Environment" differ), so the 2024-based answers carry over unchanged.
    Answers are written from the Week 9B / 10 / 11 decks, Dr. McAteer's Dp > Rp = Sd handout,
    the Johns & Saks text (via the study guide) and the publisher test bank's short-answer keys.
    Each part: l (label), q (question), marks, full, short, plus optional lec (lecture-only note) and trap. */
 SME.addPaper({
   id: 'a3',
-  title: 'Nov 2024 Assignment #3',
-  kind: 'Past paper · 2024',
-  source: 'November 2024 question sheet (Dr. McAteer’s section). This term’s Assignment #3 covers the same five topics in the same order. The answers follow Dr. Kassaye and Dr. McAteer’s Week 9B, 10 and 11 slides, Dr. McAteer’s stress-equation handout, the Johns &amp; Saks text and the publisher test bank’s answer key.',
+  title: 'Dec 2026 Assignment #3',
+  kind: 'This term’s sheet · Dec 2026',
+  source: 'This term’s question sheet (December 2026, Dr. McAteer). It is word for word the same as the November 2024 sheet: same five questions, same parts, same marks. The answers follow Dr. Kassaye and Dr. McAteer’s Week 9B, 10 and 11 slides, Dr. McAteer’s stress-equation handout, the Johns &amp; Saks text and the publisher test bank’s answer key.',
   lede: 'Notes marked <b>Lecture</b> flag content that comes from the slides or handout rather than the textbook; notes marked <b>Watch out</b> flag easy-to-lose marks.',
   questions: [
 
@@ -413,7 +414,7 @@ SME.addPaper({
 
     /* ───────────────────────── Q5 · ENVIRONMENT, STRUCTURE & STRATEGY ───────────────────────── */
     { n: 5, week: 'w11', topic: 'Environment, Structure &amp; Strategy',
-      sheet: 'You have been hired by a client organization to help them better understand the impact of its environment on organizational Structure and Strategy. All the following must be addressed:<br>a) Explain Resource Dependency Theory and the “Principal of Loose Coupling” as they relate to the organization and its environment (2 marks).<br>b) Choose and briefly discuss six sources of external dependence potentially affecting your client organization (.5X6=3 marks).<br>c) Discuss in detail the framework for assessing environmental uncertainty according to Duncan. Be sure to cover all four cells/quadrants described in his model including related structural elements for each quadrant (.5X4=2 marks)<br>d) Identify and discuss the three categories of Strategies for Managing Environmental Dependencies, with two examples for each as discussed in class (3 marks).',
+      sheet: 'You have been hired by a client organization to help them better understand the impact of its Environment on organizational Structure and Strategy. All the following must be addressed:<br>a) Explain Resource Dependency Theory and the “Principal of Loose Coupling” as they relate to the organization and its environment (2 marks).<br>b) Choose and briefly discuss six sources of external dependence potentially affecting your client organization (.5X6=3 marks).<br>c) Discuss in detail the framework for assessing environmental uncertainty according to Duncan. Be sure to cover all four cells/quadrants described in his model including related structural elements for each quadrant (.5X4=2 marks)<br>d) Identify and discuss the three categories of Strategies for Managing Environmental Dependencies, with two examples for each as discussed in class (3 marks).',
       parts: [
         { l: 'a', marks: 2,
           q: 'Explain Resource Dependency Theory and the “Principle of Loose Coupling” as they relate to the organization and its environment.',

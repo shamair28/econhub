@@ -60,7 +60,7 @@
          SME week page covers the topic: the row then shows the label and links the past paper instead.) */
       id: 'a3', short: 'A#3', name: 'Assignment #3', stakes: '10% of your grade',
       when: 'Outline: Wed Dec 2',
-      note: 'Study your week page first, then test yourself on the <b>2024 Assignment #3</b> below, which covered these same five topics in the same order.',
+      note: 'The <b>December 2026 sheet</b> is out, and it is word for word the November 2024 paper. Study your week page, then practise on the sheet below with its model answers.',
       qs: [['w9b', 'Power, Politics &amp; Ethics'], ['w10', 'Conflict &amp; Conflict Management'], ['w10', 'Stress &amp; Stress Management'], ['w11', 'Organizational Structure'], ['w11', 'Environment, Structure &amp; Strategy']]
     }
   ];

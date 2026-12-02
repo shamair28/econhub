@@ -1,7 +1,7 @@
 /* Week 10 — Conflict & Stress (Ch 13). Assignment #3 Q2 (conflict) and Q3 (stress) both map here.
    Sources: the Week 10 deck (30 slides, read slide by slide), Dr. McAteer's Week 1 handout (Dp > Rp = Sd),
    the full-course study guide's Ch 13 notes (13th ed.), the publisher test bank's short-answer keys,
-   and the Nov 2024 Assignment #3 (Q2, Q3). No lesson page exists for Ch 13. */
+   and Assignment #3 (Q2, Q3; the Dec 2026 sheet = the Nov 2024 one). No lesson page exists for Ch 13. */
 SME.addWeek({
   id: 'w10', num: 10, title: 'Conflict & Stress', dates: 'Nov 9 – Nov 13',
   chapterLine: 'Ch 13',
@@ -10,7 +10,7 @@ SME.addWeek({
     { c: 'Slides', t: 'Week 10 (30 slides)', s: 'conflict levels · traditional vs contemporary · causes · types · dynamics · five approaches · negotiation · stress process · stressors · reactions · burnout · Dp > Rp = Sd · personality · coping · mindfulness' },
     { c: 'Handout', t: 'Week 1 handout: S + T = R and Dp > Rp = Sd', s: 'perceived demands · perceived resources · distress' }
   ],
-  sources: ['Textbook Ch 13 (13th ed., via the study guide)', 'Week 10 deck (30 slides)', 'Dr. McAteer’s Week 1 handout', 'Publisher test bank, Ch 13 short answers', 'Nov 2024 Assignment #3, Q2 and Q3'],
+  sources: ['Textbook Ch 13 (13th ed., via the study guide)', 'Week 10 deck (30 slides)', 'Dr. McAteer’s Week 1 handout', 'Publisher test bank, Ch 13 short answers', 'Assignment #3 sheet (Dec 2026), Q2 and Q3'],
   keys: ['Conflict & 4 levels', 'Traditional vs contemporary', 'Five causes', 'Who / what / how', 'Conflict dynamics', 'Five approaches', 'Negotiation', 'Stress process', 'Dp > Rp = Sd', 'Stressors', 'Three reactions', 'Burnout', 'LOC · Type A · NA', 'Coping'],
 
   brief: [
@@ -135,7 +135,7 @@ SME.addWeek({
           after: 'The “prevention level” column is this page’s mapping onto the slide 14 model, not a textbook classification. Counselling or an employee assistance program would be tertiary.' },
         { t: 'def', term: 'Mindfulness', ref: 'Ch 13 · slides 28–29', def: '<b>“A state in which people are highly aware of and attentive to what is happening in the present.”</b> It is associated with positive health and well-being, and makes people <b>less sensitive to stressors, less inclined toward negative mood and faster to recover</b> from stressful events.',
           after: 'Slide 29 practices: a <b>three-minute guided breathing</b> exercise, a <b>gratitude pause</b> and <b>mindful journaling</b>.' },
-        { t: 'note', tone: 'tip', title: 'Coaching questions for the Dp > Rp = Sd imbalance', body: 'The 2024 paper asked for three coaching questions “related to imbalance.” Neither the handout nor the slides list any, so build them from the equation: one on <b>demands</b> (“What pressures are you facing, and which are heaviest?”), one on <b>resources</b> (“What time, skills, support and health do you have, and what’s missing?”) and one on <b>perception and the gap</b> (“How are you reading this, and what would rebalance it?”, using S + T = R).' }
+        { t: 'note', tone: 'tip', title: 'Coaching questions for the Dp > Rp = Sd imbalance', body: 'Assignment #3 Q3(e) asks for three coaching questions “related to imbalance.” Neither the handout nor the slides list any, so build them from the equation: one on <b>demands</b> (“What pressures are you facing, and which are heaviest?”), one on <b>resources</b> (“What time, skills, support and health do you have, and what’s missing?”) and one on <b>perception and the gap</b> (“How are you reading this, and what would rebalance it?”, using S + T = R).' }
       ]
     }
   ],

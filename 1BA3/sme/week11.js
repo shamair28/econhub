@@ -1,6 +1,6 @@
 /* Week 11 — Environment, Strategy & Structure (Ch 14). Assignment #3 Q4 (structure) and Q5 (environment & strategy).
    Sources: the Week 11 deck (40 slides, read slide by slide), the full-course study guide's Ch 14 notes (13th ed.),
-   the publisher test bank's short-answer keys, and the Nov 2024 Assignment #3 (Q4, Q5). No lesson page exists for Ch 14. */
+   the publisher test bank's short-answer keys, and Assignment #3 (Q4, Q5; the Dec 2026 sheet = the Nov 2024 one). No lesson page exists for Ch 14. */
 SME.addWeek({
   id: 'w11', num: 11, title: 'Environment, Strategy & Structure', dates: 'Nov 16 – Nov 20',
   chapterLine: 'Ch 14',
@@ -8,7 +8,7 @@ SME.addWeek({
     { c: 'Ch 14', t: 'Environment, Strategy, and Structure', s: 'whole chapter', note: 'Assignment #3 Q4 and Q5' },
     { c: 'Slides', t: 'Week 11 (40 slides)', s: 'PETS · division of labour · six structural elements · departmentation · coordination · traditional characteristics · mechanistic vs organic · contemporary structures · open systems · environment · resource dependence · Duncan · strategy · managing dependencies' }
   ],
-  sources: ['Textbook Ch 14 (13th ed., via the study guide)', 'Week 11 deck (40 slides)', 'Publisher test bank, Ch 14 short answers', 'Nov 2024 Assignment #3, Q4 and Q5'],
+  sources: ['Textbook Ch 14 (13th ed., via the study guide)', 'Week 11 deck (40 slides)', 'Publisher test bank, Ch 14 short answers', 'Assignment #3 sheet (Dec 2026), Q4 and Q5'],
   keys: ['PETS', 'Structure', 'Vertical vs horizontal', 'Six elements', 'Departmentation', 'Coordination', 'Liaison · task force · integrator', 'Span · formalization · centralization', 'Mechanistic vs organic', 'Contemporary structures', 'Open systems', 'Resource dependence', 'Duncan', 'Anticipate · negotiate · control'],
 
   brief: [
@@ -89,7 +89,7 @@ SME.addWeek({
         { t: 'def', term: 'External environment', ref: 'Ch 14 · slide 31', def: '<b>Events and conditions surrounding an organization that influence its activities.</b> Organizations are <b>open systems</b>: they take inputs from the external environment, transform some of them, and send them back into the environment as outputs.' },
         { t: 'cmp', title: 'Components of the external environment', ref: 'Ch 14 · slides 33–34', head: ['Component', 'Slide example'],
           rows: [['<b>The (general) economy</b>', 'A recession'], ['<b>Customers</b>', 'Coke (a bottler’s key customer)'], ['<b>Suppliers</b>', 'A strike'], ['<b>Competitors</b>', 'Price matching'], ['<b>Social / political factors</b>', '“Be green”'], ['<b>Technology</b> (the “T” in PETS)', 'The internet'], ['<b>Interest groups</b>', 'Parties with a stake in how the organization is run (unions, activists, donors)']],
-          after: 'These are the <b>sources of external dependence</b>. The 2024 paper asked for six with a client example.',
+          after: 'These are the <b>sources of external dependence</b>. Assignment #3 Q5(b) asks for six with a client example.',
           mnem: '<b>“Every Customer Sees Competitors’ Smart Tech Ideas”</b>: Economy · Customers · Suppliers · Competitors · Social/political · Technology · Interest groups.' },
         { t: 'def', term: 'Resource dependence', ref: 'Ch 14 · slide 35', def: '<b>The dependency of organizations on environmental inputs, such as capital, raw materials and human resources, as well as outputs such as customers.</b> Organizations vary in how resource dependent they are, from high to low (slide example: a newly formed small business vs high-tech firms).',
           after: 'Whoever controls a critical resource has power over the organization, the same dependence idea as Ch 12’s definition of power. Managers therefore act to reduce dependence (see strategies below).' },
