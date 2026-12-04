@@ -79,7 +79,8 @@ window.HUB_SITE = {
         { n: 9, title: 'Aggregate Demand and Aggregate Supply Analysis', week: 8 },
         { n: 10, title: 'Money, Banks, and the Bank of Canada', week: 10 },
         { n: 11, title: 'Monetary Policy', week: 11 },
-        { n: 12, title: 'Fiscal Policy', week: 12 }
+        { n: 12, title: 'Fiscal Policy', week: 12 },
+        { n: 13, title: 'Inflation, Unemployment, and Bank of Canada Policy', week: 13 }
       ],
       tools: [
         {
