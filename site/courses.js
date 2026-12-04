@@ -77,7 +77,9 @@ window.HUB_SITE = {
         { n: 7, title: 'Long-Run Economic Growth: Sources and Policies', week: 6 },
         { n: 8, title: 'Aggregate Expenditure and Output in the Short Run', week: 7 },
         { n: 9, title: 'Aggregate Demand and Aggregate Supply Analysis', week: 8 },
-        { n: 10, title: 'Money, Banks, and the Bank of Canada', week: 10 }
+        { n: 10, title: 'Money, Banks, and the Bank of Canada', week: 10 },
+        { n: 11, title: 'Monetary Policy', week: 11 },
+        { n: 12, title: 'Fiscal Policy', week: 12 }
       ],
       tools: [
         {
