@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ECON 1BB3 — Graph Lab: Loanable Funds to the Phillips Curve (Ch. 6–13)</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/site/icon.svg?v=21" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/site/apple-touch-icon.png?v=21">
+<script>try{var d=document.documentElement,t=localStorage.getItem('hub:theme');if(t)d.setAttribute('data-theme',t);if(localStorage.getItem('hub:nav')==='closed')d.classList.add('nav-collapsed')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site/site.css?v=21">
+<link rel="stylesheet" href="/site/lesson.css?v=21">
+<link rel="stylesheet" href="/1BB3/graphlab/lab.css?v=1">
+</head>
+<body class="lesson graphlab theme-teal">
+<a class="skip-link" href="#main">Skip to the lab</a>
+<header class="topbar" id="topbar"></header>
+<div class="shell">
+<aside class="sidenav" id="sidenav" aria-label="Course menu"></aside>
+<main class="page" id="main">
+  <header class="lesson-hero">
+  <div class="course-tag">ECON 1BB3 &nbsp;·&nbsp; Introductory Macroeconomics</div>
+  <h1 class="lesson-title">Graph Lab: From Loanable Funds to the Phillips Curve</h1>
+  <p class="subtitle">An interactive masterclass for the final’s graphs (Ch. 6, 8, 9, 10, 11, 12, plus 13) · shift the curves, watch the numbers move, then drill until it’s automatic · progress saves on this device</p>
+  </header>
+
+  <div class="callout tip">
+    <strong>How to use this lab</strong>
+    Almost every macro question on the final is one of a few graphs. Each section below has a live graph whose numbers come from the same examples as the lesson pages (Dr. Letendre’s $2.0 trillion economy with a price level of 115, the textbook’s $3.0 trillion dynamic economy at 165). Play with it until the result is predictable, then do that section’s drill. The <a href="#gym">Graph Gym</a> mixes every chapter and keeps feeding you the skills you miss.
+  </div>
+  <div class="callout insight">
+    <strong>Where the marks are</strong>
+    Dr. Letendre’s breakdown of the 67-question final: Ch 4 · 4, Ch 5 · 4, Ch 6 · 5, Ch 7 · 3, Ch 8 · 4, <strong>Ch 9 · 14, Ch 10 · 12, Ch 11 · 9, Ch 12 · 12</strong>. Ch 9 alone is a fifth of the exam, so Section 3 is the one to master. Ch 13 is on the Week 13 schedule but not in that list.
+  </div>
+  <nav class="toc">
+    <strong>In This Lab</strong>
+    <ol>
+      <li><a href="#lf">Ch 6 · Loanable Funds and Crowding Out</a></li>
+      <li><a href="#ae">Ch 8 · The 45° Diagram and the Multiplier</a></li>
+      <li><a href="#adas">Ch 9 · AD–AS: Shocks, Short Run, Long Run</a></li>
+      <li><a href="#money">Ch 10 · Money Creation and the Quantity Theory</a></li>
+      <li><a href="#monetary">Ch 11 · The Overnight Rate and Monetary Policy</a></li>
+      <li><a href="#fiscal">Ch 12 · Fiscal Multipliers</a></li>
+      <li><a href="#phillips">Ch 13 · Phillips Curves</a></li>
+      <li><a href="#gym">Graph Gym: Mixed Drills</a></li>
+    </ol>
+  </nav>
+
+  <section id="lf">
+    <div class="section-number">Section 1 · Ch 6</div>
+    <h2>Loanable Funds and Crowding Out</h2>
+    <p>The real interest rate is set where the supply of loanable funds (national saving) meets the demand (investment). Hubbard draws a government deficit as a <strong>leftward shift of supply</strong> — the government soaks up saving — and that is the convention Dr. Letendre uses again for crowding out in Ch 12. See <a href="/1BB3/ch6">Chapter 6</a>.</p>
+    <div id="lab-lf"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — “Supply splits, Demand drags together”</strong>
+      <ul class="body-list">
+        <li><strong>Supply shifts</strong> (saving, deficits, surpluses) move the rate and the quantity in <em>opposite</em> directions.</li>
+        <li><strong>Demand shifts</strong> (investment incentives, business confidence) move them in the <em>same</em> direction.</li>
+        <li><strong>Trap:</strong> a deficit raises the rate but private investment falls by <em>less</em> than the deficit, because the higher rate also coaxes out more private saving.</li>
+      </ul>
+      Self-test: in the lab, set the deficit to $50B. By how much does private investment fall? ($25B.)
+    </div>
+    <div id="drill-c6"></div>
+  </section>
+
+  <section id="ae">
+    <div class="section-number">Section 2 · Ch 8</div>
+    <h2>The 45° Diagram and the Multiplier</h2>
+    <p>Equilibrium is where planned aggregate expenditure (AE = C + I + G + NX) equals output — where the AE line crosses the 45° line. The lab opens on the Chapter 8 page’s Problem 3: C = 200 + 0.75Y, I = 300, G = 400, NX = −100, potential $3,400B. Move the “Try an output level” slider to see the inventory signal that pushes firms back to equilibrium. See <a href="/1BB3/ch8">Chapter 8</a>.</p>
+    <div id="lab-ae"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — “Shelves full → slow down; 1 over the leak”</strong>
+      <ul class="body-list">
+        <li><strong>Output above AE:</strong> unplanned inventories pile up → firms cut output. <strong>Output below AE:</strong> shelves empty → firms raise output.</li>
+        <li><strong>Multiplier</strong> = 1 ÷ (1 − MPC) = 1 ÷ MPS. A bigger MPC means a steeper AE line and a bigger multiplier.</li>
+        <li><strong>Trap:</strong> keep the sign of NX. Autonomous spending in the default is 200 + 300 + 400 − 100 = 800, not 1,000.</li>
+      </ul>
+      Self-test: press “Close the gap with G”. By how much did G rise? ($50B = $200B gap ÷ 4.)
+    </div>
+    <div id="drill-c8"></div>
+  </section>
+
+  <section id="adas">
+    <div class="section-number">Section 3 · Ch 9</div>
+    <h2>AD–AS: Shocks, the Short Run and the Long Run</h2>
+    <p>Real GDP on the horizontal axis, the price level on the vertical. AD slopes down (wealth, interest-rate and international-trade effects), SRAS slopes up (sticky wages and input prices), LRAS is vertical at potential GDP. Pick an event, read the short-run result, then press <strong>Long run</strong> to let wages and input prices adjust. See <a href="/1BB3/ch9">Chapter 9</a>.</p>
+    <div id="lab-adas"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — FIRE-G moves AD, CREPT moves SRAS</strong>
+      <ul class="body-list">
+        <li><strong>FIRE-G</strong> (AD): Fiscal policy, Interest rates, Rate of exchange, Expectations, Growth at home vs abroad. Faster growth <em>at home</em> shifts AD <em>left</em> (imports rise).</li>
+        <li><strong>CREPT</strong> (SRAS): Capital &amp; labour, Resource-price shocks, Expected future price level, Past-price catch-up, Technology. Only C and T move LRAS too.</li>
+        <li><strong>Demand moves them together, supply splits them up</strong> — the fastest way to name a shock from data.</li>
+        <li><strong>Long run:</strong> SRAS does the clean-up. After any AD shock, real GDP returns to potential and only the price level keeps the change.</li>
+      </ul>
+      Self-test: press “Oil price spikes”, then “Long run”. Does the price level end above or below 115? (Back at 115 — the SRAS shift is undone once wages fall; with no policy, the recovery is slow.)
+    </div>
+    <p>The <strong>dynamic</strong> model adds growth: every year LRAS shifts right, SRAS shifts right by less (because people expect inflation) and AD shifts right. The lab opens on the textbook’s Figure 9.8 (A = $3.0T and 165 → B = $3.1T and 170). Try “US trade shock” for slide 37, and notice that the same graph is used for monetary policy (Ch 11) and fiscal policy (Ch 12) in the dynamic model.</p>
+    <div id="lab-dyn"></div>
+    <div class="callout warning">
+      <strong>Vocabulary Trap — “recession” and “lower prices” in the dynamic model</strong>
+      In the dynamic model a recession usually means real GDP grows more slowly than potential, not that it falls; “a lower price level” usually means lower inflation than expected, not falling prices.
+    </div>
+    <div id="drill-c9"></div>
+  </section>
+
+  <section id="money">
+    <div class="section-number">Section 4 · Ch 10</div>
+    <h2>Money Creation and the Quantity Theory</h2>
+    <p>Each bank keeps r<sub>d</sub> of a new deposit as reserves and lends the rest, which becomes a deposit at the next bank. The lab opens on the slides’ example: $2,000 at BMO with a 20% reserve ratio → $10,000 of deposits and $8,000 of new money. See <a href="/1BB3/ch10">Chapter 10</a>.</p>
+    <div id="lab-money"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — “Divide, then subtract” and “multiply levels, add growth rates”</strong>
+      <ul class="body-list">
+        <li>Total deposits = cash deposited ÷ r<sub>d</sub>. Change in the money supply = that total − the cash (it stopped being currency outside banks).</li>
+        <li>MV = PY becomes %ΔM + %ΔV = %ΔP + %ΔY. With constant velocity: inflation = money growth − real GDP growth.</li>
+        <li><strong>Trap:</strong> the quantity <em>equation</em> always holds; the quantity <em>theory</em> adds “velocity is constant”, which isn’t true in the data.</li>
+      </ul>
+      Self-test: set the deposit to $5,000 and r<sub>d</sub> to 10% (the Week 11 lecture). Change in M1+? ($45,000.)
+    </div>
+    <div id="drill-c10"></div>
+  </section>
+
+  <section id="monetary">
+    <div class="section-number">Section 5 · Ch 11</div>
+    <h2>The Overnight Rate and Monetary Policy</h2>
+    <p>The Bank of Canada sets an operating band: the <strong>Bank Rate</strong> on top (what it charges on overnight advances), the <strong>Deposit Rate</strong> (IORB) at the bottom (what it pays on settlement balances), and the <strong>policy rate</strong> — its target for the overnight rate — inside. Open-market operations move the supply of reserves to keep the overnight rate on target. Try the Oct 28 button from the Week 12 lecture, then flip to the old symmetric system with scarce reserves and shift reserve demand to see why the floor system is easier to run. See <a href="/1BB3/ch11">Chapter 11</a>.</p>
+    <div id="lab-band"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — “Borrow at the top, Deposit at the bottom; Buy → Below”</strong>
+      <ul class="body-list">
+        <li>Current system: Deposit Rate = target − 0.05; Bank Rate = Deposit Rate + 0.30. Old symmetric system: target ± 0.25.</li>
+        <li>Overnight rate above target → <strong>buy</strong> T-bills (reserves up, rate down). Below target → <strong>sell</strong>.</li>
+      </ul>
+      Self-test: policy rate 2.50%. Deposit Rate and Bank Rate? (2.45% and 2.75%.)
+    </div>
+    <p>Then use the AD–AS graph the way slides 30–33 do: the Bank aims at a price level of 115 with potential GDP of $2.0 trillion. Hit each shock with each response.</p>
+    <div id="lab-mpol"></div>
+    <div class="callout warning">
+      <strong>Exam Trap — supply shocks create a trade-off; demand shocks don’t</strong>
+      After a demand shock, one move of the policy rate restores both output and the price level. After an oil shock, hitting the price target deepens the recession and restoring output pushes prices further up. Monetary policy shifts AD; it never shifts LRAS.
+    </div>
+    <div id="drill-c11"></div>
+  </section>
+
+  <section id="fiscal">
+    <div class="section-number">Section 6 · Ch 12</div>
+    <h2>Fiscal Multipliers</h2>
+    <p>A change in G (or taxes) starts a chain of spending rounds; each round passes on MPC(1 − t) − MPI of the last. The lab opens on the appendix’s MPC = 0.8 (multiplier 5). Add a tax rate and imports to watch the multiplier shrink to 2.78 and 2.17, try a balanced-budget change, and dial in crowding out. For the interest-rate side of crowding out, go back to the <a href="#lf">loanable-funds lab</a>. See <a href="/1BB3/ch12">Chapter 12</a>.</p>
+    <div id="lab-fiscal"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — “Every leak shrinks the multiplier: saving, taxes, imports”</strong>
+      <ul class="body-list">
+        <li>kG = 1 ÷ (1 − [MPC(1 − t) − MPI]); lump-sum tax multiplier = −MPC × kG; balanced budget = 1 (with fixed taxes and no imports).</li>
+        <li><strong>Spend it all vs save some:</strong> a tax cut is partly saved, so |tax multiplier| &lt; G multiplier.</li>
+        <li><strong>Trap:</strong> these are constant-price numbers. An upward-sloping SRAS (and crowding out) makes the real-GDP effect smaller.</li>
+      </ul>
+      Self-test: MPC 0.75, ΔG = +20, ΔT = +20. ΔY? (+$20B.)
+    </div>
+    <div id="drill-c12"></div>
+  </section>
+
+  <section id="phillips">
+    <div class="section-number">Section 7 · Ch 13</div>
+    <h2>Phillips Curves</h2>
+    <p>The short-run Phillips curve is the AD–AS story told with unemployment and inflation; it crosses the vertical long-run curve at the expected inflation rate. The lab opens on the textbook’s late 1960s: expected inflation 1.5%, unemployment pushed to 3.5% with 4.5% inflation. Press “Expectations catch up”. See <a href="/1BB3/ch13">Chapter 13</a>.</p>
+    <div id="lab-pc"></div>
+    <div class="callout tip">
+      <strong>Memory Aid — “Expectations elevate the curve; vertical twins”</strong>
+      <ul class="body-list">
+        <li>Changes in AD move you <em>along</em> the SRPC; changes in expected inflation <em>shift</em> it.</li>
+        <li>LRAS vertical at potential GDP ⇔ LRPC vertical at the natural rate.</li>
+      </ul>
+      Self-test: once expectations reach 4.5% and unemployment is back at 5%, what inflation would it take to hold unemployment at 3.5%? (7.5%.)
+    </div>
+    <div id="drill-c13"></div>
+  </section>
+
+  <section id="gym">
+    <div class="section-number">Graph Gym</div>
+    <h2>Graph Gym: Mixed Drills</h2>
+    <p>Questions are drawn at random from every chapter (filter with the chips). Skills you miss come up more often. Your scores save on this device, so come back before the final and look for the short bars.</p>
+    <div id="drill-gym"></div>
+    <p class="footer-note">Every graph and drill answer is computed from one set of model equations whose defaults reproduce the lesson pages’ examples (Dr. Letendre’s slides and the 5th Canadian edition of Hubbard, O’Brien, Serletis &amp; Childs). Curves are linear for clarity, so in-between numbers are illustrative.</p>
+  </section>
+
+</main>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<script src="/1BB3/graphlab/core.js?v=1"></script>
+<script src="/1BB3/graphlab/models.js?v=1"></script>
+<script src="/1BB3/graphlab/macro.js?v=1"></script>
+<script src="/1BB3/graphlab/drills.js?v=1"></script>
+<script>
+(function () {
+  var L = GL.labs, $ = function (id) { return document.getElementById(id); };
+  [['lab-lf', L.lf], ['lab-ae', L.ae], ['lab-adas', L.adas], ['lab-dyn', L.dyn], ['lab-money', L.money], ['lab-band', L.band], ['lab-mpol', L.mpol], ['lab-fiscal', L.fiscal], ['lab-pc', L.pc]]
+    .forEach(function (m) { try { m[1]($(m[0])); } catch (e) { console.error('Graph Lab: ' + m[0], e); } });
+  [['drill-c6', 'c6', 'Drill · Ch 6'], ['drill-c8', 'c8', 'Drill · Ch 8'], ['drill-c9', 'c9', 'Drill · Ch 9'], ['drill-c10', 'c10', 'Drill · Ch 10'], ['drill-c11', 'c11', 'Drill · Ch 11'], ['drill-c12', 'c12', 'Drill · Ch 12'], ['drill-c13', 'c13', 'Drill · Ch 13']]
+    .forEach(function (d) { try { GL.Drill($(d[0]), { title: d[2], units: [d[1]] }); } catch (e) { console.error('Graph Lab drill', e); } });
+  GL.Drill($('drill-gym'), { title: 'Graph Gym', chips: true, mastery: true });
+})();
+</script>
+<script src="/site/courses.js?v=21"></script>
+<script src="/site/site.js?v=21"></script>
+</body>
+</html>

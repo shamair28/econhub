@@ -84,6 +84,21 @@ window.HUB_SITE = {
       ],
       tools: [
         {
+          href: '/1BB3/graphs', icon: '↗', kind: 'Graph lab',
+          title: 'Graph Lab: Loanable Funds to the Phillips Curve',
+          short: 'Graph Lab',
+          desc: 'Ch. 6, 8–13 · live labs for loanable funds, the 45° diagram, AD–AS shocks and the dynamic model, money creation, the Bank of Canada’s operating band, monetary policy vs shocks, fiscal multipliers and Phillips curves · randomized drills with worked answers',
+          chapters: {
+            6: [['#lf', 'Ch 6 · Loanable funds']],
+            8: [['#ae', 'Ch 8 · 45° diagram & multiplier']],
+            9: [['#adas', 'Ch 9 · AD–AS shocks & dynamic model']],
+            10: [['#money', 'Ch 10 · Money creation & quantity theory']],
+            11: [['#monetary', 'Ch 11 · Operating band & policy vs shocks']],
+            12: [['#fiscal', 'Ch 12 · Multipliers & crowding out']],
+            13: [['#phillips', 'Ch 13 · Phillips curves']]
+          }
+        },
+        {
           href: '/1BB3/test1', icon: '✎', kind: 'Practice test',
           title: 'Term Test 1 Practice',
           desc: 'Chapters 1–3 · Practice Test #1 + lecture-slide questions · graph-drawing drills · timed exam mode',
