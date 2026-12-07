@@ -17,7 +17,7 @@
     const f = GL.firm(rint(7, 14) * 100, pick([0.9, 1, 1.1]));
     const curves = shuffle([['MC', f.MC, 0], ['ATC', f.ATC, f.FC / 125], ['AVC', f.AVC, 0], ['AFC', f.AFC, f.FC / 125]]);
     const letters = ['A', 'B', 'C', 'D'];
-    const labX = { MC: 86, ATC: 104, AVC: 100, AFC: 30 };
+    const labX = { MC: 86, ATC: 104, AVC: 100, AFC: 106 };
     const names = ['MC', 'ATC', 'AVC', 'AFC'];
     return {
       kind: 'select', prompt: 'These are a firm’s four short-run per-unit cost curves, all drawn in the same colour. Which is which?',
@@ -115,7 +115,11 @@
     p.fn(f.ATC, { cls: 'c-atc', from: 8, label: 'ATC', labelX: 104 }); p.fn(f.AVC, { cls: 'c-avc', label: 'AVC', labelX: 104, lab: { dy: 16 } });
     p.fn(f.MC, { cls: 'c-mc', label: 'MC' });
     if (P != null) { p.seg(0, P, 110, P, { cls: 'c-p' }); p.text(2, P, 'P = MR = ' + money(P, 0), { cls: 'gl-clab c-p', dy: -7 }); }
-    if (o.marks) { p.ymark(f.minAVC, 'min AVC ' + money(f.minAVC, 0), 'c-avc'); p.ymark(f.minATC, 'min ATC ' + money(f.minATC, 0), 'c-atc'); }
+    if (o.marks) {   /* dot each minimum and run a dashed level line from it to the $ axis, so the label points at something */
+      p.dot(f.qAVC, f.minAVC, { cls: 'c-avc', r: 4 }); p.guide(f.qAVC, f.minAVC, { v: false });
+      p.dot(f.qATC, f.minATC, { cls: 'c-atc', r: 4 }); p.guide(f.qATC, f.minATC, { v: false });
+      p.ymark(f.minAVC, 'min AVC ' + money(f.minAVC, 0), 'c-avc'); p.ymark(f.minATC, 'min ATC ' + money(f.minATC, 0), 'c-atc');
+    }
     return p;
   };
   add({ id: 'u8-decide', unit: 'u8', skill: 'shutdown', label: 'Party / Patience / Pack up', make() {

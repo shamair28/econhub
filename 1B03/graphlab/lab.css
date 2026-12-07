@@ -45,6 +45,7 @@ body.graphlab .page { max-width: 1120px; }
 .gl-tick text, .gl-tick { fill: var(--muted); font: 500 13.5px var(--font); }
 .gl-mark text { fill: var(--text); font: 700 13.5px var(--font); }
 .gl-mark line { stroke: var(--text-2); stroke-width: 1.4; }
+.gl-mark text.gl-in { stroke: var(--surface) !important; stroke-width: 4px; paint-order: stroke; stroke-linejoin: round; }
 .gl-axlab { fill: var(--text-2); font: 650 14px var(--font); }
 .gl-curve { fill: none; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
 .gl-curve.thin { stroke-width: 1.8; }

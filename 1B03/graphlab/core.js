@@ -133,6 +133,8 @@
       this.marks = { x: [], y: [] };
       this.renderTicks();
     }
+    /* ticks + marks. Marks (named values like "q* = 80") win: a tick number that would collide with a mark
+       is dropped, colliding marks are stacked, and a y-mark too wide for the margin moves inside the plot. */
     renderTicks() {
       const g = this.gTicks; g.textContent = '';
       const near = (arr, px, sc) => arr.some(m => Math.abs(sc(m) - px) < 20);
@@ -140,35 +142,158 @@
         this.ticks.y.forEach(v => { if (v > this.o.y[0]) g.append(sv('line', { class: 'gl-gridl', x1: this.m.l, x2: this.m.l + this.W, y1: this.sy(v), y2: this.sy(v) })); });
       }
       const fx = this.o.xfmt || (v => fmt(v, 2)), fy = this.o.yfmt || (v => fmt(v, 2));
-      this.ticks.x.forEach(v => {
-        if (near(this.marks.x.map(m => m.v), this.sx(v), x => this.sx(x))) return;
-        const t = sv('text', { class: 'gl-tick', x: this.sx(v), y: this.o.h - this.m.b + 16, 'text-anchor': 'middle' }); t.textContent = fx(v); g.append(t);
-      });
-      this.ticks.y.forEach(v => {
-        if (near(this.marks.y.map(m => m.v), this.sy(v), y => this.sy(y))) return;
-        const t = sv('text', { class: 'gl-tick', x: this.m.l - 7, y: this.sy(v) + 4, 'text-anchor': 'end' }); t.textContent = fy(v); g.append(t);
-      });
-      this.marks.x.forEach(m => {
+      const bb = t => { try { const b = t.getBBox(); return b.width ? { x: b.x, y: b.y, width: b.width, height: b.height } : null; } catch (e) { return null; } };
+      const hit = (a, b, pad = 3) => a && b && a.x < b.x + b.width + pad && b.x < a.x + a.width + pad && a.y < b.y + b.height + pad && b.y < a.y + a.height + pad;
+      const boxes = [];
+      const xl = this.gAxes.querySelector('text.gl-axlab'); if (xl) { const b = bb(xl); if (b) boxes.push(b); }
+      [...this.marks.x].sort((p, q) => p.v - q.v).forEach(m => {
         const gg = sv('g', { class: 'gl-mark' });
         gg.append(sv('line', { x1: this.sx(m.v), x2: this.sx(m.v), y1: this.sy(this.o.y[0]), y2: this.sy(this.o.y[0]) + 5 }));
         const t = sv('text', { x: this.sx(m.v), y: this.o.h - this.m.b + 17, 'text-anchor': 'middle' }); t.textContent = m.label; gg.append(t);
         if (m.cls) t.setAttribute('class', m.cls);
         g.append(gg);
+        let b = bb(t);
+        if (b && b.x < 2) { t.setAttribute('x', +t.getAttribute('x') + 2 - b.x); b = bb(t); }
+        if (b && b.x + b.width > this.o.w - 2) { t.setAttribute('x', +t.getAttribute('x') - (b.x + b.width - this.o.w + 2)); b = bb(t); }
+        if (b && boxes.some(o => hit(b, o))) { t.setAttribute('y', +t.getAttribute('y') + 14); b = bb(t); }
+        /* still colliding (or off the bottom): slide sideways past the box in the way */
+        for (let k = 0; b && k < 3 && (boxes.some(o => hit(b, o)) || b.y + b.height > this.o.h - 1); k++) {
+          if (b.y + b.height > this.o.h - 1) { t.setAttribute('y', +t.getAttribute('y') - 14); b = bb(t); continue; }
+          const o = boxes.find(o => hit(b, o)); t.setAttribute('x', +t.getAttribute('x') + (o.x + o.width + 5 - b.x)); b = bb(t);
+        }
+        if (b) boxes.push(b);
       });
-      this.marks.y.forEach(m => {
+      const ymarks = [...this.marks.y].sort((p, q) => q.v - p.v);
+      const yBoxes = [];
+      ymarks.forEach(m => {
         const gg = sv('g', { class: 'gl-mark' });
         gg.append(sv('line', { x1: this.m.l - 5, x2: this.m.l, y1: this.sy(m.v), y2: this.sy(m.v) }));
         const t = sv('text', { x: this.m.l - 8, y: this.sy(m.v) + 4, 'text-anchor': 'end' }); t.textContent = m.label; gg.append(t);
         if (m.cls) t.setAttribute('class', m.cls);
         g.append(gg);
+        let b = bb(t);
+        if (b && b.x < 2) {           /* too wide for the left margin: sit just inside the plot, above the line */
+          t.setAttribute('text-anchor', 'start'); t.setAttribute('x', this.m.l + 6); t.setAttribute('y', this.sy(m.v) - 5);
+          t.classList.add('gl-in'); b = bb(t); this._queueTidy();
+        }
+        for (let k = 0; b && k < 3 && boxes.some(o => hit(b, o, 1)); k++) {
+          const o = boxes.find(o => hit(b, o, 1)); const up = b.y + b.height / 2 < o.y + o.height / 2;
+          const dy = up ? (b.y + b.height + 1 - o.y) : (o.y + o.height + 1 - b.y);
+          t.setAttribute('y', +t.getAttribute('y') + (up ? -dy : dy)); b = bb(t);
+        }
+        if (b) { yBoxes.push(b); boxes.push(b); }
+      });
+      /* the rotated y-axis title: slide it along the axis to a gap between wide y marks */
+      const yl = [...this.gAxes.querySelectorAll('text.gl-axlab')].find(t => t.getAttribute('transform'));
+      if (yl) {
+        const c0 = this.m.t + this.H / 2, lb = bb(yl), half = lb ? lb.width / 2 + 3 : 8;
+        const busy = yBoxes.filter(b => b.x < 24).map(b => [b.y, b.y + b.height]);
+        const free = c => c - half >= this.m.t && c + half <= this.m.t + this.H && !busy.some(([a, z]) => c + half > a && c - half < z);
+        let c = c0;
+        if (!free(c0)) for (let d = 4; d < this.H; d += 4) { if (free(c0 - d)) { c = c0 - d; break; } if (free(c0 + d)) { c = c0 + d; break; } }
+        yl.setAttribute('y', c); yl.setAttribute('transform', `rotate(-90 14 ${c})`);
+      }
+      this.ticks.x.forEach(v => {
+        if (!boxes.length && near(this.marks.x.map(m => m.v), this.sx(v), x => this.sx(x))) return;
+        const t = sv('text', { class: 'gl-tick', x: this.sx(v), y: this.o.h - this.m.b + 16, 'text-anchor': 'middle' }); t.textContent = fx(v); g.append(t);
+        const b = bb(t); if (b ? boxes.some(o => hit(b, o)) : near(this.marks.x.map(m => m.v), this.sx(v), x => this.sx(x))) t.remove();
+      });
+      this.ticks.y.forEach(v => {
+        const t = sv('text', { class: 'gl-tick', x: this.m.l - 7, y: this.sy(v) + 4, 'text-anchor': 'end' }); t.textContent = fy(v); g.append(t);
+        const b = bb(t); if (b ? boxes.some(o => hit(b, o, 1)) : near(this.marks.y.map(m => m.v), this.sy(v), y => this.sy(y))) t.remove();
       });
     }
     /* wipe everything drawn since the axes */
     clear() {
       [this.gFill, this.gGuide, this.gCurve, this.gMark, this.gLab, this.gTop].forEach(g => g.textContent = '');
-      this.marks = { x: [], y: [] }; this.labelBoxes = [];
+      this.marks = { x: [], y: [] }; this._labels = [];
       this.renderTicks();
       return this;
+    }
+    /* After a drawing pass: put each curve label at the spot along its own curve with the most clearance from
+       every other curve and text (so it can't be mistaken for a neighbour), then nudge free notes that collide. */
+    tidy() {
+      const svg = this.svg; if (!svg.isConnected) return;
+      const W = this.o.w, H = this.o.h, floor = H - this.m.b + 2;
+      const curves = [...svg.querySelectorAll('path.gl-curve')].filter(c => c.getAttribute('d'));
+      const pts = new Map();
+      curves.forEach(c => { const a = []; let L = 0; try { L = c.getTotalLength(); } catch (e) { } if (L > 0) for (let i = 0; i <= 120; i++) { const q = c.getPointAtLength(L * i / 120); a.push(q.x, q.y); } pts.set(c, a); });
+      const boxOf = t => { let b; try { b = t.getBBox(); } catch (e) { return null; } if (!b.width) return null; return { x: b.x + (+t.dataset.tx || 0), y: b.y + (+t.dataset.ty || 0), w: b.width, h: b.height }; };
+      const move = (t, dx, dy) => { t.dataset.tx = (+t.dataset.tx || 0) + dx; t.dataset.ty = (+t.dataset.ty || 0) + dy; t.setAttribute('transform', `translate(${t.dataset.tx},${t.dataset.ty})`); };
+      const gapPt = (b, x, y) => Math.hypot(Math.max(b.x - x, 0, x - b.x - b.w), Math.max(b.y - y, 0, y - b.y - b.h));
+      const gapBox = (a, b) => Math.hypot(Math.max(a.x - b.x - b.w, 0, b.x - a.x - a.w), Math.max(a.y - b.y - b.h, 0, b.y - a.y - a.h));
+      const allTexts = () => [...svg.querySelectorAll('text')].filter(t => t.textContent.trim() && !t.classList.contains('gl-axlab'));
+      const inside = b => b.x >= 2 && b.y >= 2 && b.x + b.w <= W - 2 && b.y + b.h <= floor;
+      this._labels = (this._labels || []).filter(L => L.t.isConnected);
+      for (const L of this._labels) {
+        const t = L.t;
+        if (t.dataset.tx || t.dataset.ty) { t.dataset.tx = 0; t.dataset.ty = 0; t.removeAttribute('transform'); }   /* re-place from scratch */
+        const b0 = boxOf(t); if (!b0) continue;
+        const others = []; pts.forEach((a, c) => { if (c !== L.path) others.push(a); });
+        const mine = pts.get(L.path) || [];
+        const obstacles = allTexts().filter(x => x !== t).map(boxOf).filter(Boolean);
+        const prefX = this.sx(L.pref);
+        let best = null;
+        for (let i = 0; i <= 120; i++) {
+          const x = L.a + (L.b - L.a) * i / 120, y = L.f(x);
+          if (!isFinite(y)) continue;
+          const px = this.sx(x), py = this.sy(y);
+          if (py < this.m.t - 1 || py > H - this.m.b + 1) continue;
+          for (const [ox, oy] of [[6, -6 - b0.h], [-6 - b0.w, -6 - b0.h], [6, 5], [-6 - b0.w, 5], [8, -b0.h / 2], [-8 - b0.w, -b0.h / 2]]) {
+            const bx = { x: px + ox, y: py + oy, w: b0.w, h: b0.h };
+            if (!inside(bx)) continue;
+            let own = 99;                 /* its own curve must not run through it */
+            for (let k = 0; k < mine.length; k += 2) { const d = gapPt(bx, mine[k], mine[k + 1]); if (d < own) own = d; }
+            if (own < 2) continue;
+            let clear = 30;
+            for (const a of others) for (let k = 0; k < a.length; k += 2) { const d = gapPt(bx, a[k], a[k + 1]); if (d < clear) clear = d; }
+            for (const o of obstacles) { const d = gapBox(bx, o); if (d < clear) clear = d; }
+            /* must read as closer to its own curve than to any neighbour */
+            const score = Math.min(clear, 20) - (clear < own + 6 ? 8 : 0) - 0.012 * Math.abs(px - prefX) - (oy > 0 ? 0.3 : 0);
+            if (!best || score > best.score) best = { score, bx };
+          }
+        }
+        if (best) move(t, best.bx.x - b0.x, best.bx.y - b0.y);
+        else {                        /* no clean spot: at least keep it on the drawing */
+          let dx = 0, dy = 0;
+          if (b0.x + b0.w > W - 2) dx = W - 2 - b0.w - b0.x; if (b0.x + dx < 2) dx = 2 - b0.x;
+          if (b0.y < 2) dy = 2 - b0.y; if (b0.y + b0.h > floor) dy = floor - b0.h - b0.y;
+          if (dx || dy) move(t, dx, dy);
+        }
+      }
+      /* free notes: shift off other text and back onto the drawing */
+      const texts = allTexts().filter(t => (!t.closest('.gl-mark') || t.classList.contains('gl-in')) && !t.classList.contains('gl-tick'));
+      texts.filter(t => t.classList.contains('gl-note') || t.classList.contains('gl-in') || (t.classList.contains('gl-clab') && !t.dataset.placed)).forEach(t => {
+        const b = boxOf(t); if (!b) return;
+        const others = allTexts().filter(x => x !== t).map(boxOf).filter(Boolean);
+        const isIn = t.classList.contains('gl-in');
+        const crosses = bx => { for (const a of pts.values()) for (let k = 0; k < a.length; k += 2) if (gapPt(bx, a[k], a[k + 1]) < 1) return true; return false; };
+        const bad = bx => !inside(bx) || others.some(o => gapBox(bx, o) < 1.5) || (isIn && crosses(bx));
+        if (!bad(b)) return;
+        if (isIn) {                   /* a y-value label inside the plot: slide it along its own guide level */
+          for (let dx = 0; b.x + dx + b.w <= W - 2 && dx <= (W - this.m.l - this.m.r) * 0.4; dx += 8) for (const dy of [0, b.h + 7]) {
+            const bx = { x: b.x + dx, y: b.y + dy, w: b.w, h: b.h };
+            if (!bad(bx)) { move(t, dx, dy); return; }
+          }
+          return;                     /* none clean: stay put (the halo keeps it legible) */
+        }
+        for (const [dx, dy] of [[0, -15], [0, 15], [0, -30], [0, 30], [-24, 0], [24, 0], [-24, -15], [24, -15], [-48, 0], [48, 0]]) {
+          let bx = { x: b.x + dx, y: b.y + dy, w: b.w, h: b.h };
+          if (bx.x + bx.w > W - 2) bx.x = W - 2 - bx.w;
+          if (bx.x < 2) bx.x = 2;
+          if (bx.y < 2) bx.y = 2;
+          if (!bad(bx)) { move(t, bx.x - b.x, bx.y - b.y); return; }
+        }
+        /* nothing clean: at least keep it on the drawing */
+        let dx = 0, dy = 0;
+        if (b.x + b.w > W - 2) dx = W - 2 - b.w - b.x; if (b.x + dx < 2) dx = 2 - b.x;
+        if (b.y < 2) dy = 2 - b.y;
+        if (dx || dy) move(t, dx, dy);
+      });
+    }
+    _queueTidy() {
+      if (this._tq) return; this._tq = true;
+      queueMicrotask(() => { this._tq = false; this.tidy(); });
     }
     /* axis value labels in place of ticks (call after clear) */
     xmark(v, label, cls) { if (isFinite(v) && v >= this.o.x[0] && v <= this.o.x[1]) { this.marks.x.push({ v, label: label ?? fmt(v), cls }); this.renderTicks(); } return this; }
@@ -190,10 +315,10 @@
       if (b <= a) return null;
       const p = sv('path', { class: `gl-curve ${o.cls || ''}`, d: this.pathFor(f, a, b, o.n) });
       (o.top ? this.gTop : this.gCurve).append(p);
-      if (o.label) this.curveLabel(f, a, b, o);
+      if (o.label) this.curveLabel(f, a, b, o, p);
       return p;
     }
-    curveLabel(f, a, b, o) {
+    curveLabel(f, a, b, o, path) {
       let x = o.labelX;
       if (x == null) {
         /* the right-most point still inside the box */
@@ -207,7 +332,9 @@
       }
       const y = f(x);
       const L = o.lab || {};
-      this.text(x, y, o.label, { cls: 'gl-clab ' + (o.cls || '').split(' ').filter(c => c.startsWith('c-')).join(' '), dx: L.dx ?? 6, dy: L.dy ?? -7, anchor: L.anchor || 'start' });
+      const t = this.text(x, y, o.label, { cls: 'gl-clab ' + (o.cls || '').split(' ').filter(c => c.startsWith('c-')).join(' '), dx: L.dx ?? 6, dy: L.dy ?? -7, anchor: L.anchor || 'start' });
+      /* final position is chosen in tidy(), once every curve on the plot exists */
+      if (path && o.place !== false) { t.dataset.placed = '1'; (this._labels = this._labels || []).push({ t, f, a, b, pref: x, path }); this._queueTidy(); }
     }
     /* polyline through data points */
     line(pts, o = {}) {
@@ -215,6 +342,7 @@
       const p = sv('path', { class: `gl-curve ${o.cls || ''}`, d });
       (o.top ? this.gTop : o.guide ? this.gGuide : this.gCurve).append(p);
       if (o.arrow) p.setAttribute('marker-end', `url(#${this.id}a)`);
+      if (this._labels && this._labels.length) this._queueTidy();   /* a new line may cross a placed label */
       return p;
     }
     seg(x1, y1, x2, y2, o = {}) { return this.line([[x1, y1], [x2, y2]], o); }
@@ -253,6 +381,7 @@
         const ts = sv('tspan', { x: this.sx(x) + (o.dx || 0), dy: i ? '1.2em' : 0 }); ts.textContent = line; t.append(ts);
       });
       (o.layer || this.gLab).append(t);
+      this._queueTidy();
       return t;
     }
     /* vertical/horizontal bracket with a label (markups, excess capacity) */

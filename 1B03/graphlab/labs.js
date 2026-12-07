@@ -490,7 +490,9 @@
       const base = (() => { const save = pol; pol = 'none'; const r = solve(m); pol = save; return r; })();
       const r = solve(m);
       const xmax = Math.min(m.a / m.b * 1.02, Math.max(m.qC * 1.4, m.a / (2 * m.b) * 1.12, 10));
-      p.setRange([0, xmax], [0, m.a * 1.1]);
+      /* tall enough that a loss box (ATC above demand at q*) is never cut off by the top edge */
+      const atcTop = r.q > 0 && isFinite(r.atc) ? r.atc + (r.fee ? r.fee / r.q : 0) : 0;
+      p.setRange([0, xmax], [0, Math.min(m.a * 3, Math.max(m.a * 1.1, atcTop * 1.08))]);
       p.clear();
       const q = r.q, P = r.P;
       /* areas first */
