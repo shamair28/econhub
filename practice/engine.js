@@ -441,7 +441,8 @@
     // first group whose tags it carries. A fixed-size draw takes from each group in proportion to n
     // (largest remainder), then tops up from whatever is left if a group runs short.
     get blueprint() { const b = this.cfg.exam && this.cfg.exam.blueprint; return Array.isArray(b) && b.length ? b : null; }
-    blueprintGroup(q) { const b = this.blueprint; if (!b) return null; const i = b.findIndex(g => (g.tags || []).some(t => q.tags.includes(t))); return i < 0 ? null : i; }
+    /* a group may also list `units: [n, …]` — then any question of those units belongs to it */
+    blueprintGroup(q) { const b = this.blueprint; if (!b) return null; const i = b.findIndex(g => (g.tags || []).some(t => q.tags.includes(t)) || (g.units || []).includes(q.unit)); return i < 0 ? null : i; }
 
     blueprintCounts(count) {   // questions per group for a draw of `count` (largest remainder)
       const bp = this.blueprint, total = bp.reduce((s, g) => s + g.n, 0);

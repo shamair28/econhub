@@ -1,0 +1,287 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-text-ch15",
+ "course": "ECON 1B03",
+ "title": "Textbook · Ch 15 Public Choice & Taxes",
+ "description": "Chapter 15 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 12 assigned textbook question, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key).",
+ "defaultSource": {
+  "label": "Textbook Homework",
+  "kind": "textbook",
+  "note": "Week 12 homework (Hubbard Ch 15). No official answer key; answers worked out from the textbook."
+ },
+ "defaultUnit": 12,
+ "groups": {
+  "ch15-2.7": {
+   "ref": "Ch 15 · Problem 2.7",
+   "title": "Is a lottery a regressive tax?"
+  }
+ },
+ "scenarios": {
+  "ch15-p1.5": {
+   "title": "Problem 1.5 — three voters, three policies",
+   "body": "Three voters rank three policies:",
+   "table": {
+    "caption": "Rankings",
+    "headers": [
+     "Policy",
+     "Peetisha",
+     "Kai",
+     "Katia"
+    ],
+    "rows": [
+     [
+      "Cancer research",
+      "First",
+      "Second",
+      "Third"
+     ],
+     [
+      "Mass transit",
+      "Second",
+      "First",
+      "First"
+     ],
+     [
+      "Climate change",
+      "Third",
+      "Third",
+      "Second"
+     ]
+    ]
+   }
+  },
+  "ch15-p2.7": {
+   "title": "Problem 2.7 — lotteries",
+   "body": "Provincial governments use lotteries to raise revenue. Think of a lottery as a kind of tax."
+  }
+ },
+ "questions": [
+  {
+   "id": "ch15-r1.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Rent seeking",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Review Q 1.3"
+   },
+   "prompt": "What is rent seeking, and how is it related to regulatory capture?",
+   "explanation": "**Rent seeking**: individuals and firms using government action to make themselves better off at the expense of others (lobbying for subsidies, tariffs, licences). **Regulatory capture** happens when such pressure succeeds so well that a regulator ends up serving the interests of the **firms it regulates** rather than the public.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seeking higher rents from tenants; capture is when landlords control housing policy"
+    },
+    {
+     "id": "b",
+     "text": "Seeking to use government to gain at others’ expense; capture is when it makes a regulator serve the industry"
+    },
+    {
+     "id": "c",
+     "text": "Seeking the highest return on investments; capture is when firms buy their regulators’ shares"
+    },
+    {
+     "id": "d",
+     "text": "Seeking to win elections by promising lower taxes; capture is when voters control regulators"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch15-r2.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Progressive vs regressive",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 15 · Review Q 2.1"
+   },
+   "prompt": "What are progressive and regressive tax systems?",
+   "explanation": "A **progressive** tax takes a **larger percentage** of income as income rises (Canada’s income tax brackets). A **regressive** tax takes a larger percentage of income from **lower-income** people (sales taxes, in effect). A tax taking the same share from everyone is proportional.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Progressive: higher incomes pay a larger share in tax. Regressive: lower incomes pay a larger share"
+    },
+    {
+     "id": "b",
+     "text": "Progressive: everyone pays the same share. Regressive: higher incomes pay a larger share"
+    },
+    {
+     "id": "c",
+     "text": "Progressive: the tax rate falls as income rises. Regressive: the tax rate rises with income"
+    },
+    {
+     "id": "d",
+     "text": "Progressive: taxes rise every year. Regressive: taxes fall every year"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch15-r2.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Marginal vs average rate",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Review Q 2.2"
+   },
+   "prompt": "What is the difference between marginal and average tax rates, and which matters more for behaviour?",
+   "explanation": "The **marginal** rate is the fraction of each **additional** dollar paid in tax; the **average** rate is total tax divided by total income. Decisions like working an extra hour or saving another dollar depend on what you keep from the *extra* dollar, so the **marginal** rate matters more for behaviour.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Marginal: total tax ÷ income; average: the rate on the last dollar. The average rate matters more"
+    },
+    {
+     "id": "b",
+     "text": "Marginal: the rate on the last dollar; average: total tax ÷ income. The marginal rate matters more"
+    },
+    {
+     "id": "c",
+     "text": "Marginal: the rate on the first dollar; average: the top bracket rate. They matter equally"
+    },
+    {
+     "id": "d",
+     "text": "Marginal: the rate on the last dollar; average: total tax ÷ income. The average rate matters more"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch15-p1.5",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Voting paradox?",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Problem 1.5"
+   },
+   "prompt": "Will these preferences lead to a voting paradox?",
+   "explanation": "Transit vs cancer research: Kai and Katia prefer transit (2–1). Transit vs climate change: all three prefer transit (3–0). Cancer research vs climate change: Peetisha and Kai prefer cancer research (2–1). **Mass transit wins every pairwise vote**, so there is no cycle and **no voting paradox**. (Two voters even share a first choice.)",
+   "scenario": "ch15-p1.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes: each policy wins one pairwise vote, so the votes go in a circle"
+    },
+    {
+     "id": "b",
+     "text": "Yes: each voter ranks a different policy first"
+    },
+    {
+     "id": "c",
+     "text": "No: cancer research beats both other policies in a two-way vote"
+    },
+    {
+     "id": "d",
+     "text": "No: mass transit beats each of the other policies in a two-way vote"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch15-p2.7a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Lottery as a tax",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Problem 2.7"
+   },
+   "prompt": "Is a lottery likely to be progressive or regressive?",
+   "explanation": "What matters is the share of **income**, not the number of tickets. Studies typically find lower-income households spend a **larger fraction of their income** on lottery tickets, so as a tax a lottery is likely **regressive**.",
+   "scenario": "ch15-p2.7",
+   "group": "ch15-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Progressive, because richer people can afford to buy more lottery tickets"
+    },
+    {
+     "id": "b",
+     "text": "Regressive, if lower-income people spend a larger share of income on tickets"
+    },
+    {
+     "id": "c",
+     "text": "Neutral, because every lottery ticket costs exactly the same amount for everyone"
+    },
+    {
+     "id": "d",
+     "text": "Progressive, because winnings are paid mostly to lower-income people"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch15-p2.7b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Data needed",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 15 · Problem 2.7"
+   },
+   "prompt": "What data would you need to tell whether a lottery’s burden is progressive or regressive?",
+   "explanation": "Progressivity compares the burden **relative to income** across income groups. You need how much households at each **income level** spend on lottery tickets, as a **share of their income**.",
+   "scenario": "ch15-p2.7",
+   "group": "ch15-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lottery spending as a share of income, for households at each income level"
+    },
+    {
+     "id": "b",
+     "text": "The total revenue the province raises from the lottery in each year"
+    },
+    {
+     "id": "c",
+     "text": "The number of lottery tickets sold in each province every year"
+    },
+    {
+     "id": "d",
+     "text": "The average size of the jackpot compared with the ticket price"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  }
+ ]
+}

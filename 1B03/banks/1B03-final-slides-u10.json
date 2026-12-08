@@ -1,0 +1,897 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-slides-u10",
+ "course": "ECON 1B03",
+ "title": "Unit 10 Lecture Slides",
+ "description": "Oligopoly (Hubbard Ch. 12) — questions written from Dr. Mang’s Unit 10 slides (Lessons 10.1–10.4) and the in-class lecture deck (concentration ratios, HHI). Games use his Advertising Game and Front Page Game payoffs.",
+ "defaultSource": {
+  "label": "Unit 10 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 10,
+ "scenarios": {
+  "u10-adv": {
+   "title": "Dr. Mang’s Advertising Game",
+   "body": "Two duopolists each choose a **Low** or **High** advertising budget. Profits in $ millions (Firm A, Firm B):",
+   "table": {
+    "caption": "Advertising Game payoffs (A, B), $ millions",
+    "headers": [
+     "",
+     "B: Low budget",
+     "B: High budget"
+    ],
+    "rows": [
+     [
+      "A: Low budget",
+      "A $10m, B $10m",
+      "A $5m, B $12m"
+     ],
+     [
+      "A: High budget",
+      "A $12m, B $5m",
+      "A $7m, B $7m"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "u10-front": {
+   "title": "Dr. Mang’s Front Page Game",
+   "body": "Two local newspapers each choose a **Politics** or **Business** front-page story. More readers prefer politics. Readers in thousands (A, B):",
+   "table": {
+    "caption": "Front Page Game payoffs (A, B), thousands of readers",
+    "headers": [
+     "",
+     "B: Politics",
+     "B: Business"
+    ],
+    "rows": [
+     [
+      "A: Politics",
+      "A 50, B 50",
+      "A 100, B 70"
+     ],
+     [
+      "A: Business",
+      "A 70, B 100",
+      "A 35, B 35"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "u10-hhi": {
+   "title": "An industry’s market shares",
+   "body": "An industry has five firms with market shares of **30%, 25%, 20%, 15% and 10%**."
+  }
+ },
+ "questions": [
+  {
+   "id": "u10-q01",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Types of oligopoly",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.1 · slide 4"
+   },
+   "prompt": "Two airlines are the only carriers on a route and both fly identical planes on the same schedule. In Dr. Mang’s terms this market is…",
+   "explanation": "An oligopoly with only **two** firms is a **duopoly**. Identical (undifferentiated) products make it a **homogeneous** oligopoly, where firms compete only on price. In a differentiated oligopoly they compete on price *and* quality.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A differentiated oligopoly: a few firms competing on both price and quality"
+    },
+    {
+     "id": "b",
+     "text": "A homogeneous duopoly: two firms selling an undifferentiated product, competing on price"
+    },
+    {
+     "id": "c",
+     "text": "Monopolistic competition: many firms each dominating a small segment of the market"
+    },
+    {
+     "id": "d",
+     "text": "A natural monopoly: one firm could serve the whole route at a lower cost"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u10-q02",
+   "type": "multi",
+   "unit": 10,
+   "topic": "Barriers to entry",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.1 · slide 5"
+   },
+   "prompt": "Which barriers to entry are on Dr. Mang’s Unit 10 list? Select all that apply.",
+   "explanation": "Mang lists **four**: economies of scale, government regulations, limited ownership of a resource, and **operating history and brand recognition** (Hubbard’s list has only the first three). Location is a source of product differentiation (Unit 9), and free entry is the opposite of a barrier.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Free entry and exit"
+    },
+    {
+     "id": "b",
+     "text": "Economies of scale"
+    },
+    {
+     "id": "c",
+     "text": "Operating history and brand recognition"
+    },
+    {
+     "id": "d",
+     "text": "Government regulations (licences, patents, copyrights)"
+    },
+    {
+     "id": "e",
+     "text": "Limited ownership of a resource"
+    },
+    {
+     "id": "f",
+     "text": "Product differentiation through location"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "b",
+    "c",
+    "d",
+    "e"
+   ]
+  },
+  {
+   "id": "u10-q03",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Economies of scale",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.1 · slide 6"
+   },
+   "prompt": "When do economies of scale lead to an oligopoly rather than a competitive market?",
+   "explanation": "If MES is **small** relative to demand, many firms can each produce at low cost, so the market stays competitive. If MES is **large** relative to demand, only a few firms can operate efficiently, giving an oligopoly. A licence cap is a barrier too, but a government-regulation one, not economies of scale.",
+   "options": [
+    {
+     "id": "a",
+     "text": "When minimum efficient scale is large relative to market demand, so only a few firms fit"
+    },
+    {
+     "id": "b",
+     "text": "When minimum efficient scale is small relative to market demand, so many firms fit"
+    },
+    {
+     "id": "c",
+     "text": "When average cost rises steadily as each firm increases its output"
+    },
+    {
+     "id": "d",
+     "text": "When the government caps the number of firms by issuing a few licences"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u10-q04",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Patents and copyrights",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.1 · slide 8"
+   },
+   "prompt": "According to Dr. Mang, how long do a patent and a copyright last?",
+   "explanation": "Slides: a **patent** gives the inventor the exclusive right to make the product for **20 years**; a **copyright** covers a creative work for the **life of the creator plus 70 years**. Both reward creators by protecting their investment.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Patent: 20 years. Copyright: 50 years from publication"
+    },
+    {
+     "id": "b",
+     "text": "Patent: life of the inventor. Copyright: 20 years"
+    },
+    {
+     "id": "c",
+     "text": "Patent: 70 years. Copyright: the creator’s life plus 20 years"
+    },
+    {
+     "id": "d",
+     "text": "Patent: 20 years. Copyright: the creator’s life plus 70 years"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u10-q05",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Long-run profit",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.1 · slide 14"
+   },
+   "prompt": "Why can an oligopoly earn economic profits in the **long run**, while a monopolistically competitive firm cannot?",
+   "explanation": "Profit per unit is P − ATC in both structures, but in an oligopoly the profit **can last** because barriers to entry prevent new firms from entering. Collusion is illegal and unstable; it is not the general reason.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Barriers to entry stop new firms from entering and competing the profit away"
+    },
+    {
+     "id": "b",
+     "text": "Oligopolists always collude, so they can charge the monopoly price"
+    },
+    {
+     "id": "c",
+     "text": "Oligopolists produce at minimum efficient scale, so their costs are lower"
+    },
+    {
+     "id": "d",
+     "text": "Oligopolists face perfectly inelastic demand, so price never falls"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u10-q06",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Mutual interdependence",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.2 · slide 24"
+   },
+   "prompt": "In an oligopoly, a firm’s profit depends not just on its own decisions but also on its rivals’ decisions. Dr. Mang calls this…",
+   "explanation": "**Mutual interdependence**: with only a few large firms, each one’s profit depends on what its rivals do, so every business decision must consider how rivals will react. Game theory is the tool for analysing it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Product differentiation"
+    },
+    {
+     "id": "b",
+     "text": "Creative destruction"
+    },
+    {
+     "id": "c",
+     "text": "Regulatory capture"
+    },
+    {
+     "id": "d",
+     "text": "Mutual interdependence"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u10-q07",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game-theory terms",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.2 · slide 26"
+   },
+   "prompt": "In game theory, a **conjecture** is…",
+   "explanation": "Mang’s terms: a **conjecture** is an assumption about a rival’s behaviour; a **strategy** is a choice from the possible actions; a **best response** maximizes profit *given* a conjecture; a **dominant strategy** maximizes profit *regardless* of what rivals do. Everyone playing best responses is a Nash equilibrium.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A choice that maximizes profit whatever the competitor does"
+    },
+    {
+     "id": "b",
+     "text": "A choice that maximizes profit given what the competitor is assumed to do"
+    },
+    {
+     "id": "c",
+     "text": "An outcome in which every player is playing a best response"
+    },
+    {
+     "id": "d",
+     "text": "An assumption one player makes about how a competitor will behave"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u10-q08",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Nash vs DSE",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.2 · slide 27"
+   },
+   "prompt": "What is the difference between a **Nash equilibrium** and a **dominant strategy equilibrium**?",
+   "explanation": "Nash equilibrium: both players are playing a **best response** to each other, so neither wants to change after seeing the other’s choice. Dominant strategy equilibrium: both players play a **dominant strategy**. Every DSE is a Nash equilibrium, but dominant strategies don’t always exist, so many games have a Nash equilibrium (or several) and no DSE.",
+   "options": [
+    {
+     "id": "a",
+     "text": "In a Nash equilibrium each player plays a best response; in a DSE each plays a dominant strategy"
+    },
+    {
+     "id": "b",
+     "text": "They are two names for the same outcome, and every game has exactly one of each"
+    },
+    {
+     "id": "c",
+     "text": "A Nash equilibrium needs dominant strategies; a DSE needs only best responses"
+    },
+    {
+     "id": "d",
+     "text": "A Nash equilibrium always maximizes the players’ joint profit; a DSE never maximizes it"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u10-q09",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Best response",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.2 · slide 31"
+   },
+   "prompt": "If Firm A chooses a **Low** budget, what is Firm B’s best response?",
+   "explanation": "Hold A at Low (top row) and compare B’s payoffs: Low gives B $10m, High gives B **$12m**. B’s best response is **High**. (Mang circles each best response in the matrix.)",
+   "scenario": "u10-adv",
+   "options": [
+    {
+     "id": "a",
+     "text": "High, because $12m is more than $10m"
+    },
+    {
+     "id": "b",
+     "text": "Low, because $10m is more than $5m"
+    },
+    {
+     "id": "c",
+     "text": "High, because $7m is more than $5m"
+    },
+    {
+     "id": "d",
+     "text": "Low, because both firms then earn the same profit"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u10-q10",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Dominant strategy",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.2 · slide 32"
+   },
+   "prompt": "Does Firm A have a dominant strategy?",
+   "explanation": "If B is Low, A gets 10 (Low) vs **12** (High). If B is High, A gets 5 (Low) vs **7** (High). High is better **whatever B does**, so it is a dominant strategy. The game is symmetric, so B’s dominant strategy is High too. Comparing 10 with 7 mixes up two different B choices.",
+   "scenario": "u10-adv",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes, Low: $10m beats $7m, so Low is better in either case"
+    },
+    {
+     "id": "b",
+     "text": "No: its best choice depends on what Firm B chooses to do"
+    },
+    {
+     "id": "c",
+     "text": "No: neither choice gives Firm A the largest payoff in every column"
+    },
+    {
+     "id": "d",
+     "text": "Yes, High: $12m beats $10m if B goes Low, and $7m beats $5m if B goes High"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u10-q11",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Advertising Game outcome",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.2 · slide 34"
+   },
+   "prompt": "Both firms play their dominant strategy. How much **combined** profit ($ millions) do they lose compared with both choosing Low?",
+   "explanation": "Equilibrium (High, High): 7 + 7 = $14m. If both chose Low: 10 + 10 = $20m. Lost joint profit = **$6m**. Self-interest leads both to an outcome worse for both: the structure of a prisoner’s dilemma.",
+   "scenario": "u10-adv",
+   "answer": {
+    "value": 6,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "suffix": "m",
+    "display": "$6 million"
+   }
+  },
+  {
+   "id": "u10-q12",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Equilibrium type",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.2 · slide 34"
+   },
+   "prompt": "In the Advertising Game, the equilibrium outcome (High, High) is both a Nash equilibrium and a dominant strategy equilibrium.",
+   "explanation": "**True.** Both firms play a best response (so it is a Nash equilibrium), and those best responses are dominant strategies (so it is also a dominant strategy equilibrium).",
+   "scenario": "u10-adv",
+   "answer": true
+  },
+  {
+   "id": "u10-q13",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Lesson of the game",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.2 · slide 36"
+   },
+   "prompt": "What lesson does Dr. Mang draw from the Advertising Game?",
+   "explanation": "Both firms raise costs and neither steals customers: each ends up with lower profit than if neither had advertised. **Individual self-interest can produce an outcome that is not socially optimal**, a theme that returns in Unit 12 (externalities, common property).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Advertising always raises a firm’s profit, so oligopolists should spend more on it"
+    },
+    {
+     "id": "b",
+     "text": "Agents acting in their own self-interest can end up in an outcome that is not socially optimal"
+    },
+    {
+     "id": "c",
+     "text": "Firms that cooperate always lose market share to rival firms that choose to compete"
+    },
+    {
+     "id": "d",
+     "text": "The firm that moves first in a strategic game always ends up earning the higher payoff"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u10-q14",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Collusion",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.2 · slide 37"
+   },
+   "prompt": "Firms that coordinate to keep prices above the competitive level are said to…",
+   "explanation": "Coordinating to raise prices above (or push costs below) the competitive level is **collusion**; the participants form a **cartel** (or trust). It is illegal in developed countries because it harms consumers, workers or both.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Price discriminate, operating as a monopoly"
+    },
+    {
+     "id": "b",
+     "text": "Integrate horizontally, operating as one merged firm"
+    },
+    {
+     "id": "c",
+     "text": "Signal, operating as a price leader"
+    },
+    {
+     "id": "d",
+     "text": "Collude, operating as a cartel"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u10-q15",
+   "type": "multi",
+   "unit": 10,
+   "topic": "Why collusion fails",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.3 · slide 41"
+   },
+   "prompt": "Why does collusion tend to break down? Select all the reasons Dr. Mang gives.",
+   "explanation": "Slides: collusion can work for a short time, but (1) each firm has an incentive to **cheat**, (2) if firms expect the deal to end, each wants to **abandon it first**, (3) **confession** brings lesser penalties, so individual managers have reason to alert the authorities, and (4) **whistleblower legislation** protects employees who report it. Colluding firms earn *more*, which is why they try.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Whistleblower laws protect employees who report it"
+    },
+    {
+     "id": "b",
+     "text": "Confessing brings lesser penalties, so insiders have a reason to report it"
+    },
+    {
+     "id": "c",
+     "text": "Collusion is legal only for firms with under 35% market share"
+    },
+    {
+     "id": "d",
+     "text": "Colluding firms always earn less than competing firms"
+    },
+    {
+     "id": "e",
+     "text": "Each firm has an incentive to cheat on the agreement"
+    },
+    {
+     "id": "f",
+     "text": "If the agreement won’t last, each firm wants to be first to abandon it"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "b",
+    "e",
+    "f"
+   ]
+  },
+  {
+   "id": "u10-q16",
+   "type": "mc",
+   "unit": 10,
+   "topic": "No dominant strategy",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.3 · slide 44"
+   },
+   "prompt": "Does Newspaper A have a dominant strategy?",
+   "explanation": "If B picks Politics, A gets 50 (Politics) vs **70** (Business). If B picks Business, A gets **100** (Politics) vs 35 (Business). A’s best response **changes** with B’s choice, so A has no dominant strategy.",
+   "scenario": "u10-front",
+   "options": [
+    {
+     "id": "a",
+     "text": "No: if B runs Politics, A should run Business; if B runs Business, A should run Politics"
+    },
+    {
+     "id": "b",
+     "text": "Yes, Politics, because more readers prefer politics stories whatever B decides to run"
+    },
+    {
+     "id": "c",
+     "text": "Yes, Business, because 70 thousand readers is more than the 50 thousand from Politics"
+    },
+    {
+     "id": "d",
+     "text": "No, because both newspapers always earn exactly the same number of readers as each other"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u10-q17",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Two Nash equilibria",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.3 · slide 44"
+   },
+   "prompt": "Which outcomes are Nash equilibria of the Front Page Game?",
+   "explanation": "At (A Politics, B Business): A gets 100 (switching gives 35) and B gets 70 (switching gives 50), so neither wants to change. (A Business, B Politics) works the same way by symmetry. At (Politics, Politics) each would switch to Business (70 > 50). So there are **two Nash equilibria**, the two \"split the stories\" outcomes, and no dominant strategy equilibrium.",
+   "scenario": "u10-front",
+   "options": [
+    {
+     "id": "a",
+     "text": "(Politics, Business) and (Business, Politics)"
+    },
+    {
+     "id": "b",
+     "text": "Only (Politics, Politics)"
+    },
+    {
+     "id": "c",
+     "text": "Only (Business, Business)"
+    },
+    {
+     "id": "d",
+     "text": "(Politics, Politics) and (Business, Business)"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u10-q18",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Signalling and updating",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.3 · slide 45"
+   },
+   "prompt": "How does **repeating** a game without dominant strategies change players’ behaviour?",
+   "explanation": "In a one-shot game there is no chance to learn. When a game is **repeated**, players can **learn** from their opponent’s actions and **signal** through their own, and rational players use all that information.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It makes every player’s best response the same in every round of the game"
+    },
+    {
+     "id": "b",
+     "text": "Players can learn from rivals’ past choices and send signals through their own choices"
+    },
+    {
+     "id": "c",
+     "text": "It guarantees that the players will reach the outcome with the highest joint profit"
+    },
+    {
+     "id": "d",
+     "text": "It removes all Nash equilibria, so the players’ choices become completely random"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u10-q19",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Oligopoly welfare",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.4 · slide 49"
+   },
+   "prompt": "Compared with monopolistic competition, an oligopoly has…",
+   "explanation": "Fewer substitutes make each oligopolist’s demand **less elastic**, so the markup P − MC is **larger** and the **deadweight loss is larger** than in monopolistic competition. Oligopolies can also keep economic profits in the long run.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A smaller markup but a larger deadweight loss"
+    },
+    {
+     "id": "b",
+     "text": "A larger price markup and a larger deadweight loss"
+    },
+    {
+     "id": "c",
+     "text": "The same markup, because both structures charge P > MC"
+    },
+    {
+     "id": "d",
+     "text": "No deadweight loss in the long run, because P = ATC"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u10-q20",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Schumpeter and innovation",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.4 · slide 52"
+   },
+   "prompt": "Why did Joseph Schumpeter argue oligopoly could be the most beneficial market structure?",
+   "explanation": "Innovation needs R&D spending. Perfect and monopolistic competition earn no excess profit to fund it; **oligopoly** can earn the profits needed to fund R&D and to give it a return (with patents). The benefit only appears if oligopolists **compete rather than collude**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oligopolies charge lower prices than perfectly competitive firms, so consumers gain surplus"
+    },
+    {
+     "id": "b",
+     "text": "Oligopolies never earn economic profits, so consumers keep all the surplus"
+    },
+    {
+     "id": "c",
+     "text": "Only oligopoly earns the excess profits needed to fund and reward R&D, provided firms compete"
+    },
+    {
+     "id": "d",
+     "text": "Oligopolies collude with each other, which keeps prices stable and predictable for consumers"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u10-q21",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Product vs process innovation",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.4 · slide 54"
+   },
+   "prompt": "A firm develops a new assembly method that makes the same product with fewer inputs. This is…",
+   "explanation": "**Process innovation**: a new production method gives more output from fewer inputs, improving productive efficiency. **Product innovation** creates new goods and markets. Both can be patented. Creative destruction is what happens to firms that *fail* to innovate.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A product innovation, which creates a new market"
+    },
+    {
+     "id": "b",
+     "text": "A process innovation, which improves productive efficiency"
+    },
+    {
+     "id": "c",
+     "text": "Creative destruction, which drives rivals out of business"
+    },
+    {
+     "id": "d",
+     "text": "A barrier to entry, which comes from government regulation"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u10-q22",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Creative destruction",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.4 · slide 53"
+   },
+   "prompt": "In Dr. Mang’s slides, “creative destruction” refers to firms that fail to innovate eventually being overtaken and going out of business.",
+   "explanation": "**True.** Oligopolists compete for market share, so they must keep innovating; a firm that doesn’t is eventually overtaken and goes out of business: **creative destruction**, a major feature of market economies.",
+   "answer": true
+  },
+  {
+   "id": "u10-q23",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "HHI",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "In-class lecture · slide 10",
+    "label": "Unit 10 In-Class Lecture"
+   },
+   "prompt": "What is the industry’s Herfindahl-Hirschman Index (HHI)?",
+   "explanation": "Square each share (in percent) and add: 30² + 25² + 20² + 15² + 10² = 900 + 625 + 400 + 225 + 100 = **2,250**.",
+   "scenario": "u10-hhi",
+   "answer": {
+    "value": 2250,
+    "tolerance": 0.01,
+    "display": "2,250"
+   }
+  },
+  {
+   "id": "u10-q24",
+   "type": "mc",
+   "unit": 10,
+   "topic": "HHI bands",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "In-class lecture · slide 10",
+    "label": "Unit 10 In-Class Lecture"
+   },
+   "prompt": "Using Dr. Mang’s HHI bands, how concentrated is this industry?",
+   "explanation": "Mang’s bands: below 100 highly competitive; 100–1,500 unconcentrated; **1,500–2,500 moderately concentrated**; above 2,500 highly concentrated. HHI = 2,250 is moderately concentrated. (Its four-firm concentration ratio is 30 + 25 + 20 + 15 = 90%.)",
+   "scenario": "u10-hhi",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moderately concentrated (HHI from 1,500 to 2,500)"
+    },
+    {
+     "id": "b",
+     "text": "Unconcentrated (HHI between 100 and 1,500)"
+    },
+    {
+     "id": "c",
+     "text": "Highly concentrated (HHI above 2,500)"
+    },
+    {
+     "id": "d",
+     "text": "Highly competitive (HHI below 100)"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u10-q25",
+   "type": "tf",
+   "unit": 10,
+   "topic": "Concentration ratio",
+   "tags": [
+    "unit-10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "In-class lecture · slide 9",
+    "label": "Unit 10 In-Class Lecture"
+   },
+   "prompt": "If an industry’s four-firm concentration ratio C₄ is 100%, the industry has at most four firms.",
+   "explanation": "**True.** C₄ = revenue of the four largest firms ÷ total industry revenue. It equals 100% only if those four firms make all the sales, i.e. there are four or fewer firms.",
+   "answer": true
+  }
+ ]
+}

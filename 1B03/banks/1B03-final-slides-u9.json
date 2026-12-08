@@ -1,0 +1,650 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-slides-u9",
+ "course": "ECON 1B03",
+ "title": "Unit 9 Lecture Slides",
+ "description": "Monopolistic Competition (Hubbard Ch. 11) — questions written from Dr. Mang’s Unit 9 slides (Lessons 9.1–9.3) and the in-class lecture deck. Numbers use his restaurant example: P = 32 − 0.2q, MC = 0.4q, ATC = 300/q + 0.2q.",
+ "defaultSource": {
+  "label": "Unit 9 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 9,
+ "scenarios": {
+  "u9-rest": {
+   "title": "Dr. Mang’s restaurant (Unit 9)",
+   "body": "A restaurant in a monopolistically competitive market has daily demand **P = 32 − 0.2q**, marginal cost **MC = 0.4q**, and average total cost **ATC = 300/q + 0.2q**."
+  },
+  "u9-loss": {
+   "title": "A struggling café",
+   "body": "A monopolistically competitive café is losing money. At its best output level its daily total revenue is **$500**, its variable cost is **$400** and its fixed cost is **$300**."
+  }
+ },
+ "questions": [
+  {
+   "id": "u9-q01",
+   "type": "multi",
+   "unit": 9,
+   "topic": "Sources of differentiation",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.1 · slide 4"
+   },
+   "prompt": "Which of these are sources of **product differentiation** on Dr. Mang’s list? Select all that apply.",
+   "explanation": "Mang lists **five** sources: (1) actual or perceived differences in materials/quality, (2) brand name and reputation, (3) location and convenience, (4) transaction costs, lock-in and switching costs, (5) incomplete information. A government licence is a *barrier to entry* (Units 10–11), not differentiation; identical products are the opposite of differentiation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Brand name and reputation"
+    },
+    {
+     "id": "b",
+     "text": "Switching costs and lock-in"
+    },
+    {
+     "id": "c",
+     "text": "A government licence that limits the number of sellers"
+    },
+    {
+     "id": "d",
+     "text": "Incomplete information"
+    },
+    {
+     "id": "e",
+     "text": "Actual or perceived differences in materials or quality"
+    },
+    {
+     "id": "f",
+     "text": "Location and convenience"
+    },
+    {
+     "id": "g",
+     "text": "Identical products sold at identical prices"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "b",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  {
+   "id": "u9-q02",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Three conditions",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.1 · slide 5"
+   },
+   "prompt": "Which condition is **not** one of the three conditions Dr. Mang gives for monopolistic competition?",
+   "explanation": "Mang’s three conditions: many small buyers, many small sellers of **differentiated** goods (so each has some control over its price), and **easy entry and exit**. Barriers to entry belong to oligopoly and monopoly; with free entry, profits get competed away in the long run.",
+   "options": [
+    {
+     "id": "a",
+     "text": "There are many buyers, each small relative to the market"
+    },
+    {
+     "id": "b",
+     "text": "There are many sellers, each producing a differentiated good"
+    },
+    {
+     "id": "c",
+     "text": "Firms can easily enter or exit the market"
+    },
+    {
+     "id": "d",
+     "text": "Barriers stop new firms from entering the market"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u9-q03",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Firm demand",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.1 · slide 6"
+   },
+   "prompt": "Why does a monopolistically competitive firm face a **downward-sloping** demand curve, unlike a perfectly competitive firm?",
+   "explanation": "A differentiated product is not a perfect substitute for rivals’ products, so the firm serves its own segment: raise the price and it loses *some* customers, not all of them. It is not the only seller (that would be monopoly) and entry is free. Incomplete information is one possible source of differentiation, but the general reason is differentiation itself.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is the only seller in the whole market, so its demand is the market demand"
+    },
+    {
+     "id": "b",
+     "text": "Barriers to entry protect it from new competitors"
+    },
+    {
+     "id": "c",
+     "text": "Its product is differentiated, so it keeps some customers when it raises its price"
+    },
+    {
+     "id": "d",
+     "text": "Its customers are unaware of the prices other sellers charge"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u9-q04",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Marginal revenue",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.2 · slide 10"
+   },
+   "prompt": "For a monopolistically competitive firm, how does marginal revenue compare with price?",
+   "explanation": "A price-setter must lower its price to sell more, and the lower price applies to all units, not just the extra one. The revenue gained on the new unit is partly offset by revenue lost on the earlier units, so **MR < P**. MR = P is the perfect-competition case (d = MR).",
+   "options": [
+    {
+     "id": "a",
+     "text": "MR equals P, because the firm can sell as many units as it likes at its current price"
+    },
+    {
+     "id": "b",
+     "text": "MR is less than P, because selling one more unit means cutting the price on every unit"
+    },
+    {
+     "id": "c",
+     "text": "MR is greater than P, because each extra customer brings in new revenue on top of the price"
+    },
+    {
+     "id": "d",
+     "text": "MR equals P only at the quantity where demand is unit elastic"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u9-q05",
+   "type": "mc",
+   "unit": 9,
+   "topic": "MR from linear demand",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.2 · slide 11"
+   },
+   "prompt": "A firm’s demand curve is **P = 50 − 2q**. What is its marginal revenue curve?",
+   "explanation": "For a linear demand curve, MR has the **same intercept** and **double the slope**: P = 50 − 2q → MR = 50 − 4q. (Check: TR = 50q − 2q², whose slope is 50 − 4q.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "MR = 50 − 2q"
+    },
+    {
+     "id": "b",
+     "text": "MR = 50 − 4q"
+    },
+    {
+     "id": "c",
+     "text": "MR = 25 − 2q"
+    },
+    {
+     "id": "d",
+     "text": "MR = 100 − 4q"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u9-q06",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Restaurant: quantity",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.2 · slide 21"
+   },
+   "prompt": "What is the profit-maximizing quantity of meals per day?",
+   "explanation": "MR has double the slope of demand: MR = 32 − 0.4q. Set MR = MC: 32 − 0.4q = 0.4q → 32 = 0.8q → **q = 40**.",
+   "scenario": "u9-rest",
+   "answer": {
+    "value": 40,
+    "tolerance": 0.01,
+    "display": "40 meals"
+   }
+  },
+  {
+   "id": "u9-q07",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Restaurant: price",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.2 · slide 22"
+   },
+   "prompt": "What price does the restaurant charge?",
+   "explanation": "Read the price off the **demand curve** at q = 40 (not off MR or MC): P = 32 − 0.2(40) = **$24**.",
+   "scenario": "u9-rest",
+   "answer": {
+    "value": 24,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$24"
+   }
+  },
+  {
+   "id": "u9-q08",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Restaurant: markup",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.2 · slide 16"
+   },
+   "prompt": "What is the price markup (P − MC) at the profit-maximizing quantity?",
+   "explanation": "MC at q = 40 is 0.4(40) = $16. Markup = P − MC = 24 − 16 = **$8**. Under perfect competition the markup would be zero (P = MC).",
+   "scenario": "u9-rest",
+   "answer": {
+    "value": 8,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$8"
+   }
+  },
+  {
+   "id": "u9-q09",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Restaurant: profit",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.3 · slide 28"
+   },
+   "prompt": "What is the restaurant’s daily economic profit?",
+   "explanation": "ATC at q = 40 is 300/40 + 0.2(40) = 7.50 + 8 = $15.50. Profit = (P − ATC) × q = (24 − 15.50) × 40 = **$340**.",
+   "scenario": "u9-rest",
+   "answer": {
+    "value": 340,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$340"
+   }
+  },
+  {
+   "id": "u9-q10",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Revenue vs profit maximum",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 9.2 · slide 18"
+   },
+   "prompt": "At what quantity would the restaurant **maximize revenue** (not profit)?",
+   "explanation": "Revenue is maximized where MR = 0 (demand is unit elastic there): 32 − 0.4q = 0 → **q = 80**. The profit-maximizing quantity (40) is smaller: a price-setter with MC > 0 always operates in the elastic part of its demand curve.",
+   "scenario": "u9-rest",
+   "answer": {
+    "value": 80,
+    "tolerance": 0.01,
+    "display": "80 meals"
+   }
+  },
+  {
+   "id": "u9-q11",
+   "type": "mc",
+   "unit": 9,
+   "topic": "MR vs MC",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.2 · slide 15"
+   },
+   "prompt": "If the restaurant is producing where MR > MC, what should it do to raise profit?",
+   "explanation": "When MR > MC, revenue grows faster than cost, so each extra unit **adds** to profit: expand output until MR = MC. When MR < MC the last unit lowers profit, so cut back.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Produce less, because each extra meal adds more to cost than to revenue"
+    },
+    {
+     "id": "b",
+     "text": "Produce more, because each extra meal adds more to revenue than to cost"
+    },
+    {
+     "id": "c",
+     "text": "Raise its price without changing output"
+    },
+    {
+     "id": "d",
+     "text": "Nothing, because profit is already at its maximum"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u9-q12",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Elasticity and MR",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.2 · slide 19"
+   },
+   "prompt": "A price-setting firm with positive marginal cost always chooses a quantity in the **elastic** part of its demand curve.",
+   "explanation": "**True.** MC > 0 and the firm sets MR = MC, so MR must be positive at its chosen quantity. MR > 0 happens only where demand is elastic. So the profit-maximizing quantity is **less** than the revenue-maximizing one (where MR = 0, unit elastic).",
+   "answer": true
+  },
+  {
+   "id": "u9-q13",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Operate or shut down",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.3 · slide 27"
+   },
+   "prompt": "In the short run, should the café keep operating or shut down?",
+   "explanation": "Operating: loss = TR − VC − FC = 500 − 400 − 300 = −$200. Shutting down: loss = FC = −$300. Because **TR > VC** (a positive producer surplus of $100), operating covers part of the fixed cost, so the café keeps operating in the short run. In the long run it will exit unless conditions improve.",
+   "scenario": "u9-loss",
+   "options": [
+    {
+     "id": "a",
+     "text": "Shut down: it is losing money, so it should stop producing"
+    },
+    {
+     "id": "b",
+     "text": "Operate: it loses $200 by operating but $300 by shutting down"
+    },
+    {
+     "id": "c",
+     "text": "Shut down: its total cost ($700) is greater than its revenue"
+    },
+    {
+     "id": "d",
+     "text": "Operate: it earns a $100 economic profit"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u9-q14",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run entry",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.3 · slide 29"
+   },
+   "prompt": "Existing monopolistically competitive firms are earning economic profits. What happens in the long run?",
+   "explanation": "Free entry is the key. Profits attract entrants who take customers away from existing firms, shifting each firm’s demand (and MR) **left** until demand is tangent to ATC, where P = ATC and economic profit is zero. Exit (demand rising) is the response to *losses*.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Barriers to entry let the firms keep their profits"
+    },
+    {
+     "id": "b",
+     "text": "Firms exit, each firm’s demand rises, until P = ATC"
+    },
+    {
+     "id": "c",
+     "text": "Each firm raises its price until P = MC"
+    },
+    {
+     "id": "d",
+     "text": "New firms enter, each firm’s demand falls, until P = ATC"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u9-q15",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run equilibrium",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.3 · slide 31"
+   },
+   "prompt": "In long-run equilibrium, which statement about a monopolistically competitive firm is true?",
+   "explanation": "Mang: in the long run **P = ATC** (zero economic profit, so capital is allocated efficiently), but **P > MC**, so ATC > MC: the firm produces on the falling part of ATC, short of its minimum. Production is not efficient. P = MC = min ATC is the perfect-competition result.",
+   "options": [
+    {
+     "id": "a",
+     "text": "P = MC = minimum ATC, as in perfect competition"
+    },
+    {
+     "id": "b",
+     "text": "P > ATC, because product differentiation protects its profit"
+    },
+    {
+     "id": "c",
+     "text": "P = ATC, but P > MC, so ATC > MC and the firm is not at minimum ATC"
+    },
+    {
+     "id": "d",
+     "text": "P = MC, but P > ATC because of advertising costs"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u9-q16",
+   "type": "tf",
+   "unit": 9,
+   "topic": "Normal profit",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.3 · slide 31"
+   },
+   "prompt": "Zero economic profit in the long run means the firm’s owners earn **zero accounting profit**.",
+   "explanation": "**False.** Zero economic profit means the firm earns an accounting profit **exactly equal to investors’ risk-adjusted expected rate of return** (a normal profit), so there is no reason to invest in or withdraw from the industry.",
+   "answer": false
+  },
+  {
+   "id": "u9-q17",
+   "type": "multi",
+   "unit": 9,
+   "topic": "Welfare effects",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.3 · slide 33"
+   },
+   "prompt": "Compared with perfect competition, what are the welfare effects of monopolistic competition in the long run? Select all that apply.",
+   "explanation": "Mang’s slides: the price is higher and quantity lower than under perfect competition, so **consumer surplus is lower** and there is a **deadweight loss**. In the long run P = ATC, so **producer surplus = total fixed cost**, the same as in perfect competition. Zero profit does not remove the DWL: the DWL comes from P > MC.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The quantity sold is higher"
+    },
+    {
+     "id": "b",
+     "text": "Producer surplus is larger because of the markup"
+    },
+    {
+     "id": "c",
+     "text": "There is no deadweight loss because profit is zero"
+    },
+    {
+     "id": "d",
+     "text": "Consumer surplus is lower"
+    },
+    {
+     "id": "e",
+     "text": "Producer surplus equals total fixed cost, the same as under perfect competition"
+    },
+    {
+     "id": "f",
+     "text": "There is a deadweight loss"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  {
+   "id": "u9-q18",
+   "type": "mc",
+   "unit": 9,
+   "topic": "PC vs MC comparison",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.2 · slide 17"
+   },
+   "prompt": "Which row correctly contrasts the two market structures?",
+   "explanation": "Perfect competition: homogeneous goods, price-takers, so **P = MR**, and P = MC (no markup). Monopolistic competition: differentiated goods, price-setters, so **P > MR**, and P > MC (customers pay a markup).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perfect competition: P > MC and P > MR. Monopolistic competition: P = MC = MR"
+    },
+    {
+     "id": "b",
+     "text": "Both structures: P = MR, but only monopolistic competition charges P > ATC"
+    },
+    {
+     "id": "c",
+     "text": "Perfect competition: P > MR = MC. Monopolistic competition: P = MR > MC"
+    },
+    {
+     "id": "d",
+     "text": "Perfect competition: P = MR = MC. Monopolistic competition: P > MR and P > MC"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u9-q19",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Loss minimizing",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 9.3 · slide 26"
+   },
+   "prompt": "When a monopolistically competitive firm earns a **loss** at q where MR = MC, which quantity should it produce in the short run (if it operates)?",
+   "explanation": "The MR = MC rule works for losses too: q where MR = MC is the **loss-minimizing** quantity. If revenue there still exceeds variable cost, the firm operates at that q; otherwise it shuts down.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The quantity where P = ATC, because that is where the loss disappears"
+    },
+    {
+     "id": "b",
+     "text": "The same q where MR = MC, because that quantity minimizes the loss"
+    },
+    {
+     "id": "c",
+     "text": "The quantity at minimum ATC, because that is the cheapest way to produce"
+    },
+    {
+     "id": "d",
+     "text": "The quantity where MR = 0, because that brings in the most revenue"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u9-q20",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run exit",
+   "tags": [
+    "unit-9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 9.3 · slide 30"
+   },
+   "prompt": "Firms in a monopolistically competitive industry are losing money. Some firms exit. What happens to a remaining firm?",
+   "explanation": "When rivals leave, their customers move to the remaining firms, so each remaining firm’s demand **rises** (shifts right) until P = ATC and losses disappear.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Its demand falls until price equals marginal cost"
+    },
+    {
+     "id": "b",
+     "text": "Its costs fall until price equals average variable cost"
+    },
+    {
+     "id": "c",
+     "text": "Nothing changes, because each firm has its own customers"
+    },
+    {
+     "id": "d",
+     "text": "Its demand rises until price equals average total cost"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  }
+ ]
+}

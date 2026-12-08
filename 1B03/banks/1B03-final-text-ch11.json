@@ -1,0 +1,1481 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-text-ch11",
+ "course": "ECON 1B03",
+ "title": "Textbook · Ch 11 Monopolistic Competition",
+ "description": "Chapter 11 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 9 assigned textbook question, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key).",
+ "defaultSource": {
+  "label": "Textbook Homework",
+  "kind": "textbook",
+  "note": "Week 9 homework (Hubbard Ch 11). No official answer key; answers worked out from the textbook."
+ },
+ "defaultUnit": 9,
+ "groups": {
+  "ch11-1.4": {
+   "ref": "Ch 11 · Problem 1.4 ★",
+   "title": "One BC winery raises its price"
+  },
+  "ch11-1.7": {
+   "ref": "Ch 11 · Problem 1.7 ★",
+   "title": "Starbucks: record sales at higher prices"
+  },
+  "ch11-1.9": {
+   "ref": "Ch 11 · Problem 1.9",
+   "title": "MR of the eleventh unit"
+  },
+  "ch11-1.10": {
+   "ref": "Ch 11 · Problem 1.10",
+   "title": "Sally’s heirloom tomatoes"
+  },
+  "ch11-2.4": {
+   "ref": "Ch 11 · Problem 2.4 ★",
+   "title": "Maria’s ciabatta bakery"
+  },
+  "ch11-2.8": {
+   "ref": "Ch 11 · Problem 2.8",
+   "title": "Henry Ford cuts the price of the Model T"
+  },
+  "ch11-2.9": {
+   "ref": "Ch 11 · Problem 2.9 ★",
+   "title": "Elijah’s Burgers"
+  },
+  "ch11-4.6": {
+   "ref": "Ch 11 · Problem 4.6",
+   "title": "Is this firm competitive? (burritos)"
+  },
+  "ch11-4.8": {
+   "ref": "Ch 11 · Problem 4.8",
+   "title": "Long-run equilibrium at 1,200 units"
+  }
+ },
+ "scenarios": {
+  "ch11-p1.4": {
+   "title": "Problem 1.4 — British Columbia wineries",
+   "body": "There are about 380 wineries in British Columbia. The owner of one of them raises the price of his wine by **$5 a bottle**."
+  },
+  "ch11-p1.7": {
+   "title": "Problem 1.7 — Starbucks",
+   "body": "In fall 2022 Starbucks posted record quarterly sales. It already had over 35,000 locations and added 763 more that quarter. The CEO said higher menu prices (up about 6%) hadn’t slowed sales."
+  },
+  "ch11-p1.9": {
+   "title": "Problem 1.9 — the eleventh unit",
+   "body": "A firm’s demand curve passes through **A (10 units, $5.00)** and **B (11 units, $4.75)**. To sell the eleventh unit the firm cuts its price from $5.00 to $4.75."
+  },
+  "ch11-p1.10": {
+   "title": "Problem 1.10 — Sally’s vegetable stand",
+   "body": "Two points on the weekly demand for Sally’s heirloom tomatoes: at **$5.00**, 100,000 are demanded; at **$3.25**, 200,000 are demanded."
+  },
+  "ch11-p2.4": {
+   "title": "Problem 2.4 — Maria’s bakery",
+   "body": "Maria’s demand schedule and total costs for ciabatta loaves per hour:",
+   "table": {
+    "caption": "Demand and total cost",
+    "headers": [
+     "Loaves (Q)",
+     "Price",
+     "Total cost"
+    ],
+    "rows": [
+     [
+      0,
+      "$6.00",
+      "$3.00"
+     ],
+     [
+      1,
+      "5.50",
+      "7.00"
+     ],
+     [
+      2,
+      "5.00",
+      "10.00"
+     ],
+     [
+      3,
+      "4.50",
+      "12.50"
+     ],
+     [
+      4,
+      "4.00",
+      "14.50"
+     ],
+     [
+      5,
+      "3.50",
+      "16.00"
+     ],
+     [
+      6,
+      "3.00",
+      "17.00"
+     ],
+     [
+      7,
+      "2.50",
+      "18.50"
+     ],
+     [
+      8,
+      "2.00",
+      "21.00"
+     ]
+    ]
+   }
+  },
+  "ch11-p2.5": {
+   "title": "Problem 2.5 — table lamps",
+   "body": "A lamp maker’s ATC is lowest ($7.50) at 4,000 lamps a month. Manager Behzad says: “Produce 4,000, because minimizing average cost maximizes profit; demand only sets how high a price we can charge.” Manager Jin says demand must be taken into account."
+  },
+  "ch11-p2.8": {
+   "title": "Problem 2.8 — the Model T",
+   "body": "In 1916 Ford sold **500,000** Model Ts at **$440** each and made a **$60 million** profit. Henry Ford planned to cut the price to **$360** and expected to sell **800,000** cars, saying “less profit on each car, but more cars.”"
+  },
+  "ch11-p2.9": {
+   "title": "Problem 2.9 — Elijah’s Burgers",
+   "body": "Elijah’s graph: **MR = MC at 1,700 burgers**, where MR = MC = AVC = $1.60. At 1,700 burgers, demand is at **$3.20** and ATC is **$2.40**. (Demand also passes $4.00 at 850 burgers and crosses ATC at $2.40 at 2,550 burgers.)"
+  },
+  "ch11-p3.7": {
+   "title": "Problem 3.7 — cold-brew coffee",
+   "body": "JAB (owner of Peet’s and Intelligentsia) is focusing on cold-brew coffee sold in stores, even though cold brew uses many more beans and is more costly to make than conventional coffee."
+  },
+  "ch11-p4.6": {
+   "title": "Problem 4.6 — a burrito firm",
+   "body": "A firm’s graph shows a **downward-sloping demand** curve (starting at $10), MR below it, U-shaped ATC and MC crossing at minimum ATC (about **7 burritos** a week). MR = MC at about 5 burritos, where the demand curve lies **above** ATC."
+  },
+  "ch11-p4.8": {
+   "title": "Problem 4.8 — a monopolistic competitor",
+   "body": "MR = MC at **1,200 units**, where MC = **$10** and the demand curve is at **$20**; demand just touches ATC there, also at **$20**. MC crosses demand at 1,500 units ($17), where MR is $4. Minimum ATC is to the right of 1,200."
+  }
+ },
+ "questions": [
+  {
+   "id": "ch11-r1.1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "PC vs monopolistic competition",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 1.1"
+   },
+   "prompt": "What is the most important difference between perfectly competitive and monopolistically competitive markets?",
+   "explanation": "Both structures have many firms and free entry. The key difference is **product differentiation**: wheat or bulk milk (perfect competition) are identical across sellers, while restaurants, coffeehouses or clothing stores (monopolistic competition) differ, so each firm faces a **downward-sloping** demand curve and has some control over price. Few interdependent firms describes oligopoly.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Monopolistic competitors face barriers to entry, so they keep their profits in the long run"
+    },
+    {
+     "id": "b",
+     "text": "Perfectly competitive firms sell differentiated products, so each one sets its own price"
+    },
+    {
+     "id": "c",
+     "text": "Monopolistic competitors sell differentiated products, so each faces a downward-sloping demand curve"
+    },
+    {
+     "id": "d",
+     "text": "Monopolistic competitors are few in number, so each must react to its rivals’ decisions"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch11-r1.2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Downward-sloping demand",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 1.2"
+   },
+   "prompt": "A local McDonald’s raises the price of a Quarter Pounder above other restaurants’ burger prices. What happens?",
+   "explanation": "A Quarter Pounder is **differentiated** (taste, brand, location), so it is a close but not perfect substitute for other burgers. Raising the price loses *some* customers, not all of them: the firm faces a **downward-sloping demand curve**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It loses all of its customers, because the burgers sold nearby are perfect substitutes"
+    },
+    {
+     "id": "b",
+     "text": "It loses no customers, because McDonald’s is a monopoly in the fast-food market"
+    },
+    {
+     "id": "c",
+     "text": "It gains customers, because a higher price signals higher quality to buyers"
+    },
+    {
+     "id": "d",
+     "text": "It loses some customers but not all, because some still prefer its burger, so its demand slopes down"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch11-r1.3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "MR < P",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 1.3"
+   },
+   "prompt": "With a downward-sloping demand curve, why is marginal revenue less than price?",
+   "explanation": "Average revenue = TR/Q = (P × Q)/Q = **P**, so AR equals price. MR is less than P because selling an extra unit requires a lower price on **every** unit: MR = the price of the extra unit (output effect) minus the revenue lost on the earlier units (price effect).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Because average revenue is always less than the price whenever the demand curve slopes down"
+    },
+    {
+     "id": "b",
+     "text": "To sell one more unit the firm must cut its price on all units, so the price effect lowers MR"
+    },
+    {
+     "id": "c",
+     "text": "Because marginal cost rises as output rises, which pulls marginal revenue below the price"
+    },
+    {
+     "id": "d",
+     "text": "Because the firm ends up selling fewer units in total when it lowers its price on the extra unit"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch11-r2.1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Why P > MC",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.1"
+   },
+   "prompt": "Why doesn’t a monopolistically competitive firm produce where P = MC, as a perfectly competitive firm does?",
+   "explanation": "Every firm maximizes profit where **MR = MC**. For a perfectly competitive firm P = MR, so that is also P = MC. A monopolistic competitor’s MR is **below** its price, so at MR = MC the price is **above** MC.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It produces where P = ATC, which is always above marginal cost"
+    },
+    {
+     "id": "b",
+     "text": "It is not allowed to: competition law requires a markup in differentiated markets"
+    },
+    {
+     "id": "c",
+     "text": "It maximizes profit where MR = MC, and since MR < P, price ends up above MC"
+    },
+    {
+     "id": "d",
+     "text": "It produces where MR = 0, to make its revenue as large as possible"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch11-r2.2",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "MR vs MC",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.2"
+   },
+   "prompt": "Isabella grooms 125 dogs a week. Grooming a 126th dog would add $68.50 to her costs and $60.00 to her revenue. By how much does her profit **change** if she grooms 126 dogs? (Enter a negative number for a fall.)",
+   "explanation": "Change in profit = MR − MC = 60.00 − 68.50 = **−$8.50**. MR < MC, so the 126th dog lowers profit; she should not groom it.",
+   "answer": {
+    "value": -8.5,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "−$8.50"
+   }
+  },
+  {
+   "id": "ch11-r2.3",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Profit = (P − ATC) × Q",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.3 ★"
+   },
+   "prompt": "Daniel sells 350 hamburgers at $3.25 each, and his average cost of producing 350 hamburgers is $3.00. What is his profit?",
+   "explanation": "Profit = (P − ATC) × Q = (3.25 − 3.00) × 350 = **$87.50**.",
+   "answer": {
+    "value": 87.5,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$87.50"
+   }
+  },
+  {
+   "id": "ch11-r3.2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Accounting vs economic profit",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 3.2"
+   },
+   "prompt": "What is the difference between zero accounting profit and zero economic profit?",
+   "explanation": "**Economic** profit subtracts implicit costs (including the return the owners could earn elsewhere), so zero economic profit means the firm earns a **normal** accounting profit, enough to stay in business. Zero **accounting** profit means the owners earn nothing on their investment: an economic **loss**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "There is no difference: both mean total revenue exactly equals total cost"
+    },
+    {
+     "id": "b",
+     "text": "Zero economic profit still gives a normal return on the owners’ investment; zero accounting profit doesn’t"
+    },
+    {
+     "id": "c",
+     "text": "Zero accounting profit includes implicit costs; zero economic profit includes only explicit costs"
+    },
+    {
+     "id": "d",
+     "text": "Zero economic profit means the firm should exit; zero accounting profit means it should stay"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch11-r4.1",
+   "type": "multi",
+   "unit": 9,
+   "topic": "Long-run comparison",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 4.1 ★"
+   },
+   "prompt": "Which differences between long-run equilibrium in perfect competition and in monopolistic competition are correct? Select all that apply.",
+   "explanation": "Both earn **zero economic profit** in the long run (free entry). But the monopolistic competitor charges **P > MC** (not allocatively efficient) and produces where its downward-sloping demand is tangent to ATC, on the falling part of ATC, **not at minimum ATC** (not productively efficient).",
+   "options": [
+    {
+     "id": "a",
+     "text": "A perfectly competitive firm charges a price above marginal cost"
+    },
+    {
+     "id": "b",
+     "text": "A monopolistic competitor charges a price above marginal cost"
+    },
+    {
+     "id": "c",
+     "text": "A monopolistic competitor does not produce at minimum average total cost"
+    },
+    {
+     "id": "d",
+     "text": "A monopolistic competitor earns a positive economic profit"
+    },
+    {
+     "id": "e",
+     "text": "Both kinds of firm earn zero economic profit"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "b",
+    "c",
+    "e"
+   ]
+  },
+  {
+   "id": "ch11-r4.2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Excess capacity",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 4.2 ★"
+   },
+   "prompt": "Why does a monopolistically competitive firm have **excess capacity** in the long run?",
+   "explanation": "In long-run equilibrium the downward-sloping demand curve touches ATC to the **left** of minimum ATC. The firm is **not productively efficient**, and the gap between its output and the output at minimum ATC is its **excess capacity**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It builds more plants than it needs so it can deter new competitors from entering"
+    },
+    {
+     "id": "b",
+     "text": "Its demand is tangent to ATC at the minimum point, so output is below what consumers want"
+    },
+    {
+     "id": "c",
+     "text": "Its marginal cost is above its price, so it chooses to leave some machines idle"
+    },
+    {
+     "id": "d",
+     "text": "Its demand is tangent to ATC on the falling part, so it could cut average cost by producing more"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch11-r4.3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Allocative efficiency",
+   "tags": [
+    "week-9",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 4.3"
+   },
+   "prompt": "Why is a monopolistically competitive firm not **allocatively** efficient?",
+   "explanation": "**Allocative efficiency** requires P = MC. A monopolistic competitor sets **P > MC**, so the value to consumers of one more unit (P) exceeds its cost (MC): too little is produced. Not being at minimum ATC is the *productive* inefficiency.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Its price is above marginal cost, so consumers value the last unit more than it costs to make"
+    },
+    {
+     "id": "b",
+     "text": "Its price equals average total cost, so it earns no economic profit in the long run"
+    },
+    {
+     "id": "c",
+     "text": "Its average total cost is above the minimum, so it wastes resources in production"
+    },
+    {
+     "id": "d",
+     "text": "Its marginal cost is above its price, so it produces more units than consumers want"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch11-p1.4a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Price taker reaction",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.4(a) ★"
+   },
+   "prompt": "How do consumers react if the industry is **perfectly competitive**?",
+   "explanation": "In perfect competition the products are identical and the firm is a **price taker**: its demand is horizontal at the market price. Charge more and consumers buy the identical wine elsewhere, so it sells **nothing**.",
+   "scenario": "ch11-p1.4",
+   "group": "ch11-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Some stop buying, but loyal customers stay with him because his wine tastes different to theirs"
+    },
+    {
+     "id": "b",
+     "text": "Nobody reacts, because a single winery is far too small to change the market price of wine"
+    },
+    {
+     "id": "c",
+     "text": "All of them stop buying his wine, because other wineries sell an identical product at the market price"
+    },
+    {
+     "id": "d",
+     "text": "All of the other wineries raise their prices by $5 to match him, so his sales stay unchanged"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch11-p1.4b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Differentiated demand",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.4(b) ★"
+   },
+   "prompt": "How do consumers react if the industry is **monopolistically competitive**?",
+   "explanation": "Wines are **differentiated** (grape, style, brand, location), so his demand curve slopes down: the $5 increase loses **some** customers but not all.",
+   "scenario": "ch11-p1.4",
+   "group": "ch11-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "All of them stop buying his wine, because there are 379 other wineries to choose from"
+    },
+    {
+     "id": "b",
+     "text": "None of them react, because his wine has no close substitutes"
+    },
+    {
+     "id": "c",
+     "text": "Some stop buying his wine, but customers who prefer his wine keep buying at the higher price"
+    },
+    {
+     "id": "d",
+     "text": "All of them buy more, because a higher price signals that his wine has improved"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch11-p1.5",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Differentiation strategy",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 1.5"
+   },
+   "prompt": "Barnes & Noble’s CEO let local store managers choose many of the books they stock and how to display them (more local authors, for instance) so stores depend less on bestsellers that Walmart and Target sell cheaply. In Section 11.1 terms, what is the goal?",
+   "explanation": "Bestsellers sold at Walmart are close substitutes, so on those books B&N faces very **elastic** demand and must match low prices. Stocking local-interest books and distinctive displays **differentiates** each store, so fewer customers leave when prices differ: demand becomes **less elastic** (steeper), giving the store some pricing power.",
+   "options": [
+    {
+     "id": "a",
+     "text": "To cut costs by carrying less inventory, so each store can finally match Walmart’s low prices"
+    },
+    {
+     "id": "b",
+     "text": "To differentiate each store, making its demand curve less elastic so it can avoid pure price competition"
+    },
+    {
+     "id": "c",
+     "text": "To make every store identical, so customers know exactly what to expect at any location they visit"
+    },
+    {
+     "id": "d",
+     "text": "To create a barrier to entry, so that new bookstores cannot open anywhere near a Barnes & Noble"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch11-p1.7a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Demand curves compared",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.7(a) ★"
+   },
+   "prompt": "How does the demand curve for a cup of Starbucks coffee compare with the demand curve for wheat from a single wheat farm?",
+   "explanation": "Coffeehouses are **not** perfectly competitive: Starbucks’ coffee is differentiated, so its demand **slopes down**. One wheat farm sells an identical product among thousands of farms, so it is a price taker with a **horizontal** demand curve.",
+   "scenario": "ch11-p1.7",
+   "group": "ch11-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both face horizontal demand curves, because both markets are perfectly competitive"
+    },
+    {
+     "id": "b",
+     "text": "Starbucks faces a downward-sloping demand curve; the wheat farm faces a horizontal one"
+    },
+    {
+     "id": "c",
+     "text": "Both face downward-sloping demand curves, because both sell food products"
+    },
+    {
+     "id": "d",
+     "text": "Starbucks faces a horizontal demand curve; the wheat farm faces a downward-sloping one"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch11-p1.7b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Why customers stay",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.7(b) ★"
+   },
+   "prompt": "Why did some consumers keep buying from Starbucks despite its higher prices?",
+   "explanation": "Because Starbucks has **differentiated** its product (taste, brand, store experience, app, convenience), many customers prefer it and are willing to pay more: its demand is relatively **inelastic** for them.",
+   "scenario": "ch11-p1.7",
+   "group": "ch11-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "There are no other coffeehouses where they live, so Starbucks is a monopoly"
+    },
+    {
+     "id": "b",
+     "text": "Starbucks’ coffee is identical to its rivals’, so buyers don’t notice price differences"
+    },
+    {
+     "id": "c",
+     "text": "They see Starbucks as different from other coffeehouses (taste, brand, app, locations)"
+    },
+    {
+     "id": "d",
+     "text": "Coffee is a Giffen good, so a higher price raises the quantity demanded"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch11-p1.7c",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Expanding while profitable",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 1.7(c) ★"
+   },
+   "prompt": "Why would Starbucks use its profits to open 763 more stores in three months?",
+   "explanation": "Starbucks is earning **economic profits**. In monopolistic competition, profits attract entry and are competed away in the long run, so a profitable firm expands (and keeps differentiating) to earn as much as it can for as long as it lasts.",
+   "scenario": "ch11-p1.7",
+   "group": "ch11-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "It earns economic profits now, and new stores let it capture more of them before rivals enter"
+    },
+    {
+     "id": "b",
+     "text": "Because MC is below MR at every existing store, so each store should cut its output"
+    },
+    {
+     "id": "c",
+     "text": "Because its long-run economic profit is guaranteed by barriers to entry into coffee"
+    },
+    {
+     "id": "d",
+     "text": "Because opening more stores lowers the price elasticity of its demand all the way to zero"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch11-p1.9a",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Output effect",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.9"
+   },
+   "prompt": "What is the dollar value of the **output effect** (revenue from the extra unit)?",
+   "explanation": "The output effect is the revenue from selling one more unit at the new price: 1 × $4.75 = **$4.75** (the rectangle under the new price from 10 to 11 units).",
+   "scenario": "ch11-p1.9",
+   "group": "ch11-1.9",
+   "answer": {
+    "value": 4.75,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$4.75"
+   }
+  },
+  {
+   "id": "ch11-p1.9b",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Price effect",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 1.9"
+   },
+   "prompt": "What is the dollar value of the **price effect**? (Enter it as a negative number.)",
+   "explanation": "The price effect is the revenue lost on the 10 units that used to sell at $5.00: 10 × (−$0.25) = **−$2.50** (the rectangle between $5.00 and $4.75 from 0 to 10 units).",
+   "scenario": "ch11-p1.9",
+   "group": "ch11-1.9",
+   "answer": {
+    "value": -2.5,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "−$2.50"
+   }
+  },
+  {
+   "id": "ch11-p1.9c",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "MR of 11th unit",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.9"
+   },
+   "prompt": "What is the marginal revenue of the eleventh unit?",
+   "explanation": "MR = output effect + price effect = 4.75 − 2.50 = **$2.25**. Check: TR goes from 10 × 5.00 = $50.00 to 11 × 4.75 = $52.25.",
+   "scenario": "ch11-p1.9",
+   "group": "ch11-1.9",
+   "answer": {
+    "value": 2.25,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$2.25"
+   }
+  },
+  {
+   "id": "ch11-p1.10a",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Change in TR",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 1.10"
+   },
+   "prompt": "By how much does total revenue change when Sally lowers the price from $5.00 to $3.25?",
+   "explanation": "TR at $5.00 = 5.00 × 100,000 = $500,000. TR at $3.25 = 3.25 × 200,000 = $650,000. Change = **+$150,000**, i.e. $1.50 per extra tomato (150,000 ÷ 100,000).",
+   "scenario": "ch11-p1.10",
+   "group": "ch11-1.10",
+   "answer": {
+    "value": 150000,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$150,000"
+   }
+  },
+  {
+   "id": "ch11-p1.10b",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Output effect",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 1.10"
+   },
+   "prompt": "What is the **output effect** of the price cut?",
+   "explanation": "Output effect = revenue from the 100,000 extra tomatoes at the new price: 100,000 × $3.25 = **$325,000**.",
+   "scenario": "ch11-p1.10",
+   "group": "ch11-1.10",
+   "answer": {
+    "value": 325000,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$325,000"
+   }
+  },
+  {
+   "id": "ch11-p1.10c",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Price effect",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 1.10"
+   },
+   "prompt": "What is the **price effect** of the price cut? (Enter it as a negative number.)",
+   "explanation": "Price effect = the $1.75 price cut on the 100,000 tomatoes she was already selling: 100,000 × (−$1.75) = **−$175,000**. Output effect + price effect = 325,000 − 175,000 = $150,000, the change in TR.",
+   "scenario": "ch11-p1.10",
+   "group": "ch11-1.10",
+   "answer": {
+    "value": -175000,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "−$175,000"
+   }
+  },
+  {
+   "id": "ch11-p2.4a",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Profit-maximizing Q",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.4(a) ★"
+   },
+   "prompt": "How many loaves per hour should Maria sell to maximize profit?",
+   "explanation": "Profit = P × Q − TC by row: 0: −3.00, 1: −1.50, 2: 0, 3: 1.00, 4: 1.50, **5: 1.50**, 6: 1.00, 7: −1.00, 8: −5.00. Profit ties at 4 and 5 loaves, and the 5th loaf has MR = 17.50 − 16.00 = $1.50 = MC = 16.00 − 14.50, so the MR = MC rule picks **5 loaves**.",
+   "scenario": "ch11-p2.4",
+   "group": "ch11-2.4",
+   "answer": {
+    "value": 5,
+    "tolerance": 0.01,
+    "display": "5 loaves"
+   }
+  },
+  {
+   "id": "ch11-p2.4b",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Price",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.4(a) ★"
+   },
+   "prompt": "What price should she charge?",
+   "explanation": "At 5 loaves the demand schedule gives **$3.50**.",
+   "scenario": "ch11-p2.4",
+   "group": "ch11-2.4",
+   "answer": {
+    "value": 3.5,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$3.50"
+   }
+  },
+  {
+   "id": "ch11-p2.4c",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Profit",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.4(a) ★"
+   },
+   "prompt": "How much profit does she make?",
+   "explanation": "TR = 3.50 × 5 = $17.50; TC = $16.00. Profit = **$1.50** per hour.",
+   "scenario": "ch11-p2.4",
+   "group": "ch11-2.4",
+   "answer": {
+    "value": 1.5,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$1.50"
+   }
+  },
+  {
+   "id": "ch11-p2.4d",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "MR = MC",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.4(b) ★"
+   },
+   "prompt": "What are the marginal revenue and the marginal cost of the profit-maximizing (5th) loaf? (They are equal: enter the value.)",
+   "explanation": "MR = TR(5) − TR(4) = 17.50 − 16.00 = $1.50. MC = TC(5) − TC(4) = 16.00 − 14.50 = $1.50. **MR = MC = $1.50**.",
+   "scenario": "ch11-p2.4",
+   "group": "ch11-2.4",
+   "answer": {
+    "value": 1.5,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$1.50"
+   }
+  },
+  {
+   "id": "ch11-p2.5",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Min ATC ≠ max profit",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.5"
+   },
+   "prompt": "Who is right?",
+   "explanation": "Profit is maximized where **MR = MC**, and MR comes from the **demand** curve. That quantity is generally **not** the one that minimizes ATC: a monopolistically competitive firm usually produces short of minimum ATC. Behzad confuses minimizing cost per unit with maximizing profit.",
+   "scenario": "ch11-p2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Behzad: a firm always maximizes profit by producing at minimum average total cost"
+    },
+    {
+     "id": "b",
+     "text": "Behzad: demand affects the price but never the profit-maximizing quantity"
+    },
+    {
+     "id": "c",
+     "text": "Jin: profit is maximized where MR = MC, which depends on demand, not where ATC is lowest"
+    },
+    {
+     "id": "d",
+     "text": "Neither: a firm maximizes profit where its price equals average total cost"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch11-p2.6",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Cost decline",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.6"
+   },
+   "prompt": "Starbucks plans pickup-and-delivery-only stores, which cost less to build, maintain and staff. If demand for a representative store’s cappuccinos is unchanged, what happens to its price, quantity and profit?",
+   "explanation": "Lower staffing and maintenance costs lower **both MC and ATC** (some costs vary with output). With MC lower, MR = MC at a **larger** quantity; reading up to the unchanged demand curve gives a **lower price**; with ATC lower too, **profit rises** (in the short run, until entry competes it away).",
+   "options": [
+    {
+     "id": "a",
+     "text": "MC and ATC shift down, so the store sells more at a lower price and earns a higher profit"
+    },
+    {
+     "id": "b",
+     "text": "ATC shifts down but MC is unchanged, so price and quantity stay the same and profit rises"
+    },
+    {
+     "id": "c",
+     "text": "MC and ATC shift down, so the store sells fewer cappuccinos at a higher price"
+    },
+    {
+     "id": "d",
+     "text": "Demand shifts down, so price, quantity and profit all fall"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch11-p2.8a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Total revenue",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.8(a)"
+   },
+   "prompt": "Did Ford expect total revenue to rise or fall after the price cut?",
+   "explanation": "TR before = 440 × 500,000 = $220 million. TR after = 360 × 800,000 = $288 million. Revenue **rises**: demand is elastic over this range.",
+   "scenario": "ch11-p2.8",
+   "group": "ch11-2.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fall, from $288 million to $220 million"
+    },
+    {
+     "id": "b",
+     "text": "Stay the same at $220 million"
+    },
+    {
+     "id": "c",
+     "text": "Fall, because the price per car is lower"
+    },
+    {
+     "id": "d",
+     "text": "Rise, from $220 million to $288 million"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch11-p2.8b",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Midpoint elasticity",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.8(b)"
+   },
+   "prompt": "Using the midpoint formula, what is the price elasticity of demand for Model Ts? (Enter a negative number, to two decimals.)",
+   "explanation": "%ΔQ = (800,000 − 500,000) ÷ 650,000 = 46.15%. %ΔP = (360 − 440) ÷ 400 = −20%. Elasticity = 46.15 ÷ (−20) = **−2.31** (elastic, consistent with TR rising).",
+   "scenario": "ch11-p2.8",
+   "group": "ch11-2.8",
+   "answer": {
+    "value": -2.31,
+    "tolerance": 0.02,
+    "display": "−2.31"
+   }
+  },
+  {
+   "id": "ch11-p2.8c",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Required ATC",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 11 · Problem 2.8(c)"
+   },
+   "prompt": "What would ATC at 800,000 cars have to be for Ford to earn the same $60 million profit?",
+   "explanation": "TC = TR − profit = 288 million − 60 million = $228 million. ATC = 228,000,000 ÷ 800,000 = **$285**. That is lower than ATC at 500,000 cars: (220 million − 60 million) ÷ 500,000 = $320.",
+   "scenario": "ch11-p2.8",
+   "group": "ch11-2.8",
+   "answer": {
+    "value": 285,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$285"
+   }
+  },
+  {
+   "id": "ch11-p2.8d",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Profit per unit",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.8(d)"
+   },
+   "prompt": "If total profit stays at $60 million, was Ford right that profit **per car** would fall?",
+   "explanation": "Profit per car = total profit ÷ cars: 60,000,000 ÷ 500,000 = **$120**; 60,000,000 ÷ 800,000 = **$75**. Ford was right: less profit on each car, more cars. (Equivalently P − ATC: 440 − 320 = 120, 360 − 285 = 75.)",
+   "scenario": "ch11-p2.8",
+   "group": "ch11-2.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "No: profit per car rises from $75 to $120"
+    },
+    {
+     "id": "b",
+     "text": "Yes: profit per car falls from $120 to $75"
+    },
+    {
+     "id": "c",
+     "text": "No: profit per car stays at $120"
+    },
+    {
+     "id": "d",
+     "text": "Yes: profit per car falls from $440 to $360"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch11-p2.9a",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Total revenue",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.9(a) ★"
+   },
+   "prompt": "At the profit-maximizing output, what is Elijah’s total revenue?",
+   "explanation": "Profit-maximizing q is where MR = MC: 1,700 burgers. Price comes from demand at that q: $3.20. TR = 3.20 × 1,700 = **$5,440**.",
+   "scenario": "ch11-p2.9",
+   "group": "ch11-2.9",
+   "answer": {
+    "value": 5440,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$5,440"
+   }
+  },
+  {
+   "id": "ch11-p2.9b",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Total cost",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.9(a) ★"
+   },
+   "prompt": "What is his total cost?",
+   "explanation": "TC = ATC × q = 2.40 × 1,700 = **$4,080**.",
+   "scenario": "ch11-p2.9",
+   "group": "ch11-2.9",
+   "answer": {
+    "value": 4080,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$4,080"
+   }
+  },
+  {
+   "id": "ch11-p2.9c",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Economic profit",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.9(b) ★"
+   },
+   "prompt": "How much economic profit is he earning?",
+   "explanation": "Profit = TR − TC = 5,440 − 4,080 = **$1,360** (or (3.20 − 2.40) × 1,700). The point where demand crosses ATC (2,550, $2.40) is a distractor: that is not where MR = MC.",
+   "scenario": "ch11-p2.9",
+   "group": "ch11-2.9",
+   "answer": {
+    "value": 1360,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$1,360"
+   }
+  },
+  {
+   "id": "ch11-p3.7",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Profits erode with entry",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 3.7"
+   },
+   "prompt": "Why focus on the costlier product, and what should happen to JAB’s economic profit from cold brew over the next ten years?",
+   "explanation": "A firm will make a costlier product if consumers will pay enough more for it: cold brew is a way to **differentiate** and earn **economic profit**. But in monopolistic competition, profits attract **entry** (other brands launch cold brew), shifting JAB’s demand left, so its economic profit should be **lower** in ten years, heading toward zero.",
+   "scenario": "ch11-p3.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cold brew has a perfectly inelastic demand, so its profit will keep rising for ten years"
+    },
+    {
+     "id": "b",
+     "text": "Higher costs always mean higher profits, so the profit will stay about the same"
+    },
+    {
+     "id": "c",
+     "text": "Differentiated cold brew earns economic profit now; rivals will enter, so that profit should fall"
+    },
+    {
+     "id": "d",
+     "text": "JAB will be protected by patents on cold brew, so the profit will stay the same"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch11-p4.6a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Identify the structure",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 4.6(a)"
+   },
+   "prompt": "Is this firm perfectly competitive or monopolistically competitive?",
+   "explanation": "A perfectly competitive firm faces a **horizontal** demand curve (P = MR). This firm’s demand slopes **down** and MR lies below it, so it is a monopolistic competitor. MC crossing ATC at its minimum and MR = MC hold for every firm.",
+   "scenario": "ch11-p4.6",
+   "group": "ch11-4.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perfectly competitive, because MC crosses ATC at its minimum"
+    },
+    {
+     "id": "b",
+     "text": "Monopolistically competitive, because its demand curve slopes downward"
+    },
+    {
+     "id": "c",
+     "text": "Perfectly competitive, because it maximizes profit where MR = MC"
+    },
+    {
+     "id": "d",
+     "text": "It is impossible to tell from a cost-and-demand graph"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch11-p4.6b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Short or long run",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.6(b)"
+   },
+   "prompt": "Does the graph show a short-run or a long-run equilibrium?",
+   "explanation": "At the profit-maximizing quantity the demand curve is **above** ATC, so P > ATC and the firm earns an **economic profit**. That can’t last: in the long run entry shifts demand left until it is tangent to ATC.",
+   "scenario": "ch11-p4.6",
+   "group": "ch11-4.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Long run: the firm earns zero economic profit at the quantity where MR = MC"
+    },
+    {
+     "id": "b",
+     "text": "Long run: MC crosses ATC at its minimum point, so the firm is at its best size"
+    },
+    {
+     "id": "c",
+     "text": "Short run: the price is below ATC, so the firm is losing money on each burrito"
+    },
+    {
+     "id": "d",
+     "text": "Short run: at MR = MC the price is above ATC, so the firm earns an economic profit"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch11-p4.6c",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "PC long-run quantity",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.6(c)"
+   },
+   "prompt": "If the firm were perfectly competitive, what quantity (burritos per week) would represent long-run equilibrium?",
+   "explanation": "A perfectly competitive firm in long-run equilibrium produces at **minimum ATC**, where MC crosses ATC: about **7 burritos** a week.",
+   "scenario": "ch11-p4.6",
+   "group": "ch11-4.6",
+   "answer": {
+    "value": 7,
+    "tolerance": 0.5,
+    "display": "7 burritos"
+   }
+  },
+  {
+   "id": "ch11-p4.8a",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Zero profit",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.8(a)"
+   },
+   "prompt": "How much economic profit is the firm earning at its profit-maximizing output?",
+   "explanation": "At q = 1,200, P = $20 and ATC = $20 (demand is tangent to ATC). Profit = (P − ATC) × q = (20 − 20) × 1,200 = **$0**: long-run equilibrium.",
+   "scenario": "ch11-p4.8",
+   "group": "ch11-4.8",
+   "answer": {
+    "value": 0,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$0"
+   }
+  },
+  {
+   "id": "ch11-p4.8b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Efficiency",
+   "tags": [
+    "week-9",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.8(b)"
+   },
+   "prompt": "Is the firm allocatively efficient? Is it productively efficient?",
+   "explanation": "Allocative efficiency needs **P = MC**; here P = $20 > MC = $10. Productive efficiency needs production at **minimum ATC**; this firm produces at 1,200, to the left of the minimum. Zero profit does not imply either kind of efficiency.",
+   "scenario": "ch11-p4.8",
+   "group": "ch11-4.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both: it earns zero economic profit, so resources are used efficiently"
+    },
+    {
+     "id": "b",
+     "text": "Allocatively efficient only: P equals ATC at 1,200 units"
+    },
+    {
+     "id": "c",
+     "text": "Neither: P ($20) > MC ($10), and it produces short of minimum ATC"
+    },
+    {
+     "id": "d",
+     "text": "Productively efficient only: it produces at the bottom of its ATC curve"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  }
+ ]
+}

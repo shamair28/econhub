@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>ECON 1B03 — Final Exam Practice</title>
+<link rel="stylesheet" href="../practice/graph.css?v=5">
+<link rel="stylesheet" href="../practice/engine.css?v=8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  /* course accent: ECON 1B03 uses the hub's blue */
+  .pe { --pe-accent: #2563EB; --pe-accent-2: #3B82F6; --pe-accent-soft: #EFF6FF; }
+  @media (prefers-color-scheme: dark) { .pe:not([data-theme="light"]) { --pe-accent: #60A5FA; --pe-accent-2: #93C5FD; --pe-accent-soft: #172554; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../practice/graph.js?v=5"></script>
+<script src="../practice/engine.js?v=11"></script>
+<script>
+PracticeEngine.mount(document.getElementById('app'), {
+  id: '1B03-final',
+  course: 'ECON 1B03',
+  courseTitle: 'Introductory Microeconomics',
+  title: 'Final Exam Practice',
+  subtitle: 'All 12 units · Fall 2026 (Dr. Mang) · Date, time and format: to be announced by the Registrar',
+  homeHref: '/',
+  banks: [
+    'banks/1B03-final-slides-u9.json',
+    'banks/1B03-final-slides-u10.json',
+    'banks/1B03-final-slides-u11.json',
+    'banks/1B03-final-slides-u12.json',
+    'banks/1B03-final-text-ch11.json',
+    'banks/1B03-final-text-ch12.json',
+    'banks/1B03-final-text-ch13.json',
+    'banks/1B03-final-text-ch5.json',
+    'banks/1B03-final-text-ch15.json',
+    'banks/1B03-mt2-text-ch6.json',
+    'banks/1B03-mt2-text-ch8.json',
+    'banks/1B03-mt2-text-ch9.json',
+    'banks/1B03-mt2-text-ch10.json',
+    'banks/1B03-mt2-slides-u5.json',
+    'banks/1B03-mt2-slides-u6.json',
+    'banks/1B03-mt2-slides-u7.json',
+    'banks/1B03-mt2-slides-u8.json',
+    'banks/1B03-mt1-slides-u1.json',
+    'banks/1B03-mt1-slides-u2.json',
+    'banks/1B03-mt1-slides-u3.json',
+    'banks/1B03-mt1-slides-u4.json',
+    'banks/1B03-mt1-lecture-u4.json',
+    'banks/1B03-mt1-f22.json'
+  ],
+  scope: {
+    id: 'f26-final',
+    label: 'Fall 2026 Final Exam',
+    units: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    note: 'The final is **cumulative**: it covers material from all weeks (Units 1–12). Units 1–8 reuse the Midterm 1 and 2 question banks; Units 9–12 add questions from Dr. Mang’s slides and every textbook question he assigned for Weeks 9–12. **Textbook Homework** questions have no official key (answers worked out from the textbook); a multi-part problem is one question whose parts appear one at a time. The exam’s length and format haven’t been announced, so exam mode draws 60 questions, 5 from each unit.'
+  },
+  unitNames: {
+    1: 'Introduction to Economics',
+    2: 'Trade-offs & Comparative Advantage',
+    3: 'Supply & Demand',
+    4: 'Market Efficiency',
+    5: 'Elasticity',
+    6: 'Consumer Choice',
+    7: 'Production & Costs',
+    8: 'Perfect Competition',
+    9: 'Monopolistic Competition',
+    10: 'Oligopoly',
+    11: 'Monopoly',
+    12: 'Public Economics'
+  },
+  exam: {
+    questions: 60, minutes: 120,
+    blueprintTitle: 'By unit',
+    realTitle: 'Simulate a full final',
+    realNote: 'multiple choice only · 5 questions from each of the 12 units · the real exam’s format is not announced yet',
+    realTypes: ['mc'],
+    mixLabel: 'Equal share per unit',
+    groupWord: 'unit',
+    blueprint: [
+      { label: 'Unit 1 · Introduction', n: 5, units: [1] },
+      { label: 'Unit 2 · Trade-offs', n: 5, units: [2] },
+      { label: 'Unit 3 · Supply & demand', n: 5, units: [3] },
+      { label: 'Unit 4 · Market efficiency', n: 5, units: [4] },
+      { label: 'Unit 5 · Elasticity', n: 5, units: [5] },
+      { label: 'Unit 6 · Consumer choice', n: 5, units: [6] },
+      { label: 'Unit 7 · Production & costs', n: 5, units: [7] },
+      { label: 'Unit 8 · Perfect competition', n: 5, units: [8] },
+      { label: 'Unit 9 · Monopolistic competition', n: 5, units: [9] },
+      { label: 'Unit 10 · Oligopoly', n: 5, units: [10] },
+      { label: 'Unit 11 · Monopoly', n: 5, units: [11] },
+      { label: 'Unit 12 · Public economics', n: 5, units: [12] }
+    ]
+  }
+});
+</script>
+</body>
+</html>

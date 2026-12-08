@@ -1,0 +1,911 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-slides-u12",
+ "course": "ECON 1B03",
+ "title": "Unit 12 Lecture Slides",
+ "description": "Public Economics (Hubbard Ch. 5 and 15) — questions written from Dr. Mang’s Unit 12 slides (Lessons 12.1–12.3) and the in-class lecture deck (inequality, Lorenz curve, Gini coefficient, redistribution). The two externality markets are hub-made examples drawn the way the slides draw them.",
+ "defaultSource": {
+  "label": "Unit 12 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 12,
+ "scenarios": {
+  "u12-neg": {
+   "title": "A market with pollution",
+   "body": "Demand is **P = 100 − Q** and supply (private marginal cost) is **P = 10 + 0.5Q**. Each unit produced imposes an external cost of **$15** on people outside the market."
+  },
+  "u12-pos": {
+   "title": "A market with spillover benefits",
+   "body": "Demand (private benefit) is **P = 80 − Q** and supply is **P = 20 + Q**. Each unit consumed gives **$10** of benefit to people outside the market."
+  },
+  "u12-vote": {
+   "title": "Dr. Mang’s voting example",
+   "body": "Three voters rank three projects:",
+   "table": {
+    "caption": "Voter rankings",
+    "headers": [
+     "",
+     "New hospital",
+     "New school",
+     "New hockey rink"
+    ],
+    "rows": [
+     [
+      "Alice",
+      "1st",
+      "2nd",
+      "3rd"
+     ],
+     [
+      "Brandon",
+      "2nd",
+      "3rd",
+      "1st"
+     ],
+     [
+      "Carrie",
+      "3rd",
+      "1st",
+      "2nd"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "u12-q01",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Market failure",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.1 · slide 4"
+   },
+   "prompt": "How does Dr. Mang define a **market failure**?",
+   "explanation": "A **market failure** is a characteristic of a market that makes it depart from perfect competition and so leads to an **inefficient** outcome. Market failures create an opportunity for government intervention to improve efficiency or correct undesirable outcomes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Any market in which some firms earn economic losses and are eventually forced to leave the industry"
+    },
+    {
+     "id": "b",
+     "text": "Any market in which the government steps in and sets a binding price ceiling or price floor"
+    },
+    {
+     "id": "c",
+     "text": "A feature of a market that makes it depart from perfect competition, so the outcome is inefficient"
+    },
+    {
+     "id": "d",
+     "text": "Any market in which the equilibrium price is too high for many low-income buyers to afford"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u12-q02",
+   "type": "multi",
+   "unit": 12,
+   "topic": "Types of market failure",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "In-class lecture · slide 2",
+    "label": "Unit 12 In-Class Lecture"
+   },
+   "prompt": "Which are the market failures Dr. Mang lists across the Unit 12 slides and lecture? Select all that apply.",
+   "explanation": "The slides list **market power, externalities and incomplete information**; the lecture deck adds **non-excludable goods** (public goods and common property). Price-taking and free entry are features of *perfect competition*, the efficient benchmark.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non-excludable goods"
+    },
+    {
+     "id": "b",
+     "text": "Externalities"
+    },
+    {
+     "id": "c",
+     "text": "Market power"
+    },
+    {
+     "id": "d",
+     "text": "Price-taking firms"
+    },
+    {
+     "id": "e",
+     "text": "Free entry and exit"
+    },
+    {
+     "id": "f",
+     "text": "Incomplete information"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "b",
+    "c",
+    "f"
+   ]
+  },
+  {
+   "id": "u12-q03",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Negative externality",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.1 · slide 9"
+   },
+   "prompt": "With a **negative** externality in production, how does the free-market outcome compare with the social optimum?",
+   "explanation": "A negative externality makes **social cost (SC) higher than private cost** (supply). The free market produces Q* where D = S, but the efficient Q<sub>E</sub> is where D = SC, which is **smaller**, though usually **not zero**. Goods with negative externalities are **overproduced**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Too much is produced: social cost lies above supply, so Q_E is less than Q*"
+    },
+    {
+     "id": "b",
+     "text": "Too little is produced: social cost lies below supply, so Q_E is more than Q*"
+    },
+    {
+     "id": "c",
+     "text": "Too much is produced, so the efficient quantity is always zero"
+    },
+    {
+     "id": "d",
+     "text": "Nothing changes, because the externality falls on people outside the market"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u12-q04",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Market quantity",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.1 · slide 9"
+   },
+   "prompt": "What quantity does the free market produce?",
+   "explanation": "D = S: 100 − Q = 10 + 0.5Q → 90 = 1.5Q → **Q* = 60** (at P = $40).",
+   "scenario": "u12-neg",
+   "answer": {
+    "value": 60,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "u12-q05",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Efficient quantity",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.1 · slide 9"
+   },
+   "prompt": "What is the socially efficient quantity?",
+   "explanation": "Social cost = supply + $15: SC is P = 25 + 0.5Q. Set D = SC: 100 − Q = 25 + 0.5Q → 75 = 1.5Q → **Q<sub>E</sub> = 50** (at P = $50).",
+   "scenario": "u12-neg",
+   "answer": {
+    "value": 50,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "u12-q06",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Externality DWL",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 12.1 · slide 9"
+   },
+   "prompt": "What is the deadweight loss from the externality?",
+   "explanation": "The DWL triangle lies between SC and D from Q<sub>E</sub> = 50 to Q* = 60. Its height is the vertical gap between SC and D at Q* (SC(60) = 55, D(60) = 40 → $15). DWL = ½ × (60 − 50) × 15 = **$75**.",
+   "scenario": "u12-neg",
+   "answer": {
+    "value": 75,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$75"
+   }
+  },
+  {
+   "id": "u12-q07",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Pigouvian tax",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.1 · slide 11"
+   },
+   "prompt": "What per-unit Pigouvian tax would move this market to the efficient quantity?",
+   "explanation": "A Pigouvian tax equal to the **external cost per unit**, $15, shifts supply up onto social cost, so buyers and sellers now face the full cost and the market produces **Q = 50**.",
+   "scenario": "u12-neg",
+   "answer": {
+    "value": 15,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$15"
+   }
+  },
+  {
+   "id": "u12-q08",
+   "type": "multi",
+   "unit": 12,
+   "topic": "Fixing negative externalities",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.1 · slide 11"
+   },
+   "prompt": "Which policies on Dr. Mang’s slides correct a **negative** externality? Select all that apply.",
+   "explanation": "For negative externalities the slides give (1) a **quantity limit** (quota) and (2) a **Pigouvian tax**. Subsidies and government production are the tools for **positive** externalities, where the problem is too *little* output.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A regulation that limits the quantity, such as a quota"
+    },
+    {
+     "id": "b",
+     "text": "A subsidy to producers"
+    },
+    {
+     "id": "c",
+     "text": "A subsidy to consumers"
+    },
+    {
+     "id": "d",
+     "text": "Government production of the good"
+    },
+    {
+     "id": "e",
+     "text": "A Pigouvian tax"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "e"
+   ]
+  },
+  {
+   "id": "u12-q09",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Positive externality",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.1 · slide 13"
+   },
+   "prompt": "What is the socially efficient quantity?",
+   "explanation": "Social benefit = demand + $10: SB is P = 90 − Q. Set SB = S: 90 − Q = 20 + Q → 70 = 2Q → **Q<sub>E</sub> = 35**. The free market makes only 30 (80 − Q = 20 + Q): a positive externality is **underprovided**.",
+   "scenario": "u12-pos",
+   "answer": {
+    "value": 35,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "u12-q10",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Positive externality DWL",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 12.1 · slide 13"
+   },
+   "prompt": "What is the deadweight loss if the government does nothing?",
+   "explanation": "The DWL triangle lies between SB and S from Q* = 30 to Q<sub>E</sub> = 35, with height $10 at Q* (SB(30) = 60, S(30) = 50). DWL = ½ × 5 × 10 = **$25**. A $10 per-unit subsidy, to firms or to consumers, removes it.",
+   "scenario": "u12-pos",
+   "answer": {
+    "value": 25,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$25"
+   }
+  },
+  {
+   "id": "u12-q11",
+   "type": "multi",
+   "unit": 12,
+   "topic": "Fixing positive externalities",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.1 · slide 16"
+   },
+   "prompt": "Which policies on Dr. Mang’s slides correct a **positive** externality? Select all that apply.",
+   "explanation": "For positive externalities: (1) **subsidize firms** (supply shifts down), (2) **subsidize consumers** (demand shifts up), or (3) **produce the good** itself, in competition with or replacing private firms. Quotas and taxes would make an underprovided good even scarcer.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A Pigouvian tax on the good"
+    },
+    {
+     "id": "b",
+     "text": "A quota on the quantity produced"
+    },
+    {
+     "id": "c",
+     "text": "Subsidies to firms to lower their costs"
+    },
+    {
+     "id": "d",
+     "text": "The government producing the good itself"
+    },
+    {
+     "id": "e",
+     "text": "Subsidies to consumers to increase demand"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "c",
+    "d",
+    "e"
+   ]
+  },
+  {
+   "id": "u12-q12",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Incomplete information",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.1 · slide 18"
+   },
+   "prompt": "How can government **standardizing regulations** help a market with incomplete information?",
+   "explanation": "Uncertainty about product standards and quality makes consumers hesitant and depresses demand. Enforced standards **reduce that uncertainty**, so **demand rises** and total market surplus increases.",
+   "options": [
+    {
+     "id": "a",
+     "text": "They reduce buyers’ uncertainty about quality, which raises demand and total surplus"
+    },
+    {
+     "id": "b",
+     "text": "They lower firms’ costs, which shifts supply right and lowers the price"
+    },
+    {
+     "id": "c",
+     "text": "They limit the quantity sold, which removes a deadweight loss"
+    },
+    {
+     "id": "d",
+     "text": "They create a public good that private firms would never provide"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u12-q13",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classifying goods",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.2 · slide 23"
+   },
+   "prompt": "A streaming subscription is **excludable** and **non-rivalrous**. In Dr. Mang’s table it is a…",
+   "explanation": "Mang’s 2×2 table: excludable + rivalrous = **private good**; excludable + non-rivalrous = **quasi-public / club good**; non-excludable + rivalrous = **common property**; non-excludable + non-rivalrous = **public good**. One more viewer doesn’t use the show up (non-rivalrous), but non-subscribers are shut out (excludable).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quasi-public good (a club good)"
+    },
+    {
+     "id": "b",
+     "text": "Private good (rival and excludable)"
+    },
+    {
+     "id": "c",
+     "text": "Public good (non-rival, non-excludable)"
+    },
+    {
+     "id": "d",
+     "text": "Common property (rival, non-excludable)"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u12-q14",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tragedy of the commons",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.2 · slide 24"
+   },
+   "prompt": "Fish in the open ocean are **non-excludable** but **rivalrous**. What problem does Dr. Mang predict?",
+   "explanation": "Common property: anyone can use it (non-excludable), but each use leaves less for others (rivalrous). Rational people take as much as they can, leading to **overuse**, the **tragedy of the commons**. The government can enforce limits on use to preserve it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The tragedy of the commons: everyone takes as much as they can, so the resource is overused"
+    },
+    {
+     "id": "b",
+     "text": "The free-rider problem: nobody pays, so no fish are caught at all"
+    },
+    {
+     "id": "c",
+     "text": "Excess capacity: each boat catches too few fish to reach minimum average cost"
+    },
+    {
+     "id": "d",
+     "text": "Regulatory capture: the fishing industry controls the regulator"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u12-q15",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Free-rider problem",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.2 · slide 26"
+   },
+   "prompt": "Why are public goods usually under-provided or not provided at all by private firms?",
+   "explanation": "A public good is **non-excludable**: firms can’t charge users, so they can’t cover their costs. And because it is also non-rivalrous, a rational person **free rides**, waiting for someone else to provide it. Only the government can ensure the optimal quantity.",
+   "options": [
+    {
+     "id": "a",
+     "text": "They are rivalrous, so each unit can only be used by one person at a time, which limits sales"
+    },
+    {
+     "id": "b",
+     "text": "They have high marginal costs, so private firms would make a loss on every unit they sell"
+    },
+    {
+     "id": "c",
+     "text": "They are non-excludable, so firms can’t charge for them and people wait for others to pay"
+    },
+    {
+     "id": "d",
+     "text": "They are always produced by natural monopolies, which restrict output to raise their price"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u12-q16",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Patents and public goods",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.2 · slide 27"
+   },
+   "prompt": "According to Dr. Mang, the main reason for patents and copyrights is to turn knowledge from a public good into a club good, so creators can charge for it.",
+   "explanation": "**True.** Ideas are non-rivalrous and, without legal protection, non-excludable. Patents and copyrights make them **excludable**, converting knowledge into a club good so creators have an incentive to produce it.",
+   "answer": true
+  },
+  {
+   "id": "u12-q17",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Paradox of voting",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.3 · slide 34"
+   },
+   "prompt": "Hospital vs school wins for the hospital, and hospital vs rink wins for the rink. Which project wins a vote of **school vs rink**?",
+   "explanation": "School vs rink: Alice prefers the school (2nd vs 3rd), Brandon the rink (1st vs 3rd), Carrie the school (1st vs 2nd): **school wins 2–1**. So hospital beats school, rink beats hospital, school beats rink: a cycle. This is the **paradox of voting**: majority voting gives no consistent winner, and the order of the votes decides the result.",
+   "scenario": "u12-vote",
+   "options": [
+    {
+     "id": "a",
+     "text": "The rink, so the rink beats both other projects"
+    },
+    {
+     "id": "b",
+     "text": "The school, so the pairwise votes go round in a circle"
+    },
+    {
+     "id": "c",
+     "text": "The hospital, which was never on this ballot"
+    },
+    {
+     "id": "d",
+     "text": "Neither, because the vote is tied 1–1–1"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u12-q18",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Median voter theorem",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.3 · slide 35"
+   },
+   "prompt": "The median voter theorem says that the outcome of a majority vote…",
+   "explanation": "**Median voter theorem**: a majority vote is likely to represent the voter in the **political middle**, so voters who want more or less action than the median voter are not matched.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Is always the option that maximizes total surplus"
+    },
+    {
+     "id": "b",
+     "text": "Is likely to match the preferences of the voter in the political middle"
+    },
+    {
+     "id": "c",
+     "text": "Is likely to match the preferences of the most extreme voters"
+    },
+    {
+     "id": "d",
+     "text": "Is decided by whichever option is voted on last"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u12-q19",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Government failure",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.3 · slide 36"
+   },
+   "prompt": "A regulator starts making decisions in the best interest of the industry it regulates instead of the public interest. This is called…",
+   "explanation": "**Regulatory capture**: the regulator serves the regulated industry. **Rent seeking** is lobbying the government to redirect society’s resources to your group. **Logrolling** is legislators trading votes on issues their constituents don’t care about for votes on issues they do.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Political logrolling"
+    },
+    {
+     "id": "b",
+     "text": "Regulatory capture"
+    },
+    {
+     "id": "c",
+     "text": "Rent seeking by lobbyists"
+    },
+    {
+     "id": "d",
+     "text": "The free-rider problem"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u12-q20",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Regressive taxes",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.3 · slide 38"
+   },
+   "prompt": "Why are sales taxes **regressive**?",
+   "explanation": "A tax is **regressive** if lower-income people pay a larger share of their income. Everyone pays the same rate, but lower-income households **spend** more (and save less) of their income, so a larger share of their income is subject to sales tax. Income taxes are designed to be **progressive**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower-income households are charged a higher sales-tax rate on each purchase they make"
+    },
+    {
+     "id": "b",
+     "text": "Lower-income households spend a larger share of their income, so more of it is taxed"
+    },
+    {
+     "id": "c",
+     "text": "Higher-income households are exempt from paying sales tax on most of their purchases"
+    },
+    {
+     "id": "d",
+     "text": "Sales taxes apply only to necessities, which lower-income households buy the most of"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u12-q21",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tax efficiency",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.3 · slide 39"
+   },
+   "prompt": "Dr. Mang calls a tax “relatively efficient” when…",
+   "explanation": "The **excess burden** of a tax is its deadweight loss. A tax is relatively efficient if that excess burden is **small relative to the tax revenue** collected.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It raises more revenue than any other tax charged at the same rate would raise"
+    },
+    {
+     "id": "b",
+     "text": "Its excess burden (deadweight loss) is small relative to the revenue it raises"
+    },
+    {
+     "id": "c",
+     "text": "Its burden falls entirely on the sellers in the market rather than on the buyers"
+    },
+    {
+     "id": "d",
+     "text": "It is progressive, so it takes a larger share of income from high-income households"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u12-q22",
+   "type": "mc",
+   "unit": 12,
+   "topic": "What drives excess burden",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.3 · slide 42"
+   },
+   "prompt": "All else equal, which tax has the **largest** excess burden?",
+   "explanation": "Excess burden grows with **the size of the tax** and with the **elasticities**: the more elastic demand and supply are, the more the quantity falls, and the bigger the DWL triangle.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A small tax on a good with inelastic demand and inelastic supply"
+    },
+    {
+     "id": "b",
+     "text": "A large tax on a good with inelastic demand and inelastic supply"
+    },
+    {
+     "id": "c",
+     "text": "A small tax on a good with elastic demand and inelastic supply"
+    },
+    {
+     "id": "d",
+     "text": "A large tax on a good with elastic demand and elastic supply"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u12-q23",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Gini coefficient",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "In-class lecture · slide 7",
+    "label": "Unit 12 In-Class Lecture"
+   },
+   "prompt": "On a Lorenz curve diagram, the area between the 45° line and the Lorenz curve (A) is 0.15 and the area under the Lorenz curve (B) is 0.35. What is the Gini coefficient?",
+   "explanation": "Gini = A ÷ (A + B) = 0.15 ÷ (0.15 + 0.35) = 0.15 ÷ 0.50 = **0.30**. The Gini runs from 0 (perfect equality) to 1; smaller means less inequality.",
+   "answer": {
+    "value": 0.3,
+    "tolerance": 0.005,
+    "display": "0.30"
+   }
+  },
+  {
+   "id": "u12-q24",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Sources of inequality",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "In-class lecture · slide 4",
+    "label": "Unit 12 In-Class Lecture"
+   },
+   "prompt": "In Dr. Mang’s lecture, what happens when the rate of return on capital is higher than the rate of economic growth?",
+   "explanation": "Lecture slide: income inequality comes from education and ownership of oligopoly/monopoly firms, and **when the return on capital exceeds the growth rate**, a market economy **naturally leads to concentrated wealth** (owners of capital pull ahead).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Income inequality shrinks as workers catch up"
+    },
+    {
+     "id": "b",
+     "text": "The Gini coefficient falls toward zero"
+    },
+    {
+     "id": "c",
+     "text": "Redistribution programs become unnecessary"
+    },
+    {
+     "id": "d",
+     "text": "A market economy naturally concentrates wealth"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u12-q25",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Redistribution programs",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.3 · slide 43"
+   },
+   "prompt": "Which federal program guarantees seniors a **minimum income**?",
+   "explanation": "Slides: the federal government pays seniors **Old Age Security** and guarantees them a minimum income through the **Guaranteed Income Supplement**. Employment Insurance covers job loss; Ontario Works is Ontario’s welfare program (provincial).",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Old Age Security pension (OAS)"
+    },
+    {
+     "id": "b",
+     "text": "Employment Insurance benefits (EI)"
+    },
+    {
+     "id": "c",
+     "text": "The Guaranteed Income Supplement (GIS)"
+    },
+    {
+     "id": "d",
+     "text": "The Ontario Works welfare program"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u12-q26",
+   "type": "multi",
+   "unit": 12,
+   "topic": "Role of government",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.3 · slide 45"
+   },
+   "prompt": "Which are among the six roles of government in a mixed economy on Dr. Mang’s final slide? Select all that apply.",
+   "explanation": "Mang’s six: (1) protect consumers from oligopoly/monopoly power, (2) **protect oligopolies to encourage innovation**, (3) correct externalities, (4) provide public goods, (5) protect common property, (6) redistribute from those who benefit from the market to those it disadvantages. All of these cost money, and raising tax revenue itself causes inefficiency: microeconomics is the study of trade-offs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Correcting for externalities"
+    },
+    {
+     "id": "b",
+     "text": "Protecting consumers from oligopoly and monopoly power"
+    },
+    {
+     "id": "c",
+     "text": "Eliminating all income inequality"
+    },
+    {
+     "id": "d",
+     "text": "Protecting common property"
+    },
+    {
+     "id": "e",
+     "text": "Setting every market price at the competitive level"
+    },
+    {
+     "id": "f",
+     "text": "Protecting oligopolies to encourage innovation"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "b",
+    "d",
+    "f"
+   ]
+  },
+  {
+   "id": "u12-q27",
+   "type": "tf",
+   "unit": 12,
+   "topic": "Redistribution is normative",
+   "tags": [
+    "unit-12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.3 · slide 44"
+   },
+   "prompt": "Dr. Mang treats the right amount of income redistribution as a positive question that economics can settle with data.",
+   "explanation": "**False.** More redistribution reduces inequality but discourages entrepreneurship and innovation; less does the reverse. Mang calls redistribution a **normative** issue with substantial trade-offs, on which people reasonably disagree.",
+   "answer": false
+  }
+ ]
+}

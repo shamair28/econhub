@@ -1,0 +1,1732 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-text-ch13",
+ "course": "ECON 1B03",
+ "title": "Textbook · Ch 13 Monopoly",
+ "description": "Chapter 13 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): the Week 11 assigned textbook questions, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Not included: Problem 5.14 (the eText prints a university-tuition table instead of Fernando’s pizza demand, so it can’t be answered) and Problem 6.12 (this edition’s problems stop at 6.11).",
+ "defaultSource": {
+  "label": "Textbook Homework",
+  "kind": "textbook",
+  "note": "Week 11 homework (Hubbard Ch 13). No official answer key; answers worked out from the textbook."
+ },
+ "defaultUnit": 11,
+ "groups": {
+  "ch13-2.11": {
+   "ref": "Ch 13 · Problem 2.11",
+   "title": "Are tech giants monopolies?"
+  },
+  "ch13-3.4": {
+   "ref": "Ch 13 · Problem 3.4 ★",
+   "title": "Ed Scahill’s baseball monopoly"
+  },
+  "ch13-3.5": {
+   "ref": "Ch 13 · Problem 3.5",
+   "title": "Shaw’s cable monopoly with a tax"
+  },
+  "ch13-4.8": {
+   "ref": "Ch 13 · Problem 4.8 ★",
+   "title": "Fernando’s team caps"
+  },
+  "ch13-5.5": {
+   "ref": "Ch 13 · Problem 5.5",
+   "title": "Christmas trees: $35 in Harlem, $135 in SoHo"
+  },
+  "ch13-5.6": {
+   "ref": "Ch 13 · Problem 5.6",
+   "title": "Haggling in a Shanghai market"
+  },
+  "ch13-5.8": {
+   "ref": "Ch 13 · Problem 5.8",
+   "title": "Disney World ticket pricing"
+  },
+  "ch13-5.11": {
+   "ref": "Ch 13 · Problem 5.11",
+   "title": "Selling in two markets"
+  },
+  "ch13-6.4": {
+   "ref": "Ch 13 · Problem 6.4",
+   "title": "A price ceiling on a monopoly"
+  }
+ },
+ "scenarios": {
+  "ch13-p2.10": {
+   "title": "Problem 2.10 — natural monopoly?",
+   "body": "At a price of **$35**, 90 units a day are demanded. A monopoly firm’s costs are below. (The 5th Cdn eText prints the wrong table under this problem; these costs are from the textbook’s earlier printing.)",
+   "table": {
+    "caption": "Total cost",
+    "headers": [
+     "Quantity (per day)",
+     "Total cost"
+    ],
+    "rows": [
+     [
+      30,
+      "$1,200"
+     ],
+     [
+      40,
+      "1,400"
+     ],
+     [
+      50,
+      "2,250"
+     ],
+     [
+      60,
+      "3,000"
+     ]
+    ]
+   }
+  },
+  "ch13-p2.11": {
+   "title": "Problem 2.11 — tech giants",
+   "body": "A Wall Street Journal article said Amazon, Microsoft and Google “may not be monopolies in the most classic sense,” but that growing demand for tech products favours “a small group of big players” who have shown “that scale matters.”"
+  },
+  "ch13-p3.4": {
+   "title": "Problem 3.4 — Scahill’s baseballs",
+   "body": "Ed Scahill has a monopoly on baseballs. Weekly demand and total cost:",
+   "table": {
+    "caption": "Demand and total cost",
+    "headers": [
+     "Price",
+     "Quantity",
+     "Total cost"
+    ],
+    "rows": [
+     [
+      "$20",
+      "15,000",
+      "$330,000"
+     ],
+     [
+      "19",
+      "20,000",
+      "365,000"
+     ],
+     [
+      "18",
+      "25,000",
+      "405,000"
+     ],
+     [
+      "17",
+      "30,000",
+      "450,000"
+     ],
+     [
+      "16",
+      "35,000",
+      "500,000"
+     ],
+     [
+      "15",
+      "40,000",
+      "555,000"
+     ]
+    ]
+   }
+  },
+  "ch13-p3.5": {
+   "title": "Problem 3.5 — Solved Problem 13.2 revisited",
+   "body": "Shaw has a cable monopoly with the demand and costs below. With no tax it maximizes profit at **6 subscriptions, $24, profit $34**. (Solved Problem 13.2 uses a $25 monthly tax; this problem’s wording mentions $2.50, a leftover from another edition.)",
+   "table": {
+    "caption": "Shaw’s demand and total cost (per month)",
+    "headers": [
+     "Price",
+     "Quantity",
+     "Total cost"
+    ],
+    "rows": [
+     [
+      "$27",
+      3,
+      "$56"
+     ],
+     [
+      "26",
+      4,
+      "73"
+     ],
+     [
+      "25",
+      5,
+      "91"
+     ],
+     [
+      "24",
+      6,
+      "110"
+     ],
+     [
+      "23",
+      7,
+      "130"
+     ],
+     [
+      "22",
+      8,
+      "151"
+     ]
+    ]
+   }
+  },
+  "ch13-p4.8": {
+   "title": "Problem 4.8 — Fernando’s caps",
+   "body": "Fernando has a city-granted monopoly on team caps at the local rink. His graph: **MR = MC (= AVC) at 15 caps, $10**. At 15 caps, demand is at **$20** and ATC is **$16**. MC crosses demand at **20 caps, $16**. Demand also passes (25, $14). Assume MC is a straight line between the relevant points."
+  },
+  "ch13-r5.2": {
+   "title": "Review Q 5.2 — Royal Canadian Mint tours (2024)",
+   "body": "Admission: adults **$12**, children **$8**, seniors $10, infants free, and a **family ticket (2 adults + 2 children) $30**."
+  },
+  "ch13-p5.5": {
+   "title": "Problem 5.5 — New York sidewalk Christmas trees",
+   "body": "Sidewalk vendors sell trees for about **$35 in Harlem** (lower-income) and **$135 in SoHo** (higher-income). Vendors pay rent to the buildings fronting the sidewalk, and bidding wars for the best spots in high-end neighbourhoods have raised rents by as much as 500% in eight years."
+  },
+  "ch13-p5.6": {
+   "title": "Problem 5.6 — Shanghai market",
+   "body": "In a Shanghai market, the same item with the same sticker price can end up selling for prices that differ by 1,500% or more, depending on the buyer’s negotiating skills."
+  },
+  "ch13-p5.8": {
+   "title": "Problem 5.8 — Walt Disney World tickets",
+   "body": "Disney charged more for one-day tickets in summer and the winter holidays than in most winter and spring weeks, but multi-day tickets cost the same whatever time of year they were used. A guidebook notes the ticket options are so complex that many families give up and buy a pricier ticket than they need."
+  },
+  "ch13-p5.11": {
+   "title": "Problem 5.11 — two markets, MC = $2",
+   "body": "A firm sells in two separate markets with a constant **marginal cost of $2**.\n\n**Market 1:** demand passes (5, $11) and (25, $7); MR₁ = MC at **25 units**; demand meets MC at 50 units.\n\n**Market 2:** demand passes (45, $11) and (65, $7); MR₂ = MC at **45 units**; demand meets MC at 90 units."
+  },
+  "ch13-p6.4": {
+   "title": "Problem 6.4 — regulating a monopoly",
+   "body": "A monopoly’s graph: **MR = MC at 20 units**, where demand is at **$30**. MC crosses demand at **35 units, $21**. Demand passes **(40, $18)**, where it also meets ATC. MC reaches $18 at **33 units**."
+  }
+ },
+ "questions": [
+  {
+   "id": "ch13-r1.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Definition of monopoly",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Review Q 1.1"
+   },
+   "prompt": "What is a monopoly, and can a firm be a monopoly if close substitutes for its product exist?",
+   "explanation": "A **monopoly** is a firm that is the **only seller** of a good or service that does **not have a close substitute**. If close substitutes exist, buyers can switch, so the firm can’t ignore other firms’ prices and is not a monopoly. (Many firms have downward-sloping demand; few interdependent sellers is oligopoly.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "The largest seller in a market, so a firm can be a monopoly even with close substitutes"
+    },
+    {
+     "id": "b",
+     "text": "Any firm with a downward-sloping demand curve, whether or not substitutes exist"
+    },
+    {
+     "id": "c",
+     "text": "One of a few interdependent sellers, so close substitutes are what make it a monopoly"
+    },
+    {
+     "id": "d",
+     "text": "The only seller of a good with no close substitutes, so a firm with close substitutes is not one"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch13-r1.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Close substitutes",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Review Q 1.2"
+   },
+   "prompt": "You own the only hardware store in a small town. Do you have a monopoly?",
+   "explanation": "Being the only store in town isn’t enough. If people can easily drive to a nearby town or order online, those are **close substitutes**, and you can’t raise prices much without losing customers. The narrower the alternatives, the closer you are to a monopoly.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes, always: being the only store in town makes you a monopoly by definition"
+    },
+    {
+     "id": "b",
+     "text": "Only if there are no close substitutes, such as stores in nearby towns or online sellers"
+    },
+    {
+     "id": "c",
+     "text": "No, never: a hardware store sells many products, so it can’t be a monopoly"
+    },
+    {
+     "id": "d",
+     "text": "Yes, but only if the government has granted you a licence to operate"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch13-p1.4",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Campus bookstore",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 1.4 ★"
+   },
+   "prompt": "Is a campus bookstore a monopoly over hard-copy textbooks? Over university-branded clothing?",
+   "explanation": "Textbooks have close substitutes (online sellers, used copies, rentals, e-books), so the store is **not** a monopoly over them. University-branded clothing is different: the university’s name and logo are **trademarked**, so the store (or whoever the university licenses) faces few substitutes, which is also why entrepreneurs don’t simply open a rival store selling it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes over both, because it is the only store on campus that sells either of these two products"
+    },
+    {
+     "id": "b",
+     "text": "Not over either, because both of these products have many close substitutes available off campus"
+    },
+    {
+     "id": "c",
+     "text": "Not over textbooks, which have many substitutes; closer to one over clothing with the trademarked logo"
+    },
+    {
+     "id": "d",
+     "text": "Yes over textbooks, because professors assign them; not over clothing, which anyone can sell"
+    }
+   ],
+   "shuffleOptions": false,
+   "answer": "c"
+  },
+  {
+   "id": "ch13-r2.1",
+   "type": "multi",
+   "unit": 11,
+   "topic": "Sources of monopoly",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Review Q 2.1"
+   },
+   "prompt": "Which are the four most important ways a firm becomes a monopoly, according to the textbook? Select all that apply.",
+   "explanation": "Hubbard’s four: (1) **government blocks entry** of other firms, (2) **control of a key resource**, (3) **network externalities** (a product is more useful the more people use it), and (4) **economies of scale** large enough to make a natural monopoly. Dr. Mang’s Unit 11 slides list three (no network externalities). Advertising and price discrimination are things a monopoly may *do*, not ways it becomes one.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Price discrimination"
+    },
+    {
+     "id": "b",
+     "text": "Heavy advertising"
+    },
+    {
+     "id": "c",
+     "text": "Economies of scale (natural monopoly)"
+    },
+    {
+     "id": "d",
+     "text": "Control of a key resource"
+    },
+    {
+     "id": "e",
+     "text": "Network externalities"
+    },
+    {
+     "id": "f",
+     "text": "Government blocks entry (patents, copyrights, trademarks, public franchises)"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "c",
+    "d",
+    "e",
+    "f"
+   ]
+  },
+  {
+   "id": "ch13-r2.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Public franchise",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Review Q 2.2"
+   },
+   "prompt": "What is a **public franchise**, and are all public franchises natural monopolies?",
+   "explanation": "A **public franchise** is a government designation that a firm is the **only** legal provider of a good or service (e.g. a municipal water or power utility). Some are natural monopolies (water and electricity distribution), but **not all**: a government can grant one where competition would work fine.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A franchise contract between a private chain and its stores; yes, all of them are"
+    },
+    {
+     "id": "b",
+     "text": "A government grant of the sole right to provide a service; yes, all of them are"
+    },
+    {
+     "id": "c",
+     "text": "A government grant of the sole right to provide a service; no, not all are natural monopolies"
+    },
+    {
+     "id": "d",
+     "text": "A publicly traded corporation with many shareholders; no, none of them are"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch13-r2.4",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Why patents",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Review Q 2.4 ★"
+   },
+   "prompt": "If patents, copyrights and trademarks all reduce competition, why does the federal government grant them?",
+   "explanation": "Inventions and creative works are costly to make but cheap to copy. Without protection, imitators would compete the creator’s profit away, so too little would be created. Temporary **legal monopolies** let creators earn a return, **encouraging innovation**; the cost is higher prices for a while.",
+   "options": [
+    {
+     "id": "a",
+     "text": "They let creators earn a return, encouraging the innovation and creative works society values"
+    },
+    {
+     "id": "b",
+     "text": "They raise tax revenue, because firms pay the government for each patent they hold"
+    },
+    {
+     "id": "c",
+     "text": "They protect consumers from low-quality copies of new products"
+    },
+    {
+     "id": "d",
+     "text": "They prevent natural monopolies from forming in new industries"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch13-p2.5",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Natural monopoly",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 2.5"
+   },
+   "prompt": "Natural-gas pipelines have almost all fixed costs; with spare capacity, moving an extra cubic metre costs almost nothing. Why does this make a pipeline a natural monopoly?",
+   "explanation": "A **natural monopoly** exists when economies of scale are so large that **one firm can supply the entire market at a lower average total cost than two or more firms could**. With huge fixed costs spread over more and more gas and a tiny marginal cost, ATC falls across the whole range of demand, so a second pipeline would just duplicate the fixed cost.",
+   "options": [
+    {
+     "id": "a",
+     "text": "MC is close to zero, so the pipeline can charge any price it wants without losing customers"
+    },
+    {
+     "id": "b",
+     "text": "ATC keeps falling over all relevant output, so one firm can supply the whole market at lower cost than two"
+    },
+    {
+     "id": "c",
+     "text": "Pipelines need a government licence, so only one firm is ever allowed to build one"
+    },
+    {
+     "id": "d",
+     "text": "Fixed costs are sunk, so the owner earns a profit at every price above zero"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch13-p2.10",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Natural monopoly test",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Problem 2.10 ★"
+   },
+   "prompt": "Does this firm have a natural monopoly?",
+   "explanation": "ATC = TC ÷ Q: $40 at 30, **$35 at 40**, $45 at 50, $50 at 60. Average cost is already **rising** well before 90 units, so one firm serving all 90 would have a high ATC; two firms producing about 45 each would have lower average cost. A natural monopoly needs ATC still falling where demand meets it. **Not a natural monopoly.**",
+   "scenario": "ch13-p2.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes: total cost rises more slowly than output does over the whole range of output shown"
+    },
+    {
+     "id": "b",
+     "text": "Yes: ATC is lowest at 60 units, which is less than the 90 units demanded at a price of $35"
+    },
+    {
+     "id": "c",
+     "text": "No: the firm’s total cost at 60 units is greater than its total revenue at 90 units"
+    },
+    {
+     "id": "d",
+     "text": "No: ATC is lowest at 40 units and then rises, so two firms could serve 90 units more cheaply"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch13-p2.11a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Not classic monopolies",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 2.11(a)"
+   },
+   "prompt": "Why aren’t these firms monopolies in the “classic sense”?",
+   "explanation": "A classic monopoly is the **only** seller of a product with **no close substitutes**. These firms compete with each other (cloud services, search, devices, online retail) and face substitutes, so they are closer to large **oligopolists** with market power.",
+   "scenario": "ch13-p2.11",
+   "group": "ch13-2.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "They don’t earn any economic profits, so by definition they can’t be monopolies"
+    },
+    {
+     "id": "b",
+     "text": "They are publicly traded companies, and a monopoly must be government-owned"
+    },
+    {
+     "id": "c",
+     "text": "They sell many of their products below cost, which a monopoly would never do"
+    },
+    {
+     "id": "d",
+     "text": "Each competes with other large firms and faces substitutes; none is the only seller"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch13-p2.11b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Scale matters",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 2.11(b)"
+   },
+   "prompt": "Why would the article say that for these firms “scale matters”?",
+   "explanation": "Tech products have **large fixed costs and low marginal costs** (economies of scale) and often **network externalities** (more users make the service more valuable). Both favour the biggest firms, which can spread costs over more users and attract still more users.",
+   "scenario": "ch13-p2.11",
+   "group": "ch13-2.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Economies of scale and network effects give the biggest firms lower costs and more users"
+    },
+    {
+     "id": "b",
+     "text": "Larger firms always face more elastic demand, which lets them charge higher prices"
+    },
+    {
+     "id": "c",
+     "text": "Large firms are exempt from competition law, so they can merge with rivals freely"
+    },
+    {
+     "id": "d",
+     "text": "Greater scale lowers marginal revenue, which raises the profit-maximizing price"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch13-r3.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Monopoly profit graph",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Review Q 3.2"
+   },
+   "prompt": "On a graph of a monopolist earning a profit, where are the profit-maximizing quantity, the price and the profit?",
+   "explanation": "Find **q where MR = MC**, go **up to the demand curve** for the price, then compare with **ATC** at that q: profit is the rectangle with height P − ATC and width q. For a profit, the demand curve must lie above ATC at q.",
+   "options": [
+    {
+     "id": "a",
+     "text": "q where demand crosses MC; price from the MC curve; profit is the area under demand"
+    },
+    {
+     "id": "b",
+     "text": "q where ATC is at its minimum; price from the ATC curve; profit is (P − MC) × q"
+    },
+    {
+     "id": "c",
+     "text": "q where MR = MC; price read up to the demand curve; profit is the rectangle (P − ATC) × q"
+    },
+    {
+     "id": "d",
+     "text": "q where MR = 0; price from the MR curve; profit is the triangle above MC"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch13-p3.4a",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Fill in MR",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 3.4(a) ★"
+   },
+   "prompt": "What is the marginal revenue per baseball when output rises from 30,000 to 35,000? (Marginal cost over that step is also $10.)",
+   "explanation": "TR(30,000) = 17 × 30,000 = $510,000; TR(35,000) = 16 × 35,000 = $560,000. MR = 50,000 ÷ 5,000 = **$10** per ball. MC = (500,000 − 450,000) ÷ 5,000 = $10. Full columns: TR 300k, 380k, 450k, 510k, 560k, 600k; MR 16, 14, 12, 10, 8; MC 7, 8, 9, 10, 11.",
+   "scenario": "ch13-p3.4",
+   "group": "ch13-3.4",
+   "answer": {
+    "value": 10,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$10"
+   }
+  },
+  {
+   "id": "ch13-p3.4b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Profit-maximizing price",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 3.4(b) ★"
+   },
+   "prompt": "What price should Scahill charge to maximize profit?",
+   "explanation": "MR = MC = $10 on the step to **35,000** balls, so he sells 35,000 at **$16**.",
+   "scenario": "ch13-p3.4",
+   "group": "ch13-3.4",
+   "answer": {
+    "value": 16,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$16"
+   }
+  },
+  {
+   "id": "ch13-p3.4c",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Profit",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 3.4(b) ★"
+   },
+   "prompt": "How much profit does he make?",
+   "explanation": "Profit = TR − TC = 560,000 − 500,000 = **$60,000**. (Profit is also $60,000 at 30,000 balls, since the step between them has MR = MC; the MR = MC rule points to 35,000.)",
+   "scenario": "ch13-p3.4",
+   "group": "ch13-3.4",
+   "answer": {
+    "value": 60000,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$60,000"
+   }
+  },
+  {
+   "id": "ch13-p3.4d",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Lump-sum tax",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 3.4(c) ★"
+   },
+   "prompt": "The government imposes a lump-sum tax of $50,000 per week. What is Scahill’s profit now?",
+   "explanation": "A lump-sum tax is a **fixed cost**: it changes neither MR nor MC, so he still sells 35,000 at $16. Profit falls by the tax: 60,000 − 50,000 = **$10,000**.",
+   "scenario": "ch13-p3.4",
+   "group": "ch13-3.4",
+   "answer": {
+    "value": 10000,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$10,000"
+   }
+  },
+  {
+   "id": "ch13-p3.4e",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Short run vs long run",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Problem 3.4(d) ★"
+   },
+   "prompt": "The tax rises to $70,000 a week. What should Scahill do?",
+   "explanation": "Price and quantity stay the same (the tax is fixed, so MR = MC is unchanged): profit = 60,000 − 70,000 = **−$10,000**. In the short run he keeps producing, since revenue covers variable costs and shutting down wouldn’t avoid the tax. In the long run the tax is avoidable only by leaving, so with a lasting loss he **exits**.",
+   "scenario": "ch13-p3.4",
+   "group": "ch13-3.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Raise his price to $18 to cover the tax, which restores a $10,000 profit"
+    },
+    {
+     "id": "b",
+     "text": "Keep selling 35,000 at $16 in the short run (losing $10,000), then exit in the long run"
+    },
+    {
+     "id": "c",
+     "text": "Shut down right away, because any economic loss means he should stop producing baseballs"
+    },
+    {
+     "id": "d",
+     "text": "Cut output to 25,000 balls to help cover the tax, which keeps his profit at exactly $0"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch13-p3.5a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Flat tax",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 3.5(a)"
+   },
+   "prompt": "What will Shaw do if it must pay a flat tax of **$6.00 per month**?",
+   "explanation": "A flat tax is a **fixed cost**, so MR = MC still gives 6 subscriptions at $24. Profit = 34 − 6 = **$28**, still positive, so there is **no reason to exit** in the long run either. (A monopolist can’t “pass on” a lump-sum tax: $24 was already the profit-maximizing price.)",
+   "scenario": "ch13-p3.5",
+   "group": "ch13-3.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Raise its price to $25 and sell 5 subscriptions; profit stays at $34"
+    },
+    {
+     "id": "b",
+     "text": "Keep charging $24 in the short run, but exit in the long run because profit falls"
+    },
+    {
+     "id": "c",
+     "text": "Cut its price to $22 to sell 8 subscriptions and make up for the tax"
+    },
+    {
+     "id": "d",
+     "text": "Keep selling 6 at $24 in the short and long run; profit falls to $28"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch13-p3.5b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Per-unit tax quantity",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Problem 3.5(b)"
+   },
+   "prompt": "The flat tax is replaced by a tax of **$0.50 per subscriber**. How many subscriptions should Shaw sell?",
+   "explanation": "A per-unit tax raises **MC** by $0.50: MC becomes 17.50, 18.50, 19.50, 20.50, 21.50 (from 4 to 8 subscriptions). MR is 23, 21, 19, 17, 15. The 5th subscription: MR 21 > MC 18.50, so sell it. The 6th: MR 19 < MC 19.50, so stop at **5**.",
+   "scenario": "ch13-p3.5",
+   "group": "ch13-3.5",
+   "answer": {
+    "value": 5,
+    "tolerance": 0.01,
+    "display": "5"
+   }
+  },
+  {
+   "id": "ch13-p3.5c",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Per-unit tax price",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 3.5(b)"
+   },
+   "prompt": "What price should it charge?",
+   "explanation": "At 5 subscriptions the demand schedule gives **$25**: a per-unit tax, unlike a flat tax, raises the monopoly’s price.",
+   "scenario": "ch13-p3.5",
+   "group": "ch13-3.5",
+   "answer": {
+    "value": 25,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$25"
+   }
+  },
+  {
+   "id": "ch13-p3.5d",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Per-unit tax profit",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Problem 3.5(b)"
+   },
+   "prompt": "What is its profit?",
+   "explanation": "TR = 25 × 5 = $125. TC = 91 + 0.50 × 5 = $93.50. Profit = **$31.50**. (Check: at 6 it would be 144 − 110 − 3 = $31.)",
+   "scenario": "ch13-p3.5",
+   "group": "ch13-3.5",
+   "answer": {
+    "value": 31.5,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$31.50"
+   }
+  },
+  {
+   "id": "ch13-r4.1",
+   "type": "multi",
+   "unit": 11,
+   "topic": "PC → monopoly",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Review Q 4.1"
+   },
+   "prompt": "A perfectly competitive industry becomes a monopoly (same costs). What happens? Select all that apply.",
+   "explanation": "The monopoly charges a higher price and sells less. Consumers pay more on fewer units, so **consumer surplus falls**; part of it is transferred to the firm (**producer surplus rises**) and part disappears as **deadweight loss**. Total surplus falls.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Total surplus rises"
+    },
+    {
+     "id": "b",
+     "text": "Consumer surplus falls"
+    },
+    {
+     "id": "c",
+     "text": "Output rises"
+    },
+    {
+     "id": "d",
+     "text": "Producer surplus rises"
+    },
+    {
+     "id": "e",
+     "text": "A deadweight loss appears"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "b",
+    "d",
+    "e"
+   ]
+  },
+  {
+   "id": "ch13-r4.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Size of DWL",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Review Q 4.2 ★"
+   },
+   "prompt": "Why does market power create a deadweight loss, and how big is it for the economy as a whole?",
+   "explanation": "With market power, **P > MC**: units that consumers value above their cost aren’t produced, which is the **deadweight loss**. Because most industries face at least some competition, estimates of the economy-wide loss are **relatively small**, a small fraction of GDP, though the loss can be large in particular industries.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Firms set P < MC and produce too much; economists estimate the total loss is very large"
+    },
+    {
+     "id": "b",
+     "text": "Firms earn profits, and all profit is a deadweight loss; the total is very large"
+    },
+    {
+     "id": "c",
+     "text": "Firms set P > MC and produce too little; economists estimate the total loss is fairly small"
+    },
+    {
+     "id": "d",
+     "text": "Firms set P = ATC, so the loss equals their fixed costs; the total is about half of GDP"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch13-p4.8a",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Monopoly quantity",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 4.8(a) ★"
+   },
+   "prompt": "What quantity will Fernando produce?",
+   "explanation": "MR = MC at **15 caps**.",
+   "scenario": "ch13-p4.8",
+   "group": "ch13-4.8",
+   "answer": {
+    "value": 15,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "ch13-p4.8b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Monopoly price",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 4.8(a) ★"
+   },
+   "prompt": "What price will he charge?",
+   "explanation": "Up to the demand curve at 15 caps: **$20**.",
+   "scenario": "ch13-p4.8",
+   "group": "ch13-4.8",
+   "answer": {
+    "value": 20,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$20"
+   }
+  },
+  {
+   "id": "ch13-p4.8c",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Profit",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 4.8(b) ★"
+   },
+   "prompt": "How much profit will he earn?",
+   "explanation": "Profit = (P − ATC) × q = (20 − 16) × 15 = **$60**.",
+   "scenario": "ch13-p4.8",
+   "group": "ch13-4.8",
+   "answer": {
+    "value": 60,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$60"
+   }
+  },
+  {
+   "id": "ch13-p4.8d",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Efficient quantity",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 4.8(c) ★"
+   },
+   "prompt": "What quantity would be allocatively efficient?",
+   "explanation": "Allocative efficiency: P = MC, where demand crosses MC: **20 caps** (at $16).",
+   "scenario": "ch13-p4.8",
+   "group": "ch13-4.8",
+   "answer": {
+    "value": 20,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "ch13-p4.8e",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Deadweight loss",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned",
+    "starred"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Problem 4.8(d) ★"
+   },
+   "prompt": "How much deadweight loss does Fernando create?",
+   "explanation": "The DWL triangle runs from 15 to 20 caps, between demand ($20 at 15) and MC ($10 at 15), closing at (20, $16). DWL = ½ × (20 − 15) × (20 − 10) = **$25**.",
+   "scenario": "ch13-p4.8",
+   "group": "ch13-4.8",
+   "answer": {
+    "value": 25,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$25"
+   }
+  },
+  {
+   "id": "ch13-r5.1",
+   "type": "multi",
+   "unit": 11,
+   "topic": "Price discrimination",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Review Q 5.1"
+   },
+   "prompt": "Which conditions must hold for a firm to price discriminate successfully? Select all that apply.",
+   "explanation": "**Price discrimination** = charging different prices to different customers for the same product when the price differences **aren’t due to cost differences**. It needs market power, buyers whose willingness to pay differs and who can be identified, and **no resale** (no arbitrage). A price taker can’t do it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Different groups of consumers have different willingness to pay (demand elasticities), and the firm can tell them apart"
+    },
+    {
+     "id": "b",
+     "text": "The firm sells in a perfectly competitive market"
+    },
+    {
+     "id": "c",
+     "text": "The firm has market power"
+    },
+    {
+     "id": "d",
+     "text": "The product costs more to supply to some buyers"
+    },
+    {
+     "id": "e",
+     "text": "Consumers who buy at a low price can’t resell to those facing the high price"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "a",
+    "c",
+    "e"
+   ]
+  },
+  {
+   "id": "ch13-r5.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Elasticity and discounts",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Review Q 5.2"
+   },
+   "prompt": "Compared with individual adults, does the Mint believe families have more or less elastic demand?",
+   "explanation": "Two adults and two children separately pay 2 × 12 + 2 × 8 = **$40**; the family ticket is $30. A discount means the Mint thinks families are **more price-sensitive** (more elastic demand) than individual adults, who pay full price.",
+   "scenario": "ch13-r5.2",
+   "options": [
+    {
+     "id": "a",
+     "text": "More elastic: a family pays $30 instead of the $40 for four separate tickets"
+    },
+    {
+     "id": "b",
+     "text": "Less elastic: families are charged more per person than individual adults are"
+    },
+    {
+     "id": "c",
+     "text": "The same: each adult in a family is still charged the same $12 adult price"
+    },
+    {
+     "id": "d",
+     "text": "Less elastic: the $30 family ticket is the Mint’s single most expensive ticket"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch13-p5.4",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Resale",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 5.4"
+   },
+   "prompt": "Why can airlines charge business travellers more than vacationers, while McDonald’s can’t charge Big Mac lovers more than other customers?",
+   "explanation": "Price discrimination requires that low-price buyers **can’t resell** to high-price buyers. Airline tickets are tied to a named passenger; a Big Mac bought cheaply could be handed to someone who values it more, which would undercut a higher price. There are no such laws on food pricing, and air travellers do watch prices.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Laws in most cities forbid charging different people different prices for food"
+    },
+    {
+     "id": "b",
+     "text": "Most people don’t pay attention to prices when they buy plane tickets"
+    },
+    {
+     "id": "c",
+     "text": "Airline tickets can’t be resold, but hamburgers easily can"
+    },
+    {
+     "id": "d",
+     "text": "People like hamburgers less than they used to, so McDonald’s keeps cutting prices"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch13-p5.5a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Looks like price discrimination",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 5.5(a)"
+   },
+   "prompt": "Ignoring rent, does this look like price discrimination?",
+   "explanation": "Charging higher-income SoHo buyers (less elastic demand) far more than Harlem buyers for **the same kind of tree**, with no resale between neighbourhoods, has the hallmarks of price discrimination, if costs are the same in both places.",
+   "scenario": "ch13-p5.5",
+   "group": "ch13-5.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes: similar trees sell at very different prices to buyers with different demand"
+    },
+    {
+     "id": "b",
+     "text": "No: price discrimination can happen only when one single firm sells to both groups"
+    },
+    {
+     "id": "c",
+     "text": "No: Christmas trees are sold in a perfectly competitive market with identical prices"
+    },
+    {
+     "id": "d",
+     "text": "Yes, but only because the SoHo trees are bigger and fuller than the Harlem trees"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch13-p5.5b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Cost differences",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 5.5(b)"
+   },
+   "prompt": "Does the information about rents change your answer?",
+   "explanation": "Price discrimination means price differences **not** due to cost differences. Much higher rents in SoHo raise vendors’ costs there, so at least part of the $100 gap reflects **higher costs**, which makes it weaker evidence of price discrimination.",
+   "scenario": "ch13-p5.5",
+   "group": "ch13-5.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "No: rent is a fixed cost, so it can never affect the price a vendor charges"
+    },
+    {
+     "id": "b",
+     "text": "Yes: SoHo’s far higher rents mean part of the price gap reflects cost differences"
+    },
+    {
+     "id": "c",
+     "text": "No: higher rents prove that the vendors are colluding with each other to fix prices"
+    },
+    {
+     "id": "d",
+     "text": "Yes: higher rents mean the SoHo tree market has become a natural monopoly"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch13-p5.6a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Haggling",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 5.6(a)"
+   },
+   "prompt": "Do the Shanghai merchants practise price discrimination?",
+   "explanation": "Negotiating one buyer at a time lets the merchant discover and charge something close to each buyer’s **willingness to pay**, an attempt at near-**perfect price discrimination**. The sticker price is just the starting point.",
+   "scenario": "ch13-p5.6",
+   "group": "ch13-5.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes: haggling lets each seller charge each buyer close to that buyer’s willingness to pay"
+    },
+    {
+     "id": "b",
+     "text": "No: the sticker price is the same for everyone, so all buyers pay the same price"
+    },
+    {
+     "id": "c",
+     "text": "No: the price differences come from differences in the sellers’ costs"
+    },
+    {
+     "id": "d",
+     "text": "Yes, but only because the government sets different prices for tourists"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch13-p5.6b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Who pays most",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 5.6(b)"
+   },
+   "prompt": "Which consumers are likely to pay the highest prices?",
+   "explanation": "Those with the **highest willingness to pay** or the **least information**: tourists unfamiliar with local prices and poor negotiators pay most. Comparison shoppers and regulars pay least.",
+   "scenario": "ch13-p5.6",
+   "group": "ch13-5.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Poor negotiators and tourists who don’t know local prices"
+    },
+    {
+     "id": "b",
+     "text": "Buyers who visit many stalls and compare prices carefully"
+    },
+    {
+     "id": "c",
+     "text": "Local residents who shop in the same market every week"
+    },
+    {
+     "id": "d",
+     "text": "Buyers who purchase large quantities of goods at once"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch13-p5.8a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Seasonal pricing",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Problem 5.8(a)"
+   },
+   "prompt": "What must Disney be assuming for this pricing to raise its profit?",
+   "explanation": "Charging more at peak times only pays if peak one-day visitors (with fixed school-holiday schedules) are **less price-sensitive** than off-peak visitors. Pricing multi-day tickets the same all year implies Disney doesn’t see seasonal differences in **those** buyers’ elasticity (typically planned vacations).",
+   "scenario": "ch13-p5.8",
+   "group": "ch13-5.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Demand for one-day tickets is more elastic in the summer and holidays than in the spring"
+    },
+    {
+     "id": "b",
+     "text": "Its marginal cost per visitor is higher in summer than in spring, so it passes that on"
+    },
+    {
+     "id": "c",
+     "text": "Peak-season one-day visitors have less elastic demand; multi-day buyers’ demand doesn’t vary by season"
+    },
+    {
+     "id": "d",
+     "text": "Multi-day visitors have perfectly elastic demand in every season, so prices can’t vary"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch13-p5.8b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Complexity as discrimination",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 5.8(b)"
+   },
+   "prompt": "Can the complexity of Disney’s ticket options be a form of price discrimination?",
+   "explanation": "Complexity **sorts customers**: those with a high value of time or less price sensitivity buy the expensive, feature-rich ticket, while price-sensitive families who research carefully find the cheaper option. Different effective prices for the same visit: a form of price discrimination.",
+   "scenario": "ch13-p5.8",
+   "group": "ch13-5.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "No: everyone faces the same menu of prices, so nobody is charged a different price"
+    },
+    {
+     "id": "b",
+     "text": "No: complexity raises Disney’s costs, so it lowers its profit"
+    },
+    {
+     "id": "c",
+     "text": "Yes: people who won’t spend time comparing options pay more; careful planners pay less"
+    },
+    {
+     "id": "d",
+     "text": "Yes: the government requires Disney to offer lower prices to families"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch13-p5.11a",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Market 1 price",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 5.11(a)"
+   },
+   "prompt": "What price does the firm charge in Market 1?",
+   "explanation": "Set MR₁ = MC: **25 units**, then read up to Market 1’s demand: **$7**.",
+   "scenario": "ch13-p5.11",
+   "group": "ch13-5.11",
+   "answer": {
+    "value": 7,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$7"
+   }
+  },
+  {
+   "id": "ch13-p5.11b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Market 1 quantity",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 5.11(a)"
+   },
+   "prompt": "What quantity does it sell in Market 1?",
+   "explanation": "MR₁ = MC at **25 units**.",
+   "scenario": "ch13-p5.11",
+   "group": "ch13-5.11",
+   "answer": {
+    "value": 25,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "ch13-p5.11c",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Market 2 price",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 5.11(b)"
+   },
+   "prompt": "What price does the firm charge in Market 2?",
+   "explanation": "MR₂ = MC at **45 units**, and Market 2’s demand at 45 units is **$11**. Market 2’s buyers have less elastic demand at that point, so they pay more.",
+   "scenario": "ch13-p5.11",
+   "group": "ch13-5.11",
+   "answer": {
+    "value": 11,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$11"
+   }
+  },
+  {
+   "id": "ch13-p5.11d",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Market 2 quantity",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 5.11(b)"
+   },
+   "prompt": "What quantity does it sell in Market 2?",
+   "explanation": "MR₂ = MC at **45 units**.",
+   "scenario": "ch13-p5.11",
+   "group": "ch13-5.11",
+   "answer": {
+    "value": 45,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "ch13-r6.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Competition law",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Review Q 6.1"
+   },
+   "prompt": "What is the purpose of competition (antitrust) laws, and who enforces them in Canada?",
+   "explanation": "Competition (antitrust) laws aim to **eliminate collusion and promote competition**: they ban price-fixing and can block mergers that would substantially lessen competition. In Canada the **Competition Act** is enforced by the **Competition Bureau** (with the Competition Tribunal).",
+   "options": [
+    {
+     "id": "a",
+     "text": "To stop collusion and mergers that reduce competition; enforced by the Competition Bureau"
+    },
+    {
+     "id": "b",
+     "text": "To set prices in monopoly industries; enforced by the Bank of Canada"
+    },
+    {
+     "id": "c",
+     "text": "To protect small firms from losing money; enforced by provincial governments"
+    },
+    {
+     "id": "d",
+     "text": "To give patents to new firms; enforced by Statistics Canada"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch13-r6.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Types of mergers",
+   "tags": [
+    "week-11",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Review Q 6.2"
+   },
+   "prompt": "What is the difference between a horizontal and a vertical merger, and which is more likely to raise market power?",
+   "explanation": "A **horizontal merger** combines firms in the **same industry** (competitors); a **vertical merger** combines firms at **different stages** of production (a supplier and its customer). Because a horizontal merger removes a competitor, it is the one more likely to increase market power. (Mang calls it horizontal integration.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "Horizontal joins firms at different stages; vertical joins competitors. Vertical raises market power more"
+    },
+    {
+     "id": "b",
+     "text": "Horizontal joins firms in different countries; vertical joins firms in one. Neither changes market power"
+    },
+    {
+     "id": "c",
+     "text": "Horizontal joins competitors; vertical joins firms at different stages. Vertical raises market power more"
+    },
+    {
+     "id": "d",
+     "text": "Horizontal joins competitors; vertical joins firms at different stages. Horizontal raises market power more"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch13-p6.4a",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Unregulated quantity",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 6.4(a)"
+   },
+   "prompt": "Without regulation, what quantity does the monopoly produce?",
+   "explanation": "MR = MC at **20 units** (price $30 from demand).",
+   "scenario": "ch13-p6.4",
+   "group": "ch13-6.4",
+   "answer": {
+    "value": 20,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "ch13-p6.4b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Unregulated price",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 13 · Problem 6.4(a)"
+   },
+   "prompt": "Without regulation, what price does it charge?",
+   "explanation": "Demand at 20 units: **$30**.",
+   "scenario": "ch13-p6.4",
+   "group": "ch13-6.4",
+   "answer": {
+    "value": 30,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$30"
+   }
+  },
+  {
+   "id": "ch13-p6.4c",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Ceiling quantity",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 13 · Problem 6.4(b)"
+   },
+   "prompt": "With a price ceiling of **$18**, what quantity does the monopoly produce?",
+   "explanation": "Up to the ceiling, MR = $18 (it can’t raise the price, so each extra unit brings in $18). It produces where **MC = $18: 33 units**.",
+   "scenario": "ch13-p6.4",
+   "group": "ch13-6.4",
+   "answer": {
+    "value": 33,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "ch13-p6.4d",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Shortage under the ceiling",
+   "tags": [
+    "week-11",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 13 · Problem 6.4(b)"
+   },
+   "prompt": "At the $18 ceiling, can every consumer who is willing to pay $18 buy the product?",
+   "explanation": "At $18, quantity demanded is **40** (demand passes (40, $18)), but the firm produces only **33** (where MC = $18): a **shortage of 7 units**. The firm charges the ceiling price, $18, but unlike a price taker it does not supply everyone who wants to buy at that price.",
+   "scenario": "ch13-p6.4",
+   "group": "ch13-6.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes: the ceiling forces the firm to produce where demand meets MC, 35 units"
+    },
+    {
+     "id": "b",
+     "text": "No: 40 units are demanded at $18 but only 33 are produced, a shortage of 7"
+    },
+    {
+     "id": "c",
+     "text": "Yes: at $18 the firm produces exactly the 40 units demanded"
+    },
+    {
+     "id": "d",
+     "text": "No: the firm shuts down, because $18 is below its average total cost"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  }
+ ]
+}

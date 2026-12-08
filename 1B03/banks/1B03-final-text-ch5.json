@@ -1,0 +1,1113 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-text-ch5",
+ "course": "ECON 1B03",
+ "title": "Textbook · Ch 5 Externalities & Public Goods",
+ "description": "Chapter 5 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 12 assigned textbook question, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Hubbard spells it “Pigovian”; Dr. Mang writes “Pigouvian”.",
+ "defaultSource": {
+  "label": "Textbook Homework",
+  "kind": "textbook",
+  "note": "Week 12 homework (Hubbard Ch 5). No official answer key; answers worked out from the textbook."
+ },
+ "defaultUnit": 12,
+ "groups": {
+  "ch5-1.9": {
+   "ref": "Ch 5 · Problem 1.9",
+   "title": "Flu shots"
+  },
+  "ch5-3.7": {
+   "ref": "Ch 5 · Problem 3.7",
+   "title": "A good with a consumption externality"
+  },
+  "ch5-3.8": {
+   "ref": "Ch 5 · Problem 3.8",
+   "title": "Sugary pop and medical costs"
+  },
+  "ch5-3.14": {
+   "ref": "Ch 5 · Problem 3.14",
+   "title": "Putting a price on carbon"
+  },
+  "ch5-4.4": {
+   "ref": "Ch 5 · Problem 4.4",
+   "title": "Anjali and Joaquin’s park"
+  },
+  "ch5-4.6": {
+   "ref": "Ch 5 · Problem 4.6",
+   "title": "Classify the goods"
+  }
+ },
+ "scenarios": {
+  "ch5-p1.9": {
+   "title": "Problem 1.9 — flu shots",
+   "body": "People who get a flu shot also make it less likely that others catch the flu. The graph shows **S = marginal social cost** and **D = marginal private benefit**, crossing at Q<sub>Market</sub>."
+  },
+  "ch5-p3.7": {
+   "title": "Problem 3.7",
+   "body": "Private marginal benefit (demand): **P = 100 − Q**. Private marginal cost (supply): **P = 3Q**. Each unit **consumed** creates a negative externality of **$10**."
+  },
+  "ch5-p3.8": {
+   "title": "Problem 3.8 — soft drinks",
+   "body": "Suppose drinking sugary pop causes a **negative externality** by raising medical costs that others pay."
+  },
+  "ch5-p3.14": {
+   "title": "Problem 3.14 — a carbon tax",
+   "body": "An economist argued that “a price on carbon would minimize the cost of steering economic activity away from the greenhouse gas emissions that threaten the climate.”"
+  },
+  "ch5-p4.4": {
+   "title": "Problem 4.4 — a park for Andover",
+   "body": "Anjali and Joaquin are the only residents of Andover; the town has room for a park of up to 9 hectares. For the n-th hectare, Joaquin is willing to pay **$(10 − n)** and Anjali **$(15 − n)**. The marginal cost of the n-th hectare is **$(9 + 2n)**: $11 for the 1st, $13 for the 2nd, … $27 for the 9th."
+  },
+  "ch5-p4.6": {
+   "title": "Problem 4.6 — four goods",
+   "body": "Classify each good as a **private good**, **public good**, **quasi-public good**, or **common resource** (Figure 5.7)."
+  }
+ },
+ "questions": [
+  {
+   "id": "ch5-r1.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Externalities",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Review Q 1.1"
+   },
+   "prompt": "Which pair correctly gives a negative and a positive externality?",
+   "explanation": "An **externality** is a benefit or cost that affects someone **not directly involved** in producing or consuming the good. Pollution harming residents is negative; vaccination lowering others’ infection risk is positive. Price changes, input costs and taxes/subsidies affect the people *in* the market (or are policies), not third parties.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Negative: a price rise hurts buyers of a good. Positive: a price cut helps buyers of a good"
+    },
+    {
+     "id": "b",
+     "text": "Negative: a firm’s rising wage bill. Positive: a firm’s falling input costs"
+    },
+    {
+     "id": "c",
+     "text": "Negative: a factory’s smoke harms nearby residents. Positive: a neighbour’s flu shot protects you"
+    },
+    {
+     "id": "d",
+     "text": "Negative: a tax on gasoline. Positive: a subsidy for public transit"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch5-r1.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Market failure",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Review Q 1.3"
+   },
+   "prompt": "What is market failure, and when is it likely to arise?",
+   "explanation": "**Market failure**: the market does not produce the **efficient** level of output. It is likely when there are **externalities** (and with public goods or common resources), because private costs or benefits differ from social ones. Exit after losses is normal market adjustment; price controls are government interventions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "When firms in a market earn losses and some of them exit the industry"
+    },
+    {
+     "id": "b",
+     "text": "When the equilibrium price is too high for some consumers to afford"
+    },
+    {
+     "id": "c",
+     "text": "When a market doesn’t produce the efficient output, as with externalities"
+    },
+    {
+     "id": "d",
+     "text": "When the government sets a price above or below the equilibrium price"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch5-r2.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Efficient pollution",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Review Q 2.1"
+   },
+   "prompt": "What do economists mean by an “economically efficient level of pollution”?",
+   "explanation": "Reducing pollution has benefits (better health, cleaner environment) and costs (lost output, cleaner technology). The efficient level is where the **marginal benefit of reduction = its marginal cost**. Zero pollution is usually too costly; the free-market level is too high.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zero pollution, because any pollution imposes a cost on someone else"
+    },
+    {
+     "id": "b",
+     "text": "The level a free market produces when no government policy is in place"
+    },
+    {
+     "id": "c",
+     "text": "Where the marginal benefit of cutting pollution equals its marginal cost"
+    },
+    {
+     "id": "d",
+     "text": "The level at which polluting firms just break even on their production"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch5-r3.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Pigovian tax",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Review Q 3.1"
+   },
+   "prompt": "What is a Pigovian tax, and at what level must it be set to achieve efficiency?",
+   "explanation": "A **Pigovian tax** is a government tax meant to bring about an efficient level of output with a negative externality. Set it equal to the **marginal external cost** at the efficient quantity: supply then shifts up onto the social-cost curve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A tax on a good with a positive externality, set equal to the external benefit"
+    },
+    {
+     "id": "b",
+     "text": "A tax on a good with a negative externality, set equal to the external cost per unit"
+    },
+    {
+     "id": "c",
+     "text": "A tax on a monopoly’s profit, set equal to its deadweight loss"
+    },
+    {
+     "id": "d",
+     "text": "A tax on all goods, set high enough to fund public goods"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch5-r3.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tradable allowances",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Review Q 3.3"
+   },
+   "prompt": "Why do most economists prefer tradable emissions allowances to command-and-control rules?",
+   "explanation": "Command-and-control makes every firm cut by a set amount or use set technology, regardless of cost. **Tradable allowances** let firms with **low abatement costs** reduce more and sell their spare allowances to high-cost firms, so the same total reduction is achieved at **lower total cost**. Requiring the same equipment is the command-and-control approach.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Allowances guarantee zero pollution, while command-and-control rules always allow some"
+    },
+    {
+     "id": "b",
+     "text": "Firms that can cut emissions cheaply do most of the cutting, lowering the total cost"
+    },
+    {
+     "id": "c",
+     "text": "Allowances raise more tax revenue than rules for the same pollution level"
+    },
+    {
+     "id": "d",
+     "text": "Allowances require every firm to install the same pollution-control equipment"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch5-r3.6",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Pigovian tax and subsidy",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Review Q 3.6"
+   },
+   "prompt": "How does a Pigovian tax remove the deadweight loss from a negative production externality, and a Pigovian subsidy the one from a positive consumption externality?",
+   "explanation": "Tax = external cost per unit → the supply curve (private cost) shifts **up to the social-cost curve**, so the market produces Q<sub>E</sub>. Subsidy to consumers = external benefit per unit → demand (private benefit) shifts **up to the social-benefit curve**, raising output to Q<sub>E</sub>. Either way, buyers and sellers now face the full social cost or benefit, so the DWL triangle disappears.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The tax shifts demand down onto social cost; the subsidy shifts supply down onto private benefit"
+    },
+    {
+     "id": "b",
+     "text": "The tax and the subsidy both shift supply right, lowering the price"
+    },
+    {
+     "id": "c",
+     "text": "The tax shifts supply up onto social cost; the subsidy shifts demand up onto social benefit"
+    },
+    {
+     "id": "d",
+     "text": "The tax caps quantity at the efficient level; the subsidy sets a price floor"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch5-r4.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Four categories of goods",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Review Q 4.1"
+   },
+   "prompt": "Which classification is correct?",
+   "explanation": "**Rivalry**: one person’s consumption reduces what others can consume. **Excludability**: people who don’t pay can be kept out. Private good = rival + excludable; quasi-public = non-rival + excludable; **common resource = rival + non-excludable**; **public good = non-rival + non-excludable**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rival and excludable: public good. Non-rival and excludable: private good"
+    },
+    {
+     "id": "b",
+     "text": "Non-rival and non-excludable: common resource. Rival and non-excludable: public good"
+    },
+    {
+     "id": "c",
+     "text": "Rival and non-excludable: common resource. Non-rival and non-excludable: public good"
+    },
+    {
+     "id": "d",
+     "text": "Rival and excludable: quasi-public good. Non-rival and excludable: common resource"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch5-r4.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Free riding",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Review Q 4.2"
+   },
+   "prompt": "How is free riding related to public goods causing market failure?",
+   "explanation": "A **public good** is non-rival and non-excludable. **Free riding** is benefiting from a good without paying for it. Since non-payers can’t be excluded, few people pay, private firms can’t cover their costs, and the market supplies **less than the efficient quantity** (often none).",
+   "options": [
+    {
+     "id": "a",
+     "text": "People pay too much for public goods, so too many of them are produced"
+    },
+    {
+     "id": "b",
+     "text": "Free riders use up public goods, so nothing is left for others"
+    },
+    {
+     "id": "c",
+     "text": "Public goods are rival, so free riders crowd out paying customers"
+    },
+    {
+     "id": "d",
+     "text": "People benefit without paying, so private firms supply too little"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch5-r4.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tragedy of the commons",
+   "tags": [
+    "week-12",
+    "review-question",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Review Q 4.3"
+   },
+   "prompt": "What is the tragedy of the commons, and how can it be avoided?",
+   "explanation": "With a **common resource** (rival, non-excludable), each user ignores the cost their use imposes on others, so the resource is **overused**, e.g. overfishing. Remedies: assign **property rights**, or have the government **limit use** (quotas, permits, fees).",
+   "options": [
+    {
+     "id": "a",
+     "text": "A public good is underused because people free ride; fix it with a sales tax"
+    },
+    {
+     "id": "b",
+     "text": "A private good is overpriced by a monopoly; fix it with a price ceiling"
+    },
+    {
+     "id": "c",
+     "text": "A common resource is overused; fix it with property rights or limits on use"
+    },
+    {
+     "id": "d",
+     "text": "A public good is overused because it is free; fix it by banning its use"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch5-p1.7",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Barking dog",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 1.7"
+   },
+   "prompt": "When is a neighbour’s barking dog a positive externality, and when a negative one?",
+   "explanation": "The same activity can help or hurt third parties. If the barking **deters burglars** from your house too, you benefit without paying: a **positive** externality. If it disturbs your sleep, it imposes a cost you didn’t agree to: a **negative** externality.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Positive if the dog is expensive; negative if it is cheap"
+    },
+    {
+     "id": "b",
+     "text": "Positive if its barking scares off burglars near your home; negative if it keeps you awake"
+    },
+    {
+     "id": "c",
+     "text": "Positive if you also own a dog; negative if the neighbour paid for training"
+    },
+    {
+     "id": "d",
+     "text": "It is always negative, because noise always harms people nearby"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch5-p1.8",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Externalities in bear country",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 1.8"
+   },
+   "prompt": "Parks Canada asks campers to dispose of fish remains in fast water, never by the shore. What externalities does dumping them near campsites create?",
+   "explanation": "Fish remains attract **bears**: other campers face danger (a negative externality for them), and the bears become **habituated to people and human food**, which often ends with the bears being relocated or destroyed (a negative externality for the bears).",
+   "options": [
+    {
+     "id": "a",
+     "text": "It draws bears to campsites, endangering other campers and making bears used to people"
+    },
+    {
+     "id": "b",
+     "text": "It lowers the price of fish, which hurts other anglers’ incomes"
+    },
+    {
+     "id": "c",
+     "text": "It raises the cost of camping permits, which hurts other campers"
+    },
+    {
+     "id": "d",
+     "text": "It feeds bears, which is a positive externality for both bears and campers"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p1.9a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Type of externality",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 1.9(a)"
+   },
+   "prompt": "What type of externality arises from getting a flu shot?",
+   "explanation": "Getting the shot benefits **other people** (less flu going around), who don’t pay for it: a **positive externality** from consumption.",
+   "scenario": "ch5-p1.9",
+   "group": "ch5-1.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "A negative externality in consumption"
+    },
+    {
+     "id": "b",
+     "text": "A positive externality in consumption"
+    },
+    {
+     "id": "c",
+     "text": "A positive externality in production"
+    },
+    {
+     "id": "d",
+     "text": "A negative externality in production"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch5-p1.9b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Graph a positive externality",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 1.9(b)"
+   },
+   "prompt": "How should you complete the graph?",
+   "explanation": "Draw **marginal social benefit (MSB)** above D by the external benefit. The efficient quantity and price are where **MSB = S**, to the **right** of Q<sub>Market</sub>. The **deadweight loss** is the triangle between MSB and S from Q<sub>Market</sub> to the efficient quantity: shots worth more to society than they cost that aren’t given.",
+   "scenario": "ch5-p1.9",
+   "group": "ch5-1.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Add MSB above D; efficient Q is right of Q<sub>Market</sub>; DWL lies between MSB and S"
+    },
+    {
+     "id": "b",
+     "text": "Add MSC above S; efficient Q is left of Q<sub>Market</sub>; DWL lies between MSC and D"
+    },
+    {
+     "id": "c",
+     "text": "Add MSB below D; efficient Q is left of Q<sub>Market</sub>; DWL lies between D and S"
+    },
+    {
+     "id": "d",
+     "text": "Shift S right; efficient Q equals Q<sub>Market</sub>; there is no deadweight loss"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p3.7a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Market quantity",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 3.7(a)"
+   },
+   "prompt": "What is the privately optimal (market) quantity?",
+   "explanation": "Demand = supply: 100 − Q = 3Q → 100 = 4Q → **Q = 25** (at P = $75).",
+   "scenario": "ch5-p3.7",
+   "group": "ch5-3.7",
+   "answer": {
+    "value": 25,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "ch5-p3.7b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Social optimum",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 3.7(b)"
+   },
+   "prompt": "What is the socially optimal quantity?",
+   "explanation": "Marginal social benefit = private benefit − $10 = 90 − Q. Set MSB = supply: 90 − Q = 3Q → 90 = 4Q → **Q = 22.5**.",
+   "scenario": "ch5-p3.7",
+   "group": "ch5-3.7",
+   "answer": {
+    "value": 22.5,
+    "tolerance": 0.05
+   }
+  },
+  {
+   "id": "ch5-p3.7c",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Deadweight loss",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 5 · Problem 3.7(c)"
+   },
+   "prompt": "What is the deadweight loss if no action is taken?",
+   "explanation": "The DWL triangle runs from 22.5 to 25 units with height equal to the $10 externality: ½ × (25 − 22.5) × 10 = **$12.50**.",
+   "scenario": "ch5-p3.7",
+   "group": "ch5-3.7",
+   "answer": {
+    "value": 12.5,
+    "tolerance": 0.05,
+    "prefix": "$",
+    "display": "$12.50"
+   }
+  },
+  {
+   "id": "ch5-p3.8a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Graph a consumption externality",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 3.8(a)"
+   },
+   "prompt": "On a graph of the pop market, where is the marginal social benefit curve, and where is the deadweight loss?",
+   "explanation": "A negative consumption externality makes the **social** benefit of each can **lower** than the private benefit, so **MSB lies below D**. The market produces where D = S; the efficient quantity is where MSB = S, which is **less**. The DWL is the triangle between S (above) and MSB (below) from the efficient quantity to the market quantity.",
+   "scenario": "ch5-p3.8",
+   "group": "ch5-3.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "MSB lies above demand; the DWL lies between MSB and S, to the right of the market Q"
+    },
+    {
+     "id": "b",
+     "text": "MSB lies on the supply curve; there is no deadweight loss"
+    },
+    {
+     "id": "c",
+     "text": "MSB lies below demand; the DWL lies between demand and MSB, to the left of the efficient Q"
+    },
+    {
+     "id": "d",
+     "text": "MSB lies below demand; the DWL lies between S and MSB, from the efficient Q up to the market Q"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch5-p3.8b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Ban or not",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 3.8(b)"
+   },
+   "prompt": "Should the government prohibit pop consumption?",
+   "explanation": "The efficient quantity is where MSB = MC, which is **positive**: people value pop more than its full social cost up to that point. A ban would destroy that surplus and create a new deadweight loss.",
+   "scenario": "ch5-p3.8",
+   "group": "ch5-3.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "No: the efficient quantity is lower, but it isn’t zero"
+    },
+    {
+     "id": "b",
+     "text": "Yes: any good with a negative externality should be banned"
+    },
+    {
+     "id": "c",
+     "text": "Yes: banning pop would remove the deadweight loss entirely"
+    },
+    {
+     "id": "d",
+     "text": "No: externalities from consumption never justify any policy"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p3.8c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Pop tax",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 3.8(c)"
+   },
+   "prompt": "How could the government make pop drinkers account for the medical costs they impose?",
+   "explanation": "A **Pigovian tax** equal to the external (medical) cost per unit makes buyers face the full social cost, so they **internalize** the externality and the quantity falls to the efficient level. A subsidy or price ceiling would *increase* consumption.",
+   "scenario": "ch5-p3.8",
+   "group": "ch5-3.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Put a tax on sugary pop equal to the external cost per can"
+    },
+    {
+     "id": "b",
+     "text": "Subsidize pop so its producers earn more"
+    },
+    {
+     "id": "c",
+     "text": "Set a price ceiling on pop below the market price"
+    },
+    {
+     "id": "d",
+     "text": "Give pop makers a patent on their recipes"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p3.14a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Price on carbon",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 3.14(a)"
+   },
+   "prompt": "In what sense does a carbon tax put a price on carbon?",
+   "explanation": "Before the tax, firms and consumers paid nothing for the climate damage of their emissions. A carbon tax charges a **set amount per tonne emitted**, so emitting carbon now has a price that reflects (some of) its external cost.",
+   "scenario": "ch5-p3.14",
+   "group": "ch5-3.14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Emitting carbon, once free to the emitter, now costs a set amount per tonne"
+    },
+    {
+     "id": "b",
+     "text": "It sets a maximum price that energy firms are allowed to charge for fossil fuels"
+    },
+    {
+     "id": "c",
+     "text": "It lets the government buy up all carbon emissions from firms at a fixed price"
+    },
+    {
+     "id": "d",
+     "text": "It makes carbon-intensive goods cheaper, so firms and households switch to them"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p3.14b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "How it steers",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 3.14(b)"
+   },
+   "prompt": "How would a carbon tax steer activity away from greenhouse-gas emissions?",
+   "explanation": "The tax raises the cost of producing and buying carbon-intensive goods (gasoline, coal power). Consumers **substitute** toward cheaper, cleaner goods and firms find **cleaner production methods** to avoid the tax.",
+   "scenario": "ch5-p3.14",
+   "group": "ch5-3.14",
+   "options": [
+    {
+     "id": "a",
+     "text": "It bans the dirtiest technologies, so firms must use approved equipment"
+    },
+    {
+     "id": "b",
+     "text": "It lowers the price of fossil fuels, so they are used more efficiently"
+    },
+    {
+     "id": "c",
+     "text": "Carbon-heavy goods cost more, so people buy less and firms use cleaner methods"
+    },
+    {
+     "id": "d",
+     "text": "It subsidizes renewable energy firms, so that more of them can enter the market"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "ch5-p3.14c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tax vs command-and-control",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 5 · Problem 3.14(c)"
+   },
+   "prompt": "Why might a carbon tax cost less than command-and-control, yet command-and-control still be more popular?",
+   "explanation": "With a tax, each emitter cuts back until its cost of abatement equals the tax, so reductions happen where they are **cheapest**: lower total cost than uniform rules. Politically, a tax is **visible** (people see higher prices and blame it), while regulations’ costs are hidden in product prices. Whether the lower cost is worth the political cost is a **normative** question; that a tax cuts emissions more cheaply is **positive** analysis.",
+   "scenario": "ch5-p3.14",
+   "group": "ch5-3.14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cuts happen where cheapest; but a tax’s cost is visible, while rules hide theirs"
+    },
+    {
+     "id": "b",
+     "text": "A tax guarantees an exact emissions level; but rules raise more revenue"
+    },
+    {
+     "id": "c",
+     "text": "A tax applies only to consumers; but command-and-control rules apply only to firms"
+    },
+    {
+     "id": "d",
+     "text": "A tax has no effect on prices; but command-and-control rules lower consumer prices"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p4.4a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Optimal park size",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 5 · Problem 4.4(a)"
+   },
+   "prompt": "What is the optimal size of the park (hectares)?",
+   "explanation": "A park is a public good, so add willingness to pay **vertically**: marginal social benefit of the n-th hectare = (10 − n) + (15 − n) = 25 − 2n. Set it equal to marginal cost 9 + 2n → 16 = 4n → **n = 4** (both $17).",
+   "scenario": "ch5-p4.4",
+   "group": "ch5-4.4",
+   "answer": {
+    "value": 4,
+    "tolerance": 0.01,
+    "display": "4 hectares"
+   }
+  },
+  {
+   "id": "ch5-p4.4b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Why not 2 hectares",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 4.4(b)"
+   },
+   "prompt": "Why is a park of 2 hectares not optimal?",
+   "explanation": "For the 2nd hectare: MSB = 8 (Joaquin) + 13 (Anjali) = **$21**, while MC = **$13**. Society values more park space above its cost, so the park should keep growing until MSB = MC at 4 hectares. Using one person’s value ($8) forgets to add the other’s.",
+   "scenario": "ch5-p4.4",
+   "group": "ch5-4.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "At 2 hectares, MC ($13) exceeds MSB ($8), so the park is already too large"
+    },
+    {
+     "id": "b",
+     "text": "At 2 hectares, total benefit equals total cost, so the park breaks even"
+    },
+    {
+     "id": "c",
+     "text": "At 2 hectares, Joaquin alone is willing to pay the full marginal cost"
+    },
+    {
+     "id": "d",
+     "text": "At 2 hectares, MSB ($21) exceeds MC ($13), so the park should be bigger"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "ch5-p4.6a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify goods",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 4.6"
+   },
+   "prompt": "**A free over-the-air TV broadcast of a Stanley Cup playoff game** is a…",
+   "explanation": "One more viewer doesn’t reduce anyone else’s viewing (**non-rival**), and anyone with an antenna can watch (**non-excludable**): a **public good**. (A cable or streaming broadcast would be excludable: quasi-public.)",
+   "scenario": "ch5-p4.6",
+   "group": "ch5-4.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Public good"
+    },
+    {
+     "id": "b",
+     "text": "Private good"
+    },
+    {
+     "id": "c",
+     "text": "Quasi-public good"
+    },
+    {
+     "id": "d",
+     "text": "Common resource"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p4.6b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify goods",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 4.6"
+   },
+   "prompt": "**Home mail delivery** is a…",
+   "explanation": "Delivering your mail uses carriers’ time and capacity that can’t also deliver someone else’s (**rival**), and the post office can refuse to deliver unpaid mail (**excludable**, you pay postage): a **private good**.",
+   "scenario": "ch5-p4.6",
+   "group": "ch5-4.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Public good"
+    },
+    {
+     "id": "b",
+     "text": "Private good"
+    },
+    {
+     "id": "c",
+     "text": "Quasi-public good"
+    },
+    {
+     "id": "d",
+     "text": "Common resource"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch5-p4.6c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify goods",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 5 · Problem 4.6"
+   },
+   "prompt": "**Hiking in a park with no fence around it** is a…",
+   "explanation": "Without a fence, hikers can’t be kept out (**non-excludable**), but trails get crowded and worn as more people use them (**rival**): a **common resource**, which is why busy parks face overuse. (If the park were never crowded it would behave like a public good.)",
+   "scenario": "ch5-p4.6",
+   "group": "ch5-4.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Common resource"
+    },
+    {
+     "id": "b",
+     "text": "Private good"
+    },
+    {
+     "id": "c",
+     "text": "Public good"
+    },
+    {
+     "id": "d",
+     "text": "Quasi-public good"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "ch5-p4.6d",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify goods",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 5 · Problem 4.6"
+   },
+   "prompt": "**An apple** is a…",
+   "explanation": "If you eat the apple nobody else can (**rival**), and the seller can refuse to give it to you unless you pay (**excludable**): a **private good**.",
+   "scenario": "ch5-p4.6",
+   "group": "ch5-4.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Public good"
+    },
+    {
+     "id": "b",
+     "text": "Private good"
+    },
+    {
+     "id": "c",
+     "text": "Quasi-public good"
+    },
+    {
+     "id": "d",
+     "text": "Common resource"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "ch5-p4.7",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Buffalo vs cattle",
+   "tags": [
+    "week-12",
+    "problem",
+    "assigned"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 5 · Problem 4.7"
+   },
+   "prompt": "Why were buffalo hunted nearly to extinction in the 1800s, while cattle were not?",
+   "explanation": "Wild buffalo were **rival but non-excludable**, a **common resource**: each hunter gained by killing more before others did, and nobody had an incentive to conserve the herd (the tragedy of the commons). Cattle were **private property**, so ranchers had every incentive to keep their herds going.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buffalo were a public good that nobody wanted to pay to protect or keep"
+    },
+    {
+     "id": "b",
+     "text": "Buffalo were a common resource; cattle were private property that owners protected"
+    },
+    {
+     "id": "c",
+     "text": "Cattle were a common resource protected by strict government hunting quotas"
+    },
+    {
+     "id": "d",
+     "text": "Buffalo meat was a luxury good, so demand for it grew faster than for beef"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  }
+ ]
+}

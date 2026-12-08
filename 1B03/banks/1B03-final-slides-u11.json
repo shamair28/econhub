@@ -1,0 +1,853 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-slides-u11",
+ "course": "ECON 1B03",
+ "title": "Unit 11 Lecture Slides",
+ "description": "Monopoly (Hubbard Ch. 13) — questions written from Dr. Mang’s Unit 11 slides (Lessons 11.1–11.3) and the in-class lecture deck. Numbers use his example: P = 700 − 2q, MC = 6q, ATC = 8,000/q + 3q.",
+ "defaultSource": {
+  "label": "Unit 11 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 11,
+ "scenarios": {
+  "u11-mang": {
+   "title": "Dr. Mang’s monopoly (Unit 11)",
+   "body": "A monopoly has daily demand **P = 700 − 2q**, marginal cost **MC = 6q**, and average total cost **ATC = 8,000/q + 3q**."
+  }
+ },
+ "questions": [
+  {
+   "id": "u11-q01",
+   "type": "mc",
+   "unit": 11,
+   "topic": "d = D",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.1 · slide 9"
+   },
+   "prompt": "For a monopoly, how does the firm’s demand curve relate to the market demand curve?",
+   "explanation": "A monopoly is the **only seller** of a good with no close substitute, so its demand **d = D** (market demand) and its quantity q = Q. As for any firm with market power, MR < P.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The firm’s demand is horizontal at the price set by the market demand curve"
+    },
+    {
+     "id": "b",
+     "text": "The firm’s demand is steeper, because it serves only one segment of the market"
+    },
+    {
+     "id": "c",
+     "text": "They are the same curve, because the monopoly is the only seller in the market"
+    },
+    {
+     "id": "d",
+     "text": "The firm’s demand is flatter, because buyers can switch to close substitutes"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u11-q02",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Natural monopoly",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.1 · slide 6"
+   },
+   "prompt": "When does Dr. Mang call a market a **natural monopoly**?",
+   "explanation": "Natural monopoly comes from **economies of scale**: if minimum efficient scale is beyond the quantity consumers demand, a single firm serving the whole market produces at lower cost than several smaller firms. Owning a key resource and a public franchise are *other* barriers to entry.",
+   "options": [
+    {
+     "id": "a",
+     "text": "When one firm owns the only supply of a natural resource such as a mine or an oil field"
+    },
+    {
+     "id": "b",
+     "text": "When the government grants one firm the sole legal right to provide the service"
+    },
+    {
+     "id": "c",
+     "text": "When MES is larger than the quantity demanded, so one firm can supply the market most cheaply"
+    },
+    {
+     "id": "d",
+     "text": "When MES is small relative to demand, so many small firms can each produce at low cost"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u11-q03",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Public franchise",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.1 · slide 7"
+   },
+   "prompt": "The government gives one firm the sole right to provide a service, and sometimes keeps that right for itself. A government-owned firm of this kind is called…",
+   "explanation": "A **public franchise** gives a firm the sole right to provide a good or service. When the government grants it to itself it creates a **state-owned enterprise (SOE)**, called a **crown corporation** in Canada.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A cartel of private firms operating under a government licence"
+    },
+    {
+     "id": "b",
+     "text": "A natural monopoly created by economies of scale in production"
+    },
+    {
+     "id": "c",
+     "text": "A club good provided by the government under a patent"
+    },
+    {
+     "id": "d",
+     "text": "A crown corporation (a state-owned enterprise) under a public franchise"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u11-q04",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Ownership of a resource",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.1 · slide 8"
+   },
+   "prompt": "A stadium’s owner lets only one company sell food inside. Which barrier to entry gives that company its monopoly?",
+   "explanation": "Mang: **ownership of a physical premises** is a common source of monopoly power: amusement-park and movie-theatre concessions, stadium merchandise and concessions. Rivals simply can’t get in the door.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ownership of a physical premises (a resource)"
+    },
+    {
+     "id": "b",
+     "text": "Economies of scale (a natural monopoly)"
+    },
+    {
+     "id": "c",
+     "text": "A patent on its food recipes (regulation)"
+    },
+    {
+     "id": "d",
+     "text": "Brand recognition from its operating history"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u11-q05",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Monopoly quantity",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.1 · slide 15"
+   },
+   "prompt": "What is the profit-maximizing quantity?",
+   "explanation": "MR = 700 − 4q (double the slope of demand). Set MR = MC: 700 − 4q = 6q → 700 = 10q → **q = 70**.",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 70,
+    "tolerance": 0.01,
+    "display": "70 units"
+   }
+  },
+  {
+   "id": "u11-q06",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Monopoly price",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.1 · slide 15"
+   },
+   "prompt": "What price does the monopoly charge?",
+   "explanation": "Go up to the **demand** curve at q = 70: P = 700 − 2(70) = **$560**.",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 560,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$560"
+   }
+  },
+  {
+   "id": "u11-q07",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Monopoly profit",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.1 · slide 16"
+   },
+   "prompt": "What is the monopoly’s daily profit?",
+   "explanation": "ATC(70) = 8,000/70 + 3(70) = 114.29 + 210 = $324.29. Profit = (P − ATC) × q = (560 − 324.29) × 70 = **$16,500**. (Equivalently TR − TC = 39,200 − 22,700.)",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 16500,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$16,500"
+   }
+  },
+  {
+   "id": "u11-q08",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Monopoly markup",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.1 · slide 11"
+   },
+   "prompt": "What is the price markup (P − MC) at the profit-maximizing quantity?",
+   "explanation": "MC(70) = 6 × 70 = $420. Markup = 560 − 420 = **$140**.",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 140,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$140"
+   }
+  },
+  {
+   "id": "u11-q09",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Competitive benchmark",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.2 · slide 19"
+   },
+   "prompt": "If this market were perfectly competitive (P = MC), what quantity would be produced?",
+   "explanation": "Competitive outcome: demand = MC → 700 − 2q = 6q → 700 = 8q → **q = 87.5** (at P = $525).",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 87.5,
+    "tolerance": 0.05,
+    "display": "87.5 units"
+   }
+  },
+  {
+   "id": "u11-q10",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Monopoly DWL",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 11.2 · slide 19"
+   },
+   "prompt": "What is the deadweight loss of the monopoly?",
+   "explanation": "The DWL triangle runs from q = 70 to q = 87.5, between demand ($560 at q = 70) and MC ($420 at q = 70): DWL = ½ × (87.5 − 70) × (560 − 420) = ½ × 17.5 × 140 = **$1,225**.",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 1225,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$1,225"
+   }
+  },
+  {
+   "id": "u11-q11",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Production efficiency",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 11.2 · slide 20"
+   },
+   "prompt": "This monopoly’s ATC is at its minimum at q ≈ 51.6. What does that say about its production at q = 70?",
+   "explanation": "Minimum ATC (MES): 8,000/q² = 3 → q ≈ 51.6. The monopoly produces 70, **past** MES, so MC ≠ ATC and it is **not productively efficient**. Mang: a monopoly’s profit-maximizing quantity is usually not MES; it could be on either side. It still earns a large profit ($16,500).",
+   "scenario": "u11-mang",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is exactly at minimum efficient scale, so it is productively efficient"
+    },
+    {
+     "id": "b",
+     "text": "It is short of minimum efficient scale, as every monopoly must be"
+    },
+    {
+     "id": "c",
+     "text": "It is past minimum efficient scale, so it is not productively efficient"
+    },
+    {
+     "id": "d",
+     "text": "It is past minimum efficient scale, so it must be earning a loss"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u11-q12",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Monopoly rent",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.2 · slide 20"
+   },
+   "prompt": "Dr. Mang uses another name for a monopoly’s long-run economic profit. What is it?",
+   "explanation": "Monopolies typically earn an economic profit, also called a **monopoly rent**, that can last because barriers keep rivals out. A normal profit is *zero* economic profit; the markup is P − MC per unit; excess burden is the DWL of a tax (Unit 12).",
+   "options": [
+    {
+     "id": "a",
+     "text": "A price markup"
+    },
+    {
+     "id": "b",
+     "text": "A normal profit"
+    },
+    {
+     "id": "c",
+     "text": "An excess burden"
+    },
+    {
+     "id": "d",
+     "text": "A monopoly rent"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u11-q13",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Ranking structures",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.2 · slide 19"
+   },
+   "prompt": "Rank the four market structures from the **smallest** to the **largest** price markup and deadweight loss.",
+   "explanation": "Fewer substitutes → less elastic demand → bigger markup → bigger DWL. Perfect competition has none; then monopolistic competition, oligopoly, and **monopoly** has the largest markup and DWL of all.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Perfect competition, monopolistic competition, oligopoly, monopoly"
+    },
+    {
+     "id": "b",
+     "text": "Monopoly, oligopoly, monopolistic competition, perfect competition"
+    },
+    {
+     "id": "c",
+     "text": "Perfect competition, oligopoly, monopolistic competition, monopoly"
+    },
+    {
+     "id": "d",
+     "text": "Monopolistic competition, perfect competition, oligopoly, monopoly"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  },
+  {
+   "id": "u11-q14",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Competition Bureau",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.2 · slide 23"
+   },
+   "prompt": "When does the Competition Bureau typically block a merger, according to Dr. Mang?",
+   "explanation": "Slides: the federal **Competition Bureau** typically prevents mergers when the merged firm would hold **more than 35%** market share or when the **four largest firms** would hold **more than 65%** combined. A merger of competitors in the same industry is **horizontal integration**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "When the new firm would have over 50% of the market, or the top four over 80%"
+    },
+    {
+     "id": "b",
+     "text": "When the new firm would have over 25% of the market, or the top four over 50%"
+    },
+    {
+     "id": "c",
+     "text": "Whenever two firms in the same industry merge, whatever their market shares"
+    },
+    {
+     "id": "d",
+     "text": "When the new firm would have over 35% of the market, or the top four over 65%"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u11-q15",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Licence fee",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.2 · slide 24"
+   },
+   "prompt": "The government charges a monopoly a fixed **licence fee**. What happens?",
+   "explanation": "A licence fee is a **fixed cost**: it shifts ATC up but leaves **MC** (and MR) unchanged. MR = MC still picks the same q, so price is unchanged, and the fee comes straight out of profit. The government can use the money to cut taxes elsewhere.",
+   "options": [
+    {
+     "id": "a",
+     "text": "ATC and MC both rise, so the monopoly cuts its output and raises its price"
+    },
+    {
+     "id": "b",
+     "text": "MC rises but ATC is unchanged, so the monopoly raises its price to cover the fee"
+    },
+    {
+     "id": "c",
+     "text": "ATC rises but MC is unchanged, so q and P stay the same and profit falls by the fee"
+    },
+    {
+     "id": "d",
+     "text": "Demand falls by the amount of the fee, so the monopoly lowers its price"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u11-q16",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Licence fee numbers",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.2 · slide 24"
+   },
+   "prompt": "In Dr. Mang’s example (profit $16,500 at q = 70), the government charges a $6,000 licence fee. What is the monopoly’s new profit?",
+   "explanation": "The fee is a fixed cost, so MR = MC still gives q = 70 and P = $560. Profit falls by exactly the fee: 16,500 − 6,000 = **$10,500**.",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 10500,
+    "tolerance": 1,
+    "prefix": "$",
+    "display": "$10,500"
+   }
+  },
+  {
+   "id": "u11-q17",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Price ceiling on monopoly",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.2 · slide 25"
+   },
+   "prompt": "How does a binding **price ceiling** on a monopoly affect its marginal revenue and the market?",
+   "explanation": "Below the ceiling the firm can’t raise its price, so selling one more unit brings in exactly P<sub>max</sub>: **MR = P<sub>max</sub>** (flat), just like perfect competition. The firm expands output, consumer surplus rises and the market becomes more efficient. Set exactly right, the ceiling can reproduce the competitive outcome.",
+   "options": [
+    {
+     "id": "a",
+     "text": "MR rises above the ceiling, so the monopoly cuts output and consumer surplus falls"
+    },
+    {
+     "id": "b",
+     "text": "MR is unchanged, so the monopoly keeps its output but earns less on each unit"
+    },
+    {
+     "id": "c",
+     "text": "MR equals the ceiling up to demand, like a price-taker, so output and consumer surplus rise"
+    },
+    {
+     "id": "d",
+     "text": "MR becomes zero, so the monopoly shuts down and the market disappears"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u11-q18",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Natural monopoly pricing",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.2 · slide 27"
+   },
+   "prompt": "For a natural monopoly, a government-run, non-profit-maximizing state-owned enterprise would usually set…",
+   "explanation": "Mang: in natural monopoly situations the government may create a non-profit-maximizing SOE that sets **price equal to average total cost**: it breaks even. (P = MC would mean a *loss* for a natural monopoly, since ATC is still falling and MC < ATC.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "P = MC, so it maximizes total surplus and earns a profit"
+    },
+    {
+     "id": "b",
+     "text": "MR = MC, the same price a private monopoly would charge"
+    },
+    {
+     "id": "c",
+     "text": "P = ATC, so it covers its costs and earns zero economic profit"
+    },
+    {
+     "id": "d",
+     "text": "P = minimum AVC, so it covers only its variable costs"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "c"
+  },
+  {
+   "id": "u11-q19",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Who regulates",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.2 · slide 29"
+   },
+   "prompt": "Which industry does Dr. Mang list as **provincially** regulated?",
+   "explanation": "Federal (slides): rail, air travel, telecommunications, banking and lending. **Provincial**: electricity, natural gas, water (municipal), public transportation, colleges and universities.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Air travel"
+    },
+    {
+     "id": "b",
+     "text": "Electricity"
+    },
+    {
+     "id": "c",
+     "text": "Telecommunications"
+    },
+    {
+     "id": "d",
+     "text": "Rail"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "b"
+  },
+  {
+   "id": "u11-q20",
+   "type": "multi",
+   "unit": 11,
+   "topic": "Price discrimination conditions",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.3 · slide 32"
+   },
+   "prompt": "Which conditions must hold for **price discrimination** to work? Select all that apply.",
+   "explanation": "Mang’s three conditions: (1) **market power**, (2) the ability to **identify** customers with a higher willingness to pay, and (3) the ability to **prevent resale** (otherwise low-price buyers resell to high-price buyers). Price discrimination is legal. It only pays if customers differ in elasticity.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The firm sells a homogeneous product"
+    },
+    {
+     "id": "b",
+     "text": "The firm can prevent resale"
+    },
+    {
+     "id": "c",
+     "text": "All customers have the same elasticity of demand"
+    },
+    {
+     "id": "d",
+     "text": "The government allows only one seller"
+    },
+    {
+     "id": "e",
+     "text": "The firm has market power"
+    },
+    {
+     "id": "f",
+     "text": "The firm can identify customers willing to pay more"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": [
+    "b",
+    "e",
+    "f"
+   ]
+  },
+  {
+   "id": "u11-q21",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Degrees of price discrimination",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.3 · slide 33"
+   },
+   "prompt": "A theatre charges $15 to adults and $9 to students for the same seat. This is…",
+   "explanation": "**3rd degree** charges different prices to different market **segments** (age, student status, geography). **2nd degree** is quantity-based (bulk discounts). **1st degree** charges each person their exact willingness to pay. A two-part tariff is an entry fee plus a usage fee.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quantity-based (2nd-degree) price discrimination"
+    },
+    {
+     "id": "b",
+     "text": "Perfect (1st-degree) price discrimination"
+    },
+    {
+     "id": "c",
+     "text": "A two-part tariff"
+    },
+    {
+     "id": "d",
+     "text": "Multi-market (3rd-degree) price discrimination"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u11-q22",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Perfect price discrimination",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.3 · slide 35"
+   },
+   "prompt": "A monopoly can practise **perfect** price discrimination. Which statement is true?",
+   "explanation": "Charging each buyer their exact willingness to pay means selling one more unit doesn’t lower the price on earlier units, so **d = MR**. The firm produces where demand meets MC, the **competitive quantity**: no DWL, but the firm captures **all** the surplus (CS = 0). Almost impossible in practice; auctions and haggling try to approach it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Its MR stays below demand, so it produces less than a single-price monopoly"
+    },
+    {
+     "id": "b",
+     "text": "Consumers keep all the surplus, because each pays the lowest price"
+    },
+    {
+     "id": "c",
+     "text": "Deadweight loss is larger than under a single price, because prices are higher"
+    },
+    {
+     "id": "d",
+     "text": "Its demand curve becomes its MR curve, so it produces the competitive quantity"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u11-q23",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Perfect PD quantity",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 11.3 · slide 35"
+   },
+   "prompt": "Dr. Mang’s monopoly (P = 700 − 2q, MC = 6q) becomes a perfect price discriminator. What quantity does it produce?",
+   "explanation": "With perfect price discrimination MR = demand, so it produces where demand = MC: 700 − 2q = 6q → **q = 87.5**, the competitive quantity. The $1,225 deadweight loss disappears and the firm keeps all the surplus.",
+   "scenario": "u11-mang",
+   "answer": {
+    "value": 87.5,
+    "tolerance": 0.05,
+    "display": "87.5 units"
+   }
+  },
+  {
+   "id": "u11-q24",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Two-part tariff",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.3 · slide 36"
+   },
+   "prompt": "A gym charges a $100 membership fee plus $5 per class. Which pricing strategy is this, and what does it do?",
+   "explanation": "A **two-part tariff** combines a membership/entrance fee with a fee for use. Like \"junk fees\" (processing or admin charges on top of the stated price), it lets the firm **capture a portion of consumer surplus**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A loss leader, which brings in customers who then buy other products"
+    },
+    {
+     "id": "b",
+     "text": "A low-price guarantee, which helps rivals keep prices high"
+    },
+    {
+     "id": "c",
+     "text": "Quantity-based price discrimination, which rewards bulk buyers"
+    },
+    {
+     "id": "d",
+     "text": "A two-part tariff, which captures part of the consumer surplus"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u11-q25",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Price matching",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 11.3 · slide 37"
+   },
+   "prompt": "How can a **low-price guarantee** (price matching) help oligopolists?",
+   "explanation": "If your rival cuts its price you match it, and vice versa, so **nobody gains by undercutting**: a low-price guarantee can **enforce collusion**. It also saves monitoring costs (customers report cheaper rivals) and price-discriminates against customers who don’t check prices.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It forces every firm to cut its price to the lowest cost in the market"
+    },
+    {
+     "id": "b",
+     "text": "It turns the market into perfect competition, which raises total surplus"
+    },
+    {
+     "id": "c",
+     "text": "It stops customers from comparing prices, which raises the markup"
+    },
+    {
+     "id": "d",
+     "text": "It removes any gain from undercutting, which helps enforce collusion on high prices"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "d"
+  },
+  {
+   "id": "u11-q26",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Loss leaders",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 11.3 · slide 39"
+   },
+   "prompt": "A loss leader is an item a store sells below cost, hoping customers who come in for it will buy other, profitable items.",
+   "explanation": "**True.** The store guarantees itself a loss on the advertised item, which rivals may be unwilling to match, and makes it up on the other things the customer buys once inside.",
+   "answer": true
+  },
+  {
+   "id": "u11-q27",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Promoting competition",
+   "tags": [
+    "unit-11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "In-class lecture · slide 13",
+    "label": "Unit 11 In-Class Lecture"
+   },
+   "prompt": "According to Dr. Mang’s lecture, the Canada Small Business Financing Program…",
+   "explanation": "The federal government **guarantees up to 85%** of qualifying small-business loans **under $1.15 million**, so lenders bear less default risk and approve more loans. Matching industry investment in clusters is the **Global Innovation Clusters** program.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Guarantees up to 85% of qualifying small-business loans under $1.15 million"
+    },
+    {
+     "id": "b",
+     "text": "Gives small businesses grants equal to 85% of their research spending"
+    },
+    {
+     "id": "c",
+     "text": "Matches industry investment in geographic clusters of innovative firms"
+    },
+    {
+     "id": "d",
+     "text": "Caps the interest rate banks can charge small businesses at 8.5%"
+    }
+   ],
+   "shuffleOptions": true,
+   "answer": "a"
+  }
+ ]
+}
