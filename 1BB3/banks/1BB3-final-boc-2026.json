@@ -1,0 +1,540 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-boc-2026",
+ "course": "ECON 1BB3",
+ "title": "Bank of Canada explainer (Dec 2026)",
+ "description": "Questions on the Bank of Canada's Dec 2026 article 'The Bank of Canada and the Canadian economy', posted by Dr. Letendre: how the policy rate reaches inflation, the exchange rate and jobs, what monetary policy can't do, and structural change (LRAS shifts).",
+ "defaultSource": {
+  "label": "Bank of Canada explainer",
+  "kind": "custom",
+  "note": "From 'The Bank of Canada and the Canadian economy' (bankofcanada.ca, Dec 1, 2026), which Dr. Letendre posted on Avenue on Dec 3. Questions are written in our own words."
+ },
+ "defaultUnit": 11,
+ "questions": [
+  {
+   "id": "boc-01",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy interest rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "In the Bank's own plain-language description, the policy interest rate is the rate that…",
+   "explanation": "The article describes the policy rate as the rate banks and credit unions charge **each other for overnight loans** — the overnight rate the Bank targets (Ch 11 slides 14–15). It then moves the rates people and businesses pay.",
+   "options": [
+    {
+     "id": "a",
+     "text": "commercial banks charge households for five-year fixed mortgages"
+    },
+    {
+     "id": "b",
+     "text": "financial institutions charge each other for overnight loans"
+    },
+    {
+     "id": "c",
+     "text": "the federal government pays on its newly issued long-term bonds"
+    },
+    {
+     "id": "d",
+     "text": "the Bank of Canada charges foreign central banks for currency"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-02",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Transmission",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "According to the article's flow diagram, when the Bank **raises** its policy rate, the Canadian dollar…",
+   "explanation": "Rate hike → **dollar up** → growth slows → demand for goods, services and workers falls → inflation comes down. It is the Ch 11 contractionary story with the exchange-rate channel added.",
+   "options": [
+    {
+     "id": "a",
+     "text": "rises in value, growth slows and demand for workers falls"
+    },
+    {
+     "id": "b",
+     "text": "falls in value, so exports rise and growth picks up"
+    },
+    {
+     "id": "c",
+     "text": "rises in value, growth picks up and hiring increases"
+    },
+    {
+     "id": "d",
+     "text": "is unaffected, because the Bank fixes the exchange rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-03",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Transmission",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "Which chain matches the article's account of a **cut** in the policy rate?",
+   "explanation": "Lower rates make borrowing cheaper (cars, homes) and weaken the dollar, so demand for goods, services and workers rises — which can push **inflation up**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dollar rises → imports cheaper → growth slows → inflation falls"
+    },
+    {
+     "id": "b",
+     "text": "Dollar falls → growth picks up → more hiring → inflation rises"
+    },
+    {
+     "id": "c",
+     "text": "Dollar falls → growth slows → fewer jobs → inflation falls further"
+    },
+    {
+     "id": "d",
+     "text": "Dollar unchanged → saving rises → spending falls → inflation falls"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-04",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Exchange rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "Why do high Canadian interest rates push up the value of the Canadian dollar, according to the article?",
+   "explanation": "Higher returns attract investors into Canadian financial assets, and they need **Canadian dollars** to buy them, so demand for the dollar rises. The Bank itself doesn't set the exchange rate — the dollar **floats**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Bank buys Canadian dollars whenever it raises rates"
+    },
+    {
+     "id": "b",
+     "text": "High rates make Canadian exports cheaper for foreigners"
+    },
+    {
+     "id": "c",
+     "text": "Investors such as pension funds move money into Canadian assets"
+    },
+    {
+     "id": "d",
+     "text": "Canadians import more, which raises demand for the dollar"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-05",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Exchange rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "The Bank lets the Canadian dollar float. What does the article say this allows it to do?",
+   "explanation": "With a floating dollar the Bank doesn't have to defend an exchange-rate target, so it can use the policy rate for its one goal — **2% inflation** (Dr. Letendre: price stability is THE monetary-policy goal). Rates still move the dollar, and the dollar still moves import prices.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Set a target for the exchange rate as well as for inflation"
+    },
+    {
+     "id": "b",
+     "text": "Focus its interest-rate decisions on keeping inflation at 2%"
+    },
+    {
+     "id": "c",
+     "text": "Avoid any effect of interest rates on import prices"
+    },
+    {
+     "id": "d",
+     "text": "Keep interest rates the same as in the United States"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-06",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Exchange rate and inflation",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "How can a **stronger** Canadian dollar affect inflation in Canada?",
+   "explanation": "A stronger dollar buys more foreign currency, so **imports get cheaper** — one more way a rate hike lowers inflation. A weaker dollar does the opposite.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It raises the prices of imported goods, pushing inflation up"
+    },
+    {
+     "id": "b",
+     "text": "It has no effect on prices, only on exports"
+    },
+    {
+     "id": "c",
+     "text": "It lowers the cost of imported goods, pulling inflation down"
+    },
+    {
+     "id": "d",
+     "text": "It raises wages, pushing inflation up"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-07",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Interest rates and saving",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "According to the article, how do higher interest rates affect households' choices?",
+   "explanation": "Higher rates reward saving and make borrowing costlier, so spending falls (lower C and I → AD left); lower rates do the reverse.",
+   "options": [
+    {
+     "id": "a",
+     "text": "They encourage saving, since deposits earn more interest"
+    },
+    {
+     "id": "b",
+     "text": "They encourage spending, since borrowing becomes cheaper"
+    },
+    {
+     "id": "c",
+     "text": "They encourage borrowing, since loans grow more valuable"
+    },
+    {
+     "id": "d",
+     "text": "They have no effect on saving or spending decisions"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-08",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Labour market",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "Through which channel does the article say interest rates affect jobs?",
+   "explanation": "Demand for goods and services determines how many workers businesses need: lower rates → more spending → more hiring; higher rates → slower spending → slower hiring. This is the Ch 9 link between output below or above potential and cyclical unemployment.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rates set the minimum wage, which then sets how many people firms hire"
+    },
+    {
+     "id": "b",
+     "text": "Rates change spending, which sets how many workers firms need"
+    },
+    {
+     "id": "c",
+     "text": "Rates change the size of the labour force directly, through immigration"
+    },
+    {
+     "id": "d",
+     "text": "Rates affect jobs only in the construction industry"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-09",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Limits of monetary policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "Grocery prices jump after a poor harvest and bad weather. What does the article say the Bank of Canada can do about grocery prices?",
+   "explanation": "The policy rate affects **all** prices; it can't target one good. Food prices depend on transport costs, weather and harvests. Stable 2% inflation gives farmers and grocers predictability and helps consumers spot unusually large increases.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower food prices directly by cutting the policy rate for a few months"
+    },
+    {
+     "id": "b",
+     "text": "Set a separate, higher interest rate for the food industry alone"
+    },
+    {
+     "id": "c",
+     "text": "Little directly; its job is keeping overall inflation near 2%"
+    },
+    {
+     "id": "d",
+     "text": "Raise the policy rate until food prices return to normal"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-10",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Housing and interest rates",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "According to the article, what can **higher** interest rates do to housing costs?",
+   "explanation": "Higher mortgage and building costs cool demand for owned homes, so price growth slows — but households that stay renters raise **rental demand and rents**. The Bank doesn't target housing prices directly.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower both house prices and rents, because demand falls everywhere"
+    },
+    {
+     "id": "b",
+     "text": "Slow house-price growth but push up rents, as more households keep renting"
+    },
+    {
+     "id": "c",
+     "text": "Raise house prices, because construction becomes cheaper"
+    },
+    {
+     "id": "d",
+     "text": "Leave housing unaffected, because rates don't reach mortgages"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-11",
+   "type": "mc",
+   "unit": 11,
+   "topic": "One national policy rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "Oil and gas drive the economies of Alberta, Saskatchewan and Newfoundland and Labrador, while manufacturing and services matter more in Ontario and Quebec. What does the article say about using the policy rate for regions?",
+   "explanation": "One rate, one goal: **national** inflation around 2%. A rate change is felt differently by different industries and regions, but it can't be tailored to them.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Bank sets a lower rate for regions whose industries are in recession"
+    },
+    {
+     "id": "b",
+     "text": "The Bank sets a higher rate for provinces where oil and gas are booming"
+    },
+    {
+     "id": "c",
+     "text": "One policy rate applies everywhere, aimed at national inflation"
+    },
+    {
+     "id": "d",
+     "text": "The provinces set their own policy rates within the Bank's band"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-12",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Structural change",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "The article defines structural changes as lasting changes that permanently alter how much the economy can produce. In the AD–AS model they shift…",
+   "explanation": "How much the economy **can produce** is potential GDP, so structural change shifts **LRAS** (Dr. Letendre's Avenue note: the last section 'corresponds to rightward shifts in the LRAS curve'). LRAS depends on labour, capital and technology.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the AD curve only, through consumer confidence"
+    },
+    {
+     "id": "b",
+     "text": "the SRAS curve only, through expected prices"
+    },
+    {
+     "id": "c",
+     "text": "the LRAS curve, by changing potential GDP"
+    },
+    {
+     "id": "d",
+     "text": "nothing, because they are temporary by definition"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-13",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Structural change",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "Which of these is **not** one of the structural forces the article names as reshaping Canada's economy?",
+   "explanation": "The article names **AI adoption, trade tensions and changing demographics**. A storm that closes ports for a month is temporary — a short-run supply shock (SRAS), not a lasting change in potential GDP.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The adoption of artificial intelligence"
+    },
+    {
+     "id": "b",
+     "text": "Increased trade tensions"
+    },
+    {
+     "id": "c",
+     "text": "Changing demographics"
+    },
+    {
+     "id": "d",
+     "text": "A one-month storm that closes ports"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-14",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Structural change and policy",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "Widespread AI adoption raises productivity. Which statement fits both the AD–AS model and the article?",
+   "explanation": "Higher productivity raises potential GDP — **LRAS shifts right** (Ch 9). Monetary policy works on **AD**, so it can't create or undo structural change; the article says the Bank's contribution is a stable 2% target that helps people and businesses plan, invest and adapt.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Monetary policy caused it, by keeping interest rates low for years"
+    },
+    {
+     "id": "b",
+     "text": "LRAS shifts right; the Bank can't undo that, but steady 2% inflation helps"
+    },
+    {
+     "id": "c",
+     "text": "LRAS shifts left, so the Bank must cut rates to restore potential GDP"
+    },
+    {
+     "id": "d",
+     "text": "AD shifts right for good, so the Bank must keep raising rates forever"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "boc-15",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Inflation target history",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Dec 2026 article"
+   },
+   "prompt": "What does the article say the Bank did after inflation spiked following the COVID-19 pandemic?",
+   "explanation": "Contractionary policy: higher rates → lower AD → inflation back toward 2%. The article also credits the 2% target with helping Canada weather the 2008–09 global financial crisis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It cut the policy rate to support the recovery"
+    },
+    {
+     "id": "b",
+     "text": "It switched from inflation targeting to a money-growth rule"
+    },
+    {
+     "id": "c",
+     "text": "It raised the policy rate and brought inflation back to target"
+    },
+    {
+     "id": "d",
+     "text": "It fixed the exchange rate to stop import prices rising"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  }
+ ]
+}
