@@ -3,7 +3,7 @@
  "id": "1B03-final-text-ch13",
  "course": "ECON 1B03",
  "title": "Textbook · Ch 13 Monopoly",
- "description": "Chapter 13 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): the Week 11 assigned textbook questions, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Not included: Problem 5.14 (the eText prints a university-tuition table instead of Fernando’s pizza demand, so it can’t be answered) and Problem 6.12 (this edition’s problems stop at 6.11).",
+ "description": "Chapter 13 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): the Week 11 assigned textbook questions, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Not included: Problems 2.10 and 5.14 (the eText prints the wrong table under each — an HHI table and a university-tuition table — so they can’t be answered from this edition) and Problem 6.12 (this edition’s problems stop at 6.11).",
  "defaultSource": {
   "label": "Textbook Homework",
   "kind": "textbook",
@@ -49,35 +49,6 @@
   }
  },
  "scenarios": {
-  "ch13-p2.10": {
-   "title": "Problem 2.10 — natural monopoly?",
-   "body": "At a price of **$35**, 90 units a day are demanded. A monopoly firm’s costs are below. (The 5th Cdn eText prints the wrong table under this problem; these costs are from the textbook’s earlier printing.)",
-   "table": {
-    "caption": "Total cost",
-    "headers": [
-     "Quantity (per day)",
-     "Total cost"
-    ],
-    "rows": [
-     [
-      30,
-      "$1,200"
-     ],
-     [
-      40,
-      "1,400"
-     ],
-     [
-      50,
-      "2,250"
-     ],
-     [
-      60,
-      "3,000"
-     ]
-    ]
-   }
-  },
   "ch13-p2.11": {
    "title": "Problem 2.11 — tech giants",
    "body": "A Wall Street Journal article said Amazon, Microsoft and Google “may not be monopolies in the most classic sense,” but that growing demand for tech products favours “a small group of big players” who have shown “that scale matters.”"
@@ -473,45 +444,6 @@
    ],
    "shuffleOptions": true,
    "answer": "b"
-  },
-  {
-   "id": "ch13-p2.10",
-   "type": "mc",
-   "unit": 11,
-   "topic": "Natural monopoly test",
-   "tags": [
-    "week-11",
-    "problem",
-    "assigned",
-    "starred"
-   ],
-   "difficulty": 3,
-   "source": {
-    "ref": "Ch 13 · Problem 2.10 ★"
-   },
-   "prompt": "Does this firm have a natural monopoly?",
-   "explanation": "ATC = TC ÷ Q: $40 at 30, **$35 at 40**, $45 at 50, $50 at 60. Average cost is already **rising** well before 90 units, so one firm serving all 90 would have a high ATC; two firms producing about 45 each would have lower average cost. A natural monopoly needs ATC still falling where demand meets it. **Not a natural monopoly.**",
-   "scenario": "ch13-p2.10",
-   "options": [
-    {
-     "id": "a",
-     "text": "Yes: total cost rises more slowly than output does over the whole range of output shown"
-    },
-    {
-     "id": "b",
-     "text": "Yes: ATC is lowest at 60 units, which is less than the 90 units demanded at a price of $35"
-    },
-    {
-     "id": "c",
-     "text": "No: the firm’s total cost at 60 units is greater than its total revenue at 90 units"
-    },
-    {
-     "id": "d",
-     "text": "No: ATC is lowest at 40 units and then rises, so two firms could serve 90 units more cheaply"
-    }
-   ],
-   "shuffleOptions": true,
-   "answer": "d"
   },
   {
    "id": "ch13-p2.11a",
