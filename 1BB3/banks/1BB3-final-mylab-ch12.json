@@ -1,0 +1,909 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-mylab-ch12",
+ "course": "ECON 1BB3",
+ "title": "MyLab homework · Ch 12",
+ "description": "The multiple-choice questions from the Ch 12 (Fiscal Policy) MyLab homework, rewritten in our own words; every key was checked.",
+ "defaultSource": {
+  "label": "MyLab homework · Ch 12",
+  "kind": "textbook"
+ },
+ "defaultUnit": 12,
+ "scenarios": {
+  "ml12-fig89": {
+   "title": "Figure: fiscal policy in the AD–AS model",
+   "body": "LRAS is at real GDP = 8. A = AD₂ ∩ SRAS₂, C = AD₁ ∩ SRAS₁, D = AD₁ ∩ SRAS₂, B = AD₂ ∩ SRAS₁.",
+   "figure": {
+    "type": "graph",
+    "caption": "Fiscal policy in the AD–AS model",
+    "spec": {
+     "x": {
+      "label": "Real GDP (trillions of dollars)",
+      "min": 0,
+      "max": 16,
+      "ticks": [
+       {
+        "at": 8,
+        "label": "8"
+       }
+      ]
+     },
+     "y": {
+      "label": "Price level",
+      "min": 90,
+      "max": 122,
+      "ticks": [
+       {
+        "at": 103,
+        "label": "103"
+       },
+       {
+        "at": 108,
+        "label": "108"
+       },
+       {
+        "at": 113,
+        "label": "113"
+       }
+      ]
+     },
+     "curves": [
+      {
+       "id": "LRAS",
+       "label": "LRAS",
+       "color": "gray",
+       "points": [
+        [
+         8,
+         91
+        ],
+        [
+         8,
+         121
+        ]
+       ]
+      },
+      {
+       "id": "AD1",
+       "label": "AD₁",
+       "color": "blue",
+       "points": [
+        [
+         1,
+         111.167
+        ],
+        [
+         15,
+         94.833
+        ]
+       ]
+      },
+      {
+       "id": "AD2",
+       "label": "AD₂",
+       "color": "blue",
+       "points": [
+        [
+         1,
+         121.167
+        ],
+        [
+         15,
+         104.833
+        ]
+       ]
+      },
+      {
+       "id": "S1",
+       "label": "SRAS₁",
+       "color": "red",
+       "points": [
+        [
+         1,
+         94.833
+        ],
+        [
+         15,
+         111.167
+        ]
+       ]
+      },
+      {
+       "id": "S2",
+       "label": "SRAS₂",
+       "color": "red",
+       "points": [
+        [
+         1,
+         104.833
+        ],
+        [
+         15,
+         121.167
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "A",
+       "label": "A",
+       "x": 8,
+       "y": 113
+      },
+      {
+       "id": "C",
+       "label": "C",
+       "x": 8,
+       "y": 103
+      },
+      {
+       "id": "D",
+       "label": "D",
+       "x": 3.714,
+       "y": 108
+      },
+      {
+       "id": "B",
+       "label": "B",
+       "x": 12.286,
+       "y": 108
+      }
+     ],
+     "guides": [
+      {
+       "axis": "y",
+       "at": 108,
+       "dashed": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "ml12-q1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Q1"
+   },
+   "prompt": "Fiscal policy is best described as changes in ___ to achieve macroeconomic policy objectives.",
+   "explanation": "Fiscal tools are **spending and taxes**. Interest rates are monetary policy, which the Bank of Canada runs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "interest rates"
+    },
+    {
+     "id": "b",
+     "text": "government spending and interest rates"
+    },
+    {
+     "id": "c",
+     "text": "government spending and taxes"
+    },
+    {
+     "id": "d",
+     "text": "interest rates and taxes"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Fiscal vs monetary",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q2"
+   },
+   "prompt": "Which statement best distinguishes fiscal policy from monetary policy? (Both aim at macroeconomic objectives.)",
+   "explanation": "Check two things, the **tools** and **who controls them**: spending and taxes by Ottawa; money supply and interest rates by the Bank of Canada.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fiscal: government spending and interest rates, run by the federal government. Monetary: money supply and taxes, run by the Bank of Canada."
+    },
+    {
+     "id": "b",
+     "text": "Fiscal: government spending and taxes, run by provincial, territorial and local governments. Monetary: money supply and interest rates, run by the federal government."
+    },
+    {
+     "id": "c",
+     "text": "Fiscal: government spending and taxes, run by the federal government. Monetary: money supply and interest rates, run by the Bank of Canada."
+    },
+    {
+     "id": "d",
+     "text": "Fiscal: interest rates and taxes, run by the federal government. Monetary: money supply and government spending, run by provincial, territorial and local governments."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Aging and the budget",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q3"
+   },
+   "prompt": "Statistics Canada projects (medium-growth scenario) that by 2056 there will be only about 2 working-age people for every senior. With no change in policy, what does this imply for federal government spending as a percentage of GDP?",
+   "explanation": "More seniors means more pension (OAS/GIS/CPP) and health transfers. Fewer workers per senior shrinks the income-tax base. Transfers grow faster than GDP, so spending's share of GDP rises.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Transfer payments rise and tax revenues rise, so spending becomes a larger share of GDP."
+    },
+    {
+     "id": "b",
+     "text": "Transfer payments fall and tax revenues rise, so spending becomes a smaller share of GDP."
+    },
+    {
+     "id": "c",
+     "text": "Transfer payments fall and tax revenues fall, so spending becomes a smaller share of GDP."
+    },
+    {
+     "id": "d",
+     "text": "Transfer payments rise and tax revenues fall, so spending becomes a larger share of GDP."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Automatic stabilizers",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Q4"
+   },
+   "prompt": "During a recession, automatic stabilizers cause:",
+   "explanation": "Job losses raise EI and social-assistance payments, and falling incomes cut tax collections. Both happen **without any new legislation** and push the budget toward a deficit.",
+   "options": [
+    {
+     "id": "a",
+     "text": "transfer payments and tax revenues both to fall."
+    },
+    {
+     "id": "b",
+     "text": "transfer payments to rise and tax revenues to fall."
+    },
+    {
+     "id": "c",
+     "text": "no change in transfer payments or tax revenues."
+    },
+    {
+     "id": "d",
+     "text": "transfer payments and tax revenues both to rise."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q5",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Automatic stabilizers",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Q5"
+   },
+   "prompt": "Spending and taxes that automatically rise or fall with the business cycle, with effects similar to fiscal policy, are called:",
+   "explanation": "No government action is needed. **Discretionary** fiscal policy requires a deliberate decision to change spending or taxes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "automatic stabilizers."
+    },
+    {
+     "id": "b",
+     "text": "transfer payments."
+    },
+    {
+     "id": "c",
+     "text": "discretionary fiscal policy."
+    },
+    {
+     "id": "d",
+     "text": "monetary policy."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q6",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Expansionary fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Q6"
+   },
+   "prompt": "Expansionary fiscal policy means:",
+   "explanation": "**G up and T down** both shift AD right.",
+   "options": [
+    {
+     "id": "a",
+     "text": "increasing government spending and decreasing taxes to increase aggregate demand."
+    },
+    {
+     "id": "b",
+     "text": "increasing government spending and taxes to increase aggregate demand."
+    },
+    {
+     "id": "c",
+     "text": "decreasing government spending and increasing taxes to increase aggregate demand."
+    },
+    {
+     "id": "d",
+     "text": "decreasing government spending and taxes to increase aggregate demand."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q7",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Contractionary fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Q7"
+   },
+   "prompt": "Contractionary fiscal policy means:",
+   "explanation": "**G down and T up** both shift AD left.",
+   "options": [
+    {
+     "id": "a",
+     "text": "decreasing government spending and taxes to decrease aggregate demand."
+    },
+    {
+     "id": "b",
+     "text": "increasing government spending and taxes to decrease aggregate demand."
+    },
+    {
+     "id": "c",
+     "text": "decreasing government spending and increasing taxes to decrease aggregate demand."
+    },
+    {
+     "id": "d",
+     "text": "increasing government spending and decreasing taxes to decrease aggregate demand."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q8",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Contractionary fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q8"
+   },
+   "prompt": "The economy starts in long-run equilibrium at point A, and the government decreases its spending. In the short run, this contractionary fiscal policy causes:",
+   "explanation": "Cutting G shifts AD **left** (AD₂ to AD₁). The economy slides down SRAS₂ from A (8, 113) to D (≈ 3.7, 108).",
+   "scenario": "ml12-fig89",
+   "options": [
+    {
+     "id": "a",
+     "text": "a shift from AD₁ to AD₂ and a move to point B, with a higher price level and higher output."
+    },
+    {
+     "id": "b",
+     "text": "a shift from SRAS₁ to SRAS₂ and a move to point A, with a higher price level and the same output."
+    },
+    {
+     "id": "c",
+     "text": "a shift from SRAS₂ to SRAS₁ and a move to point B, with a lower price level and higher output."
+    },
+    {
+     "id": "d",
+     "text": "a shift from AD₂ to AD₁ and a move to point D, with a lower price level and lower output."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q9",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Expansionary fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q9"
+   },
+   "prompt": "The economy starts in long-run equilibrium at point C, and the government cuts taxes. In the short run, this expansionary fiscal policy causes:",
+   "explanation": "The tax cut shifts AD **right** (AD₁ to AD₂). The economy moves up SRAS₁ from C (8, 103) to B (≈ 12.3, 108).",
+   "scenario": "ml12-fig89",
+   "options": [
+    {
+     "id": "a",
+     "text": "a shift from SRAS₂ to SRAS₁ and a move to point D, with a higher price level and lower output."
+    },
+    {
+     "id": "b",
+     "text": "a shift from SRAS₁ to SRAS₂ and a move to point B, with a lower price level and higher output."
+    },
+    {
+     "id": "c",
+     "text": "a shift from AD₁ to AD₂ and a move to point B, with a higher price level and higher output."
+    },
+    {
+     "id": "d",
+     "text": "a shift from AD₂ to AD₁ and a move to point C, with a lower price level and the same output."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q10",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Identifying fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q10"
+   },
+   "prompt": "In each panel a fiscal policy shifted AD₁ to AD₂ and returned the economy to long-run equilibrium at B. Which policies were used?",
+   "explanation": "(A) starts at A, **below** potential (a recessionary gap), and AD moves **right**: expansionary. (B) starts **above** potential (an inflationary gap), and AD moves **left**: contractionary.",
+   "figure": [
+    {
+     "type": "graph",
+     "caption": "Panel (A)",
+     "spec": {
+      "width": 360,
+      "height": 300,
+      "x": {
+       "label": "Real GDP",
+       "min": 7,
+       "max": 13.5,
+       "hideTicks": true
+      },
+      "y": {
+       "label": "Price level",
+       "min": 94,
+       "max": 106,
+       "hideTicks": true
+      },
+      "curves": [
+       {
+        "id": "LRAS",
+        "label": "LRAS",
+        "color": "gray",
+        "points": [
+         [
+          10,
+          94.5
+         ],
+         [
+          10,
+          105.5
+         ]
+        ]
+       },
+       {
+        "id": "SRAS",
+        "label": "SRAS",
+        "color": "red",
+        "points": [
+         [
+          7.4,
+          97.4
+         ],
+         [
+          12.6,
+          102.6
+         ]
+        ]
+       },
+       {
+        "id": "AD1",
+        "label": "AD₁",
+        "color": "blue",
+        "points": [
+         [
+          7.4,
+          100.6
+         ],
+         [
+          12.6,
+          95.4
+         ]
+        ]
+       },
+       {
+        "id": "AD2",
+        "label": "AD₂",
+        "color": "blue",
+        "style": "dashed",
+        "points": [
+         [
+          7.4,
+          102.6
+         ],
+         [
+          12.6,
+          97.4
+         ]
+        ]
+       }
+      ],
+      "points": [
+       {
+        "id": "A",
+        "label": "A",
+        "x": 9,
+        "y": 99,
+        "drop": "both",
+        "dropLabels": {
+         "x": "Y₁",
+         "y": "P₁"
+        }
+       },
+       {
+        "id": "B",
+        "label": "B",
+        "x": 10,
+        "y": 100,
+        "drop": "both",
+        "dropLabels": {
+         "x": "Y₂",
+         "y": "P₂"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "type": "graph",
+     "caption": "Panel (B)",
+     "spec": {
+      "width": 360,
+      "height": 300,
+      "x": {
+       "label": "Real GDP",
+       "min": 7,
+       "max": 13.5,
+       "hideTicks": true
+      },
+      "y": {
+       "label": "Price level",
+       "min": 94,
+       "max": 106,
+       "hideTicks": true
+      },
+      "curves": [
+       {
+        "id": "LRAS",
+        "label": "LRAS",
+        "color": "gray",
+        "points": [
+         [
+          10,
+          94.5
+         ],
+         [
+          10,
+          105.5
+         ]
+        ]
+       },
+       {
+        "id": "SRAS",
+        "label": "SRAS",
+        "color": "red",
+        "points": [
+         [
+          7.4,
+          97.4
+         ],
+         [
+          12.6,
+          102.6
+         ]
+        ]
+       },
+       {
+        "id": "AD1",
+        "label": "AD₁",
+        "color": "blue",
+        "points": [
+         [
+          7.4,
+          104.6
+         ],
+         [
+          12.6,
+          99.4
+         ]
+        ]
+       },
+       {
+        "id": "AD2",
+        "label": "AD₂",
+        "color": "blue",
+        "style": "dashed",
+        "points": [
+         [
+          7.4,
+          102.6
+         ],
+         [
+          12.6,
+          97.4
+         ]
+        ]
+       }
+      ],
+      "points": [
+       {
+        "id": "A",
+        "label": "A",
+        "x": 11,
+        "y": 101,
+        "drop": "both",
+        "dropLabels": {
+         "x": "Y₁",
+         "y": "P₁"
+        }
+       },
+       {
+        "id": "B",
+        "label": "B",
+        "x": 10,
+        "y": 100,
+        "drop": "both",
+        "dropLabels": {
+         "x": "Y₂",
+         "y": "P₂"
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "(A) contractionary; (B) expansionary"
+    },
+    {
+     "id": "b",
+     "text": "(A) expansionary; (B) expansionary"
+    },
+    {
+     "id": "c",
+     "text": "(A) expansionary; (B) contractionary"
+    },
+    {
+     "id": "d",
+     "text": "(A) contractionary; (B) contractionary"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q11",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Multipliers",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Q11"
+   },
+   "prompt": "Which correctly defines the government purchases multiplier and the tax multiplier? (Δ = change in)",
+   "explanation": "A multiplier is the change in equilibrium real GDP per dollar of policy change, so **ΔY is always on top**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "G multiplier = ΔG / ΔY; tax multiplier = ΔT / ΔY"
+    },
+    {
+     "id": "b",
+     "text": "G multiplier = ΔG / ΔY; tax multiplier = ΔY / ΔT"
+    },
+    {
+     "id": "c",
+     "text": "G multiplier = ΔY / ΔG; tax multiplier = ΔY / ΔT"
+    },
+    {
+     "id": "d",
+     "text": "G multiplier = ΔY / ΔG; tax multiplier = ΔT / ΔY"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q12",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Infrastructure spending",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q12"
+   },
+   "prompt": "A new bridge to the United States in Southern Ontario, and similar construction projects elsewhere, would be expected to help the economy in the short run because:",
+   "explanation": "The project is a deliberate increase in G, so it's **discretionary**, not an automatic stabilizer. Through the **multiplier**, the workers' spending raises GDP and jobs by more than the initial outlay.",
+   "options": [
+    {
+     "id": "a",
+     "text": "discretionary fiscal policy would create a one-time increase in real GDP but a jobless recovery."
+    },
+    {
+     "id": "b",
+     "text": "discretionary fiscal policy would create a multiplied increase in real GDP and employment."
+    },
+    {
+     "id": "c",
+     "text": "automatic stabilizers would produce multipliers larger than one."
+    },
+    {
+     "id": "d",
+     "text": "discretionary fiscal policy would create a one-time increase in real GDP and employment."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q13",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Ripple effect",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Q13"
+   },
+   "prompt": "Supporters of government infrastructure projects say the spending has a \"ripple effect\" on employment. This means:",
+   "explanation": "This is the **multiplier** process. Each round of spending becomes someone else's income and creates more jobs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "other, non-construction industries would also want a share of the stimulus money."
+    },
+    {
+     "id": "b",
+     "text": "job creation would stay in construction, as other construction firms hire more workers."
+    },
+    {
+     "id": "c",
+     "text": "the project workers' income would trickle down to people who are still unemployed."
+    },
+    {
+     "id": "d",
+     "text": "job creation would spread to other industries, and eventually the whole economy, as construction workers spend their income."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q14",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Closing a gap",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q14"
+   },
+   "prompt": "Real GDP is $1.65 trillion and potential GDP is $1.64 trillion. Someone claims that cutting government purchases by $30 billion, or raising taxes by $30 billion, would bring the economy to potential GDP. Do you agree?",
+   "explanation": "The gap is only **$10 billion**. A $30 billion policy change gets multiplied, so GDP falls by more than $30 billion and overshoots below potential. The $1.62 trillion option forgets the multiplier.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes, because the multiplier makes real GDP fall by $10 billion more than potential GDP."
+    },
+    {
+     "id": "b",
+     "text": "No, because real GDP would change by more than $30 billion and end up below potential GDP."
+    },
+    {
+     "id": "c",
+     "text": "No, because real GDP and potential GDP would both fall by $30 billion."
+    },
+    {
+     "id": "d",
+     "text": "No, because real GDP would become $1.62 trillion, which is not equal to potential GDP."
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": true
+  },
+  {
+   "id": "ml12-q15",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Crowding out",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Q15"
+   },
+   "prompt": "Parliament pursues expansionary fiscal policy while the Bank of Canada pursues expansionary monetary policy at the same time. In the short run, how does the monetary policy affect crowding out?",
+   "explanation": "Crowding out comes from fiscal expansion pushing **interest rates up**, which cuts private C and I. Monetary expansion pushes rates **down**, offsetting that.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It raises interest rates and so increases crowding out."
+    },
+    {
+     "id": "b",
+     "text": "It affects crowding out only in the long run."
+    },
+    {
+     "id": "c",
+     "text": "It has no effect on crowding out."
+    },
+    {
+     "id": "d",
+     "text": "It lowers interest rates and so reduces crowding out."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": true
+  }
+ ]
+}
