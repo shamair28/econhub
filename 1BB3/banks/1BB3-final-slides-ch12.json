@@ -1,0 +1,1350 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-slides-ch12",
+ "course": "ECON 1BB3",
+ "title": "Ch. 12 Lecture Slides",
+ "description": "Exam-style questions from Dr. Letendre's Chapter 12 slides: fiscal policy and automatic stabilizers, expansionary vs contractionary policy, multipliers (incl. the appendix formulas), the limits of fiscal policy, crowding out, deficits and debt, supply-side effects and the dynamic model. Worked answers; no key was posted.",
+ "defaultSource": {
+  "label": "Ch. 12 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 12,
+ "groups": {
+  "mult1": {
+   "ref": "slide 11 (Fig 12.11)",
+   "title": "The multiplier effect"
+  },
+  "app1": {
+   "ref": "Appendix",
+   "title": "The multiplier formula (appendix)"
+  },
+  "app2": {
+   "ref": "Appendix",
+   "title": "Tax rates and imports shrink the multiplier"
+  },
+  "app3": {
+   "ref": "Practice (lesson page)",
+   "title": "Multipliers with MPC = 0.75"
+  },
+  "gap40": {
+   "ref": "Practice (lesson page)",
+   "title": "Closing a recessionary gap"
+  }
+ },
+ "scenarios": {
+  "mult1": {
+   "title": "The multiplier effect",
+   "body": "Each increase in spending induces an increase in consumption on domestically produced goods equal to **one-half** of the previous round's increase in income. The government raises purchases by **$10 billion**."
+  },
+  "app1": {
+   "title": "The multiplier formula (appendix)",
+   "body": "Closed economy, fixed (lump-sum) taxes, constant price level: C = 100 + 0.8(Y − T), I = 125, G = 125, T = 100."
+  },
+  "app2": {
+   "title": "Tax rates and imports shrink the multiplier",
+   "body": "MPC = 0.8."
+  },
+  "app3": {
+   "title": "Multipliers with MPC = 0.75",
+   "body": "Closed economy, fixed taxes, constant price level, **MPC = 0.75**."
+  },
+  "gap40": {
+   "title": "Closing a recessionary gap",
+   "body": "Real GDP is **$40 billion below potential**; MPC = 0.8 (fixed taxes, constant prices)."
+  }
+ },
+ "questions": [
+  {
+   "id": "s12-01",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 3"
+   },
+   "prompt": "Fiscal policy refers to…",
+   "explanation": "Slide 3: **federal** taxes and purchases. Provincial and territorial budgets generally aren't aimed at national objectives; interest rates are **monetary** policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Changes in federal taxes and purchases aimed at macroeconomic goals"
+    },
+    {
+     "id": "b",
+     "text": "Changes in interest rates made by the Bank of Canada"
+    },
+    {
+     "id": "c",
+     "text": "All taxing and spending by provincial governments"
+    },
+    {
+     "id": "d",
+     "text": "Changes in the money supply made by the chartered banks"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-02",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Automatic stabilizers",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 3"
+   },
+   "prompt": "Employment insurance payments rise automatically during a recession. This is an example of…",
+   "explanation": "Automatic stabilizers change **with the business cycle without new legislation**; discretionary policy is an intentional decision to change spending or taxes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "an automatic stabilizer"
+    },
+    {
+     "id": "b",
+     "text": "discretionary fiscal policy"
+    },
+    {
+     "id": "c",
+     "text": "monetary policy"
+    },
+    {
+     "id": "d",
+     "text": "crowding out"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-03",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Expansionary vs contractionary",
+   "tags": [
+    "ch12",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slides 8–9"
+   },
+   "prompt": "Which combination is an **expansionary** fiscal policy?",
+   "explanation": "Expansionary = **G up or T down** → AD right. Contractionary = G down or T up. Cutting the policy rate is expansionary **monetary** policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Increase government purchases or decrease taxes"
+    },
+    {
+     "id": "b",
+     "text": "Increase government purchases or increase taxes"
+    },
+    {
+     "id": "c",
+     "text": "Decrease government purchases or decrease taxes"
+    },
+    {
+     "id": "d",
+     "text": "Lower the policy interest rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-04",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Table 12.1",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 10"
+   },
+   "prompt": "Slide 10's caution about contractionary fiscal policy in the real world is that it…",
+   "explanation": "In a growing economy AD usually rises anyway; contractionary policy means it rises **less** → **lower inflation**, not falling prices. The table also assumes ceteris paribus (incl. unchanged monetary policy).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Makes inflation lower than otherwise, rather than making prices fall"
+    },
+    {
+     "id": "b",
+     "text": "Always causes deflation because AD shifts left"
+    },
+    {
+     "id": "c",
+     "text": "Raises the price level by reducing aggregate supply"
+    },
+    {
+     "id": "d",
+     "text": "Has no effect on AD when monetary policy is unchanged"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-05a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 11"
+   },
+   "prompt": "a. In total, how much **induced** consumption spending does this generate? (billions of dollars)",
+   "explanation": "Induced spending = 5 + 2.5 + 1.25 + … = 10 × (½ + ¼ + …) = **$10 billion** (slide 11).",
+   "group": "mult1",
+   "scenario": "mult1",
+   "answer": {
+    "value": 10,
+    "tolerance": 0.05,
+    "prefix": "$",
+    "display": "$10 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-05b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 11"
+   },
+   "prompt": "b. What is the total increase in equilibrium real GDP? (billions of dollars)",
+   "explanation": "10 (initial G) + 10 (induced C) = **$20 billion**.",
+   "group": "mult1",
+   "scenario": "mult1",
+   "answer": {
+    "value": 20,
+    "tolerance": 0.05,
+    "prefix": "$",
+    "display": "$20 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-05c",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 12"
+   },
+   "prompt": "c. What is the government purchases multiplier?",
+   "explanation": "Multiplier = ΔY ÷ ΔG = 20 ÷ 10 = **2** (= 1 ÷ (1 − ½)).",
+   "group": "mult1",
+   "scenario": "mult1",
+   "answer": {
+    "value": 2,
+    "tolerance": 0.01,
+    "display": "2"
+   }
+  },
+  {
+   "id": "s12-06",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tax multiplier",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 12"
+   },
+   "prompt": "Why is the tax multiplier smaller in absolute value than the government purchases multiplier?",
+   "explanation": "Slide 12: purchases enter spending directly; a tax cut raises disposable income, of which households spend only the MPC share. The tax multiplier is also **negative** (a tax increase lowers GDP).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Part of a tax cut is saved, so first-round spending is smaller"
+    },
+    {
+     "id": "b",
+     "text": "Taxes have no effect on consumption at all"
+    },
+    {
+     "id": "c",
+     "text": "The tax multiplier is always zero in the long run"
+    },
+    {
+     "id": "d",
+     "text": "A tax cut is spent entirely on imports"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-07",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Multiplier and AS",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 13 (Fig 12.12)"
+   },
+   "prompt": "With an upward-sloping SRAS curve, an increase in government purchases raises real GDP…",
+   "explanation": "The simple multiplier assumes a constant price level (horizontal shift of AD). Along an upward-sloping SRAS, the price level rises, which reduces C, I and NX — so the **increase in real GDP is smaller**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "By less than the simple multiplier, because P rises"
+    },
+    {
+     "id": "b",
+     "text": "By exactly the simple multiplier, because P is irrelevant"
+    },
+    {
+     "id": "c",
+     "text": "By more than the simple multiplier, because P rises"
+    },
+    {
+     "id": "d",
+     "text": "Not at all, because an upward-sloping SRAS absorbs it"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-08",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Limits of fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 14"
+   },
+   "prompt": "Why does fiscal policy usually take longer to change than monetary policy?",
+   "explanation": "Slide 14: timing problems, **legislative delays** and **implementation lags** (e.g. infrastructure) — plus crowding out reduces the effect.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It needs Parliament's approval, and projects take time to start"
+    },
+    {
+     "id": "b",
+     "text": "It has no lags once the budget is announced"
+    },
+    {
+     "id": "c",
+     "text": "The Bank of Canada must approve every tax change"
+    },
+    {
+     "id": "d",
+     "text": "It works only through interest rates, which react slowly"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-09",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Crowding out",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 15 (Fig 12.13)"
+   },
+   "prompt": "The government increases spending and finances it by borrowing. In the loanable-funds market (Hubbard's convention)…",
+   "explanation": "Government borrowing lowers national saving → **supply of loanable funds shifts left** → **r rises** → private investment (and interest-sensitive C, and NX through a stronger dollar) falls: **crowding out**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Supply of loanable funds shifts left, r rises, investment falls"
+    },
+    {
+     "id": "b",
+     "text": "Demand for loanable funds shifts left, r falls, investment rises"
+    },
+    {
+     "id": "c",
+     "text": "Supply of loanable funds shifts right, r falls, investment rises"
+    },
+    {
+     "id": "d",
+     "text": "Nothing changes, because saving is unaffected"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-10",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Crowding out",
+   "tags": [
+    "ch12",
+    "calculation",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 16 (Fig 12.14)"
+   },
+   "prompt": "In Figure 12.14 the economy starts in recession at $2.92 trillion; with no crowding out, expansionary policy would take it to potential, $3.00 trillion. With crowding out it reaches only $2.97 trillion. How far short of potential is it? (billions of dollars)",
+   "explanation": "3.00 − 2.97 = 0.03 trillion = **$30 billion**. ⚠ The eText's caption says '$10 billion short' — that's a slip.",
+   "answer": {
+    "value": 30,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$30 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-11",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Crowding out in the long run",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 17"
+   },
+   "prompt": "A **permanent** increase in government spending leads in the long run to…",
+   "explanation": "Slide 17: in the short run crowding out is **partial**; in the long run, with Y back at potential, a higher G share must be matched by an equal decline in private spending — **complete** crowding out.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Complete crowding out: private spending falls by the full rise in G"
+    },
+    {
+     "id": "b",
+     "text": "Only partial crowding out, as in the short run"
+    },
+    {
+     "id": "c",
+     "text": "No crowding out, because real GDP rises by the multiplier"
+    },
+    {
+     "id": "d",
+     "text": "Real GDP stays permanently above potential"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-12",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Complete crowding out",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 18"
+   },
+   "prompt": "Slide 18: Y<sub>pot</sub> = 100, C = 60, I = 19, NX = 1, G = 20. If G rises permanently to 25 and real GDP stays at potential in the long run, what must C + I + NX equal?",
+   "explanation": "Y = C + I + G + NX → 100 = (C + I + NX) + 25 → **C + I + NX = 75**, down from 80: every extra dollar of G displaces a dollar of private spending. (Continuation worked by us.)",
+   "answer": {
+    "value": 75,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "s12-13",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Deficit vs debt",
+   "tags": [
+    "ch12",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 19"
+   },
+   "prompt": "Which statement is correct?",
+   "explanation": "Deficit = **flow** (expenditures > tax revenue in a year); surplus = the reverse; debt = **stock** (total bonds outstanding, the sum of past deficits).",
+   "options": [
+    {
+     "id": "a",
+     "text": "A deficit is a yearly flow; the debt is the accumulated stock"
+    },
+    {
+     "id": "b",
+     "text": "A deficit and the debt are the same thing"
+    },
+    {
+     "id": "c",
+     "text": "The debt is one year's spending minus revenue"
+    },
+    {
+     "id": "d",
+     "text": "A deficit means revenue is greater than spending"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-14",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Cyclically adjusted budget",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 21"
+   },
+   "prompt": "The cyclically adjusted budget deficit or surplus is…",
+   "explanation": "It strips out the automatic-stabilizer effects of the cycle. An expansionary policy shows up as a **cyclically adjusted deficit**; a contractionary one as a cyclically adjusted surplus.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The budget balance if the economy were at potential GDP"
+    },
+    {
+     "id": "b",
+     "text": "The deficit after adjusting for inflation"
+    },
+    {
+     "id": "c",
+     "text": "The deficit measured only during recessions"
+    },
+    {
+     "id": "d",
+     "text": "The combined federal and provincial deficit"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-15",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Automatic stabilizers",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 3, 21"
+   },
+   "prompt": "The economy enters a recession and Parliament changes no tax rates or programmes. What happens to the federal budget balance?",
+   "explanation": "That automatic swing **cushions the fall in spending** — which is why it is called an automatic stabilizer. The cyclically adjusted balance hasn't changed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It moves toward deficit: revenue falls and EI payments rise"
+    },
+    {
+     "id": "b",
+     "text": "It moves toward surplus: revenue rises and EI payments fall"
+    },
+    {
+     "id": "c",
+     "text": "It stays balanced, because no policy changed"
+    },
+    {
+     "id": "d",
+     "text": "It depends only on what the Bank of Canada does"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-16",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Government debt",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 23"
+   },
+   "prompt": "When does government debt become a problem, according to the slides?",
+   "explanation": "In 2023–24 debt service was **9.1% of government spending (about 1.6% of GDP)** — possibly sustainable if debt and rates are stable. Debt spent on infrastructure, education and R&D can raise long-run growth.",
+   "options": [
+    {
+     "id": "a",
+     "text": "When it's large relative to GDP and interest needs higher taxes"
+    },
+    {
+     "id": "b",
+     "text": "Whenever the government owes any amount of debt at all"
+    },
+    {
+     "id": "c",
+     "text": "Never, because the government can always print more money"
+    },
+    {
+     "id": "d",
+     "text": "Only when most of the debt is held by foreign investors"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-17",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tax wedge",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 25"
+   },
+   "prompt": "The difference between the pre-tax and the post-tax return to an economic activity is called…",
+   "explanation": "Slide 25: the **tax wedge**. It applies at the **marginal** tax rate (the share of each extra dollar paid in tax). A large wedge discourages work, saving, investment and entrepreneurship.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the tax wedge"
+    },
+    {
+     "id": "b",
+     "text": "the marginal tax rate"
+    },
+    {
+     "id": "c",
+     "text": "the multiplier"
+    },
+    {
+     "id": "d",
+     "text": "the cyclically adjusted deficit"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-18",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Taxes and incentives",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 26"
+   },
+   "prompt": "A tax on dividends and capital gains mainly affects…",
+   "explanation": "Slide 26: individual income tax → labour supply and entrepreneurship; corporate tax → investment; dividend/capital-gains taxes → **saving supplied to firms**, the real interest rate and payout decisions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Saving supplied to firms (and the real interest rate)"
+    },
+    {
+     "id": "b",
+     "text": "Labour supply and hours of work only"
+    },
+    {
+     "id": "c",
+     "text": "Government purchases of goods and services"
+    },
+    {
+     "id": "d",
+     "text": "The exchange rate only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-19",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Supply-side effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 28 (Fig 12.17)"
+   },
+   "prompt": "Holding AD constant, a tax reform that raises labour supply, saving and investment shifts LRAS further right than normal growth would. Compared with no tax change…",
+   "explanation": "Fig 12.17: LRAS₁ → LRAS₂ from normal growth; tax cuts and simplification push it to LRAS₃ — **more output, lower prices** (ignoring the short-run AD effects).",
+   "options": [
+    {
+     "id": "a",
+     "text": "real GDP is higher and the price level is lower"
+    },
+    {
+     "id": "b",
+     "text": "real GDP is higher and the price level is higher"
+    },
+    {
+     "id": "c",
+     "text": "real GDP is lower and the price level is lower"
+    },
+    {
+     "id": "d",
+     "text": "nothing changes in the long run"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-20",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Supply-side debate",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 29"
+   },
+   "prompt": "Why is the size of supply-side effects of tax cuts debated?",
+   "explanation": "Slide 29: the magnitude depends on behavioural responses that economists still disagree about.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Behavioural responses are uncertain and studies disagree"
+    },
+    {
+     "id": "b",
+     "text": "Tax cuts are known never to affect behaviour"
+    },
+    {
+     "id": "c",
+     "text": "Supply-side effects have been measured precisely"
+    },
+    {
+     "id": "d",
+     "text": "Taxes affect only the price level, not output"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-21",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 30 (Fig 12.8)"
+   },
+   "prompt": "In the dynamic model (Fig 12.8), the economy starts at potential, $3.0 trillion and price level 165. Without policy it would reach $3.07 trillion and 168, but potential grows to $3.1 trillion. With an expansionary fiscal policy it reaches $3.1 trillion and 170. Compared with no policy, the price level is…",
+   "explanation": "Expansionary policy shifts AD further right: real GDP reaches potential **and** the price level is higher than it would have been without the policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "higher (170 vs 168)"
+    },
+    {
+     "id": "b",
+     "text": "lower (165 vs 168)"
+    },
+    {
+     "id": "c",
+     "text": "the same"
+    },
+    {
+     "id": "d",
+     "text": "lower (168 vs 170)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s12-22",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Output gap",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 30 (Fig 12.8)"
+   },
+   "prompt": "In the same example, how far below potential would real GDP be **without** the policy? (billions of dollars)",
+   "explanation": "3.10 − 3.07 = 0.03 trillion = **$30 billion**.",
+   "answer": {
+    "value": 30,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$30 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-23",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 31 (Fig 12.9)"
+   },
+   "prompt": "Fig 12.9: from $3.0 trillion and 165, without policy the economy would reach $3.13 trillion and a price level of 174 (potential is $3.1 trillion). What inflation rate is that? (percent, two decimals)",
+   "explanation": "(174 − 165) ÷ 165 × 100 = **5.45%**. With contractionary policy the economy reaches $3.1 trillion and 168 — inflation (168 − 165) ÷ 165 = 1.82% (the eText says 'about 2%').",
+   "answer": {
+    "value": 5.45,
+    "tolerance": 0.02,
+    "display": "5.45%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s12-24a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Equilibrium GDP",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Appendix"
+   },
+   "prompt": "a. What is equilibrium real GDP?",
+   "explanation": "Y = 100 + 0.8(Y − 100) + 125 + 125 → Y = 270 + 0.8Y → 0.2Y = 270 → **Y = 1,350**.",
+   "group": "app1",
+   "scenario": "app1",
+   "answer": {
+    "value": 1350,
+    "tolerance": 0.5
+   }
+  },
+  {
+   "id": "s12-24b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "G multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Appendix"
+   },
+   "prompt": "b. What is the government purchases multiplier?",
+   "explanation": "1 ÷ (1 − MPC) = 1 ÷ 0.2 = **5**.",
+   "group": "app1",
+   "scenario": "app1",
+   "answer": {
+    "value": 5,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "s12-24c",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Tax multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Appendix"
+   },
+   "prompt": "c. What is the tax multiplier? (enter a negative number)",
+   "explanation": "−MPC ÷ (1 − MPC) = −0.8 ÷ 0.2 = **−4**.",
+   "group": "app1",
+   "scenario": "app1",
+   "answer": {
+    "value": -4,
+    "tolerance": 0.01,
+    "display": "−4"
+   }
+  },
+  {
+   "id": "s12-24d",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Balanced budget",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Appendix"
+   },
+   "prompt": "d. G and T both rise by $10 billion. By how much does equilibrium GDP change? (billions)",
+   "explanation": "5 × 10 + (−4) × 10 = 50 − 40 = **+$10 billion** — the balanced-budget multiplier is 1.",
+   "group": "app1",
+   "scenario": "app1",
+   "answer": {
+    "value": 10,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$10 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-25a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Multiplier with a tax rate",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Appendix"
+   },
+   "prompt": "a. With an income-tax rate t = 0.2 (closed economy), what is the government purchases multiplier? (two decimals)",
+   "explanation": "1 ÷ [1 − MPC(1 − t)] = 1 ÷ (1 − 0.8 × 0.8) = 1 ÷ 0.36 = **2.78**. (The eText prints 2.77 and compares it with 'a multiplier of 4' — with MPC 0.8 the fixed-tax multiplier is 5.)",
+   "group": "app2",
+   "scenario": "app2",
+   "answer": {
+    "value": 2.78,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "s12-25b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Open-economy multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Appendix"
+   },
+   "prompt": "b. Add a marginal propensity to import of 0.1. What is the multiplier now? (two decimals)",
+   "explanation": "1 ÷ [1 − (MPC(1 − t) − MPI)] = 1 ÷ (1 − (0.64 − 0.1)) = 1 ÷ 0.46 = **2.17**. Every leak — saving, taxes, imports — shrinks the multiplier.",
+   "group": "app2",
+   "scenario": "app2",
+   "answer": {
+    "value": 2.17,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "s12-26a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "G multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Practice"
+   },
+   "prompt": "a. Government purchases multiplier?",
+   "explanation": "1 ÷ 0.25 = **4**.",
+   "group": "app3",
+   "scenario": "app3",
+   "answer": {
+    "value": 4,
+    "tolerance": 0.01
+   }
+  },
+  {
+   "id": "s12-26b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Tax multiplier",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Practice"
+   },
+   "prompt": "b. Effect on real GDP of a **$20 billion tax cut**? (billions)",
+   "explanation": "Tax multiplier = −0.75 ÷ 0.25 = −3; a tax **cut** of 20 → (−3)(−20) = **+$60 billion**.",
+   "group": "app3",
+   "scenario": "app3",
+   "answer": {
+    "value": 60,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$60 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-26c",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Balanced budget",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Practice"
+   },
+   "prompt": "c. Effect of +$20 billion of G financed by +$20 billion of taxes? (billions)",
+   "explanation": "4 × 20 − 3 × 20 = **+$20 billion** (balanced-budget multiplier 1).",
+   "group": "app3",
+   "scenario": "app3",
+   "answer": {
+    "value": 20,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$20 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-27a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Closing a gap",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Practice"
+   },
+   "prompt": "a. By how much must G rise? (billions)",
+   "explanation": "G multiplier = 1 ÷ 0.2 = 5 → ΔG = 40 ÷ 5 = **$8 billion**.",
+   "group": "gap40",
+   "scenario": "gap40",
+   "answer": {
+    "value": 8,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$8 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-27b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Closing a gap",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Practice"
+   },
+   "prompt": "b. Alternatively, by how much must taxes be **cut**? (billions)",
+   "explanation": "Tax multiplier = −4 → ΔT = 40 ÷ (−4) = −10: a **$10 billion** tax cut.",
+   "group": "gap40",
+   "scenario": "gap40",
+   "answer": {
+    "value": 10,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$10 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "s12-g1",
+   "type": "graph",
+   "unit": 12,
+   "topic": "Expansionary fiscal policy",
+   "tags": [
+    "ch12",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 8"
+   },
+   "prompt": "The economy is in recession at E₁, below potential GDP. The federal government increases its purchases. Draw the new AD curve AD₂ and mark the new short-run equilibrium E₂.",
+   "explanation": "Higher G (or lower taxes) → **AD shifts right** (by the multiplier) → real GDP rises toward potential and the price level rises.",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        60,
+        4
+       ],
+       [
+        60,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "right"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "+",
+        "y": "+"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "s12-g2",
+   "type": "graph",
+   "unit": 12,
+   "topic": "Contractionary fiscal policy",
+   "tags": [
+    "ch12",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 9"
+   },
+   "prompt": "The economy is at E₁, above potential GDP, with inflation rising. The government raises taxes. Draw AD₂ and mark the new short-run equilibrium E₂.",
+   "explanation": "Higher taxes reduce disposable income and consumption → **AD shifts left** → real GDP falls back toward potential and the price level is lower than otherwise.",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        40,
+        4
+       ],
+       [
+        40,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "left"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "-",
+        "y": "-"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

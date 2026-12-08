@@ -1,0 +1,3616 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-text-ch11",
+ "course": "ECON 1BB3",
+ "title": "Textbook Problems — Ch 11",
+ "description": "Auto-gradable versions of the Chapter 11 (Monetary Policy) review questions and problems from the 5th Canadian edition. No official key: answers were worked out independently, following Dr. Letendre's slides where the eText differs (e.g. the 30-bp floor system, no dual mandate). Problems on QE, forward guidance, the zero lower bound and §11.6 (the 2007–2009 and 2020 recessions) are kept but marked as not on the final.",
+ "defaultSource": {
+  "label": "Textbook Problems",
+  "kind": "textbook"
+ },
+ "defaultUnit": 11,
+ "groups": {
+  "ch11-2.7": {
+   "ref": "Ch 11 · Problem 2.7",
+   "title": "The Bank's COVID-19 response"
+  },
+  "ch11-2.8": {
+   "ref": "Ch 11 · Problem 2.8",
+   "title": "Reading the overnight market (1)"
+  },
+  "ch11-2.9": {
+   "ref": "Ch 11 · Problem 2.9",
+   "title": "Reading the overnight market (2)"
+  },
+  "ch11-2.10": {
+   "ref": "Ch 11 · Problem 2.10",
+   "title": "A 'regime of ample reserves'"
+  },
+  "ch11-2.11": {
+   "ref": "Ch 11 · Problem 2.11",
+   "title": "QE and the inflation target"
+  },
+  "ch11-2.13": {
+   "ref": "Ch 11 · Problem 2.13",
+   "title": "Administered rates"
+  },
+  "ch11-2.14": {
+   "ref": "Ch 11 · Problem 2.14",
+   "title": "Forward guidance in 2022"
+  },
+  "ch11-2.15": {
+   "ref": "Ch 11 · Problem 2.15",
+   "title": "From QE to QT"
+  },
+  "ch11-3.2": {
+   "ref": "Ch 11 · Problem 3.2",
+   "title": "Responding to forecasts"
+  },
+  "ch11-3.5": {
+   "ref": "Ch 11 · Problem 3.5",
+   "title": "A 'doveish' Bank of Japan"
+  },
+  "ch11-3.6": {
+   "ref": "Ch 11 · Problem 3.6",
+   "title": "The 2022–23 rate hikes"
+  },
+  "ch11-4.4": {
+   "ref": "Ch 11 · Problem 4.4",
+   "title": "2026 to 2027 with and without policy"
+  },
+  "ch11-4.5": {
+   "ref": "Ch 11 · Problem 4.5",
+   "title": "A 2027 forecast"
+  },
+  "ch11-5.4": {
+   "ref": "Ch 11 · Problem 5.4",
+   "title": "Friedman's advice"
+  },
+  "ch11-5.6": {
+   "ref": "Ch 11 · Problem 5.6",
+   "title": "Inflation targeting and expectations"
+  },
+  "ch11-5.7": {
+   "ref": "Ch 11 · Problem 5.7",
+   "title": "Nominal GDP targeting"
+  },
+  "ch11-5.8": {
+   "ref": "Ch 11 · Problem 5.8",
+   "title": "Headline vs core inflation"
+  },
+  "ch11-6.7": {
+   "ref": "Ch 11 · Problem 6.7",
+   "title": "Leverage"
+  }
+ },
+ "scenarios": {
+  "ch11-2.7": {
+   "title": "The Bank's COVID-19 response",
+   "body": "The Bank said that during the pandemic it 'cut our key policy interest rate to 0.25 percent' and 'we have been buying bonds and other debts to help keep key funding markets functioning well'."
+  },
+  "ch11-2.8": {
+   "title": "Reading the overnight market (1)",
+   "body": "In the figure, the supply of reserves shifts from S₁ to S₂ along the **downward-sloping** part of the demand curve, lowering the overnight rate from i₁ to i₂.",
+   "figure": {
+    "type": "graph",
+    "caption": "Problem 2.8 (redrawn)",
+    "spec": {
+     "x": {
+      "label": "Reserves",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "y": {
+      "label": "Overnight interest rate",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "curves": [
+      {
+       "id": "D",
+       "label": "Demand",
+       "points": [
+        [
+         4,
+         86
+        ],
+        [
+         12,
+         70
+        ],
+        [
+         20,
+         57
+        ],
+        [
+         28,
+         48
+        ],
+        [
+         36,
+         40
+        ],
+        [
+         46,
+         33
+        ],
+        [
+         56,
+         28.5
+        ],
+        [
+         66,
+         26
+        ],
+        [
+         76,
+         25.2
+        ],
+        [
+         88,
+         25
+        ]
+       ],
+       "color": "blue"
+      },
+      {
+       "id": "S1",
+       "label": "S₁",
+       "points": [
+        [
+         20,
+         6
+        ],
+        [
+         20,
+         92
+        ]
+       ],
+       "color": "red"
+      },
+      {
+       "id": "S2",
+       "label": "S₂",
+       "points": [
+        [
+         36,
+         6
+        ],
+        [
+         36,
+         92
+        ]
+       ],
+       "color": "red",
+       "style": "dashed"
+      }
+     ],
+     "guides": [
+      {
+       "axis": "y",
+       "at": 90,
+       "label": "Bank Rate",
+       "dashed": true
+      },
+      {
+       "axis": "y",
+       "at": 25,
+       "label": "IORB",
+       "dashed": true
+      }
+     ],
+     "points": [
+      {
+       "id": "E1",
+       "label": "i₁",
+       "x": 20,
+       "y": 57,
+       "drop": "y"
+      },
+      {
+       "id": "E2",
+       "label": "i₂",
+       "x": 36,
+       "y": 40,
+       "drop": "y"
+      }
+     ]
+    }
+   }
+  },
+  "ch11-2.9": {
+   "title": "Reading the overnight market (2)",
+   "body": "In the figure, the supply of reserves crosses demand on its **flat** part, so the overnight rate i₁ equals IORB₁.",
+   "figure": {
+    "type": "graph",
+    "caption": "Problem 2.9 (redrawn)",
+    "spec": {
+     "x": {
+      "label": "Reserves",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "y": {
+      "label": "Overnight interest rate",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "curves": [
+      {
+       "id": "D",
+       "label": "Demand",
+       "points": [
+        [
+         4,
+         86
+        ],
+        [
+         12,
+         70
+        ],
+        [
+         20,
+         57
+        ],
+        [
+         28,
+         48
+        ],
+        [
+         36,
+         40
+        ],
+        [
+         46,
+         33
+        ],
+        [
+         56,
+         28.5
+        ],
+        [
+         66,
+         26
+        ],
+        [
+         76,
+         25.2
+        ],
+        [
+         88,
+         25
+        ]
+       ],
+       "color": "blue"
+      },
+      {
+       "id": "S",
+       "label": "S",
+       "points": [
+        [
+         74,
+         6
+        ],
+        [
+         74,
+         92
+        ]
+       ],
+       "color": "red"
+      }
+     ],
+     "guides": [
+      {
+       "axis": "y",
+       "at": 90,
+       "label": "Bank Rate",
+       "dashed": true
+      },
+      {
+       "axis": "y",
+       "at": 25,
+       "label": "IORB₁",
+       "dashed": true
+      }
+     ],
+     "points": [
+      {
+       "id": "E",
+       "label": "i₁ = IORB₁",
+       "x": 74,
+       "y": 25.36,
+       "drop": "x"
+      }
+     ]
+    }
+   }
+  },
+  "ch11-2.10": {
+   "title": "A 'regime of ample reserves'",
+   "body": "A central banker described 'implementing monetary policy in a regime of ample reserves, which, again, does not require active management of the supply of reserves.'"
+  },
+  "ch11-2.11": {
+   "title": "QE and the inflation target",
+   "body": "The Bank's website: 'The goal of our monetary policy is always to reach our inflation target. We use QE to counter the risk of deflation…'"
+  },
+  "ch11-2.13": {
+   "title": "Administered rates",
+   "body": "'An ample supply of reserves regime ensures that control of the level of the overnight interest rate is exercised primarily through the setting of the central bank's administered rates.'"
+  },
+  "ch11-2.14": {
+   "title": "Forward guidance in 2022",
+   "body": "A 2022 editorial argued that 'forward guidance has tied the Bank of Canada into loose policies when inflation was accelerating, for fear that tightening too quickly would spook unprepared investors.'"
+  },
+  "ch11-2.15": {
+   "title": "From QE to QT",
+   "body": "The Bank: inflation had climbed above 3% by mid-2021; it ended QE in October 2021, began raising the policy rate in March 2022 and began QT in April 2022."
+  },
+  "ch11-3.2": {
+   "title": "Responding to forecasts",
+   "body": "The Bank of Canada responds to what it expects to happen."
+  },
+  "ch11-3.5": {
+   "title": "A 'doveish' Bank of Japan",
+   "body": "In 2023 the Bank of Japan 'maintained a doveish policy stance despite headline inflation topping 4%'."
+  },
+  "ch11-3.6": {
+   "title": "The 2022–23 rate hikes",
+   "body": "After holding the overnight rate near zero following the pandemic, the Bank raised it by a cumulative 5 percentage points from March 2022 — the fastest increases since the 1980s."
+  },
+  "ch11-4.4": {
+   "title": "2026 to 2027 with and without policy",
+   "body": "The 2026 equilibrium is at real GDP **$2.0 trillion** and price level **134** (on LRAS 2026); potential GDP in 2027 is **$2.2 trillion** (LRAS 2027). The figure shows SRAS 2027 and the AD 2027 curve with and without Bank of Canada policy. *The eText figure gives only axis ticks; the point values here are our reading of it.*",
+   "figure": {
+    "type": "graph",
+    "spec": {
+     "x": {
+      "label": "Real GDP (trillions of 2017 dollars)",
+      "min": 1.9,
+      "max": 2.5,
+      "ticks": [
+       {
+        "at": 2.0,
+        "label": "2.0"
+       },
+       {
+        "at": 2.2,
+        "label": "2.2"
+       },
+       {
+        "at": 2.3,
+        "label": "2.3"
+       }
+      ]
+     },
+     "y": {
+      "label": "Price level (GDP deflator)",
+      "min": 130,
+      "max": 142,
+      "ticks": [
+       {
+        "at": 134,
+        "label": "134"
+       },
+       {
+        "at": 136,
+        "label": "136"
+       },
+       {
+        "at": 138,
+        "label": "138"
+       }
+      ]
+     },
+     "curves": [
+      {
+       "id": "L26",
+       "label": "LRAS 2026",
+       "color": "gray",
+       "points": [
+        [
+         2.0,
+         130.4
+        ],
+        [
+         2.0,
+         141.6
+        ]
+       ]
+      },
+      {
+       "id": "L27",
+       "label": "LRAS 2027",
+       "color": "gray",
+       "points": [
+        [
+         2.2,
+         130.4
+        ],
+        [
+         2.2,
+         141.6
+        ]
+       ]
+      },
+      {
+       "id": "S26",
+       "label": "SRAS 2026",
+       "color": "red",
+       "points": [
+        [
+         1.92,
+         132.4
+        ],
+        [
+         2.25,
+         139.0
+        ]
+       ],
+       "labelPos": "start"
+      },
+      {
+       "id": "S27",
+       "label": "SRAS 2027",
+       "color": "red",
+       "points": [
+        [
+         2.1,
+         134.0
+        ],
+        [
+         2.38,
+         139.6
+        ]
+       ]
+      },
+      {
+       "id": "AD26",
+       "label": "AD 2026",
+       "color": "blue",
+       "points": [
+        [
+         1.92,
+         136.4
+        ],
+        [
+         2.12,
+         130.4
+        ]
+       ]
+      },
+      {
+       "id": "AD27",
+       "label": "AD 2027",
+       "color": "blue",
+       "points": [
+        [
+         2.18,
+         141.6
+        ],
+        [
+         2.38,
+         135.6
+        ]
+       ]
+      },
+      {
+       "id": "AD27p",
+       "label": "AD 2027 + policy",
+       "color": "purple",
+       "points": [
+        [
+         2.1,
+         139.0
+        ],
+        [
+         2.33,
+         132.1
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "A",
+       "label": "2026",
+       "x": 2.0,
+       "y": 134,
+       "drop": "both"
+      },
+      {
+       "id": "B",
+       "label": "no policy",
+       "x": 2.3,
+       "y": 138,
+       "drop": "both"
+      },
+      {
+       "id": "C",
+       "label": "with policy",
+       "x": 2.2,
+       "y": 136,
+       "drop": "both"
+      }
+     ]
+    },
+    "caption": "Problem 4.4 (redrawn): 2026 at (2.0, 134); 2027 without policy (2.3, 138); with policy (2.2, 136)"
+   }
+  },
+  "ch11-4.5": {
+   "title": "A 2027 forecast",
+   "body": "Hypothetical data if the Bank of Canada does **not** use monetary policy:",
+   "table": {
+    "headers": [
+     "Year",
+     "Potential GDP",
+     "Real GDP",
+     "Price level"
+    ],
+    "rows": [
+     [
+      "2026",
+      "$2.0 trillion",
+      "$2.0 trillion",
+      "148.8"
+     ],
+     [
+      "2027",
+      "$2.1 trillion",
+      "$2.2 trillion",
+      "156.2"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch11-5.4": {
+   "title": "Friedman's advice",
+   "body": "John Cochrane: 'Even Milton Friedman might change his mind with new facts and experience at hand.'"
+  },
+  "ch11-5.6": {
+   "title": "Inflation targeting and expectations",
+   "body": "A central banker: inflation targeting 'relies on private-sector expectations understanding the policy… they expect inflation to be right around 2%. And because of that, you get good things.'"
+  },
+  "ch11-5.7": {
+   "title": "Nominal GDP targeting",
+   "body": "An *Economist* article: during the 2007–2009 recession nominal GDP 'fell faster and more sharply than inflation'. ⚠ The adapted eText text says the Bank of Canada has a 'dual mandate' — it doesn't (Dr. Letendre, slide 9); that's the US Fed."
+  },
+  "ch11-5.8": {
+   "title": "Headline vs core inflation",
+   "body": "From April 2021 to May 2023, headline CPI inflation averaged 5.4% while core inflation averaged 4.1%."
+  },
+  "ch11-6.7": {
+   "title": "Leverage",
+   "body": "You buy a house for **$150,000**; a year later it is worth **$165,000**. (Ignore interest and other costs.)"
+  }
+ },
+ "questions": [
+  {
+   "id": "t11-r1.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Bank of Canada",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 1.1"
+   },
+   "prompt": "When the government established the Bank of Canada in 1934, what was its main responsibility?",
+   "explanation": "The Bank of Canada Act's preamble: to 'regulate credit and currency in the best interests of the economic life of the nation' — i.e. **monetary policy**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "To run monetary policy — regulating credit and currency"
+    },
+    {
+     "id": "b",
+     "text": "To collect federal taxes and manage the budget"
+    },
+    {
+     "id": "c",
+     "text": "To insure deposits at the chartered banks"
+    },
+    {
+     "id": "d",
+     "text": "To set wages and prices across the economy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r1.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy goals",
+   "tags": [
+    "ch11",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 1.2"
+   },
+   "prompt": "What are the Bank of Canada's four monetary-policy goals according to the textbook?",
+   "explanation": "That is the **textbook's** list. Dr. Letendre's correction (slide 6): price stability is THE primary goal, employment and growth are secondary, and financial stability is a Bank goal but **not** a monetary-policy goal.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Price stability, high employment, growth, financial stability"
+    },
+    {
+     "id": "b",
+     "text": "Balanced budgets, low taxes, high exports, a fixed dollar"
+    },
+    {
+     "id": "c",
+     "text": "Zero inflation, zero unemployment, zero deficits, zero debt"
+    },
+    {
+     "id": "d",
+     "text": "Low rates, high stock prices, rising house prices, a strong dollar"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r1.3",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Government influence",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 1.3"
+   },
+   "prompt": "How can the Government of Canada influence monetary policy?",
+   "explanation": "Slide 4: the Bank is highly independent, but the government **appoints the governor**, **agrees the inflation target** with the Bank and retains a (never-used-lightly) **power to override**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It appoints the governor, sets the target jointly, and can override"
+    },
+    {
+     "id": "b",
+     "text": "The Minister of Finance votes on every rate decision"
+    },
+    {
+     "id": "c",
+     "text": "Parliament sets the policy rate in each budget"
+    },
+    {
+     "id": "d",
+     "text": "It has no way to influence monetary policy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r1.4",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Liquidity problems",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 1.4"
+   },
+   "prompt": "How can investment banks run into liquidity problems?",
+   "explanation": "Maturity mismatch + no deposit insurance or regular central-bank access = vulnerability when short-term funding dries up.",
+   "options": [
+    {
+     "id": "a",
+     "text": "They borrow short-term to hold long-term, hard-to-sell assets"
+    },
+    {
+     "id": "b",
+     "text": "They hold too much cash relative to their loans and bonds"
+    },
+    {
+     "id": "c",
+     "text": "They must hold 100% reserves against all of their deposits"
+    },
+    {
+     "id": "d",
+     "text": "They are not allowed to borrow from anyone at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-1.5",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Bank panics",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.5"
+   },
+   "prompt": "What is a bank panic, and why do policymakers worry more about bank failures than restaurant failures?",
+   "explanation": "Banks hold the economy's money (deposits) and supply credit. A panic can shrink the money supply and choke lending everywhere — a restaurant failure doesn't.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Many banks face runs at once; failures spread and cut credit"
+    },
+    {
+     "id": "b",
+     "text": "Bank stocks fall; banks are bigger than restaurants"
+    },
+    {
+     "id": "c",
+     "text": "Interest rates rise; banks employ more people"
+    },
+    {
+     "id": "d",
+     "text": "There is no real difference between the two"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-1.6",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Price stability",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.6"
+   },
+   "prompt": "Why is price stability a main goal of monetary policy?",
+   "explanation": "Inflation undermines money's functions (unit of account, store of value, standard of deferred payment) and makes planning harder.",
+   "options": [
+    {
+     "id": "a",
+     "text": "High, unpredictable inflation distorts decisions and redistributes wealth"
+    },
+    {
+     "id": "b",
+     "text": "Stable prices guarantee full employment in every year"
+    },
+    {
+     "id": "c",
+     "text": "Inflation lowers real GDP permanently, one-for-one"
+    },
+    {
+     "id": "d",
+     "text": "The Constitution requires the Bank to keep inflation at zero"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-1.7",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Central vs commercial banks",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 1.7"
+   },
+   "prompt": "What is the difference between the Bank of Canada and commercial banks such as RBC or TD?",
+   "explanation": "Commercial banks are profit-seeking intermediaries; the Bank of Canada is a public institution that manages interest rates and acts as lender of last resort.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It's the central bank — banker to government and banks, not the public"
+    },
+    {
+     "id": "b",
+     "text": "There is no real difference; both take deposits from households"
+    },
+    {
+     "id": "c",
+     "text": "It's a commercial bank jointly owned by RBC, TD and the others"
+    },
+    {
+     "id": "d",
+     "text": "Commercial banks set the policy rate and it follows their lead"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-1.8",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Bond volatility",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 1.8"
+   },
+   "prompt": "'Bond volatility jumps to highest since 2008.' Should the Bank of Canada be concerned?",
+   "explanation": "Financial stability is a **Bank** goal but not a **monetary-policy** goal (Dr. Letendre, slide 11). The Bank cares if bond-market turmoil disrupts the flow of funds.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Not a monetary-policy goal, but it matters for financial stability"
+    },
+    {
+     "id": "b",
+     "text": "Yes — preventing bond volatility is its primary goal"
+    },
+    {
+     "id": "c",
+     "text": "No — bond markets have no effect on the economy"
+    },
+    {
+     "id": "d",
+     "text": "Volatility means that bonds stop paying interest"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r2.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Overnight rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.1"
+   },
+   "prompt": "What is the overnight interest rate, and how is its equilibrium determined?",
+   "explanation": "It is a **market** rate: where reserve demand meets supply. The Bank's Deposit Rate and Bank Rate bound it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Banks' overnight rate on reserves, set by reserve demand and supply"
+    },
+    {
+     "id": "b",
+     "text": "The rate the Bank of Canada pays on 10-year government bonds"
+    },
+    {
+     "id": "c",
+     "text": "A rate Parliament sets once a year in the federal budget"
+    },
+    {
+     "id": "d",
+     "text": "The rate chartered banks charge on credit-card balances"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r2.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Scarce reserves",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.2"
+   },
+   "prompt": "How did the Bank of Canada hit its overnight-rate target in the scarce-reserves regime?",
+   "explanation": "With scarce reserves the rate is very sensitive to reserve quantities, so **OMOs** that shift reserve supply steered the rate to the midpoint of the band.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Open market operations adjusting reserve supply"
+    },
+    {
+     "id": "b",
+     "text": "Setting the Deposit Rate equal to the target"
+    },
+    {
+     "id": "c",
+     "text": "Changing reserve requirements daily"
+    },
+    {
+     "id": "d",
+     "text": "It had no way to hit its target"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r2.3",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Reverse repos",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.3"
+   },
+   "prompt": "What is an overnight reverse repurchase agreement, and what role does it play in the ample-reserves regime?",
+   "explanation": "eText: overnight reverse repos drain excess liquidity and reinforce the **floor** of the overnight rate. (Dr. Letendre's slides describe the same goal through the Deposit Rate and T-bill OMOs.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sell-and-buy-back that absorbs liquidity, defending the floor"
+    },
+    {
+     "id": "b",
+     "text": "A loan to a bank at the Bank Rate that adds liquidity"
+    },
+    {
+     "id": "c",
+     "text": "A permanent bond purchase that adds reserves to the system"
+    },
+    {
+     "id": "d",
+     "text": "A tax on reserves that pushes the overnight rate down"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r2.4",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Ample reserves",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.4"
+   },
+   "prompt": "In the ample-reserves regime, how can the Bank of Canada **raise** the overnight rate?",
+   "explanation": "With supply on the flat part of the demand curve, the overnight rate is pinned near the **floor**; moving the Deposit Rate up moves it up (Oct 28: 2.20% → 2.45%).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Raise the Deposit Rate (and the band with it)"
+    },
+    {
+     "id": "b",
+     "text": "Buy Treasury bills to add reserves"
+    },
+    {
+     "id": "c",
+     "text": "Lower the Bank Rate"
+    },
+    {
+     "id": "d",
+     "text": "It can't raise rates with ample reserves"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r2.5",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Zero lower bound",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.5"
+   },
+   "prompt": "What is the zero lower bound, and which tools can the Bank use there?",
+   "explanation": "At ~0% the Bank turns to **QE** and **forward guidance** to push down long-term rates.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rates can't go much below zero; use QE and forward guidance"
+    },
+    {
+     "id": "b",
+     "text": "Inflation can't go below zero; raise the policy rate"
+    },
+    {
+     "id": "c",
+     "text": "Unemployment can't go below zero; cut income taxes"
+    },
+    {
+     "id": "d",
+     "text": "Reserves can't go below zero; sell government bonds"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-r2.6",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Six tools",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 11 · Review Q 2.6"
+   },
+   "prompt": "What are the Bank of Canada's six monetary-policy tools (eText), and why are the two traditional ones seldom used now?",
+   "explanation": "eText summary: two most important (IORB, ON RRP), two for the ZLB (QE, forward guidance), two traditional (OMOs, standing lending facility). In an ample-reserves world the traditional tools matter less.",
+   "options": [
+    {
+     "id": "a",
+     "text": "IORB, reverse-repo rate, QE, forward guidance, OMOs, lending facility"
+    },
+    {
+     "id": "b",
+     "text": "Taxes, spending, tariffs, subsidies, transfers, borrowing"
+    },
+    {
+     "id": "c",
+     "text": "Six different reserve requirements for six bank types"
+    },
+    {
+     "id": "d",
+     "text": "The prime rate and five fixed mortgage rates"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.7a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.7"
+   },
+   "prompt": "a. Which interest rate is the statement referring to?",
+   "explanation": "The 'key policy interest rate' is the **target for the overnight rate**.",
+   "group": "ch11-2.7",
+   "scenario": "ch11-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "The policy rate (target for the overnight rate)"
+    },
+    {
+     "id": "b",
+     "text": "The Bank Rate, which banks pay on advances"
+    },
+    {
+     "id": "c",
+     "text": "The 5-year fixed mortgage rate"
+    },
+    {
+     "id": "d",
+     "text": "The prime rate charged by chartered banks"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.7b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Overnight market",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.7"
+   },
+   "prompt": "b. Who can borrow and lend at that rate?",
+   "explanation": "The overnight market is an **interbank** market for settlement balances.",
+   "group": "ch11-2.7",
+   "scenario": "ch11-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Banks lending reserves to each other overnight"
+    },
+    {
+     "id": "b",
+     "text": "Any household with a chequing account"
+    },
+    {
+     "id": "c",
+     "text": "Only the federal government's own agencies"
+    },
+    {
+     "id": "d",
+     "text": "Only foreign central banks and governments"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.7c",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Why it matters",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.7"
+   },
+   "prompt": "c. If households can't borrow at it, why do changes in the overnight rate attract so much attention?",
+   "explanation": "The overnight rate anchors the whole structure of interest rates — the start of the transmission mechanism.",
+   "group": "ch11-2.7",
+   "scenario": "ch11-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "It passes through to the rates households and firms pay"
+    },
+    {
+     "id": "b",
+     "text": "It is the rate paid on all savings accounts"
+    },
+    {
+     "id": "c",
+     "text": "It sets the exchange rate by law"
+    },
+    {
+     "id": "d",
+     "text": "It doesn't attract much attention"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.8a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Reserve regimes",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.8"
+   },
+   "prompt": "a. Is the banking system in a scarce-reserves or an ample-reserves regime?",
+   "explanation": "In a scarce regime the rate is **sensitive** to the quantity of reserves, which is what the figure shows.",
+   "group": "ch11-2.8",
+   "scenario": "ch11-2.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Scarce — supply meets the sloped part of demand"
+    },
+    {
+     "id": "b",
+     "text": "Ample — supply meets the flat part of demand"
+    },
+    {
+     "id": "c",
+     "text": "Neither — the rate is at the Bank Rate"
+    },
+    {
+     "id": "d",
+     "text": "Ample — reserves are positive"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.8b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Open market purchase",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.8"
+   },
+   "prompt": "b. How would the Bank shift supply from S₁ to S₂, and why?",
+   "explanation": "Buying T-bills credits banks' reserve accounts: supply shifts right and the overnight rate falls — expansionary policy (e.g. to fight a recession).",
+   "group": "ch11-2.8",
+   "scenario": "ch11-2.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buy securities to add reserves (expansionary)"
+    },
+    {
+     "id": "b",
+     "text": "Sell securities to drain reserves (contractionary)"
+    },
+    {
+     "id": "c",
+     "text": "Raise the Deposit Rate"
+    },
+    {
+     "id": "d",
+     "text": "Raise the Bank Rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.9a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Reserve regimes",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.9"
+   },
+   "prompt": "a. Which regime is this?",
+   "explanation": "Supply far to the right, on the flat section at the IORB: an **ample-reserves (floor)** regime, like Canada's since 2020.",
+   "group": "ch11-2.9",
+   "scenario": "ch11-2.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ample reserves (a floor system)"
+    },
+    {
+     "id": "b",
+     "text": "Scarce reserves"
+    },
+    {
+     "id": "c",
+     "text": "A symmetric corridor at its midpoint"
+    },
+    {
+     "id": "d",
+     "text": "There are no reserves"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.9b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Expansionary policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.9"
+   },
+   "prompt": "b. Can the Bank still run an expansionary policy here, and how?",
+   "explanation": "On the flat part, shifting supply does almost nothing; the Bank moves the rate by changing its **administered rates**.",
+   "group": "ch11-2.9",
+   "scenario": "ch11-2.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — by lowering the IORB"
+    },
+    {
+     "id": "b",
+     "text": "No — policy is impossible with ample reserves"
+    },
+    {
+     "id": "c",
+     "text": "Yes — by selling securities"
+    },
+    {
+     "id": "d",
+     "text": "Yes — by raising the Bank Rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.10a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Ample reserves",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.10"
+   },
+   "prompt": "a. What is a 'regime of ample reserves'?",
+   "explanation": "Reserves are plentiful enough that the market sits on the flat part of reserve demand.",
+   "group": "ch11-2.10",
+   "scenario": "ch11-2.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reserves so plentiful that small changes don't move the rate"
+    },
+    {
+     "id": "b",
+     "text": "Banks hold no reserves, so the rate is set by Parliament"
+    },
+    {
+     "id": "c",
+     "text": "Reserves required by law to equal 20% of deposits"
+    },
+    {
+     "id": "d",
+     "text": "The central bank holds all reserves and lends none"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.10b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Administered rates",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.10"
+   },
+   "prompt": "b. How does the Bank implement policy without actively managing reserve supply?",
+   "explanation": "Banks won't lend reserves below what the Bank pays them, so **the IORB sets the floor** the overnight rate sits on.",
+   "group": "ch11-2.10",
+   "scenario": "ch11-2.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "By setting administered rates such as the IORB"
+    },
+    {
+     "id": "b",
+     "text": "By printing currency for banks every day"
+    },
+    {
+     "id": "c",
+     "text": "By setting mortgage rates directly"
+    },
+    {
+     "id": "d",
+     "text": "By changing federal tax rates"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.11a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy goal",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.11"
+   },
+   "prompt": "a. What is the Bank of Canada's monetary-policy goal?",
+   "explanation": "Low, stable inflation — the 2% target.",
+   "group": "ch11-2.11",
+   "scenario": "ch11-2.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "To keep inflation at the 2% target"
+    },
+    {
+     "id": "b",
+     "text": "To keep unemployment at zero"
+    },
+    {
+     "id": "c",
+     "text": "To keep the dollar fixed"
+    },
+    {
+     "id": "d",
+     "text": "To balance the federal budget"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-2.11b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "QE",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.11"
+   },
+   "prompt": "b. What is QE, and how is it implemented?",
+   "explanation": "QE: large purchases of long-term securities that raise their prices and lower their yields.",
+   "group": "ch11-2.11",
+   "scenario": "ch11-2.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buying long-term bonds with new reserves to cut long rates"
+    },
+    {
+     "id": "b",
+     "text": "Selling T-bills to banks to drain reserves and raise rates"
+    },
+    {
+     "id": "c",
+     "text": "Raising the Bank Rate to discourage overnight borrowing"
+    },
+    {
+     "id": "d",
+     "text": "Cutting income taxes to raise disposable income"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-2.12",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Zero lower bound",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.12"
+   },
+   "prompt": "Why is QE particularly important when the central bank is at the zero lower bound?",
+   "explanation": "At the ZLB the usual tool is exhausted; QE works on **long-term** rates instead.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The policy rate can't be cut further, so QE works on long rates"
+    },
+    {
+     "id": "b",
+     "text": "Because QE raises the policy rate back above zero"
+    },
+    {
+     "id": "c",
+     "text": "Because QE is only legal when rates are exactly zero"
+    },
+    {
+     "id": "d",
+     "text": "It isn't; QE matters most when rates are high"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-2.13a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Administered rates",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.13"
+   },
+   "prompt": "a. What is an administered interest rate?",
+   "explanation": "The Bank simply **announces** it (e.g. the rate it pays on reserves).",
+   "group": "ch11-2.13",
+   "scenario": "ch11-2.13",
+   "options": [
+    {
+     "id": "a",
+     "text": "A rate set directly by the central bank"
+    },
+    {
+     "id": "b",
+     "text": "Any market-determined interest rate"
+    },
+    {
+     "id": "c",
+     "text": "A rate set by Parliament"
+    },
+    {
+     "id": "d",
+     "text": "The inflation rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.13b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Administered rates",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.13"
+   },
+   "prompt": "b. In Canada's case, which is that administered rate?",
+   "explanation": "The **Deposit Rate** is the floor the overnight rate sits on (5 bps below the target under the current system).",
+   "group": "ch11-2.13",
+   "scenario": "ch11-2.13",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Deposit Rate (IORB)"
+    },
+    {
+     "id": "b",
+     "text": "The prime rate"
+    },
+    {
+     "id": "c",
+     "text": "The 10-year bond yield"
+    },
+    {
+     "id": "d",
+     "text": "The overnight rate itself"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.13c",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Scarce reserves",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.13"
+   },
+   "prompt": "c. Under the scarce-reserves regime, did the Bank rely on administered rates to control the overnight rate?",
+   "explanation": "The symmetric band (Bank Rate and Deposit Rate) set limits; **OMOs** did the day-to-day steering.",
+   "group": "ch11-2.13",
+   "scenario": "ch11-2.13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only for the band's edges; OMOs did the steering"
+    },
+    {
+     "id": "b",
+     "text": "Yes — exactly as it does under today's system"
+    },
+    {
+     "id": "c",
+     "text": "No — it had no administered rates at that time"
+    },
+    {
+     "id": "d",
+     "text": "It didn't try to control the overnight rate at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-2.14a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Forward guidance",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.14"
+   },
+   "prompt": "a. What is forward guidance?",
+   "explanation": "Promising to keep rates low for long pushes down expected future short rates — and so long rates.",
+   "group": "ch11-2.14",
+   "scenario": "ch11-2.14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Statements about future policy meant to move long rates today"
+    },
+    {
+     "id": "b",
+     "text": "A programme of large purchases of long-term bonds"
+    },
+    {
+     "id": "c",
+     "text": "A rule that ties interest rates to money growth"
+    },
+    {
+     "id": "d",
+     "text": "A tax that discourages banks from holding reserves"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-2.14b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Tightening",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.14"
+   },
+   "prompt": "b–c. What are 'loose policies', and how does the Bank 'tighten'?",
+   "explanation": "Expansionary = loose; contractionary = tight. Abrupt tightening after promising low rates can jolt bond and stock markets.",
+   "group": "ch11-2.14",
+   "scenario": "ch11-2.14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Loose = low rates; tightening = raising rates, which can jolt markets"
+    },
+    {
+     "id": "b",
+     "text": "Loose = high rates; tightening = cutting rates, which can jolt markets"
+    },
+    {
+     "id": "c",
+     "text": "Loose = balanced budgets; tightening = raising taxes on investors"
+    },
+    {
+     "id": "d",
+     "text": "Loose = QT; tightening = QE, which lowers bond yields"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-2.15a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "QT",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 2.15"
+   },
+   "prompt": "a. What is QT?",
+   "explanation": "QT is the reverse of QE.",
+   "group": "ch11-2.15",
+   "scenario": "ch11-2.15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Shrinking the Bank's bond holdings, draining reserves"
+    },
+    {
+     "id": "b",
+     "text": "A second round of bond purchases to add reserves"
+    },
+    {
+     "id": "c",
+     "text": "A tax on the reserves banks hold at the Bank"
+    },
+    {
+     "id": "d",
+     "text": "A cut in the policy rate to support the economy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-2.15b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "QT",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 2.15"
+   },
+   "prompt": "b. How does QT affect the overnight rate in an ample-reserves regime?",
+   "explanation": "On the flat part of reserve demand, removing some reserves barely moves the rate.",
+   "group": "ch11-2.15",
+   "scenario": "ch11-2.15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Very little while reserves stay ample"
+    },
+    {
+     "id": "b",
+     "text": "It sends the rate to the Bank Rate"
+    },
+    {
+     "id": "c",
+     "text": "It lowers the overnight rate"
+    },
+    {
+     "id": "d",
+     "text": "It doubles the overnight rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Not tested: Dr. Letendre's slides 24–26 mark the zero lower bound, QE and forward guidance 'you will not be tested on this topic'."
+  },
+  {
+   "id": "t11-r3.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Higher rates and AD",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 3.1"
+   },
+   "prompt": "How does an increase in interest rates affect the components of aggregate demand?",
+   "explanation": "Higher borrowing costs cut C and I; higher Canadian rates attract foreign funds, the dollar appreciates and NX falls.",
+   "options": [
+    {
+     "id": "a",
+     "text": "C, I and NX all fall (the dollar appreciates); G is unaffected"
+    },
+    {
+     "id": "b",
+     "text": "C, I, G and NX all rise as saving becomes more attractive"
+    },
+    {
+     "id": "c",
+     "text": "Only G falls, because government borrowing costs more"
+    },
+    {
+     "id": "d",
+     "text": "C rises because saving earns more; I and NX fall"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.2a",
+   "type": "graph",
+   "unit": 11,
+   "topic": "Expansionary policy",
+   "tags": [
+    "ch11",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 3.2"
+   },
+   "prompt": "a. The Bank believes the economy is heading for a recession and lowers its policy rate. Starting from E₁, draw the resulting AD curve AD₂ and mark E₂.",
+   "explanation": "Expansionary policy (lower target for the overnight rate) → **AD right** → real GDP and the price level rise toward potential.",
+   "group": "ch11-3.2",
+   "scenario": "ch11-3.2",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        60,
+        4
+       ],
+       [
+        60,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "right"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "+",
+        "y": "+"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "t11-3.2b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Contractionary policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.2"
+   },
+   "prompt": "b. The Bank believes inflation is about to rise sharply. What should it do?",
+   "explanation": "Contractionary policy: higher rates → lower C, I, NX → AD left → lower inflation.",
+   "group": "ch11-3.2",
+   "scenario": "ch11-3.2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Raise its overnight-rate target"
+    },
+    {
+     "id": "b",
+     "text": "Lower its overnight-rate target"
+    },
+    {
+     "id": "c",
+     "text": "Buy Treasury bills"
+    },
+    {
+     "id": "d",
+     "text": "Nothing — inflation is a fiscal matter"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r3.3",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Recessions",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 3.3"
+   },
+   "prompt": "Why is the Bank of Canada unable to entirely eliminate recessions?",
+   "explanation": "Slide 34: the Bank can make recessions **shorter and milder**, not eliminate them.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recessions are spotted late and policy acts with lags"
+    },
+    {
+     "id": "b",
+     "text": "It is unable to change interest rates quickly"
+    },
+    {
+     "id": "c",
+     "text": "Recessions are good for the economy, so it doesn't try"
+    },
+    {
+     "id": "d",
+     "text": "Parliament forbids it from acting in a recession"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.4",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Why contract?",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.4"
+   },
+   "prompt": "'Why would the government ever want the economy to contract?' What's the answer?",
+   "explanation": "When AD grows faster than potential, real GDP rises above potential and inflation climbs. Higher rates cool spending to avoid that.",
+   "options": [
+    {
+     "id": "a",
+     "text": "To cool an overheating economy and keep inflation near target"
+    },
+    {
+     "id": "b",
+     "text": "To raise unemployment permanently and lower wages"
+    },
+    {
+     "id": "c",
+     "text": "To lower potential GDP and reduce environmental damage"
+    },
+    {
+     "id": "d",
+     "text": "It never uses contractionary policy in practice"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.5a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Doves and hawks",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.5"
+   },
+   "prompt": "a. What is a 'doveish' monetary policy?",
+   "explanation": "**Doves** lean expansionary; **hawks** prioritize fighting inflation.",
+   "group": "ch11-3.5",
+   "scenario": "ch11-3.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Favouring low rates to support growth and jobs"
+    },
+    {
+     "id": "b",
+     "text": "Focusing only on fighting inflation, whatever the cost"
+    },
+    {
+     "id": "c",
+     "text": "Fixing the growth rate of the money supply"
+    },
+    {
+     "id": "d",
+     "text": "Raising rates sharply to cool the economy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.5b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Doves and hawks",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.5"
+   },
+   "prompt": "b. Why is that surprising with inflation rising?",
+   "explanation": "With inflation above target, a central bank would usually tighten.",
+   "group": "ch11-3.5",
+   "scenario": "ch11-3.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rising inflation normally calls for higher rates"
+    },
+    {
+     "id": "b",
+     "text": "Doves always raise rates when inflation rises"
+    },
+    {
+     "id": "c",
+     "text": "Inflation in Japan was actually falling at the time"
+    },
+    {
+     "id": "d",
+     "text": "It isn't surprising; doves target inflation only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.6a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Why hike",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.6"
+   },
+   "prompt": "a. Why was the Bank raising its target?",
+   "explanation": "Post-pandemic inflation was well above the 1–3% range.",
+   "group": "ch11-3.6",
+   "scenario": "ch11-3.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Inflation was far above the 2% target"
+    },
+    {
+     "id": "b",
+     "text": "Unemployment was rising sharply"
+    },
+    {
+     "id": "c",
+     "text": "The economy was in a deep recession"
+    },
+    {
+     "id": "d",
+     "text": "To weaken the dollar"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.6b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "How hikes work",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.6"
+   },
+   "prompt": "b. How does raising the overnight rate help?",
+   "explanation": "The transmission mechanism: overnight rate → long-term rates → AD → inflation.",
+   "group": "ch11-3.6",
+   "scenario": "ch11-3.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher borrowing costs cut C, I and NX, slowing inflation"
+    },
+    {
+     "id": "b",
+     "text": "Higher rates raise potential GDP, easing inflation"
+    },
+    {
+     "id": "c",
+     "text": "Higher rates raise government spending and tax revenue"
+    },
+    {
+     "id": "d",
+     "text": "Higher rates lower the price level immediately"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.7",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Spending growth",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.7"
+   },
+   "prompt": "'Inflation has slowed… because spending growth is slowing substantially.' Is that connected to monetary policy?",
+   "explanation": "Slowing spending growth is exactly the channel through which rate hikes lower inflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — higher rates slow spending and therefore inflation"
+    },
+    {
+     "id": "b",
+     "text": "No — monetary policy doesn't affect spending"
+    },
+    {
+     "id": "c",
+     "text": "Yes — monetary policy raises spending growth"
+    },
+    {
+     "id": "d",
+     "text": "No — only fiscal policy affects spending"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.8",
+   "type": "mc",
+   "unit": 11,
+   "topic": "March 2020",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.8"
+   },
+   "prompt": "In early March 2020 the Bank cut its target by 0.5 point to protect the expansion from the spreading coronavirus. Did it keep Canada out of recession?",
+   "explanation": "The shutdowns hit both demand and supply at once; interest-rate cuts act slowly and can't reopen closed businesses.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — the shutdown shock was sudden and policy acts with lags"
+    },
+    {
+     "id": "b",
+     "text": "Yes — the expansion continued without interruption in 2020"
+    },
+    {
+     "id": "c",
+     "text": "Yes — real GDP rose sharply in the spring of 2020"
+    },
+    {
+     "id": "d",
+     "text": "No — because the Bank raised rates instead of cutting them"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.9",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Forecasting limits",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 3.9"
+   },
+   "prompt": "How are economists predicting recessions like biologists studying a new virus?",
+   "explanation": "Both study complex systems that change over time, with incomplete real-time information.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both face new situations with limited data and no experiments"
+    },
+    {
+     "id": "b",
+     "text": "Economists can always predict recessions precisely"
+    },
+    {
+     "id": "c",
+     "text": "Biologists face no uncertainty, unlike economists"
+    },
+    {
+     "id": "d",
+     "text": "Neither field relies on data to make predictions"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.10",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Rules vs discretion",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 3.10"
+   },
+   "prompt": "If central banks admit there are many obstacles to effective policy, why do they still use active policy rather than Friedman's monetary growth rule?",
+   "explanation": "A money-growth rule works only if velocity is predictable — it hasn't been since the 1980s.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Unstable velocity would make a money-growth rule perform badly"
+    },
+    {
+     "id": "b",
+     "text": "Friedman's money-growth rule is illegal in Canada"
+    },
+    {
+     "id": "c",
+     "text": "Active policy has no lags, so it always beats rules"
+    },
+    {
+     "id": "d",
+     "text": "Money has no effect on inflation in the long run"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-3.11",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Don't let this happen to you",
+   "tags": [
+    "ch11",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 3.11"
+   },
+   "prompt": "'To raise real GDP by $200 billion, the Bank just has to increase the money supply by $200 billion.' Do you agree?",
+   "explanation": "Money is not GDP. Monetary policy shifts AD indirectly; part of any effect shows up in prices, and in the long run real GDP returns to potential.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — the Bank works indirectly through rates and AD"
+    },
+    {
+     "id": "b",
+     "text": "Yes — money and real GDP are the same thing"
+    },
+    {
+     "id": "c",
+     "text": "Yes — because velocity always equals 1"
+    },
+    {
+     "id": "d",
+     "text": "No — money has no effect on anything"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r4.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 4.1"
+   },
+   "prompt": "How does an **expansionary** monetary policy look different in the dynamic AD–AS model than in the basic model?",
+   "explanation": "Basic model: shift AD right from a fixed starting point. Dynamic model: LRAS and SRAS are moving too, so policy is about how **far** AD shifts relative to potential.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts right by more than it otherwise would"
+    },
+    {
+     "id": "b",
+     "text": "It looks exactly the same as in the basic model"
+    },
+    {
+     "id": "c",
+     "text": "AD shifts left instead of right"
+    },
+    {
+     "id": "d",
+     "text": "The price level falls instead of rising"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r4.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 4.2"
+   },
+   "prompt": "How does a **contractionary** monetary policy look in the dynamic model?",
+   "explanation": "In the dynamic world contractionary policy usually means **lower inflation**, not deflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts right by less, so inflation is lower — P needn't fall"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts left and the price level must fall"
+    },
+    {
+     "id": "c",
+     "text": "SRAS shifts right, lowering the price level"
+    },
+    {
+     "id": "d",
+     "text": "LRAS shifts left, lowering potential GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-4.3",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Contractionary policy",
+   "tags": [
+    "ch11",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.3"
+   },
+   "prompt": "'If the Bank ever carried out a contractionary policy the price level would fall; since it hasn't fallen for a whole year since the 1930s, the Bank hasn't used contractionary policy.' Do you agree?",
+   "explanation": "The argument uses the basic model's prediction in a growing, inflating economy. Lower inflation is the evidence of contractionary policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — contractionary policy lowers inflation, not the price level"
+    },
+    {
+     "id": "b",
+     "text": "Yes — the argument is correct"
+    },
+    {
+     "id": "c",
+     "text": "Yes — contractionary policy always causes deflation"
+    },
+    {
+     "id": "d",
+     "text": "No — contractionary policy raises inflation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-4.4a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 4.4"
+   },
+   "prompt": "a. With no policy action, what are real GDP and the price level in 2027?",
+   "explanation": "Where AD 2027 (without policy) crosses SRAS 2027: **$2.3 trillion, 138** — above potential ($2.2 trillion).",
+   "group": "ch11-4.4",
+   "scenario": "ch11-4.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "$2.3 trillion and 138"
+    },
+    {
+     "id": "b",
+     "text": "$2.2 trillion and 136"
+    },
+    {
+     "id": "c",
+     "text": "$2.0 trillion and 134"
+    },
+    {
+     "id": "d",
+     "text": "$2.2 trillion and 138"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-4.4b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.4"
+   },
+   "prompt": "b. To keep real GDP at potential in 2027, should the Bank use expansionary or contractionary policy — and raise or lower the IORB?",
+   "explanation": "Without policy, output overshoots potential (2.3 > 2.2): the Bank must slow AD growth — **contractionary**, by **raising** its administered rate.",
+   "group": "ch11-4.4",
+   "scenario": "ch11-4.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contractionary — raise the IORB (and its overnight-rate target)"
+    },
+    {
+     "id": "b",
+     "text": "Expansionary — lower the IORB"
+    },
+    {
+     "id": "c",
+     "text": "Contractionary — lower the IORB"
+    },
+    {
+     "id": "d",
+     "text": "Expansionary — raise the IORB"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-4.4c",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Inflation",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.4"
+   },
+   "prompt": "c(i). With no policy action, what is the inflation rate in 2027? (percent, two decimals)",
+   "explanation": "(138 − 134) ÷ 134 × 100 = **2.99%** (≈ 3%).",
+   "group": "ch11-4.4",
+   "scenario": "ch11-4.4",
+   "answer": {
+    "value": 2.99,
+    "tolerance": 0.02,
+    "display": "2.99%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t11-4.4d",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Inflation",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.4"
+   },
+   "prompt": "c(ii). If the Bank keeps real GDP at potential, what is the inflation rate in 2027? (percent, two decimals)",
+   "explanation": "(136 − 134) ÷ 134 × 100 = **1.49%** (≈ 1.5%) — lower than without policy.",
+   "group": "ch11-4.4",
+   "scenario": "ch11-4.4",
+   "answer": {
+    "value": 1.49,
+    "tolerance": 0.02,
+    "display": "1.49%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t11-4.5a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy choice",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 4.5"
+   },
+   "prompt": "a. To keep real GDP at potential in 2027, what should the Bank do?",
+   "explanation": "Without policy, real GDP ($2.2T) would exceed potential ($2.1T): **raise** the target to slow AD growth.",
+   "group": "ch11-4.5",
+   "scenario": "ch11-4.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contractionary policy — raise its target for the overnight rate"
+    },
+    {
+     "id": "b",
+     "text": "Expansionary policy — lower its target"
+    },
+    {
+     "id": "c",
+     "text": "Expansionary policy — raise its target"
+    },
+    {
+     "id": "d",
+     "text": "Nothing"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-4.5b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy effects",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.5"
+   },
+   "prompt": "b. If the policy succeeds, compared with no action, what happens to **real gdp**?",
+   "explanation": "Real GDP is $2.1T instead of $2.2T — **lower**.",
+   "group": "ch11-4.5",
+   "scenario": "ch11-4.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t11-4.5c",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy effects",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.5"
+   },
+   "prompt": "b. If the policy succeeds, compared with no action, what happens to **potential gdp**?",
+   "explanation": "Monetary policy shifts AD, not LRAS: potential GDP is **the same** ($2.1T).",
+   "group": "ch11-4.5",
+   "scenario": "ch11-4.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t11-4.5d",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy effects",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.5"
+   },
+   "prompt": "b. If the policy succeeds, compared with no action, what happens to **the inflation rate**?",
+   "explanation": "AD grows less, so the price level rises less — inflation is **lower**.",
+   "group": "ch11-4.5",
+   "scenario": "ch11-4.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t11-4.5e",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy effects",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.5"
+   },
+   "prompt": "b. If the policy succeeds, compared with no action, what happens to **the unemployment rate**?",
+   "explanation": "Output at potential instead of above it → unemployment at the natural rate instead of below it — **higher**.",
+   "group": "ch11-4.5",
+   "scenario": "ch11-4.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t11-4.5f",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Inflation",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.5"
+   },
+   "prompt": "What would the inflation rate be in 2027 **without** policy? (percent, two decimals)",
+   "explanation": "(156.2 − 148.8) ÷ 148.8 × 100 = 7.4 ÷ 148.8 × 100 = **4.97%**.",
+   "group": "ch11-4.5",
+   "scenario": "ch11-4.5",
+   "answer": {
+    "value": 4.97,
+    "tolerance": 0.02,
+    "display": "4.97%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t11-4.6",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Bank of England 2023",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 4.6"
+   },
+   "prompt": "In June 2023 the Bank of England raised rates by half a point: markets had expected a slowdown, but inflation was accelerating. In the dynamic AD–AS model…",
+   "explanation": "The Bank expected a small rightward AD shift (slowdown); the actual AD shift was bigger, pushing inflation up.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD rose by more than expected, so inflation was higher"
+    },
+    {
+     "id": "b",
+     "text": "AD fell by more than expected, so inflation was lower"
+    },
+    {
+     "id": "c",
+     "text": "LRAS shifted right unexpectedly, raising inflation"
+    },
+    {
+     "id": "d",
+     "text": "SRAS shifted right unexpectedly, raising inflation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r5.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Monetary rules",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 5.1"
+   },
+   "prompt": "What is a monetary rule, what rule did Friedman favour, and why has support for it declined since 1980?",
+   "explanation": "Friedman's **constant money-growth rule** relies on stable velocity; the money–GDP link broke down in the 1980s.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A fixed plan; constant money growth; velocity became unstable"
+    },
+    {
+     "id": "b",
+     "text": "A law on rates; zero rates; because of QE"
+    },
+    {
+     "id": "c",
+     "text": "A jobs target; zero unemployment; because of trade"
+    },
+    {
+     "id": "d",
+     "text": "A gold standard; gold coins; because of inflation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r5.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Taylor rule",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 5.2"
+   },
+   "prompt": "What is the Taylor rule and what is its purpose?",
+   "explanation": "Target = inflation + equilibrium real rate + ½(inflation gap) + ½(output gap).",
+   "options": [
+    {
+     "id": "a",
+     "text": "A formula linking the rate target to inflation and output gaps"
+    },
+    {
+     "id": "b",
+     "text": "A rule fixing the growth of the money supply at 3%"
+    },
+    {
+     "id": "c",
+     "text": "A rule for balancing the federal budget over the cycle"
+    },
+    {
+     "id": "d",
+     "text": "A rule for setting the exchange rate each quarter"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r5.3",
+   "type": "mc",
+   "unit": 11,
+   "topic": "NGDP targeting",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 5.3"
+   },
+   "prompt": "What is the difference between nominal GDP targeting and inflation targeting?",
+   "explanation": "Nominal GDP growth = inflation + real growth; a shortfall in either calls for easier policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "NGDP targets P × Y; inflation targeting targets only P's growth"
+    },
+    {
+     "id": "b",
+     "text": "There is no difference — both target the price level"
+    },
+    {
+     "id": "c",
+     "text": "NGDP targeting ignores prices and targets output only"
+    },
+    {
+     "id": "d",
+     "text": "Inflation targeting aims at real GDP growth, not prices"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.4a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Monetarism",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 5.4"
+   },
+   "prompt": "a. How did Friedman advise central banks to conduct policy?",
+   "explanation": "The **monetary growth rule**.",
+   "group": "ch11-5.4",
+   "scenario": "ch11-5.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Grow the money supply at a constant rate"
+    },
+    {
+     "id": "b",
+     "text": "Target the overnight interest rate"
+    },
+    {
+     "id": "c",
+     "text": "Target the growth of nominal GDP"
+    },
+    {
+     "id": "d",
+     "text": "Follow the Taylor rule exactly"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.4b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Monetarism",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 5.4"
+   },
+   "prompt": "b. What 'facts and experience' explain why central banks didn't follow that advice?",
+   "explanation": "Once velocity wandered, constant money growth no longer delivered stable spending or inflation.",
+   "group": "ch11-5.4",
+   "scenario": "ch11-5.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Velocity became unstable after the 1980s"
+    },
+    {
+     "id": "b",
+     "text": "Money stopped existing"
+    },
+    {
+     "id": "c",
+     "text": "Interest rates stopped affecting spending"
+    },
+    {
+     "id": "d",
+     "text": "Inflation disappeared"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.5",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Taylor rule",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 5.5"
+   },
+   "prompt": "Equilibrium real overnight rate 2%, target inflation 2%. Current inflation 4%, potential GDP $20.0 trillion, real GDP $20.2 trillion. What overnight-rate target does the Taylor rule give? (percent)",
+   "explanation": "Output gap = (20.2 − 20.0) ÷ 20.0 = **+1%**; inflation gap = 4 − 2 = 2. Target = 4 + 2 + ½(2) + ½(1) = **7.5%**.",
+   "answer": {
+    "value": 7.5,
+    "tolerance": 0.01,
+    "display": "7.5%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t11-5.6a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Inflation targeting",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 5.6"
+   },
+   "prompt": "a. What is inflation targeting?",
+   "explanation": "Canada has targeted inflation since 1991; the target is 2% (1–3% range).",
+   "group": "ch11-5.6",
+   "scenario": "ch11-5.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aiming policy at a published inflation target"
+    },
+    {
+     "id": "b",
+     "text": "Fixing the growth rate of the money supply"
+    },
+    {
+     "id": "c",
+     "text": "Fixing the exchange rate to the US dollar"
+    },
+    {
+     "id": "d",
+     "text": "Targeting a zero rate of unemployment"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.6b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Expectations",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 5.6"
+   },
+   "prompt": "b–c. Why does it depend on public understanding, and what good things follow?",
+   "explanation": "Anchored expectations keep SRAS from drifting up with 'catch-up' wage demands, so the Bank needs smaller rate moves.",
+   "group": "ch11-5.6",
+   "scenario": "ch11-5.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anchored expectations keep wages and prices consistent with 2%"
+    },
+    {
+     "id": "b",
+     "text": "The public votes on the target every five years"
+    },
+    {
+     "id": "c",
+     "text": "It doesn't depend on expectations, only on interest rates"
+    },
+    {
+     "id": "d",
+     "text": "Expectations shift LRAS, so they set potential GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.7a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "NGDP targeting",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 5.7"
+   },
+   "prompt": "a. What is nominal GDP targeting?",
+   "explanation": "A target for P × Y.",
+   "group": "ch11-5.7",
+   "scenario": "ch11-5.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Keeping P × Y on a target growth path"
+    },
+    {
+     "id": "b",
+     "text": "Targeting real GDP growth only"
+    },
+    {
+     "id": "c",
+     "text": "Targeting CPI inflation only"
+    },
+    {
+     "id": "d",
+     "text": "Targeting growth of the money supply"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.7b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "NGDP targeting",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 5.7"
+   },
+   "prompt": "b. With an NGDP target during 2007–2009, would policy have been more expansionary or more contractionary?",
+   "explanation": "With prices fairly stable but real output collapsing, an inflation target says 'little to do' while an NGDP target says 'ease a lot'.",
+   "group": "ch11-5.7",
+   "scenario": "ch11-5.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "More expansionary"
+    },
+    {
+     "id": "b",
+     "text": "More contractionary"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    },
+    {
+     "id": "d",
+     "text": "It can't be determined"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.7c",
+   "type": "mc",
+   "unit": 11,
+   "topic": "NGDP targeting",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 5.7"
+   },
+   "prompt": "c. Why is an NGDP target easier to justify for a central bank that cares about both unemployment and inflation?",
+   "explanation": "A central bank focused only on prices (like the ECB) has less room to respond to real-output shortfalls.",
+   "group": "ch11-5.7",
+   "scenario": "ch11-5.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "NGDP combines output and prices in one target"
+    },
+    {
+     "id": "b",
+     "text": "NGDP ignores unemployment, so it is simpler"
+    },
+    {
+     "id": "c",
+     "text": "NGDP always equals the inflation rate"
+    },
+    {
+     "id": "d",
+     "text": "It isn't easier; it is harder"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.8a",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Core inflation",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 5.8"
+   },
+   "prompt": "a. Why can the CPI give a different inflation rate from core CPI?",
+   "explanation": "Food and energy price swings drive headline inflation above or below core.",
+   "group": "ch11-5.8",
+   "scenario": "ch11-5.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Core excludes volatile items like food and energy"
+    },
+    {
+     "id": "b",
+     "text": "Core CPI covers more goods and services"
+    },
+    {
+     "id": "c",
+     "text": "The two use different base years only"
+    },
+    {
+     "id": "d",
+     "text": "Core CPI measures wages, not prices"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-5.8b",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Core inflation",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 5.8"
+   },
+   "prompt": "b. How can the choice of price index affect monetary policy?",
+   "explanation": "The Bank targets **CPI** inflation (slide 7) but uses core measures to judge underlying pressure.",
+   "group": "ch11-5.8",
+   "scenario": "ch11-5.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reacting to temporary food/energy swings could cause needless hikes"
+    },
+    {
+     "id": "b",
+     "text": "It cannot affect policy, since both indexes move together"
+    },
+    {
+     "id": "c",
+     "text": "Core is always higher, so rates are always set higher"
+    },
+    {
+     "id": "d",
+     "text": "The law requires the Bank to target core, not the CPI"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t11-r6.1",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Mortgages",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 6.1"
+   },
+   "prompt": "What is a mortgage, and what was the key development in mortgage markets after 1970?",
+   "explanation": "Securitization created a secondary market for mortgages, widening the sources of mortgage finance.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A home loan secured by the house; mortgages were securitized"
+    },
+    {
+     "id": "b",
+     "text": "A savings account; banks stopped making home loans"
+    },
+    {
+     "id": "c",
+     "text": "A government bond; mortgage rates were fixed by law"
+    },
+    {
+     "id": "d",
+     "text": "A credit card; card interest rates fell sharply"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-r6.2",
+   "type": "mc",
+   "unit": 11,
+   "topic": "2008 crisis response",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Review Q 6.2"
+   },
+   "prompt": "How did the US Fed and Treasury respond to the 2007–2009 financial crisis?",
+   "explanation": "They acted as lender of last resort far beyond banks and recapitalized the banking system.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Emergency lending, MBS purchases and bank capital injections"
+    },
+    {
+     "id": "b",
+     "text": "Sharp increases in interest rates to defend the dollar"
+    },
+    {
+     "id": "c",
+     "text": "Doing nothing and letting markets correct themselves"
+    },
+    {
+     "id": "d",
+     "text": "Abolishing deposit insurance to limit moral hazard"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-r6.3",
+   "type": "mc",
+   "unit": 11,
+   "topic": "2020 response",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Review Q 6.3"
+   },
+   "prompt": "Which actions did the Bank of Canada take in response to the 2020 recession?",
+   "explanation": "eText: the rate went from 1.75% to 0.25% in March 2020, the band narrowed and the Bank bought bonds.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cut the rate to 0.25%, moved to a floor system, used QE"
+    },
+    {
+     "id": "b",
+     "text": "Raised the policy rate to 5% to fight inflation"
+    },
+    {
+     "id": "c",
+     "text": "Sold all of its government bonds to drain reserves"
+    },
+    {
+     "id": "d",
+     "text": "Fixed the exchange rate to the US dollar"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-6.4",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Credit availability",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 6.4"
+   },
+   "prompt": "In 2007 a luxury home builder reported losses, citing 'problems of credit availability and high inventory'. How did credit problems hurt it?",
+   "explanation": "Tighter credit cuts housing demand — the builder's sales.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buyers couldn't get mortgages, so unsold homes piled up"
+    },
+    {
+     "id": "b",
+     "text": "It couldn't sell its bonds to the government"
+    },
+    {
+     "id": "c",
+     "text": "Easy credit made houses cheaper to build and sell"
+    },
+    {
+     "id": "d",
+     "text": "It had too many buyers and too few houses"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-6.5",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Sources of mortgage finance",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 6.5"
+   },
+   "prompt": "Borrowers once relied on local lenders but now tap national and international mortgage finance. What caused this, and what did it do to mortgage rates?",
+   "explanation": "A broader pool of funds lowers borrowing costs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Securitization widened the pool of funds, lowering rates"
+    },
+    {
+     "id": "b",
+     "text": "Higher reserve requirements, which raised rates"
+    },
+    {
+     "id": "c",
+     "text": "Bank closings, which raised rates"
+    },
+    {
+     "id": "d",
+     "text": "Deposit insurance, which raised rates"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-6.6",
+   "type": "mc",
+   "unit": 11,
+   "topic": "The financial crisis",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 6.6"
+   },
+   "prompt": "Lehman's former CEO blamed a 'perfect storm' that 'started with the government' and its cheap-loan policies. Which government policies could be said to subsidize cheap home loans?",
+   "explanation": "US housing-finance policy promoted home ownership; many economists also stress private risk-taking — not purely an unforeseeable storm.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Policies promoting mortgage lending and cheap home loans"
+    },
+    {
+     "id": "b",
+     "text": "Higher taxes on homes and home sales"
+    },
+    {
+     "id": "c",
+     "text": "Bans on mortgages for first-time buyers"
+    },
+    {
+     "id": "d",
+     "text": "Rent controls in major cities"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-6.7a",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Leverage",
+   "tags": [
+    "ch11",
+    "calculation",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 6.7"
+   },
+   "prompt": "a. Return on your investment with a **20%** down payment? (percent)",
+   "explanation": "Down payment = 0.20 × 150,000 = 30,000; gain = 15,000; return = 15,000 ÷ 30,000 = **50%**.",
+   "group": "ch11-6.7",
+   "scenario": "ch11-6.7",
+   "answer": {
+    "value": 50,
+    "tolerance": 0.01,
+    "display": "50%",
+    "hint": "percent"
+   },
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-6.7b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Leverage",
+   "tags": [
+    "ch11",
+    "calculation",
+    "out-of-scope"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 11 · Problem 6.7"
+   },
+   "prompt": "b. …with a **5%** down payment? (percent)",
+   "explanation": "Down payment = 7,500; return = 15,000 ÷ 7,500 = **200%**. Higher leverage magnifies gains — and losses.",
+   "group": "ch11-6.7",
+   "scenario": "ch11-6.7",
+   "answer": {
+    "value": 200,
+    "tolerance": 0.01,
+    "display": "200%",
+    "hint": "percent"
+   },
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  },
+  {
+   "id": "t11-6.8",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Two recessions",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 11 · Problem 6.8"
+   },
+   "prompt": "How did the Bank of Canada's approaches in the 2007–2009 and 2020 recessions resemble each other?",
+   "explanation": "Typical recession response: lower the policy rate; in both crises it went further with liquidity support and (in 2020) QE.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rates cut near zero plus extraordinary liquidity support"
+    },
+    {
+     "id": "b",
+     "text": "Rates raised sharply both times to fight inflation"
+    },
+    {
+     "id": "c",
+     "text": "The dollar was fixed to gold both times"
+    },
+    {
+     "id": "d",
+     "text": "Inflation targeting was abandoned both times"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "§11.6 (central-bank policy in the 2007–2009 and 2020 recessions) isn't covered in Dr. Letendre's Ch 11 slides."
+  }
+ ]
+}

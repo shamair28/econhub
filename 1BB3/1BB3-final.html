@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>ECON 1BB3 — Final Exam Practice</title>
+<link rel="stylesheet" href="../practice/graph.css?v=5">
+<link rel="stylesheet" href="../practice/engine.css?v=8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  /* course accent: ECON 1BB3 uses teal */
+  .pe { --pe-accent: #0D9488; --pe-accent-2: #14B8A6; --pe-accent-soft: #F0FDFA; }
+  @media (prefers-color-scheme: dark) { .pe:not([data-theme="light"]) { --pe-accent: #2DD4BF; --pe-accent-2: #5EEAD4; --pe-accent-soft: #042F2E; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="../practice/graph.js?v=5"></script>
+<script src="../practice/engine.js?v=10"></script>
+<script>
+PracticeEngine.mount(document.getElementById('app'), {
+  id: '1BB3-final',
+  course: 'ECON 1BB3',
+  courseTitle: 'Introductory Macroeconomics',
+  title: 'Final Exam Practice',
+  subtitle: 'Chapters 4–12 · Fall 2026 (Dr. Letendre) · December exam period (Dec 11–23)',
+  homeHref: '/',
+  banks: [
+    'banks/1BB3-mt2-tut4.json',
+    'banks/1BB3-mt2-text-ch4.json',
+    'banks/1BB3-mt2-text-ch5.json',
+    'banks/1BB3-mt2-text-ch6.json',
+    'banks/1BB3-mt2-text-ch7.json',
+    'banks/1BB3-mt2-text-ch8.json',
+    'banks/1BB3-final-text-ch9.json',
+    'banks/1BB3-final-text-ch10.json',
+    'banks/1BB3-final-text-ch11.json',
+    'banks/1BB3-final-text-ch12.json',
+    'banks/1BB3-mt2-slides-ch4.json',
+    'banks/1BB3-mt2-slides-ch5.json',
+    'banks/1BB3-mt2-drill-ch5.json',
+    'banks/1BB3-mt2-slides-ch6.json',
+    'banks/1BB3-mt2-slides-ch7.json',
+    'banks/1BB3-mt2-slides-ch8.json',
+    'banks/1BB3-final-slides-ch9.json',
+    'banks/1BB3-final-slides-ch10.json',
+    'banks/1BB3-final-slides-ch11.json',
+    'banks/1BB3-final-slides-ch12.json'
+  ],
+  scope: {
+    id: 'f26-final',
+    label: 'Fall 2026 Final Exam',
+    units: [4, 5, 6, 7, 8, 9, 10, 11, 12],
+    note: 'The final covers **Chapters 4–12**: 67 multiple-choice questions, split as Dr. Letendre announced in the Week 11–12 lectures (Ch. 4: 4 · Ch. 5: 4 · Ch. 6: 5 · Ch. 7: 3 · Ch. 8: 4 · Ch. 9: 14 · Ch. 10: 12 · Ch. 11: 9 · Ch. 12: 12). Chapter 13 is not on it. The timer runs at Term Test 2’s pace (2 minutes a question); the real exam’s length and date haven’t been confirmed here. **Textbook Problems** are the end-of-chapter review questions and problems from the 5th Canadian edition, made auto-gradable; there is no official key, so the answers were worked out independently and each explanation shows the working. A multi-part problem is one question whose parts appear one at a time. The **lecture-slide** banks follow Dr. Letendre’s slides where they differ from the eText (price stability as the one monetary-policy goal, the 30-bp floor system, no dual mandate). QE, forward guidance and the zero lower bound (marked “not tested” on his Ch. 11 slides) and textbook §11.6 are kept but hidden by the scope filter. Ch. 4–8 questions are the Term Test 2 banks.'
+  },
+  unitWord: 'Ch.',
+  unitNoun: 'chapter',
+  unitNames: {
+    4: 'GDP: Measuring Total Production and Income',
+    5: 'Unemployment and Inflation',
+    6: 'Growth, the Financial System & Business Cycles',
+    7: 'Long-Run Economic Growth',
+    8: 'Aggregate Expenditure & Output in the Short Run',
+    9: 'Aggregate Demand and Aggregate Supply Analysis',
+    10: 'Money, Banks, and the Bank of Canada',
+    11: 'Monetary Policy',
+    12: 'Fiscal Policy'
+  },
+  exam: {
+    questions: 67, minutes: 134,
+    /* Dr. Letendre's Week 11 and 12 lectures: questions per chapter on the final */
+    blueprintTitle: 'By chapter (exam weighting)',
+    realTitle: 'Simulate the real final exam',
+    realNote: 'multiple choice only · Dr. Letendre’s chapter split (4 · 4 · 5 · 3 · 4 · 14 · 12 · 9 · 12)',
+    realTypes: ['mc'],
+    mixLabel: 'Real final-exam distribution',
+    groupWord: 'chapter',
+    blueprint: [
+      { label: 'Ch. 4 · GDP', n: 4, tags: ['ch4'] },
+      { label: 'Ch. 5 · Unemployment & inflation', n: 4, tags: ['ch5'] },
+      { label: 'Ch. 6 · Growth, finance & cycles', n: 5, tags: ['ch6'] },
+      { label: 'Ch. 7 · Long-run growth', n: 3, tags: ['ch7'] },
+      { label: 'Ch. 8 · Aggregate expenditure', n: 4, tags: ['ch8'] },
+      { label: 'Ch. 9 · AD–AS', n: 14, tags: ['ch9'] },
+      { label: 'Ch. 10 · Money & banks', n: 12, tags: ['ch10'] },
+      { label: 'Ch. 11 · Monetary policy', n: 9, tags: ['ch11'] },
+      { label: 'Ch. 12 · Fiscal policy', n: 12, tags: ['ch12'] }
+    ]
+  }
+});
+</script>
+</body>
+</html>

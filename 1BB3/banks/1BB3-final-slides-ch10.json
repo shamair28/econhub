@@ -1,0 +1,1084 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-slides-ch10",
+ "course": "ECON 1BB3",
+ "title": "Ch. 10 Lecture Slides",
+ "description": "Exam-style questions from Dr. Letendre's Chapter 10 slides (money, the money supply, banks, money creation, the quantity theory) and the Week 11 lecture (the $5,000 money-creation example and Venezuela's hyperinflation). Worked answers; no key was posted.",
+ "defaultSource": {
+  "label": "Ch. 10 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 10,
+ "groups": {
+  "w11-money": {
+   "ref": "Week 11 lecture · Money creation",
+   "title": "Money creation with T-accounts"
+  }
+ },
+ "scenarios": {
+  "w11-money": {
+   "title": "Money creation with T-accounts",
+   "body": "You receive **$5,000** as a present and deposit it at Bank A. The desired reserve ratio in the banking system is **10%**. Bank A lends out its excess reserves; the borrower spends the loan on a used car whose seller banks at Bank B; Bank B lends out its excess reserves, and that borrower buys a computer from a client of Bank C."
+  }
+ },
+ "questions": [
+  {
+   "id": "s10-01",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Definition of money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 3"
+   },
+   "prompt": "Economists define money as…",
+   "explanation": "Slide 3. 'Anything of value owned' is the definition of an **asset** — money is a special asset that is **generally accepted** in exchange. Income is a flow, not money.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Any asset generally accepted in exchange for goods, services or debts"
+    },
+    {
+     "id": "b",
+     "text": "Only the currency issued by the government or central bank"
+    },
+    {
+     "id": "c",
+     "text": "Anything of value owned by a person or a firm"
+    },
+    {
+     "id": "d",
+     "text": "The total income a household earns in a year"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-02",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Barter",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 3"
+   },
+   "prompt": "Barter is inefficient mainly because it requires…",
+   "explanation": "Direct trade of goods for goods only works when **each side wants what the other has**. Money removes that requirement, which is why most economies use it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A double coincidence of wants"
+    },
+    {
+     "id": "b",
+     "text": "A central bank to set prices"
+    },
+    {
+     "id": "c",
+     "text": "A stable price level"
+    },
+    {
+     "id": "d",
+     "text": "A fractional reserve banking system"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-03",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Functions of money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 4"
+   },
+   "prompt": "A café lists a coffee at $3.50 on its menu board. Which function of money is this?",
+   "explanation": "Posting a price in dollars uses money as a **unit of account** — a common measure of value, so goods have one price instead of many barter ratios.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medium of exchange"
+    },
+    {
+     "id": "b",
+     "text": "Unit of account"
+    },
+    {
+     "id": "c",
+     "text": "Store of value"
+    },
+    {
+     "id": "d",
+     "text": "Standard of deferred payment"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "s10-04",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Functions of money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 4"
+   },
+   "prompt": "You keep $200 in a drawer to spend next month. Which function of money is this?",
+   "explanation": "Holding money to spend later transfers purchasing power into the future: a **store of value**. Money is highly liquid even though other assets may earn higher returns.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medium of exchange"
+    },
+    {
+     "id": "b",
+     "text": "Unit of account"
+    },
+    {
+     "id": "c",
+     "text": "Store of value"
+    },
+    {
+     "id": "d",
+     "text": "Standard of deferred payment"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "s10-05",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Functions of money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 4"
+   },
+   "prompt": "A five-year car loan is repaid in fixed monthly dollar payments. Which function of money is this?",
+   "explanation": "Settling a debt over time in money is the **standard of deferred payment**. Its usefulness depends on money keeping its purchasing power — inflation erodes it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medium of exchange"
+    },
+    {
+     "id": "b",
+     "text": "Unit of account"
+    },
+    {
+     "id": "c",
+     "text": "Store of value"
+    },
+    {
+     "id": "d",
+     "text": "Standard of deferred payment"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false
+  },
+  {
+   "id": "s10-06",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Functions of money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 4"
+   },
+   "prompt": "You pay your rent with an e-transfer from your chequing account. Which function of money is this?",
+   "explanation": "Using money to buy a good or service (or pay for one) is its role as a **medium of exchange**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medium of exchange"
+    },
+    {
+     "id": "b",
+     "text": "Unit of account"
+    },
+    {
+     "id": "c",
+     "text": "Store of value"
+    },
+    {
+     "id": "d",
+     "text": "Standard of deferred payment"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "s10-07",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Medium of exchange",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 5"
+   },
+   "prompt": "Which of the following is **not** one of the five characteristics an asset needs to serve as a medium of exchange?",
+   "explanation": "Slide 5: acceptable, **standardized** quality, **durable**, **valuable relative to its weight**, **divisible**. Modern fiat money is not backed by gold and still works.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It must be backed by gold"
+    },
+    {
+     "id": "b",
+     "text": "It must be acceptable to most people"
+    },
+    {
+     "id": "c",
+     "text": "It should be durable"
+    },
+    {
+     "id": "d",
+     "text": "It should be divisible"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-08",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Commodity money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 6"
+   },
+   "prompt": "A key drawback of commodity money such as gold is that…",
+   "explanation": "Commodity money **has value independent of its use as money** (so the second option describes fiat money). Its drawback: the quantity of money depends on how much of the commodity happens to be found or produced.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The money supply depends on how much of the commodity is found"
+    },
+    {
+     "id": "b",
+     "text": "It has no value apart from its use as money, so trust can collapse"
+    },
+    {
+     "id": "c",
+     "text": "It cannot be used as a unit of account because its value varies"
+    },
+    {
+     "id": "d",
+     "text": "It can only be issued by a central bank, which limits the supply"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-09",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Fiat money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 7"
+   },
+   "prompt": "Fiat money has value because…",
+   "explanation": "Fiat money is authorized by the central bank or government and is **not convertible into a commodity**. It works because people accept it — if they lose trust, it loses its usefulness.",
+   "options": [
+    {
+     "id": "a",
+     "text": "People accept it in exchange for goods and services"
+    },
+    {
+     "id": "b",
+     "text": "It can be redeemed at the Bank of Canada for gold"
+    },
+    {
+     "id": "c",
+     "text": "It is printed on paper with a high market value"
+    },
+    {
+     "id": "d",
+     "text": "The government guarantees its value will never fall"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-10",
+   "type": "mc",
+   "unit": 10,
+   "topic": "M1+",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 8"
+   },
+   "prompt": "Which of the following is **not** included in M1+?",
+   "explanation": "M1+ = **currency outside banks + chequable deposits** at banks, trust and mortgage companies, credit unions and caisses populaires. Adding **non-chequable** deposits gives M1++.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non-chequable savings deposits"
+    },
+    {
+     "id": "b",
+     "text": "Currency outside banks"
+    },
+    {
+     "id": "c",
+     "text": "Chequable deposits at chartered banks"
+    },
+    {
+     "id": "d",
+     "text": "Chequable deposits at credit unions and caisses populaires"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-11",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Money aggregates",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 9"
+   },
+   "prompt": "Which is the **broadest** measure of the money supply on the slides?",
+   "explanation": "M2++ = M2+ plus Canada Savings Bonds and non-money-market mutual funds — the broadest. Economists often use M1+ because it best reflects money's role as a medium of exchange.",
+   "options": [
+    {
+     "id": "a",
+     "text": "M2++"
+    },
+    {
+     "id": "b",
+     "text": "M1+"
+    },
+    {
+     "id": "c",
+     "text": "M1++"
+    },
+    {
+     "id": "d",
+     "text": "M2"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-12",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Credit and debit cards",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 11"
+   },
+   "prompt": "Why are credit cards **not** part of the money supply?",
+   "explanation": "A credit card is a **short-term loan**; the money is the deposit used to pay the balance. A debit card is also not money — it is access to a chequing deposit, which *is* money.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Using one is borrowing; the money is the deposit that later pays the bill"
+    },
+    {
+     "id": "b",
+     "text": "They are plastic, and only paper and coins count as money"
+    },
+    {
+     "id": "c",
+     "text": "Their balances are counted in M2 instead of M1+"
+    },
+    {
+     "id": "d",
+     "text": "Only banks are allowed to use them for payments"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-13",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Role of banks",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 12"
+   },
+   "prompt": "Banks act as financial intermediaries. They help the economy mainly by…",
+   "explanation": "Slide 12: banks **reduce transaction costs and asymmetric information**, and earn profits by lending at higher rates than they pay depositors. Through lending they also create money.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Channelling savings to borrowers and cutting information costs"
+    },
+    {
+     "id": "b",
+     "text": "Printing the currency that households use for everyday purchases"
+    },
+    {
+     "id": "c",
+     "text": "Setting the policy interest rate that other lenders must follow"
+    },
+    {
+     "id": "d",
+     "text": "Guaranteeing that every borrower's business plan will succeed"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-14",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Bank balance sheet",
+   "tags": [
+    "ch10",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 13"
+   },
+   "prompt": "On a typical bank's balance sheet, the largest liability is…",
+   "explanation": "Deposits are money the bank **owes** its depositors — its largest liability. Loans and securities are the bank's main **assets**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "deposits"
+    },
+    {
+     "id": "b",
+     "text": "loans"
+    },
+    {
+     "id": "c",
+     "text": "reserves"
+    },
+    {
+     "id": "d",
+     "text": "securities"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-15",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Reserves",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 14"
+   },
+   "prompt": "Which statement about reserves in Canada is correct?",
+   "explanation": "Slide 14: reserves = vault cash + deposits at the Bank of Canada (assets). Canada has **no reserve requirement**; banks choose a **desired reserve ratio**, about 5% in 2024.",
+   "options": [
+    {
+     "id": "a",
+     "text": "There is no required ratio; banks hold desired reserves (about 5%)"
+    },
+    {
+     "id": "b",
+     "text": "Banks must hold 20% of their deposits as required reserves"
+    },
+    {
+     "id": "c",
+     "text": "Reserves are the loans that banks make to households and firms"
+    },
+    {
+     "id": "d",
+     "text": "Reserves are counted as a liability on the bank's balance sheet"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-16",
+   "type": "mc",
+   "unit": 10,
+   "topic": "T-accounts",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 15"
+   },
+   "prompt": "You deposit $2,000 in currency at BMO. What is the immediate effect on BMO's T-account?",
+   "explanation": "The currency becomes **reserves** (an asset) and the bank now owes you **$2,000 of deposits** (a liability). Both sides rise by the same amount.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reserves +$2,000 (asset); Deposits +$2,000 (liability)"
+    },
+    {
+     "id": "b",
+     "text": "Loans +$2,000 (asset); Deposits +$2,000 (liability)"
+    },
+    {
+     "id": "c",
+     "text": "Reserves +$2,000 (liability); Deposits +$2,000 (asset)"
+    },
+    {
+     "id": "d",
+     "text": "Deposits +$2,000 (asset) only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-17",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Money supply at stage 1",
+   "tags": [
+    "ch10",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 16"
+   },
+   "prompt": "Right after you deposit $2,000 of currency at BMO (before any loan), how has M1+ changed?",
+   "explanation": "Deposits are in M1+, but so was the currency in your wallet. Moving it into the bank just swaps one component for another: **net change $0** (slide 16).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Not at all"
+    },
+    {
+     "id": "b",
+     "text": "It rises by $2,000"
+    },
+    {
+     "id": "c",
+     "text": "It rises by $10,000"
+    },
+    {
+     "id": "d",
+     "text": "It falls by $2,000"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-18",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money creation",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 17"
+   },
+   "prompt": "BMO keeps 20% of your $2,000 deposit as reserves and lends out the rest. How much does it lend?",
+   "explanation": "Reserves kept = 0.20 × 2,000 = 400; loan = 2,000 − 400 = **$1,600**.",
+   "answer": {
+    "value": 1600,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$1,600"
+   }
+  },
+  {
+   "id": "s10-19",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Deposit expansion",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 19"
+   },
+   "prompt": "If every bank keeps 20% of deposits as reserves and lends the rest, what is the **total** increase in chequing deposits that results from the $2,000 currency deposit?",
+   "explanation": "Total deposits = initial deposit ÷ reserve ratio = 2,000 ÷ 0.20 = **$10,000** (2,000 + 1,600 + 1,280 + 1,024 + 819.20 + …).",
+   "answer": {
+    "value": 10000,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$10,000"
+   }
+  },
+  {
+   "id": "s10-20",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Change in the money supply",
+   "tags": [
+    "ch10",
+    "calculation",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 20"
+   },
+   "prompt": "In the same example, by how much does the **money supply** (M1+) increase once the process is complete?",
+   "explanation": "Deposits rise by $10,000 but currency outside banks falls by the $2,000 that was deposited: net change = 10,000 − 2,000 = **$8,000**. Memory aid: *divide, then subtract*.",
+   "answer": {
+    "value": 8000,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$8,000"
+   }
+  },
+  {
+   "id": "s10-21a",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money creation",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Week 11 Lecture",
+    "kind": "slides",
+    "ref": "Money creation"
+   },
+   "prompt": "a. How much does Bank A lend?",
+   "explanation": "Bank A keeps 10% × 5,000 = 500 and lends **$4,500**.",
+   "group": "w11-money",
+   "scenario": "w11-money",
+   "answer": {
+    "value": 4500,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$4,500"
+   }
+  },
+  {
+   "id": "s10-21b",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money creation",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Week 11 Lecture",
+    "kind": "slides",
+    "ref": "Money creation"
+   },
+   "prompt": "b. How much does Bank B lend after the car seller deposits the $4,500?",
+   "explanation": "Bank B keeps 10% × 4,500 = 450 and lends 4,500 − 450 = **$4,050** — which becomes Bank C's new deposit.",
+   "group": "w11-money",
+   "scenario": "w11-money",
+   "answer": {
+    "value": 4050,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$4,050"
+   }
+  },
+  {
+   "id": "s10-21c",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money creation",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 11 Lecture",
+    "kind": "slides",
+    "ref": "Money creation"
+   },
+   "prompt": "c. When the process is complete, what is the total change in deposits?",
+   "explanation": "Total change in deposits = D ÷ rr = 5,000 ÷ 0.10 = **$50,000**.",
+   "group": "w11-money",
+   "scenario": "w11-money",
+   "answer": {
+    "value": 50000,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$50,000"
+   }
+  },
+  {
+   "id": "s10-21d",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money creation",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 11 Lecture",
+    "kind": "slides",
+    "ref": "Money creation"
+   },
+   "prompt": "d. By how much has M1+ increased?",
+   "explanation": "Change in M1+ = total change in deposits − the currency that was initially deposited = 50,000 − 5,000 = **$45,000** (the lecture's formula).",
+   "group": "w11-money",
+   "scenario": "w11-money",
+   "answer": {
+    "value": 45000,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$45,000"
+   }
+  },
+  {
+   "id": "s10-22",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Money multiplier",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 21"
+   },
+   "prompt": "The monetary base is ______ and the money multiplier equals ______.",
+   "explanation": "Slide 21: **B = currency in circulation + bank reserves**; **money multiplier = M ÷ B**. The Bank of Canada controls B, so a stable multiplier would let it control M.",
+   "options": [
+    {
+     "id": "a",
+     "text": "currency in circulation + bank reserves; money supply ÷ monetary base"
+    },
+    {
+     "id": "b",
+     "text": "currency + chequable deposits; monetary base ÷ money supply"
+    },
+    {
+     "id": "c",
+     "text": "bank reserves only; 1 ÷ money supply"
+    },
+    {
+     "id": "d",
+     "text": "loans + securities; money supply × reserves"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-23",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity equation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 22"
+   },
+   "prompt": "In the quantity equation M × V = P × Y, velocity V is…",
+   "explanation": "Velocity = (P × Y) ÷ M: how many times a year the average dollar is spent on final goods and services.",
+   "options": [
+    {
+     "id": "a",
+     "text": "How many times a year the average dollar is spent on final output"
+    },
+    {
+     "id": "b",
+     "text": "The growth rate of the money supply over a single year"
+    },
+    {
+     "id": "c",
+     "text": "The speed at which the overall price level changes over time"
+    },
+    {
+     "id": "d",
+     "text": "The ratio of bank reserves to chequable deposits in the system"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-24",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Velocity",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 23"
+   },
+   "prompt": "In 2021 Canada's nominal GDP (P × Y) was about $2.5 trillion and M1+ was about $1.5 trillion. What was the velocity of money? (one decimal)",
+   "explanation": "V = (P × Y) ÷ M = 2.5 ÷ 1.5 = 1.67 ≈ **1.7** (slide 23).",
+   "answer": {
+    "value": 1.7,
+    "tolerance": 0.05,
+    "display": "1.7"
+   }
+  },
+  {
+   "id": "s10-25",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Quantity theory",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 24"
+   },
+   "prompt": "Velocity is constant, the money supply grows 6% a year and real GDP grows 2% a year. According to the quantity theory, what is the inflation rate? (percent)",
+   "explanation": "With constant V: inflation = growth of M − growth of Y = 6% − 2% = **4%**.",
+   "answer": {
+    "value": 4,
+    "tolerance": 0.01,
+    "display": "4%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s10-26",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity theory predictions",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 25"
+   },
+   "prompt": "According to the quantity theory, if the money supply grows **more slowly** than real GDP…",
+   "explanation": "Inflation = %ΔM − %ΔY. If %ΔM < %ΔY the inflation rate is negative: **deflation**. Equal growth rates → a stable price level.",
+   "options": [
+    {
+     "id": "a",
+     "text": "there will be deflation"
+    },
+    {
+     "id": "b",
+     "text": "there will be inflation"
+    },
+    {
+     "id": "c",
+     "text": "the price level will be stable"
+    },
+    {
+     "id": "d",
+     "text": "velocity must rise"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-27",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity theory",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 25"
+   },
+   "prompt": "Is the velocity of money actually constant from year to year?",
+   "explanation": "Slide 25's key question: **no**. Because V changes, the quantity theory doesn't predict year-to-year inflation well, but over long periods (and across countries, Fig 10.10) high money growth goes with high inflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — it varies, so the theory holds only roughly, in the long run"
+    },
+    {
+     "id": "b",
+     "text": "Yes — it is fixed by law under the Bank of Canada Act"
+    },
+    {
+     "id": "c",
+     "text": "Yes — it always equals exactly 1 because money is spent once"
+    },
+    {
+     "id": "d",
+     "text": "No — it falls to zero whenever interest rates are low"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-28",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Hyperinflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 27"
+   },
+   "prompt": "Hyperinflation is usually caused by…",
+   "explanation": "Slide 27: hyperinflation (over 50% **per month**) happens when the money supply grows far faster than real GDP — typically when a government spends much more than it raises in taxes and makes its central bank buy its bonds (Germany in the 1920s, Zimbabwe).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Money growth far above real GDP growth, often to fund deficits"
+    },
+    {
+     "id": "b",
+     "text": "A large and sudden fall in the velocity of money"
+    },
+    {
+     "id": "c",
+     "text": "Rapid growth in potential GDP driven by productivity"
+    },
+    {
+     "id": "d",
+     "text": "Sharp cuts in government spending that shrink the deficit"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-29",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Hyperinflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 11 Lecture",
+    "kind": "slides",
+    "ref": "Venezuela"
+   },
+   "prompt": "Week 11 lecture: what chain of events led to Venezuela's hyperinflation?",
+   "explanation": "Venezuela depends on oil. After the oil-price collapse, deficits were financed by bonds that investors wouldn't buy, so the **central bank bought them — printing money**. Money growth far above real GDP growth → hyperinflation (quantity theory).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oil-price collapse, big deficits, central bank buys the bonds"
+    },
+    {
+     "id": "b",
+     "text": "An oil boom that raised exports and pushed the currency up"
+    },
+    {
+     "id": "c",
+     "text": "A central bank that cut the money supply to shrink deficits"
+    },
+    {
+     "id": "d",
+     "text": "A productivity boom that made real GDP outgrow money"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s10-30",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Money growth and inflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 26"
+   },
+   "prompt": "What does Figure 10.10 show about money growth and inflation over long periods and across countries?",
+   "explanation": "Over long periods the quantity theory works well: **higher money growth goes with higher inflation**, even though it fails year to year because velocity moves.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher money growth goes with higher inflation"
+    },
+    {
+     "id": "b",
+     "text": "Money growth and inflation are unrelated"
+    },
+    {
+     "id": "c",
+     "text": "Higher money growth goes with lower inflation"
+    },
+    {
+     "id": "d",
+     "text": "Inflation depends only on real GDP growth"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  }
+ ]
+}

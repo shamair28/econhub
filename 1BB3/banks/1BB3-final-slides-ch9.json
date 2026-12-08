@@ -1,0 +1,1984 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-slides-ch9",
+ "course": "ECON 1BB3",
+ "title": "Ch. 9 Lecture Slides",
+ "description": "Exam-style questions from Dr. Letendre's Chapter 9 slides (AD–AS model) and the Week 9–10 lectures (sample test questions and the four AD–AS application problems). No key was posted for the lecture problems; the answers here are worked out independently.",
+ "defaultSource": {
+  "label": "Ch. 9 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 9,
+ "groups": {
+  "w10-p2": {
+   "ref": "Week 10 lecture · Problem 2",
+   "title": "Pollution tax + carbon capture"
+  },
+  "w10-p3": {
+   "ref": "Week 10 lecture · Problem 3",
+   "title": "Suez Canal blockage (2021)"
+  },
+  "w10-p4": {
+   "ref": "Week 10 lecture · Problem 4",
+   "title": "A new trade agreement"
+  }
+ },
+ "scenarios": {
+  "w10-p2": {
+   "title": "Pollution tax + carbon capture",
+   "body": "New environmental regulations require natural gas and oil producers to **pay a pollution tax** and **invest in carbon-capture technology**. The equipment reduces emissions but does not affect the economy's ability to produce final goods and services."
+  },
+  "w10-p3": {
+   "title": "Suez Canal blockage (2021)",
+   "body": "In March 2021 a 400-metre container ship ran aground in the Suez Canal, closing it for six days and disrupting shipments of raw materials (plastic, steel) as well as oil and natural gas."
+  },
+  "w10-p4": {
+   "title": "A new trade agreement",
+   "body": "Canada signs a trade agreement that **increases foreign demand for Canadian final goods** and **reduces the cost of intermediate goods and materials** that Canadian firms import."
+  }
+ },
+ "questions": [
+  {
+   "id": "s9-01",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS model",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 3"
+   },
+   "prompt": "The aggregate demand–aggregate supply (AD–AS) model is used to explain…",
+   "explanation": "Slide 3: the AD–AS model explains **short-run fluctuations in real GDP and the price level**. Long-run growth is the Solow model's job (Ch 7), and real GDP only equals potential in long-run equilibrium.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Short-run fluctuations in real GDP and the price level"
+    },
+    {
+     "id": "b",
+     "text": "Long-run growth in potential GDP and living standards"
+    },
+    {
+     "id": "c",
+     "text": "How the exchange rate and interest rates are set"
+    },
+    {
+     "id": "d",
+     "text": "Why real GDP always stays at potential GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-02",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Short-run equilibrium",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 3"
+   },
+   "prompt": "Short-run macroeconomic equilibrium occurs where…",
+   "explanation": "Short-run equilibrium is where **AD crosses SRAS**. It is also a long-run equilibrium only if that point lies on LRAS. The 45°-line condition belongs to the Ch 8 AE model, which holds the price level fixed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the AD curve intersects the SRAS curve"
+    },
+    {
+     "id": "b",
+     "text": "the AD curve intersects the LRAS curve"
+    },
+    {
+     "id": "c",
+     "text": "the SRAS curve intersects the LRAS curve"
+    },
+    {
+     "id": "d",
+     "text": "the AE line crosses the 45° line"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-03",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Components of AD",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 5"
+   },
+   "prompt": "Which component of real GDP is assumed **not** to change when the price level changes?",
+   "explanation": "Slide 5: **G is set by policy** and does not respond to the price level. A change in the price level works through C (wealth effect), I (interest-rate effect) and NX (international-trade effect).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Government purchases (G)"
+    },
+    {
+     "id": "b",
+     "text": "Consumption spending by households (C)"
+    },
+    {
+     "id": "c",
+     "text": "Investment spending by firms (I)"
+    },
+    {
+     "id": "d",
+     "text": "Net exports to the rest of the world (NX)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-04",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Why AD slopes down",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 6"
+   },
+   "prompt": "A rise in the price level reduces the real value of households' nominal assets, so they cut consumption. This is the…",
+   "explanation": "That is the **wealth effect**. The interest-rate effect runs through money demand and investment; the international-trade effect runs through exports and imports.",
+   "options": [
+    {
+     "id": "a",
+     "text": "wealth effect"
+    },
+    {
+     "id": "b",
+     "text": "interest-rate effect"
+    },
+    {
+     "id": "c",
+     "text": "international-trade effect"
+    },
+    {
+     "id": "d",
+     "text": "multiplier effect"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-05",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Why AD slopes down",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 6"
+   },
+   "prompt": "According to the interest-rate effect, a **higher** price level…",
+   "explanation": "Higher prices mean households and firms need more money for transactions → money demand rises → **interest rates rise** → investment (and interest-sensitive consumption) falls. It is a movement *along* AD, not a shift.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Raises money demand and interest rates, so investment falls"
+    },
+    {
+     "id": "b",
+     "text": "Lowers money demand and interest rates, so investment rises"
+    },
+    {
+     "id": "c",
+     "text": "Makes Canadian exports cheaper abroad, so net exports rise"
+    },
+    {
+     "id": "d",
+     "text": "Shifts the whole AD curve left by lowering consumer wealth"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-06",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Why AD slopes down",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 6"
+   },
+   "prompt": "If Canada's price level rises while other countries' price levels stay the same, the international-trade effect says that…",
+   "explanation": "Canadian goods become relatively more expensive: foreigners buy fewer of them (exports ↓) and Canadians buy more foreign goods (imports ↑), so **NX falls**. That is one reason AD slopes down.",
+   "options": [
+    {
+     "id": "a",
+     "text": "exports fall and imports rise, so net exports fall"
+    },
+    {
+     "id": "b",
+     "text": "exports rise and imports fall, so net exports rise"
+    },
+    {
+     "id": "c",
+     "text": "net exports are unchanged because the exchange rate adjusts instantly"
+    },
+    {
+     "id": "d",
+     "text": "government purchases fall"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-07",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Movement vs shift",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 7"
+   },
+   "prompt": "Holding everything else constant, a **fall** in the price level causes…",
+   "explanation": "A change in the price level changes the *quantity* of real GDP demanded: a **movement along** AD (down and to the right when P falls). Only changes in C, I, G or NX for reasons other than the price level shift the curve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A movement down along a stationary AD curve"
+    },
+    {
+     "id": "b",
+     "text": "A rightward shift of the AD curve"
+    },
+    {
+     "id": "c",
+     "text": "A leftward shift of the AD curve"
+    },
+    {
+     "id": "d",
+     "text": "A movement up along a stationary AD curve"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-08",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifters",
+   "tags": [
+    "ch9",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 12"
+   },
+   "prompt": "Canada's real GDP grows faster than the real GDP of its trading partners. What happens to Canada's AD curve?",
+   "explanation": "Slide 12: faster **domestic** growth raises Canadian imports more than exports, so **NX falls → AD shifts left**. Trap: faster growth *abroad* has the opposite effect (it raises Canadian exports and shifts AD right).",
+   "options": [
+    {
+     "id": "a",
+     "text": "It shifts left, because imports rise faster than exports and net exports fall"
+    },
+    {
+     "id": "b",
+     "text": "It shifts right, because higher Canadian income raises consumption of Canadian goods"
+    },
+    {
+     "id": "c",
+     "text": "It does not shift; this is a movement along AD"
+    },
+    {
+     "id": "d",
+     "text": "It shifts right, because exports rise"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-09",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 13"
+   },
+   "prompt": "The Canadian dollar appreciates against other currencies. Holding the price level constant, AD…",
+   "explanation": "A stronger dollar makes Canadian goods dearer for foreigners and foreign goods cheaper for Canadians: **NX falls → AD shifts left** (slide 13).",
+   "options": [
+    {
+     "id": "a",
+     "text": "shifts left, because exports fall and imports rise"
+    },
+    {
+     "id": "b",
+     "text": "shifts right, because imports become cheaper"
+    },
+    {
+     "id": "c",
+     "text": "does not shift"
+    },
+    {
+     "id": "d",
+     "text": "shifts right, because exports rise"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-10",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slides 8–10"
+   },
+   "prompt": "Which change shifts the AD curve to the **right**?",
+   "explanation": "Higher **G** raises AE at every price level → AD shifts right. Higher interest rates and higher business taxes shift AD left. A fall in the price level is a movement along AD.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The federal government raises its purchases of goods and services"
+    },
+    {
+     "id": "b",
+     "text": "The Bank of Canada's actions push interest rates up"
+    },
+    {
+     "id": "c",
+     "text": "Parliament raises the corporate (business) income tax"
+    },
+    {
+     "id": "d",
+     "text": "The price level falls while everything else stays the same"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-11",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 11"
+   },
+   "prompt": "Households become more optimistic about their future incomes. In the AD–AS model…",
+   "explanation": "Slide 11: greater optimism about future income raises **consumption** at every price level → **AD shifts right**. Expectations about *income or profits* are AD shifters; expectations about the *price level* shift SRAS.",
+   "options": [
+    {
+     "id": "a",
+     "text": "consumption rises at every price level, so AD shifts right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts right because workers accept lower wages"
+    },
+    {
+     "id": "c",
+     "text": "the economy moves down along its AD curve"
+    },
+    {
+     "id": "d",
+     "text": "LRAS shifts right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-12",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 15"
+   },
+   "prompt": "Which of the following does **not** shift the long-run aggregate supply (LRAS) curve?",
+   "explanation": "LRAS is vertical at potential GDP, which depends on **labour, capital and technology** — not on the price level (slide 15). A higher price level leaves LRAS where it is.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A rise in the price level"
+    },
+    {
+     "id": "b",
+     "text": "Growth of the labour force"
+    },
+    {
+     "id": "c",
+     "text": "Growth of the capital stock"
+    },
+    {
+     "id": "d",
+     "text": "Technological progress"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-13",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Why SRAS slopes up",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 16"
+   },
+   "prompt": "In the Keynesian view, why does the SRAS curve slope upward?",
+   "explanation": "Slide 16: input prices and wages adjust **more slowly** than final-goods prices. When final prices rise, profit per unit rises and firms expand output. With perfect foresight (or instant adjustment) SRAS would be vertical at potential GDP.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Input prices and wages are sticky, so output prices rise faster than costs"
+    },
+    {
+     "id": "b",
+     "text": "Firms have perfect foresight about the future price level"
+    },
+    {
+     "id": "c",
+     "text": "A higher price level raises the real value of household wealth"
+    },
+    {
+     "id": "d",
+     "text": "A higher price level raises the economy's potential GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-14",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS slope",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Week 9–10 Lecture",
+    "kind": "slides",
+    "ref": "Sample test question 1"
+   },
+   "prompt": "The short-run aggregate supply curve has a(n) ________ slope because as prices of ________ rise, prices of ________ rise more slowly.",
+   "explanation": "**A.** SRAS slopes up (positive slope) because **final-goods prices** move first while **input prices** (wages, supplier contracts) are sticky and catch up later. An *infinite* (vertical) slope describes LRAS. Option C reverses the order — if input prices rose faster, profits would fall and firms would cut output.",
+   "options": [
+    {
+     "id": "a",
+     "text": "positive; final goods and services; inputs"
+    },
+    {
+     "id": "b",
+     "text": "infinite; final goods and services; inputs"
+    },
+    {
+     "id": "c",
+     "text": "positive; inputs; final goods and services"
+    },
+    {
+     "id": "d",
+     "text": "infinite; inputs; final goods and services"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "s9-15",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Movement vs shift",
+   "tags": [
+    "ch9",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Week 9–10 Lecture",
+    "kind": "slides",
+    "ref": "Sample test question 2"
+   },
+   "prompt": "All else equal, an increase in the price level will",
+   "explanation": "**C.** The price level is on the vertical axis, so a change in it is a **movement along** SRAS (up, when P rises) — not a shift. What shifts SRAS is a change in the *expected* future price level, input prices, labour, capital or technology.",
+   "options": [
+    {
+     "id": "a",
+     "text": "shift the short-run aggregate supply curve to the left."
+    },
+    {
+     "id": "b",
+     "text": "shift the short-run aggregate supply curve to the right."
+    },
+    {
+     "id": "c",
+     "text": "move the economy up along a stationary short-run aggregate supply curve."
+    },
+    {
+     "id": "d",
+     "text": "move the economy down along a stationary short-run aggregate supply curve."
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "s9-16",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Price stickiness",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 17"
+   },
+   "prompt": "Which of the following is **not** one of the sources of short-run price stickiness on the slides?",
+   "explanation": "Slide 17 lists **labour contracts**, slow wage-setting at non-union firms (and reluctance to cut wages), **supplier contracts** and **menu costs**. Costless instant repricing is the opposite of stickiness — it would make SRAS vertical.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Firms can reprice everything instantly and at no cost"
+    },
+    {
+     "id": "b",
+     "text": "Labour contracts that fix wages for one to three years"
+    },
+    {
+     "id": "c",
+     "text": "Supplier contracts that fix input prices for a period"
+    },
+    {
+     "id": "d",
+     "text": "Menu costs of changing prices, catalogues and systems"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-17",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 20"
+   },
+   "prompt": "An increase in the capital stock (more factories and machinery) shifts…",
+   "explanation": "Capital is an input in the aggregate production function, so more capital raises output at every price level (**SRAS right**) and raises potential GDP (**LRAS right**). The same holds for labour and technology.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both SRAS and LRAS shift to the right"
+    },
+    {
+     "id": "b",
+     "text": "Only SRAS shifts to the right; LRAS stays put"
+    },
+    {
+     "id": "c",
+     "text": "Only LRAS shifts to the right; SRAS stays put"
+    },
+    {
+     "id": "d",
+     "text": "SRAS shifts to the left as costs rise"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-18",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Supply shock",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 21"
+   },
+   "prompt": "An unexpected restriction in the world supply of oil raises the world price of oil. In Canada's AD–AS model…",
+   "explanation": "An unexpected rise in the price of a key natural resource raises production costs → **SRAS shifts left** (a supply shock). Potential GDP depends on labour, capital and technology, so **LRAS is unchanged**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts left; LRAS does not shift"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts right; LRAS shifts left"
+    },
+    {
+     "id": "c",
+     "text": "AD shifts left; SRAS does not shift"
+    },
+    {
+     "id": "d",
+     "text": "LRAS shifts left; SRAS does not shift"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-19",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 22"
+   },
+   "prompt": "Workers and suppliers realize they underestimated last year's inflation, so wages and intermediate-goods prices rise to 'catch up'. If this is widespread…",
+   "explanation": "Slide 22: catch-up increases in wages and input prices raise firms' production costs → firms supply less at every price level → **SRAS shifts left**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts left"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts right"
+    },
+    {
+     "id": "c",
+     "text": "the economy moves up along SRAS"
+    },
+    {
+     "id": "d",
+     "text": "AD shifts right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-20",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Expected price level",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 23"
+   },
+   "prompt": "Workers and firms come to expect the price level to be 3% higher next year. If production costs rise by the same 3%, the SRAS curve…",
+   "explanation": "Slide 23: higher **expected** prices lead workers and suppliers to negotiate higher wages and input prices; when costs rise by the expected amount, **SRAS shifts up/left by the expected increase in the price level**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "shifts up (to the left) by 3% of the price level"
+    },
+    {
+     "id": "b",
+     "text": "shifts down (to the right) by 3%"
+    },
+    {
+     "id": "c",
+     "text": "does not shift; the economy moves along it"
+    },
+    {
+     "id": "d",
+     "text": "becomes vertical"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-21",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run equilibrium",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 24"
+   },
+   "prompt": "In long-run macroeconomic equilibrium…",
+   "explanation": "Slide 24: long-run equilibrium is where AD and SRAS cross **on LRAS**: real GDP = potential, firms at normal capacity, and unemployment at the **natural rate** (frictional + structural only — not zero).",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD and SRAS intersect on the LRAS curve and unemployment is at its natural rate"
+    },
+    {
+     "id": "b",
+     "text": "AD and SRAS intersect to the right of LRAS and unemployment is zero"
+    },
+    {
+     "id": "c",
+     "text": "cyclical unemployment is positive"
+    },
+    {
+     "id": "d",
+     "text": "real GDP is below potential GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-22",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Interest rates in the model",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "slides 25–26"
+   },
+   "prompt": "To match textbook Figure 9.5 (a fall in AD caused by higher interest rates), the government requires banks to hold a higher ratio of deposits relative to loans. In the model this…",
+   "explanation": "Dr. Letendre's point: interest rates don't rise 'for no reason' — they come from the loanable-funds market. Lending less of each deposit **cuts the supply of loanable funds → r rises → I and interest-sensitive C fall → AD shifts left** — the Figure 9.5 story.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Loanable-funds supply falls, r rises, I and C fall: AD shifts left"
+    },
+    {
+     "id": "b",
+     "text": "Loanable-funds supply rises, r falls, I rises: AD shifts right"
+    },
+    {
+     "id": "c",
+     "text": "Banks' costs rise, so SRAS shifts left while AD is unchanged"
+    },
+    {
+     "id": "d",
+     "text": "Nothing happens, because the Bank of Canada fixes interest rates"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-23",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Interest rates in the model",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "slide 26"
+   },
+   "prompt": "Case 1 on the slides: the government raises its spending and borrows to finance the deficit. What is the effect on interest rates and AD?",
+   "explanation": "Government borrowing reduces the supply of loanable funds (Hubbard's Ch 6 convention), so **r rises** and some private spending is crowded out — but G itself rises, so **AD shifts right** overall. That is why this case does **not** match Figure 9.5 (worked answer — no key was posted).",
+   "options": [
+    {
+     "id": "a",
+     "text": "r rises, but AD still shifts right because G rises by more"
+    },
+    {
+     "id": "b",
+     "text": "r falls and AD shifts right because borrowing is cheaper"
+    },
+    {
+     "id": "c",
+     "text": "r rises and AD shifts left, exactly as in Figure 9.5"
+    },
+    {
+     "id": "d",
+     "text": "r is unchanged and AD does not shift"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-24",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Adjustment after an AD fall",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 27"
+   },
+   "prompt": "AD falls and the economy moves into a recession below potential GDP. With no policy response, how does the economy return to long-run equilibrium?",
+   "explanation": "Slide 27: workers accept lower wages and intermediate-goods firms accept lower prices → final-goods firms' costs fall → **SRAS shifts right** → back to **potential GDP at a lower price level**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wages fall, SRAS shifts right, Y returns to potential at a lower P"
+    },
+    {
+     "id": "b",
+     "text": "Wages rise, SRAS shifts left, Y returns to potential at a higher P"
+    },
+    {
+     "id": "c",
+     "text": "LRAS shifts left until it meets the new short-run equilibrium"
+    },
+    {
+     "id": "d",
+     "text": "It never returns to potential without a policy response"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-25",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Adjustment after an AD rise",
+   "tags": [
+    "ch9",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 28"
+   },
+   "prompt": "Firms become more optimistic and AD increases. Once the economy has fully adjusted in the long run, compared with the original equilibrium…",
+   "explanation": "Short run: Y above potential, u below natural, P up. Then wages and intermediate-goods prices rise → **SRAS shifts left** → back to potential with an even **higher** price level. ⚠ Slide 28's last bullet says 'lower price level' — that's a typo; the textbook's Figure 9.6 shows a higher one.",
+   "options": [
+    {
+     "id": "a",
+     "text": "real GDP is back at potential and the price level is higher"
+    },
+    {
+     "id": "b",
+     "text": "real GDP is back at potential and the price level is lower"
+    },
+    {
+     "id": "c",
+     "text": "real GDP stays above potential and the price level is higher"
+    },
+    {
+     "id": "d",
+     "text": "real GDP and the price level are both unchanged"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-26",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Stagflation",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 29"
+   },
+   "prompt": "A sudden rise in input prices (a negative supply shock) produces in the short run…",
+   "explanation": "SRAS shifts left along a fixed AD curve: output falls while the price level rises — **stagflation**. Memory aid: *demand moves them together, supply splits them up*.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower real GDP and a higher price level"
+    },
+    {
+     "id": "b",
+     "text": "Lower real GDP and a lower price level"
+    },
+    {
+     "id": "c",
+     "text": "Higher real GDP and a higher price level"
+    },
+    {
+     "id": "d",
+     "text": "Higher real GDP and a lower price level"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-27",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Supply-shock recovery",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 30"
+   },
+   "prompt": "Why can it take a long time for the economy to recover from a negative oil-price supply shock without policy, and what is the cost of using policy instead?",
+   "explanation": "Slide 30: intermediate-goods firms also face higher energy costs and workers resist much lower wages, so **SRAS shifts back very slowly**. Fiscal or monetary policy (AD right) gets back to potential faster, **at the cost of a higher price level**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Input costs fall slowly; policy is faster but raises the price level"
+    },
+    {
+     "id": "b",
+     "text": "Wages are flexible, so recovery is instant and policy is never needed"
+    },
+    {
+     "id": "c",
+     "text": "SRAS keeps shifting left; policy would lower the price level"
+    },
+    {
+     "id": "d",
+     "text": "LRAS shifts left for good, so policy cannot help at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-28",
+   "type": "mc",
+   "unit": 9,
+   "topic": "COVID-19 shock",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 31"
+   },
+   "prompt": "In early 2020 Canada's real GDP fell from $2.26 trillion to $1.97 trillion while the CPI fell from 137.3 (Jan) to 136.7 (July). What does the AD–AS model conclude?",
+   "explanation": "Both a demand shock (AD left) and a supply shock (SRAS left) lower real GDP, so output alone can't tell them apart. A supply shock **raises** P while a demand shock **lowers** it — the CPI **fell**, so the **demand shock dominated** (slide 31).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both occurred, but falling prices show the demand shock was larger"
+    },
+    {
+     "id": "b",
+     "text": "Only a supply shock occurred, because firms were closed"
+    },
+    {
+     "id": "c",
+     "text": "The supply shock dominated, because real GDP fell sharply"
+    },
+    {
+     "id": "d",
+     "text": "Neither: real GDP stayed at potential throughout 2020"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-29",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "COVID-19 shock",
+   "tags": [
+    "ch9",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 31"
+   },
+   "prompt": "Using slide 31's data, by what percentage did real GDP change when it fell from $2.26 trillion to $1.97 trillion? (Enter a negative number, to one decimal place.)",
+   "explanation": "(1.97 − 2.26) ÷ 2.26 × 100 = −0.29 ÷ 2.26 × 100 = **−12.8%**.",
+   "answer": {
+    "value": -12.8,
+    "tolerance": 0.1,
+    "display": "−12.8%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s9-30",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Dynamic AD–AS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 34"
+   },
+   "prompt": "With sustained technological progress and an AD curve that does **not** shift, over time…",
+   "explanation": "Slide 34: tech progress raises potential GDP every period → **LRAS (and SRAS) shift right**. With AD fixed, the equilibrium slides down AD: **higher real GDP, lower price level**. In reality AD also grows, which is why we usually see inflation instead.",
+   "options": [
+    {
+     "id": "a",
+     "text": "LRAS and SRAS shift right: real GDP rises and the price level falls"
+    },
+    {
+     "id": "b",
+     "text": "AD and LRAS shift right: real GDP and the price level both rise"
+    },
+    {
+     "id": "c",
+     "text": "Real GDP stays at its starting level while the price level falls"
+    },
+    {
+     "id": "d",
+     "text": "Only AD shifts, so real GDP is unchanged and prices rise"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-31",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Dynamic AD–AS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 35"
+   },
+   "prompt": "According to slide 35, population growth shifts which curves to the right over time?",
+   "explanation": "More people means more consumption, more demand for government services and more investment (**AD right**), and also a bigger workforce and, through investment, a bigger capital stock (**LRAS and SRAS right**).",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD, LRAS and SRAS all shift right"
+    },
+    {
+     "id": "b",
+     "text": "Only LRAS shifts right; AD is unchanged"
+    },
+    {
+     "id": "c",
+     "text": "Only AD shifts right; LRAS is unchanged"
+    },
+    {
+     "id": "d",
+     "text": "Only SRAS shifts right; LRAS is unchanged"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-32",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Dynamic AD–AS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 36"
+   },
+   "prompt": "In the dynamic model with 3% expected inflation, why does SRAS shift right by **less** than LRAS each year?",
+   "explanation": "Slide 36: workers and firms expect 3% inflation, so wages and input prices rise over time (an SRAS-up/left force). Combined with growth (an SRAS-right force), **SRAS ends up shifting right by less than LRAS**, which, with AD growing faster than LRAS, keeps inflation steady at 3%.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expected inflation pushes up wages and input prices"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left every year"
+    },
+    {
+     "id": "c",
+     "text": "Potential GDP falls every year"
+    },
+    {
+     "id": "d",
+     "text": "Menu costs disappear as the economy grows"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-33",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Dynamic AD–AS",
+   "tags": [
+    "ch9",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 36"
+   },
+   "prompt": "In the dynamic example, the economy moves from real GDP $3.0 trillion and a price level of 165 to $3.1 trillion and a price level of 170. What is the inflation rate? (percent, two decimals)",
+   "explanation": "Inflation = (170 − 165) ÷ 165 × 100 = **3.03%** — the slides round it to 3%.",
+   "answer": {
+    "value": 3.03,
+    "tolerance": 0.02,
+    "display": "3.03%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s9-34",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Dynamic AD–AS shock",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "slide 37"
+   },
+   "prompt": "Starting from the 3%-inflation dynamic example, the US unexpectedly restricts imports of Canadian goods, so AD grows by less than expected. Compared with the expected outcome…",
+   "explanation": "AD shifts right by **less** than expected. The new equilibrium is on SRAS₂ to the **left of LRAS₂**: GDP still grows (e.g. 3.0 → about 3.06 trillion in the drawing) but stays below potential, cyclical unemployment appears, and **inflation is lower than the expected 3%**. In the dynamic model a 'recession' can show up as slower growth.",
+   "options": [
+    {
+     "id": "a",
+     "text": "GDP still grows but stays below potential; inflation is lower"
+    },
+    {
+     "id": "b",
+     "text": "GDP falls below last year's level and inflation rises"
+    },
+    {
+     "id": "c",
+     "text": "GDP ends above potential and inflation is higher than expected"
+    },
+    {
+     "id": "d",
+     "text": "Nothing changes, because LRAS still shifts right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-35",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Schools of thought",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 38"
+   },
+   "prompt": "Macroeconomics emerged as a distinct field with the publication of Keynes's *General Theory* in 1936, written to explain…",
+   "explanation": "Slide 38: Keynes wrote the *General Theory* (1936) to explain the **Great Depression**, when Canada's real GDP fell by over 25% and unemployment reached about 30%.",
+   "options": [
+    {
+     "id": "a",
+     "text": "the Great Depression"
+    },
+    {
+     "id": "b",
+     "text": "the stagflation of the 1970s"
+    },
+    {
+     "id": "c",
+     "text": "the 2008 financial crisis"
+    },
+    {
+     "id": "d",
+     "text": "the German hyperinflation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-36",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Schools of thought",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 39"
+   },
+   "prompt": "Milton Friedman's monetarists argued that the central bank should…",
+   "explanation": "Slide 39: Friedman believed most output fluctuations came from fluctuations in the money supply, so the Bank should follow a **monetary growth rule** — not respond to economic conditions. Monetarism is based on the quantity theory of money (Ch 10).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Follow a rule: grow the money supply at a fixed rate"
+    },
+    {
+     "id": "b",
+     "text": "Use fiscal policy to fine-tune aggregate demand"
+    },
+    {
+     "id": "c",
+     "text": "Adjust interest rates in response to productivity shocks"
+    },
+    {
+     "id": "d",
+     "text": "Keep the policy interest rate fixed forever"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-37",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Schools of thought",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 40"
+   },
+   "prompt": "Which school, associated with Robert Lucas, stresses that workers and firms have **rational expectations** and that fluctuations come from errors in expected price levels?",
+   "explanation": "Slide 40: the **new classical** school (Lucas, 1970s). If expectations of the price level are wrong, the real wage is too high or too low, causing recessions or expansions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "New classical"
+    },
+    {
+     "id": "b",
+     "text": "Monetarist"
+    },
+    {
+     "id": "c",
+     "text": "Real business cycle"
+    },
+    {
+     "id": "d",
+     "text": "Keynesian"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-38",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Schools of thought",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 41"
+   },
+   "prompt": "According to the real business cycle model…",
+   "explanation": "Slide 41: RBC economists focus on **real** causes — **productivity shocks** that shift (a vertical) SRAS. With SRAS vertical, AD shifts change only the price level.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Productivity shocks cause cycles; SRAS is vertical, so AD shifts don't change Y"
+    },
+    {
+     "id": "b",
+     "text": "Changes in the money supply are the main cause of fluctuations"
+    },
+    {
+     "id": "c",
+     "text": "Sticky wages make SRAS slope upward, so AD shifts change Y"
+    },
+    {
+     "id": "d",
+     "text": "Changes in fiscal policy are the main cause of recessions"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-39",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS application",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 10 Lecture",
+    "kind": "slides",
+    "ref": "Problem 1"
+   },
+   "prompt": "Week 10 lecture, Problem 1: firms become less optimistic about building AI data centres while investors dump tech stocks, causing a stock-market crash. Assuming LRAS does not shift, the static AD–AS model predicts…",
+   "explanation": "Less optimism cuts **investment**; the crash cuts household **wealth** and therefore **consumption** — both shift **AD left**. Along SRAS: lower real GDP (below potential), lower price level, higher (cyclical) unemployment. Worked answer; no key was posted.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts left: Y below potential, lower P, higher unemployment"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts left: Y falls and the price level rises"
+    },
+    {
+     "id": "c",
+     "text": "AD shifts right: Y and the price level both rise"
+    },
+    {
+     "id": "d",
+     "text": "LRAS shifts left: potential GDP falls permanently"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-40a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS application",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 10 Lecture",
+    "kind": "slides",
+    "ref": "Problem 2(a)"
+   },
+   "prompt": "a. What happens to the AD, SRAS and LRAS curves?",
+   "explanation": "Required spending on new equipment is **investment** → AD right. The tax raises production costs → **SRAS left**. The problem says productive capacity is unaffected → **LRAS unchanged**.",
+   "group": "w10-p2",
+   "scenario": "w10-p2",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD right, SRAS left, LRAS unchanged"
+    },
+    {
+     "id": "b",
+     "text": "AD left, SRAS left, LRAS left"
+    },
+    {
+     "id": "c",
+     "text": "AD unchanged, SRAS left, LRAS left"
+    },
+    {
+     "id": "d",
+     "text": "AD right, SRAS right, LRAS right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-40b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS application",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 10 Lecture",
+    "kind": "slides",
+    "ref": "Problem 2(b)"
+   },
+   "prompt": "b. Initially the horizontal shift in AD is **larger** than the shift in SRAS. In the short run…",
+   "explanation": "AD right and SRAS left both push **P up**. For output, the bigger AD shift wins → **real GDP rises** (above potential). If the AD shift were smaller, real GDP would fall instead — the price level rises either way.",
+   "group": "w10-p2",
+   "scenario": "w10-p2",
+   "options": [
+    {
+     "id": "a",
+     "text": "real GDP rises above potential and the price level rises"
+    },
+    {
+     "id": "b",
+     "text": "real GDP falls below potential and the price level rises"
+    },
+    {
+     "id": "c",
+     "text": "real GDP rises and the price level falls"
+    },
+    {
+     "id": "d",
+     "text": "real GDP is unchanged and the price level rises"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-41a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS application",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 10 Lecture",
+    "kind": "slides",
+    "ref": "Problem 3"
+   },
+   "prompt": "a. Which curve shifts, and in which direction?",
+   "explanation": "Disrupted deliveries of inputs and energy raise firms' costs — a temporary **negative supply shock**: **SRAS shifts left**. Productive capacity (labour, capital, technology) is unchanged, so LRAS doesn't move.",
+   "group": "w10-p3",
+   "scenario": "w10-p3",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts left; LRAS and AD do not shift"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts left; SRAS does not shift"
+    },
+    {
+     "id": "c",
+     "text": "LRAS shifts left permanently"
+    },
+    {
+     "id": "d",
+     "text": "SRAS shifts right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-41b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS application",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "label": "Week 10 Lecture",
+    "kind": "slides",
+    "ref": "Problem 3"
+   },
+   "prompt": "b. What is the short-run result?",
+   "explanation": "SRAS left along fixed AD → **output falls, prices rise** (stagflation). Because the disruption is temporary, SRAS drifts back as shipping returns to normal.",
+   "group": "w10-p3",
+   "scenario": "w10-p3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower real GDP and a higher price level, until shipping resumes"
+    },
+    {
+     "id": "b",
+     "text": "Higher real GDP and a lower price level, until shipping resumes"
+    },
+    {
+     "id": "c",
+     "text": "Lower real GDP and a lower price level, until shipping resumes"
+    },
+    {
+     "id": "d",
+     "text": "Unchanged real GDP and a higher price level, permanently"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-42a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS application",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 10 Lecture",
+    "kind": "slides",
+    "ref": "Problem 4(a)"
+   },
+   "prompt": "a. What happens to the AD, SRAS and LRAS curves (static model)?",
+   "explanation": "Higher foreign demand raises **NX → AD right**. Cheaper imported inputs lower production costs → **SRAS right**. Potential GDP depends on labour, capital and technology, so in this static analysis **LRAS is unchanged**.",
+   "group": "w10-p4",
+   "scenario": "w10-p4",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD right, SRAS right, LRAS unchanged"
+    },
+    {
+     "id": "b",
+     "text": "AD left, SRAS right, LRAS right"
+    },
+    {
+     "id": "c",
+     "text": "AD right, SRAS left, LRAS unchanged"
+    },
+    {
+     "id": "d",
+     "text": "Only LRAS shifts right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-42b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD–AS application",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 10 Lecture",
+    "kind": "slides",
+    "ref": "Problem 4(b)"
+   },
+   "prompt": "b. Initially the horizontal shift in AD is **smaller** than the shift in SRAS. In the short run…",
+   "explanation": "Both shifts raise real GDP (above potential). For the price level they pull in opposite directions (AD right → P up; SRAS right → P down); with the **SRAS shift larger, P falls**.",
+   "group": "w10-p4",
+   "scenario": "w10-p4",
+   "options": [
+    {
+     "id": "a",
+     "text": "real GDP rises above potential and the price level falls"
+    },
+    {
+     "id": "b",
+     "text": "real GDP rises and the price level rises"
+    },
+    {
+     "id": "c",
+     "text": "real GDP falls and the price level falls"
+    },
+    {
+     "id": "d",
+     "text": "real GDP is unchanged and the price level falls"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s9-g1",
+   "type": "graph",
+   "unit": 9,
+   "topic": "Draw an AD shock",
+   "tags": [
+    "ch9",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 27"
+   },
+   "prompt": "The economy starts in long-run equilibrium at E₁. Interest rates rise and investment falls. Draw the new aggregate demand curve AD₂ and mark the new **short-run** equilibrium E₂.",
+   "explanation": "Lower investment shifts **AD left**. The short-run equilibrium is where AD₂ crosses the **unchanged SRAS** — below and to the left of E₁: real GDP below potential (left of LRAS) and a lower price level. In the long run, falling wages shift SRAS right and the economy returns to LRAS at an even lower price level.",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        50,
+        4
+       ],
+       [
+        50,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "left"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark the short-run equilibrium E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "-",
+        "y": "-"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "s9-g2",
+   "type": "graph",
+   "unit": 9,
+   "topic": "Draw a supply shock",
+   "tags": [
+    "ch9",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 29"
+   },
+   "prompt": "The economy starts in long-run equilibrium at E₁. World oil prices jump unexpectedly. Draw the new short-run aggregate supply curve SRAS₂ and mark the new short-run equilibrium E₂.",
+   "explanation": "Higher oil prices raise production costs: **SRAS shifts left** (up). Along the unchanged AD curve the new equilibrium has **lower real GDP and a higher price level** — stagflation.",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        50,
+        4
+       ],
+       [
+        50,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "S2",
+      "kind": "line",
+      "label": "SRAS₂",
+      "prompt": "Draw SRAS₂",
+      "expect": {
+       "slope": "positive",
+       "shiftOf": "SRAS",
+       "direction": "left"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark the short-run equilibrium E₂",
+      "expect": {
+       "atIntersection": [
+        "user:S2",
+        "AD"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "-",
+        "y": "+"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "s9-g3",
+   "type": "graph",
+   "unit": 9,
+   "topic": "Draw an AD increase",
+   "tags": [
+    "ch9",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 28"
+   },
+   "prompt": "The economy starts in long-run equilibrium at E₁. Firms become more optimistic and raise investment. Draw AD₂ and mark the new short-run equilibrium E₂.",
+   "explanation": "More investment shifts **AD right**. Along SRAS₁, real GDP rises **above potential** (right of LRAS) and the price level rises. Later, higher wages and input prices shift SRAS left until the economy is back on LRAS at a still higher price level.",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        50,
+        4
+       ],
+       [
+        50,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "right"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark the short-run equilibrium E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "+",
+        "y": "+"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

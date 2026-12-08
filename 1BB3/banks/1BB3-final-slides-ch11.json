@@ -1,0 +1,1379 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-slides-ch11",
+ "course": "ECON 1BB3",
+ "title": "Ch. 11 Lecture Slides",
+ "description": "Exam-style questions from Dr. Letendre's Chapter 11 slides (Bank of Canada goals, the operating band and floor system, open market operations, monetary policy in the AD–AS model, lags, the Taylor rule) and the Week 12 lecture's Oct 28 rate-hike example. Worked answers; no key was posted. Quantitative easing, forward guidance and the zero lower bound are marked 'you will not be tested on this topic' on the slides.",
+ "defaultSource": {
+  "label": "Ch. 11 Lecture Slides",
+  "kind": "slides"
+ },
+ "defaultUnit": 11,
+ "groups": {
+  "band": {
+   "ref": "slide 17 · Week 12 lecture",
+   "title": "The operating band before Oct 28, 2026"
+  },
+  "oct28": {
+   "ref": "Week 12 lecture",
+   "title": "The Oct 28 rate hike"
+  }
+ },
+ "scenarios": {
+  "band": {
+   "title": "The operating band before Oct 28, 2026",
+   "body": "Since January 29, 2025 the Bank runs a **floor system with a 30-basis-point band**, targeting the overnight rate **5 basis points above the Deposit Rate (IORB)**. Before the Oct 28 announcement the policy rate was **2.25%**."
+  },
+  "oct28": {
+   "title": "The Oct 28 rate hike",
+   "body": "On Oct 28 the Bank of Canada raised its policy interest rate from **2.25% to 2.50%**, keeping the current system (30-bp band, target 5 bps above the Deposit Rate)."
+  }
+ },
+ "questions": [
+  {
+   "id": "s11-01",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Bank of Canada history",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 3"
+   },
+   "prompt": "In what year was the Bank of Canada created?",
+   "explanation": "Slide 3: the Bank of Canada was created in **1934** (Bank of Canada Act), after the Great Depression; it began operating in 1935. 1913 is the US Federal Reserve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "1934"
+    },
+    {
+     "id": "b",
+     "text": "1867"
+    },
+    {
+     "id": "c",
+     "text": "1913"
+    },
+    {
+     "id": "d",
+     "text": "1971"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-02",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Governance",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 4"
+   },
+   "prompt": "Who makes the Bank of Canada's monetary policy decisions?",
+   "explanation": "Slide 4: overall responsibility rests with the board of directors, but **monetary policy decisions are made by the Governing Council**. The Bank is highly independent, though the government appoints the governor, sets the objectives jointly with the Bank and retains the right to override it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Governing Council"
+    },
+    {
+     "id": "b",
+     "text": "The 15-member board of directors"
+    },
+    {
+     "id": "c",
+     "text": "The Minister of Finance"
+    },
+    {
+     "id": "d",
+     "text": "A committee of Parliament"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-03",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Monetary policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 5"
+   },
+   "prompt": "Monetary policy refers to…",
+   "explanation": "Slide 5. Taxes and purchases are **fiscal** policy (Ch 12).",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Bank of Canada managing interest rates to reach its objectives"
+    },
+    {
+     "id": "b",
+     "text": "Parliament changing federal taxes and purchases"
+    },
+    {
+     "id": "c",
+     "text": "Regulators setting the fees that chartered banks charge"
+    },
+    {
+     "id": "d",
+     "text": "The government printing money to pay for its deficits"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-04",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Inflation target",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 7"
+   },
+   "prompt": "At the heart of Canada's monetary policy framework is an inflation-control target of…",
+   "explanation": "Slide 7 (quoting the Bank): the target is the **2% midpoint of the 1%–3% range**, and the inflation rate targeted is the one calculated with the **CPI**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "2%, the midpoint of a 1–3% range, measured with the CPI"
+    },
+    {
+     "id": "b",
+     "text": "0%, with a ±1% range, measured with the GDP deflator"
+    },
+    {
+     "id": "c",
+     "text": "3%, the midpoint of a 2–4% range, measured with the CPI"
+    },
+    {
+     "id": "d",
+     "text": "2%, the midpoint of a 1–3% range, measured with core inflation only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-05",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Goals of monetary policy",
+   "tags": [
+    "ch11",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 6"
+   },
+   "prompt": "The textbook lists four monetary-policy goals. According to Dr. Letendre, which one is **not** actually a goal of monetary policy (although it is a goal of the Bank of Canada)?",
+   "explanation": "Slide 6 corrects the textbook: **price stability is the primary objective**; high employment and growth are **secondary**; **financial stability is a Bank goal but not under the monetary-policy umbrella**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Stability of financial markets and institutions"
+    },
+    {
+     "id": "b",
+     "text": "Price stability — keeping CPI inflation near 2%"
+    },
+    {
+     "id": "c",
+     "text": "High employment — a low rate of unemployment"
+    },
+    {
+     "id": "d",
+     "text": "Sustained economic growth over time"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-06",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Goals of monetary policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 6"
+   },
+   "prompt": "According to Dr. Letendre's slides, high employment and sustained economic growth are…",
+   "explanation": "Slide 6: **price stability first**; employment and growth are **secondary** objectives.",
+   "options": [
+    {
+     "id": "a",
+     "text": "secondary objectives of monetary policy"
+    },
+    {
+     "id": "b",
+     "text": "the primary objective of monetary policy"
+    },
+    {
+     "id": "c",
+     "text": "not objectives of the Bank of Canada at all"
+    },
+    {
+     "id": "d",
+     "text": "goals of fiscal policy only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-07",
+   "type": "tf",
+   "unit": 11,
+   "topic": "Dual mandate",
+   "tags": [
+    "ch11",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 9"
+   },
+   "prompt": "Like the US Federal Reserve, the Bank of Canada has a dual mandate that gives price stability and high employment equal weight.",
+   "explanation": "**False.** Slide 9: the Fed has a dual mandate; **the Bank of Canada does not** — its primary objective is keeping inflation around 2%. (Watch for US-adapted wording in the eText.)",
+   "answer": false
+  },
+  {
+   "id": "s11-08",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Short vs long rates",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 12"
+   },
+   "prompt": "Which statement about the Bank of Canada's control over interest rates is correct?",
+   "explanation": "Slide 12: the Bank controls **short-term** rates; because rates of different maturities are linked (e.g. a 5-year rate ≈ the average of expected 1-year rates), changes in the policy rate indirectly move longer rates.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Strong control of short-term rates, only indirect influence on long-term rates"
+    },
+    {
+     "id": "b",
+     "text": "Direct control over every interest rate in the economy"
+    },
+    {
+     "id": "c",
+     "text": "Direct control of long-term rates but not of short-term rates"
+    },
+    {
+     "id": "d",
+     "text": "No influence on any interest rate at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-09",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Term structure",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 12"
+   },
+   "prompt": "If the 1-year interest rates expected over the next five years are 2%, 3%, 3%, 4% and 4%, what does the theory on slide 12 predict for today's 5-year bond rate? (percent)",
+   "explanation": "The 5-year rate ≈ the average of the expected 1-year rates: (2 + 3 + 3 + 4 + 4) ÷ 5 = 16 ÷ 5 = **3.2%**.",
+   "answer": {
+    "value": 3.2,
+    "tolerance": 0.01,
+    "display": "3.2%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s11-10",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Administered rates",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 13"
+   },
+   "prompt": "The interest rate the Bank of Canada **pays** on banks' positive settlement balances is the ______; the rate it **charges** on overnight advances is the ______.",
+   "explanation": "Slide 13: banks earn the **Deposit Rate** (also called the interest rate on reserve balances, IORB) on reserves at the Bank, and pay the **Bank Rate** when they borrow overnight from it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deposit Rate (IORB); Bank Rate"
+    },
+    {
+     "id": "b",
+     "text": "Bank Rate; Deposit Rate"
+    },
+    {
+     "id": "c",
+     "text": "overnight rate; policy rate"
+    },
+    {
+     "id": "d",
+     "text": "prime rate; Deposit Rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-11",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Overnight rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 14"
+   },
+   "prompt": "The overnight interest rate is…",
+   "explanation": "Slide 14: it is a **market** rate — the rate at which quantity of reserves demanded equals quantity supplied in the overnight interbank market.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The market rate at which banks lend reserves to each other overnight"
+    },
+    {
+     "id": "b",
+     "text": "The rate the Bank of Canada charges households on loans"
+    },
+    {
+     "id": "c",
+     "text": "The yield on 10-year Government of Canada bonds"
+    },
+    {
+     "id": "d",
+     "text": "A rate that Parliament sets once a year"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-12",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Policy rate",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 15"
+   },
+   "prompt": "The Bank of Canada's 'key policy interest rate' is…",
+   "explanation": "Slide 15: the policy interest rate is the Bank's **target for the overnight rate**; the Bank keeps the overnight rate within an operating band around it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "its target for the overnight interest rate"
+    },
+    {
+     "id": "b",
+     "text": "the Bank Rate"
+    },
+    {
+     "id": "c",
+     "text": "the prime rate charged by chartered banks"
+    },
+    {
+     "id": "d",
+     "text": "the 5-year mortgage rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-13",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Operating band",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 16"
+   },
+   "prompt": "The upper and lower limits of the operating band for the overnight rate are…",
+   "explanation": "No bank borrows from another at more than it would pay the Bank of Canada (**Bank Rate = ceiling**), and none lends for less than the Bank pays on reserves (**Deposit Rate = floor**).",
+   "options": [
+    {
+     "id": "a",
+     "text": "upper: the Bank Rate; lower: the Deposit Rate (IORB)"
+    },
+    {
+     "id": "b",
+     "text": "upper: the Deposit Rate; lower: the Bank Rate"
+    },
+    {
+     "id": "c",
+     "text": "upper: the policy rate; lower: zero"
+    },
+    {
+     "id": "d",
+     "text": "upper: the prime rate; lower: the Bank Rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-14a",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Operating band",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 17"
+   },
+   "prompt": "a. What was the Deposit Rate (IORB)? (percent)",
+   "explanation": "The target sits 5 bps above the floor: 2.25% − 0.05% = **2.20%**.",
+   "group": "band",
+   "scenario": "band",
+   "answer": {
+    "value": 2.2,
+    "tolerance": 0.001,
+    "display": "2.20%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s11-14b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Operating band",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 17"
+   },
+   "prompt": "b. What was the Bank Rate? (percent)",
+   "explanation": "The band is 30 bps wide: 2.20% + 0.30% = **2.50%**.",
+   "group": "band",
+   "scenario": "band",
+   "answer": {
+    "value": 2.5,
+    "tolerance": 0.001,
+    "display": "2.50%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s11-15",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Symmetric system",
+   "tags": [
+    "ch11",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 17"
+   },
+   "prompt": "Under the old **symmetric** system (before March 2020), with a 50-basis-point band and a policy rate of 2.25%, the Bank Rate and Deposit Rate were…",
+   "explanation": "Symmetric: the target is the **midpoint** of a 50-bp band → 2.25% ± 0.25% → **2.00%–2.50%**. The 2.20%–2.50% answer describes today's floor system.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Bank Rate 2.50%, Deposit Rate 2.00%"
+    },
+    {
+     "id": "b",
+     "text": "Bank Rate 2.50%, Deposit Rate 2.20%"
+    },
+    {
+     "id": "c",
+     "text": "Bank Rate 2.75%, Deposit Rate 2.25%"
+    },
+    {
+     "id": "d",
+     "text": "Bank Rate 2.25%, Deposit Rate 1.75%"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-16a",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Operating band",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 12 Lecture",
+    "kind": "slides",
+    "ref": "Oct 28 announcement"
+   },
+   "prompt": "a. What is the new Deposit Rate (IORB)? (percent)",
+   "explanation": "2.50% − 0.05% = **2.45%** (the lecture: the band's lower bound rises from 2.20% to 2.45%).",
+   "group": "oct28",
+   "scenario": "oct28",
+   "answer": {
+    "value": 2.45,
+    "tolerance": 0.001,
+    "display": "2.45%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s11-16b",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Operating band",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 12 Lecture",
+    "kind": "slides",
+    "ref": "Oct 28 announcement"
+   },
+   "prompt": "b. What is the new Bank Rate? (percent)",
+   "explanation": "2.45% + 0.30% = **2.75%**.",
+   "group": "oct28",
+   "scenario": "oct28",
+   "answer": {
+    "value": 2.75,
+    "tolerance": 0.001,
+    "display": "2.75%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s11-16c",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Open market operations",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "label": "Week 12 Lecture",
+    "kind": "slides",
+    "ref": "Oct 28 announcement"
+   },
+   "prompt": "c. Suppose moving the band isn't enough to raise the overnight rate all the way to 2.50%. What should the Bank do?",
+   "explanation": "To push the rate **up**, the Bank must **drain** liquidity: it **sells T-bills**, banks pay with their deposits at the Bank, and reserves fall (lecture slide 7).",
+   "group": "oct28",
+   "scenario": "oct28",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sell Treasury bills to banks to drain reserves"
+    },
+    {
+     "id": "b",
+     "text": "Buy Treasury bills from banks to add reserves"
+    },
+    {
+     "id": "c",
+     "text": "Lower the Deposit Rate back to 2.20%"
+    },
+    {
+     "id": "d",
+     "text": "Nothing — the rate can't rise above 2.45%"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-16d",
+   "type": "mc",
+   "unit": 11,
+   "topic": "OMO and bank balance sheets",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 3,
+   "source": {
+    "label": "Week 12 Lecture",
+    "kind": "slides",
+    "ref": "Oct 28 announcement"
+   },
+   "prompt": "d. The Bank sells $1 billion of T-bills. What happens to commercial banks' balance sheets, and then to their lending?",
+   "explanation": "The first effect only swaps assets, but with reserves now below the desired ratio, banks must attract deposits and ration loans — **higher loan rates → lower C and I (AD left)**, and the money supply falls (lecture slides 9–10).",
+   "group": "oct28",
+   "scenario": "oct28",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reserves −$1B, securities +$1B; banks raise loan rates, lend less"
+    },
+    {
+     "id": "b",
+     "text": "Reserves +$1B, securities −$1B; banks cut loan rates, lend more"
+    },
+    {
+     "id": "c",
+     "text": "Deposits −$1B, loans +$1B; the money supply rises as a result"
+    },
+    {
+     "id": "d",
+     "text": "Total assets are unchanged, so lending and rates are unaffected"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-17",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Decision dates",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 18"
+   },
+   "prompt": "How often does the Bank of Canada announce its policy rate at scheduled decision dates?",
+   "explanation": "Slide 18: **eight scheduled decision dates** per year. Overnight open market operations, by contrast, can be done daily if needed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "8 times a year"
+    },
+    {
+     "id": "b",
+     "text": "Once a year"
+    },
+    {
+     "id": "c",
+     "text": "Every month"
+    },
+    {
+     "id": "d",
+     "text": "Every day"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-18",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Open market purchase",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 20–21"
+   },
+   "prompt": "The policy rate is 2.25%, but heavy demand for overnight funds pushes the overnight rate to 2.30%. What does the Bank do?",
+   "explanation": "An open market **purchase** adds reserves (supply shifts right), pushing the overnight rate **down** to the target.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Buy T-bills, adding reserves so the rate falls back toward 2.25%"
+    },
+    {
+     "id": "b",
+     "text": "Sell T-bills, draining reserves so the rate rises further"
+    },
+    {
+     "id": "c",
+     "text": "Raise the Bank Rate to 2.75% to cap the overnight rate"
+    },
+    {
+     "id": "d",
+     "text": "Lower the Deposit Rate to 2.00% to pull the rate down"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-19",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Ample vs scarce reserves",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 22–23"
+   },
+   "prompt": "In Canada's **ample-reserves** regime (since 2020), a shift in banks' demand for reserves…",
+   "explanation": "With ample reserves the supply curve crosses the **flat** part of demand near the Deposit Rate, so demand shifts barely move the rate. Under the **scarce** regime (before March 2020) the rate was highly sensitive to such shifts.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Barely moves the overnight rate"
+    },
+    {
+     "id": "b",
+     "text": "Causes large swings in the overnight rate"
+    },
+    {
+     "id": "c",
+     "text": "Pushes the overnight rate above the Bank Rate"
+    },
+    {
+     "id": "d",
+     "text": "Pushes the overnight rate below the Deposit Rate"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-20",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Transmission",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 27"
+   },
+   "prompt": "Which ordering best describes how the Bank of Canada's policy affects the economy?",
+   "explanation": "Slide 27: the Bank doesn't control real GDP or the price level directly. It steers the **overnight rate**, which passes through to **long-term rates**, which affect **AD** — imperfectly and with lags.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tools → overnight rate → long-term rates → AD → GDP and inflation"
+    },
+    {
+     "id": "b",
+     "text": "Tools → real GDP directly → interest rates → inflation"
+    },
+    {
+     "id": "c",
+     "text": "Price level → overnight rate → long-term rates → tools"
+    },
+    {
+     "id": "d",
+     "text": "Government spending → overnight rate → taxes → AD"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-21",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Monetary policy and AD",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 28"
+   },
+   "prompt": "A decrease in interest rates raises net exports mainly because…",
+   "explanation": "Slide 28: lower rates raise C and I and, through a **depreciation of the dollar**, NX — all three shift AD right (expansionary policy).",
+   "options": [
+    {
+     "id": "a",
+     "text": "The dollar depreciates"
+    },
+    {
+     "id": "b",
+     "text": "Foreign incomes rise"
+    },
+    {
+     "id": "c",
+     "text": "The Canadian price level rises"
+    },
+    {
+     "id": "d",
+     "text": "Government purchases rise"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-22",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Expansionary policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 29"
+   },
+   "prompt": "In the static AD–AS model, an expansionary monetary policy leads to…",
+   "explanation": "Lower rates → AD shifts right → movement up along SRAS: **both real GDP and the price level rise** (Figure 11.7). Contractionary policy lowers both.",
+   "options": [
+    {
+     "id": "a",
+     "text": "a higher price level and higher real GDP"
+    },
+    {
+     "id": "b",
+     "text": "a lower price level and higher real GDP"
+    },
+    {
+     "id": "c",
+     "text": "a higher price level and lower real GDP"
+    },
+    {
+     "id": "d",
+     "text": "no change in either"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-23",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Demand shock",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 30–31"
+   },
+   "prompt": "The economy is at potential GDP ($2.0 trillion) with the price level at its target of 115. A negative demand shock hits (US import restrictions, pessimistic consumers and firms). What should the Bank do?",
+   "explanation": "AD left → real GDP below 2.0 and P below 115. **Expansionary** policy moves AD back: there is **no trade-off** with a demand shock — one action fixes both output and prices.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cut the policy rate — that restores both output and the price target"
+    },
+    {
+     "id": "b",
+     "text": "Raise the policy rate, because the price level has fallen"
+    },
+    {
+     "id": "c",
+     "text": "Do nothing, because the shock has shifted LRAS"
+    },
+    {
+     "id": "d",
+     "text": "Sell T-bills to drain reserves from the banks"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-24",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Supply shock",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "slides 32–33"
+   },
+   "prompt": "Starting from the same point ($2.0 trillion, P = 115), less oil is available on world markets (SRAS shifts left). If the Bank 'looks through' the shock and does nothing…",
+   "explanation": "A supply shock splits output and prices: P **above** target, Y **below** potential. Looking through it misses the price target; fighting it (contractionary policy) lowers real GDP further — a **trade-off**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It misses the price target; fighting the shock would deepen the slump"
+    },
+    {
+     "id": "b",
+     "text": "Output and prices both return to target right away"
+    },
+    {
+     "id": "c",
+     "text": "The price level falls below 115 while output stays at 2.0"
+    },
+    {
+     "id": "d",
+     "text": "Real GDP rises above $2.0 trillion while prices fall"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-25",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Limits of policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 34"
+   },
+   "prompt": "Why can't the Bank of Canada eliminate recessions?",
+   "explanation": "Slide 34: data arrive late, forecasts are uncertain and interest-rate changes affect spending only gradually.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recessions are spotted late and policy acts with long, variable lags"
+    },
+    {
+     "id": "b",
+     "text": "The Bank has no tools that affect spending"
+    },
+    {
+     "id": "c",
+     "text": "The law forbids the Bank from cutting rates in a recession"
+    },
+    {
+     "id": "d",
+     "text": "Recessions are always caused by fiscal policy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-26",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Poorly timed policy",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slide 35"
+   },
+   "prompt": "Expansionary monetary policy that takes effect only after a recession has ended is called…",
+   "explanation": "Figure 11.8: late stimulus **amplifies** the business cycle — procyclical rather than countercyclical.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Procyclical (destabilizing) policy"
+    },
+    {
+     "id": "b",
+     "text": "Countercyclical (stabilizing) policy"
+    },
+    {
+     "id": "c",
+     "text": "A negative supply shock"
+    },
+    {
+     "id": "d",
+     "text": "The Taylor principle"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-27",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Taylor rule",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 36–37"
+   },
+   "prompt": "Use the Taylor rule (equilibrium real rate 2%, target inflation 2%, weights ½): inflation is **3%** and real GDP is **1% above** potential. What overnight-rate target does the rule give? (percent)",
+   "explanation": "Target = inflation + equilibrium real rate + ½(inflation gap) + ½(output gap) = 3 + 2 + ½(3 − 2) + ½(1) = **6%**.",
+   "answer": {
+    "value": 6,
+    "tolerance": 0.01,
+    "display": "6%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s11-28",
+   "type": "numeric",
+   "unit": 11,
+   "topic": "Taylor rule",
+   "tags": [
+    "ch11",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 36–37"
+   },
+   "prompt": "Same rule: inflation is **1%** and real GDP is **2% below** potential. What target does it give? (percent)",
+   "explanation": "1 + 2 + ½(1 − 2) + ½(−2) = 3 − 0.5 − 1 = **1.5%**.",
+   "answer": {
+    "value": 1.5,
+    "tolerance": 0.01,
+    "display": "1.5%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "s11-29",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Taylor principle",
+   "tags": [
+    "ch11"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slide 37"
+   },
+   "prompt": "Under the Taylor rule, if inflation rises by 1 percentage point (output gap unchanged), the overnight-rate target rises by…",
+   "explanation": "Inflation enters twice: directly (+1) and through the inflation gap (+½). The **+1.5** response raises the **real** rate, which is what makes policy stabilizing.",
+   "options": [
+    {
+     "id": "a",
+     "text": "1.5 points, so the real interest rate rises"
+    },
+    {
+     "id": "b",
+     "text": "0.5 point, so the real interest rate falls"
+    },
+    {
+     "id": "c",
+     "text": "1 point, so the real interest rate is unchanged"
+    },
+    {
+     "id": "d",
+     "text": "Nothing, unless the output gap changes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "s11-30",
+   "type": "mc",
+   "unit": 11,
+   "topic": "Quantitative easing",
+   "tags": [
+    "ch11",
+    "out-of-scope"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "slides 24–26"
+   },
+   "prompt": "When its policy rate is near the zero lower bound, the Bank of Canada may buy long-term Government of Canada bonds to lower long-term interest rates. This is called…",
+   "explanation": "**QE** (slide 25) raises bond prices and lowers their yields; forward guidance is communication about future rates.",
+   "options": [
+    {
+     "id": "a",
+     "text": "quantitative easing"
+    },
+    {
+     "id": "b",
+     "text": "forward guidance"
+    },
+    {
+     "id": "c",
+     "text": "an open market sale"
+    },
+    {
+     "id": "d",
+     "text": "the Taylor rule"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true,
+   "scopeNote": "Slides 24–26 (zero lower bound, QE, forward guidance) are marked 'you will not be tested on this topic'."
+  },
+  {
+   "id": "s11-g1",
+   "type": "graph",
+   "unit": 11,
+   "topic": "Contractionary policy",
+   "tags": [
+    "ch11",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 28–29"
+   },
+   "prompt": "The economy is at E₁, above potential GDP, and inflation is rising. The Bank of Canada raises its policy rate. Draw the new AD curve AD₂ and mark the new short-run equilibrium E₂.",
+   "explanation": "Higher rates reduce C, I and NX → **AD shifts left**. Along SRAS, real GDP falls back toward potential and the price level is lower than it would otherwise be (contractionary policy).",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        40,
+        4
+       ],
+       [
+        40,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "left"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "-",
+        "y": "-"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11-g2",
+   "type": "graph",
+   "unit": 11,
+   "topic": "Expansionary policy",
+   "tags": [
+    "ch11",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "slides 30–31"
+   },
+   "prompt": "A negative demand shock has left the economy at E₁, below potential GDP, with the price level below target. The Bank of Canada cuts its policy rate. Draw AD₂ and mark the new short-run equilibrium E₂.",
+   "explanation": "Lower rates → **AD shifts right** → real GDP rises toward potential and the price level rises back toward target. With a demand shock, one policy fixes both.",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        60,
+        4
+       ],
+       [
+        60,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "right"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "+",
+        "y": "+"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

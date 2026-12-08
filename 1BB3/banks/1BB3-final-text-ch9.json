@@ -1,0 +1,3231 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-text-ch9",
+ "course": "ECON 1BB3",
+ "title": "Textbook Problems — Ch 9",
+ "description": "Auto-gradable versions of the Chapter 9 (Aggregate Demand and Aggregate Supply Analysis) review questions and problems from the 5th Canadian edition. There is no official key: answers were worked out independently and every explanation shows the reasoning.",
+ "defaultSource": {
+  "label": "Textbook Problems",
+  "kind": "textbook"
+ },
+ "defaultUnit": 9,
+ "groups": {
+  "ch9-1.4": {
+   "ref": "Ch 9 · Problem 1.4",
+   "title": "Effects on the AD curve"
+  },
+  "ch9-1.7": {
+   "ref": "Ch 9 · Problem 1.7",
+   "title": "Shift or movement along AD?"
+  },
+  "ch9-1.8": {
+   "ref": "Ch 9 · Problem 1.8",
+   "title": "Quirky indicators"
+  },
+  "ch9-1.10": {
+   "ref": "Ch 9 · Problem 1.10",
+   "title": "Points on AD curves"
+  },
+  "ch9-2.5": {
+   "ref": "Ch 9 · Problem 2.5",
+   "title": "Effects on LRAS"
+  },
+  "ch9-2.7": {
+   "ref": "Ch 9 · Problem 2.7",
+   "title": "Effects on SRAS"
+  },
+  "ch9-2.10": {
+   "ref": "Ch 9 · Problem 2.10",
+   "title": "Points on SRAS curves"
+  },
+  "ch9-3.4a": {
+   "ref": "Ch 9 · Problem 3.4(a)",
+   "title": "An export boom"
+  },
+  "ch9-3.4b": {
+   "ref": "Ch 9 · Problem 3.4(b)",
+   "title": "An oil-price shock"
+  },
+  "ch9-3.5": {
+   "ref": "Ch 9 · Problem 3.5",
+   "title": "Causes of recessions and inflation"
+  },
+  "ch9-3.7": {
+   "ref": "Ch 9 · Problem 3.7",
+   "title": "Reading an AD–AS graph"
+  },
+  "ch9-3.9": {
+   "ref": "Ch 9 · Problem 3.9",
+   "title": "Canada in 2000 and 2001"
+  },
+  "ch9-3.10": {
+   "ref": "Ch 9 · Problem 3.10",
+   "title": "Greece in 2016"
+  },
+  "ch9-4.5": {
+   "ref": "Ch 9 · Problem 4.5",
+   "title": "Price levels below 100"
+  },
+  "ch9-4.6": {
+   "ref": "Ch 9 · Problem 4.6",
+   "title": "Year 1 to year 2 (dynamic model)"
+  },
+  "ch9-4.8": {
+   "ref": "Ch 9 · Problem 4.8",
+   "title": "CN as a bellwether"
+  }
+ },
+ "scenarios": {
+  "ch9-1.4": {
+   "title": "Effects on the AD curve",
+   "body": "Explain how each of the following events would affect the aggregate demand curve."
+  },
+  "ch9-1.7": {
+   "title": "Shift or movement along AD?",
+   "body": "Explain whether each of the following causes a shift of the AD curve or a movement along it."
+  },
+  "ch9-1.8": {
+   "title": "Quirky indicators",
+   "body": "The textbook's 'Apply the Concept' describes quirky indicators: the Hemline Index (skirts get shorter as the economy improves, longer as it worsens), the Lipstick Index and the Skinny Tie Width indicator (ties get skinnier in downturns)."
+  },
+  "ch9-1.10": {
+   "title": "Points on AD curves",
+   "body": "In the figure, points A and B lie on AD₁; point C lies on AD₂, at the same price level as A.",
+   "figure": {
+    "type": "graph",
+    "caption": "Problem 1.10 (redrawn)",
+    "spec": {
+     "x": {
+      "label": "Real GDP",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "y": {
+      "label": "Price level",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "curves": [
+      {
+       "id": "AD1",
+       "label": "AD₁",
+       "points": [
+        [
+         8,
+         92
+        ],
+        [
+         92,
+         8
+        ]
+       ],
+       "color": "blue"
+      },
+      {
+       "id": "AD2",
+       "label": "AD₂",
+       "points": [
+        [
+         23.0,
+         97
+        ],
+        [
+         92,
+         28
+        ]
+       ],
+       "color": "blue",
+       "style": "dashed"
+      }
+     ],
+     "points": [
+      {
+       "id": "A",
+       "label": "A",
+       "x": 50,
+       "y": 50
+      },
+      {
+       "id": "B",
+       "label": "B",
+       "x": 65,
+       "y": 35
+      },
+      {
+       "id": "C",
+       "label": "C",
+       "x": 70,
+       "y": 50
+      }
+     ]
+    }
+   }
+  },
+  "ch9-2.5": {
+   "title": "Effects on LRAS",
+   "body": "Explain how each of the following events would affect the long-run aggregate supply curve."
+  },
+  "ch9-2.7": {
+   "title": "Effects on SRAS",
+   "body": "Explain how each of the following events would affect the short-run aggregate supply curve."
+  },
+  "ch9-2.10": {
+   "title": "Points on SRAS curves",
+   "body": "In the figure, points A and B lie on SRAS₁; point C lies on SRAS₂, at the same price level as A.",
+   "figure": {
+    "type": "graph",
+    "caption": "Problem 2.10 (redrawn)",
+    "spec": {
+     "x": {
+      "label": "Real GDP",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "y": {
+      "label": "Price level",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "curves": [
+      {
+       "id": "S1",
+       "label": "SRAS₁",
+       "points": [
+        [
+         8,
+         16.4
+        ],
+        [
+         92,
+         83.6
+        ]
+       ],
+       "color": "red"
+      },
+      {
+       "id": "S2",
+       "label": "SRAS₂",
+       "points": [
+        [
+         11.25,
+         3
+        ],
+        [
+         92,
+         67.6
+        ]
+       ],
+       "color": "red",
+       "style": "dashed"
+      }
+     ],
+     "points": [
+      {
+       "id": "A",
+       "label": "A",
+       "x": 50,
+       "y": 50
+      },
+      {
+       "id": "B",
+       "label": "B",
+       "x": 65,
+       "y": 62
+      },
+      {
+       "id": "C",
+       "label": "C",
+       "x": 70,
+       "y": 50
+      }
+     ]
+    }
+   }
+  },
+  "ch9-3.4a": {
+   "title": "An export boom",
+   "body": "Start from long-run equilibrium (LRAS constant). There is a **large increase in demand for Canadian exports**."
+  },
+  "ch9-3.4b": {
+   "title": "An oil-price shock",
+   "body": "Start from long-run equilibrium (LRAS constant). There is an **unexpected increase in the price of oil**, and no policy response."
+  },
+  "ch9-3.5": {
+   "title": "Causes of recessions and inflation",
+   "body": "Think about which variables lower real GDP and which raise the price level in the short run."
+  },
+  "ch9-3.7": {
+   "title": "Reading an AD–AS graph",
+   "body": "The figure shows AD₁, AD₂, SRAS₁, SRAS₂ and LRAS. A = AD₁ ∩ SRAS₁, B = AD₁ ∩ SRAS₂, C = AD₂ ∩ SRAS₁, D = AD₂ ∩ SRAS₂.",
+   "figure": {
+    "type": "graph",
+    "caption": "Problem 3.7 (redrawn)",
+    "spec": {
+     "x": {
+      "label": "Real GDP (trillions of dollars)",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "y": {
+      "label": "Price level (CPI)",
+      "min": 0,
+      "max": 100,
+      "hideTicks": true
+     },
+     "curves": [
+      {
+       "id": "AD1",
+       "label": "AD₁",
+       "points": [
+        [
+         8,
+         92
+        ],
+        [
+         92,
+         8
+        ]
+       ],
+       "color": "blue"
+      },
+      {
+       "id": "AD2",
+       "label": "AD₂",
+       "points": [
+        [
+         23.0,
+         97
+        ],
+        [
+         92,
+         28
+        ]
+       ],
+       "color": "blue"
+      },
+      {
+       "id": "S1",
+       "label": "SRAS₁",
+       "points": [
+        [
+         8,
+         16.4
+        ],
+        [
+         92,
+         83.6
+        ]
+       ],
+       "color": "red"
+      },
+      {
+       "id": "S2",
+       "label": "SRAS₂",
+       "points": [
+        [
+         8,
+         36.4
+        ],
+        [
+         83.75,
+         97
+        ]
+       ],
+       "color": "red"
+      },
+      {
+       "id": "L",
+       "label": "LRAS",
+       "points": [
+        [
+         50,
+         4
+        ],
+        [
+         50,
+         96
+        ]
+       ],
+       "color": "gray"
+      }
+     ],
+     "points": [
+      {
+       "id": "A",
+       "label": "A",
+       "x": 50.0,
+       "y": 50.0
+      },
+      {
+       "id": "B",
+       "label": "B",
+       "x": 38.89,
+       "y": 61.11
+      },
+      {
+       "id": "C",
+       "label": "C",
+       "x": 61.11,
+       "y": 58.89
+      },
+      {
+       "id": "D",
+       "label": "D",
+       "x": 50.0,
+       "y": 70.0
+      }
+     ]
+    }
+   }
+  },
+  "ch9-3.9": {
+   "title": "Canada in 2000 and 2001",
+   "body": "Data (millions of 2012 dollars):",
+   "table": {
+    "headers": [
+     "Year",
+     "Actual real GDP",
+     "Potential GDP",
+     "Unemployment rate"
+    ],
+    "rows": [
+     [
+      "2000",
+      "$1,319,435",
+      "$1,304,921",
+      "6.8%"
+     ],
+     [
+      "2001",
+      "$1,341,712",
+      "$1,341,712",
+      "7.2%"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch9-3.10": {
+   "title": "Greece in 2016",
+   "body": "Greece's real GDP declined during 2016; economists attributed it to a 2.1 percent decline in government spending and weaker net exports."
+  },
+  "ch9-4.5": {
+   "title": "Price levels below 100",
+   "body": "In Solved Problem 9.2, the price level is 95.4 in 2000 and 97.8 in 2001."
+  },
+  "ch9-4.6": {
+   "title": "Year 1 to year 2 (dynamic model)",
+   "body": "The economy moves from point A in year 1 (real GDP $1.75 trillion, price level 125, on LRAS₁) to point B in year 2 (real GDP $1.77 trillion, price level 127). Potential GDP in year 2 (LRAS₂) is $1.80 trillion. *The eText figure gives only axis ticks; the point values are our reading of it.*",
+   "figure": {
+    "type": "graph",
+    "spec": {
+     "x": {
+      "label": "Real GDP (trillions of 2017 dollars)",
+      "min": 1.7,
+      "max": 1.85,
+      "ticks": [
+       {
+        "at": 1.75,
+        "label": "1.75"
+       },
+       {
+        "at": 1.77,
+        "label": "1.77"
+       },
+       {
+        "at": 1.8,
+        "label": "1.8"
+       }
+      ]
+     },
+     "y": {
+      "label": "Price level (CPI)",
+      "min": 118,
+      "max": 134,
+      "ticks": [
+       {
+        "at": 125,
+        "label": "125"
+       },
+       {
+        "at": 127,
+        "label": "127"
+       }
+      ]
+     },
+     "curves": [
+      {
+       "id": "L1",
+       "label": "LRAS₁",
+       "color": "gray",
+       "points": [
+        [
+         1.75,
+         118.5
+        ],
+        [
+         1.75,
+         133.5
+        ]
+       ]
+      },
+      {
+       "id": "L2",
+       "label": "LRAS₂",
+       "color": "gray",
+       "points": [
+        [
+         1.8,
+         118.5
+        ],
+        [
+         1.8,
+         133.5
+        ]
+       ]
+      },
+      {
+       "id": "AD1",
+       "label": "AD₁",
+       "color": "blue",
+       "points": [
+        [
+         1.71,
+         127.4
+        ],
+        [
+         1.84,
+         119.6
+        ]
+       ]
+      },
+      {
+       "id": "AD2",
+       "label": "AD₂",
+       "color": "blue",
+       "points": [
+        [
+         1.71,
+         130.6
+        ],
+        [
+         1.84,
+         122.8
+        ]
+       ]
+      },
+      {
+       "id": "S1",
+       "label": "SRAS₁",
+       "color": "red",
+       "points": [
+        [
+         1.715,
+         119.75
+        ],
+        [
+         1.8,
+         132.5
+        ]
+       ],
+       "labelPos": "start"
+      },
+      {
+       "id": "S2",
+       "label": "SRAS₂",
+       "color": "red",
+       "points": [
+        [
+         1.74,
+         122.5
+        ],
+        [
+         1.81,
+         133.0
+        ]
+       ],
+       "labelPos": "start"
+      }
+     ],
+     "points": [
+      {
+       "id": "A",
+       "label": "A",
+       "x": 1.75,
+       "y": 125,
+       "drop": "both"
+      },
+      {
+       "id": "B",
+       "label": "B",
+       "x": 1.77,
+       "y": 127,
+       "drop": "both"
+      }
+     ]
+    },
+    "caption": "Problem 4.6 (redrawn): A = (1.75, 125) on LRAS₁; B = (1.77, 127); LRAS₂ at 1.80"
+   }
+  },
+  "ch9-4.8": {
+   "title": "CN as a bellwether",
+   "body": "Canadian National (the rail company) is often called an economic 'bellwether'."
+  }
+ },
+ "questions": [
+  {
+   "id": "t9-r1.1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Why AD slopes down",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Review Q 1.1"
+   },
+   "prompt": "Which three effects explain why the aggregate demand curve slopes downward?",
+   "explanation": "A higher price level (1) lowers the real value of household wealth → C falls; (2) raises money demand and interest rates → I falls; (3) makes Canadian goods dearer relative to foreign goods → NX falls. Sticky wages and menu costs explain the slope of **SRAS**, not AD.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wealth, interest-rate and international-trade effects"
+    },
+    {
+     "id": "b",
+     "text": "Multiplier, crowding-out and wealth effects"
+    },
+    {
+     "id": "c",
+     "text": "Substitution, income and relative-price effects"
+    },
+    {
+     "id": "d",
+     "text": "Menu costs, sticky wages and long-term contracts"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r1.2",
+   "type": "multi",
+   "unit": 9,
+   "topic": "AD shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Review Q 1.2"
+   },
+   "prompt": "Holding the price level constant, which of the following shift the AD curve to the **right**? Select all that apply.",
+   "explanation": "Right: more G; lower interest rates (more C and I); faster growth abroad (more exports); more optimistic firms (more I). Left: higher taxes (less C) and a stronger dollar (less NX). A fall in the price level is a **movement along** AD, not a shift.",
+   "options": [
+    {
+     "id": "a",
+     "text": "An increase in government purchases"
+    },
+    {
+     "id": "b",
+     "text": "A decrease in interest rates"
+    },
+    {
+     "id": "c",
+     "text": "Faster income growth in other countries"
+    },
+    {
+     "id": "d",
+     "text": "Firms become more optimistic about future profits"
+    },
+    {
+     "id": "e",
+     "text": "An increase in personal income taxes"
+    },
+    {
+     "id": "f",
+     "text": "An appreciation of the Canadian dollar"
+    },
+    {
+     "id": "g",
+     "text": "A fall in the price level"
+    }
+   ],
+   "answer": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r1.3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD vs AS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Review Q 1.3"
+   },
+   "prompt": "What relationships do the aggregate demand and short-run aggregate supply curves show?",
+   "explanation": "Both curves are drawn with the **price level** on the vertical axis and **real GDP** on the horizontal axis: AD shows planned expenditure (quantity demanded) at each price level; SRAS shows what firms supply in the short run at each price level.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD: P vs real GDP demanded; SRAS: P vs real GDP supplied in the short run"
+    },
+    {
+     "id": "b",
+     "text": "AD: real GDP vs the interest rate; SRAS: real GDP vs the wage"
+    },
+    {
+     "id": "c",
+     "text": "AD: spending vs income at a fixed P; SRAS: potential GDP vs P"
+    },
+    {
+     "id": "d",
+     "text": "AD: the money supply vs P; SRAS: employment vs output"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-1.4a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifts",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.4"
+   },
+   "prompt": "a. An increase in the price level",
+   "explanation": "A change in the price level moves the economy **along** AD (up and to the left), reducing the quantity of real GDP demanded.",
+   "group": "ch9-1.4",
+   "scenario": "ch9-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.4b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifts",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.4"
+   },
+   "prompt": "b. Higher provincial income taxes",
+   "explanation": "Higher income taxes reduce disposable income → consumption falls at every price level → **AD shifts left**.",
+   "group": "ch9-1.4",
+   "scenario": "ch9-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.4c",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifts",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.4"
+   },
+   "prompt": "c. Higher interest rates",
+   "explanation": "Higher interest rates reduce investment and interest-sensitive consumption → **AD shifts left**.",
+   "group": "ch9-1.4",
+   "scenario": "ch9-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.4d",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifts",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.4"
+   },
+   "prompt": "d. Higher government spending",
+   "explanation": "Higher government purchases raise spending at every price level → **AD shifts right**.",
+   "group": "ch9-1.4",
+   "scenario": "ch9-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.4e",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifts",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.4"
+   },
+   "prompt": "e. Faster income growth in other countries (particularly the United States)",
+   "explanation": "Foreigners buy more Canadian exports → NX rises → **AD shifts right**.",
+   "group": "ch9-1.4",
+   "scenario": "ch9-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.4f",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD shifts",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.4"
+   },
+   "prompt": "f. A higher exchange rate between the Canadian dollar and foreign currencies",
+   "explanation": "A stronger dollar makes exports dearer and imports cheaper → NX falls → **AD shifts left**.",
+   "group": "ch9-1.4",
+   "scenario": "ch9-1.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.5",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Don't let this happen to you",
+   "tags": [
+    "ch9",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 1.5"
+   },
+   "prompt": "A student shows an increase in SRAS (SRAS₁ → SRAS₂) and argues that the lower price level raises consumption, investment and net exports, so AD also shifts right (AD₁ → AD₂). What is wrong with this analysis?",
+   "explanation": "The effect of the price level on C, I and NX is **already built into the slope of AD**. The SRAS shift moves the economy **down along** the unchanged AD curve: real GDP rises and the price level definitely falls — no ambiguity.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A lower P is a movement along AD, not a shift; only SRAS shifts"
+    },
+    {
+     "id": "b",
+     "text": "Nothing — AD always shifts whenever SRAS shifts"
+    },
+    {
+     "id": "c",
+     "text": "SRAS cannot shift right; only LRAS can shift right"
+    },
+    {
+     "id": "d",
+     "text": "A lower P shifts AD to the left, not to the right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-1.6",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Offsetting AD changes",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 1.6"
+   },
+   "prompt": "Investment falls while government spending rises. How do you determine what happens to the AD curve?",
+   "explanation": "AD shifts by the **net** change in spending at each price level. Example: in a recession firms cut investment as expected sales fall, while the government raises spending on infrastructure to support the economy — the net effect depends on which change is larger.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Compare them: AD shifts by the net change in spending"
+    },
+    {
+     "id": "b",
+     "text": "AD always shifts left, since investment is more volatile"
+    },
+    {
+     "id": "c",
+     "text": "AD always shifts right, since G has a multiplier"
+    },
+    {
+     "id": "d",
+     "text": "AD can't shift, since the two changes always cancel"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-1.7a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Shift vs movement",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.7"
+   },
+   "prompt": "a. Firms become more optimistic about future sales and increase spending on machinery and equipment.",
+   "explanation": "Higher investment for a reason **other than the price level** → **AD shifts right**.",
+   "group": "ch9-1.7",
+   "scenario": "ch9-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.7b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Shift vs movement",
+   "tags": [
+    "ch9",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 1.7"
+   },
+   "prompt": "b. The Canadian economy experiences 6 percent inflation.",
+   "explanation": "Inflation is a rise in the **price level**, which moves the economy **up along** a given AD curve (the quantity of real GDP demanded falls). It is not a shift.",
+   "group": "ch9-1.7",
+   "scenario": "ch9-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along AD (no shift)"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-1.8a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leading indicators",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.8"
+   },
+   "prompt": "a. You notice a lot of long skirts and skinny neckties. What do these indicators suggest about the economy?",
+   "explanation": "By the Hemline Index longer skirts go with a worsening economy, and by the tie indicator skinny ties go with downturns: both point to **weakening demand**.",
+   "group": "ch9-1.8",
+   "scenario": "ch9-1.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "It is weakening — a downturn may be under way"
+    },
+    {
+     "id": "b",
+     "text": "It is booming — AD is rising quickly"
+    },
+    {
+     "id": "c",
+     "text": "Potential GDP is rising"
+    },
+    {
+     "id": "d",
+     "text": "Inflation is about to rise sharply"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-1.8b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Leading indicators",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.8"
+   },
+   "prompt": "b. Which of these could serve as a **leading** indicator of the Canadian economy?",
+   "explanation": "A leading indicator moves **before** the economy does: confidence surveys (the Conference Board of Canada's index) or the Ivey Purchasing Managers' Index signal future spending. Last year's unemployment rate is a lagging measure.",
+   "group": "ch9-1.8",
+   "scenario": "ch9-1.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Consumer-confidence or purchasing-managers' surveys"
+    },
+    {
+     "id": "b",
+     "text": "Last year's average unemployment rate"
+    },
+    {
+     "id": "c",
+     "text": "The average age of the Canadian population"
+    },
+    {
+     "id": "d",
+     "text": "The number of banks operating in the country"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-1.9",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Uneven shocks",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.9"
+   },
+   "prompt": "In early 2016 a series of shocks originating in China hit the global economy. Why might some Canadian sectors be harmed more than others?",
+   "explanation": "A fall in Chinese demand lowers Canadian **exports** and world **commodity prices**, so resource industries and exporters to China lose most; domestically oriented services are affected only indirectly.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sectors selling to China or tied to commodity prices are more exposed"
+    },
+    {
+     "id": "b",
+     "text": "All sectors are always hit equally by foreign shocks"
+    },
+    {
+     "id": "c",
+     "text": "Only sectors that import goods from China are affected"
+    },
+    {
+     "id": "d",
+     "text": "The shocks shift LRAS in some sectors but not others"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-1.10a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Shift vs movement",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.10"
+   },
+   "prompt": "a. What would cause a movement from point A to point B on AD₁?",
+   "explanation": "A → B is a movement **along** AD₁: only a change in the **price level** (here a fall) does that.",
+   "group": "ch9-1.10",
+   "scenario": "ch9-1.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "A fall in the price level"
+    },
+    {
+     "id": "b",
+     "text": "An increase in government purchases"
+    },
+    {
+     "id": "c",
+     "text": "A cut in interest rates by the Bank of Canada"
+    },
+    {
+     "id": "d",
+     "text": "A depreciation of the Canadian dollar"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-1.10b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Shift vs movement",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.10"
+   },
+   "prompt": "b. What would cause a movement from point A to point C?",
+   "explanation": "C is on a **different** AD curve at the same price level: AD shifted right because of a non-price-level change such as higher G, lower taxes, lower interest rates, more optimism or higher exports.",
+   "group": "ch9-1.10",
+   "scenario": "ch9-1.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "A non-price change that raises spending, e.g. higher G"
+    },
+    {
+     "id": "b",
+     "text": "A fall in the price level along AD₁"
+    },
+    {
+     "id": "c",
+     "text": "A rise in the price level along AD₁"
+    },
+    {
+     "id": "d",
+     "text": "An increase in potential GDP (LRAS)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r2.1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Review Q 2.1"
+   },
+   "prompt": "Why is the long-run aggregate supply curve vertical?",
+   "explanation": "Once all prices and wages have adjusted, output is determined by the economy's **resources and technology**. A higher price level doesn't change those, so LRAS is vertical at potential GDP.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Potential GDP depends on labour, capital and technology, not P"
+    },
+    {
+     "id": "b",
+     "text": "Prices never change in the long run, so output can't either"
+    },
+    {
+     "id": "c",
+     "text": "The AD curve becomes vertical in the long run"
+    },
+    {
+     "id": "d",
+     "text": "Wages stay sticky in the long run, so output is fixed"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r2.2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Review Q 2.2"
+   },
+   "prompt": "Which change shifts LRAS to the **left**?",
+   "explanation": "LRAS shifts with **labour, capital and technology**: increases shift it right, decreases (destroyed capital, a smaller labour force) shift it left. Expected and actual price levels affect SRAS, not LRAS; G affects AD.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A natural disaster destroys part of the capital stock"
+    },
+    {
+     "id": "b",
+     "text": "An increase in the expected future price level"
+    },
+    {
+     "id": "c",
+     "text": "A rise in the price level"
+    },
+    {
+     "id": "d",
+     "text": "An increase in government purchases"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r2.3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS slope",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Review Q 2.3"
+   },
+   "prompt": "Why does the short-run aggregate supply curve slope upward?",
+   "explanation": "The textbook's three explanations: (1) **contracts** make some wages and prices sticky; (2) firms are **slow to adjust wages**; (3) **menu costs** make some prices sticky.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contracts, slow wage adjustment and menu costs make prices sticky"
+    },
+    {
+     "id": "b",
+     "text": "Higher prices raise the economy's potential GDP"
+    },
+    {
+     "id": "c",
+     "text": "The wealth effect raises spending when prices rise"
+    },
+    {
+     "id": "d",
+     "text": "The government sets most prices by regulation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r2.4",
+   "type": "multi",
+   "unit": 9,
+   "topic": "SRAS shifters",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Review Q 2.4"
+   },
+   "prompt": "Which of the following shift the SRAS curve to the **left**? Select all that apply.",
+   "explanation": "Left: a higher expected price level, an unexpected rise in a key input price (a supply shock) and catch-up to underestimated past inflation. Right: more labour, more capital, technological change. A change in the price level itself is a **movement along** SRAS.",
+   "options": [
+    {
+     "id": "a",
+     "text": "An increase in the expected future price level"
+    },
+    {
+     "id": "b",
+     "text": "An unexpected increase in the price of an important raw material"
+    },
+    {
+     "id": "c",
+     "text": "Workers and firms adjusting to an underestimate of past inflation"
+    },
+    {
+     "id": "d",
+     "text": "An increase in the labour force"
+    },
+    {
+     "id": "e",
+     "text": "Technological change"
+    },
+    {
+     "id": "f",
+     "text": "An increase in the price level"
+    }
+   ],
+   "answer": [
+    "a",
+    "b",
+    "c"
+   ],
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-2.5a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.5"
+   },
+   "prompt": "a. A higher price level",
+   "explanation": "Potential GDP does not depend on the price level, so **LRAS does not shift**.",
+   "group": "ch9-2.5",
+   "scenario": "ch9-2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "LRAS shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "LRAS shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "LRAS does not shift"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-2.5b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.5"
+   },
+   "prompt": "b. An increase in the quantity of capital goods",
+   "explanation": "More capital raises potential GDP → **LRAS shifts right**.",
+   "group": "ch9-2.5",
+   "scenario": "ch9-2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "LRAS shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "LRAS shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "LRAS does not shift"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-2.5c",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.5"
+   },
+   "prompt": "c. Technological improvement",
+   "explanation": "Better technology raises the output from given labour and capital → **LRAS shifts right**.",
+   "group": "ch9-2.5",
+   "scenario": "ch9-2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "LRAS shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "LRAS shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "LRAS does not shift"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-2.6",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Determinants of potential GDP",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 2.6"
+   },
+   "prompt": "An *Economist* article listed the determinants of potential GDP as 'the labour force and capital stock, as well as inflation expectations'. Do you agree?",
+   "explanation": "Potential GDP (LRAS) depends on **labour, capital and technology**. Inflation expectations shift **SRAS** (through wage and price setting) but not the economy's long-run capacity.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Partly: inflation expectations shift SRAS, not potential GDP"
+    },
+    {
+     "id": "b",
+     "text": "Yes: all three determine potential GDP"
+    },
+    {
+     "id": "c",
+     "text": "No: potential GDP depends only on inflation expectations"
+    },
+    {
+     "id": "d",
+     "text": "No: potential GDP depends on the price level"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-2.7a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.7"
+   },
+   "prompt": "a. An increase in the price level",
+   "explanation": "A change in the price level is a **movement up along** SRAS.",
+   "group": "ch9-2.7",
+   "scenario": "ch9-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along SRAS (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along SRAS (no shift)"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-2.7b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 2.7"
+   },
+   "prompt": "b. An increase in what the price level is expected to be in the future",
+   "explanation": "Workers and suppliers push for higher wages and input prices → costs rise → **SRAS shifts left** (up).",
+   "group": "ch9-2.7",
+   "scenario": "ch9-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along SRAS (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along SRAS (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-2.7c",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.7"
+   },
+   "prompt": "c. An unexpected increase in the price of an important raw material",
+   "explanation": "A supply shock raises costs → **SRAS shifts left**.",
+   "group": "ch9-2.7",
+   "scenario": "ch9-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along SRAS (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along SRAS (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-2.7d",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.7"
+   },
+   "prompt": "d. An increase in the labour force participation rate",
+   "explanation": "More workers → more output at every price level → **SRAS shifts right** (LRAS too).",
+   "group": "ch9-2.7",
+   "scenario": "ch9-2.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts to the right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts to the left"
+    },
+    {
+     "id": "c",
+     "text": "A movement up along SRAS (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "A movement down along SRAS (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-2.8",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-term contracts",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.8"
+   },
+   "prompt": "If the price level turns out higher or lower than expected, one side of a long-term wage or price contract loses. Why do workers and firms still sign such contracts?",
+   "explanation": "Renegotiating wages and prices constantly would be expensive (time, strikes, administrative costs). The savings and certainty from longer contracts usually outweigh the risk of a price-level surprise.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Frequent renegotiation is costly; long contracts save time and add certainty"
+    },
+    {
+     "id": "b",
+     "text": "The law requires contracts to last at least three years"
+    },
+    {
+     "id": "c",
+     "text": "Inflation is always predicted perfectly, so there is no risk"
+    },
+    {
+     "id": "d",
+     "text": "Contracts guarantee that real wages never change"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-2.9",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Menu costs",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 2.9"
+   },
+   "prompt": "What are menu costs, and if they were eliminated would the SRAS curve be vertical?",
+   "explanation": "Menu costs are only **one** of three sources of stickiness. Without them, long-term contracts and firms' slowness to adjust wages would still keep some prices sticky, so SRAS would still slope upward.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Costs of changing prices; no — contracts and slow wage-setting remain"
+    },
+    {
+     "id": "b",
+     "text": "Costs of printing menus; yes — SRAS would become vertical"
+    },
+    {
+     "id": "c",
+     "text": "The cost of inputs; yes — firms would stop producing"
+    },
+    {
+     "id": "d",
+     "text": "Taxes on restaurants; no — SRAS would become horizontal"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-2.10a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Shift vs movement",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.10"
+   },
+   "prompt": "a. What would cause a movement from point A to point B on SRAS₁?",
+   "explanation": "A → B is a movement **along** SRAS₁ (up and to the right): only a change in the **price level** does that.",
+   "group": "ch9-2.10",
+   "scenario": "ch9-2.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "A rise in the price level"
+    },
+    {
+     "id": "b",
+     "text": "An increase in the labour force"
+    },
+    {
+     "id": "c",
+     "text": "A fall in the expected price level"
+    },
+    {
+     "id": "d",
+     "text": "Technological progress"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-2.10b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Shift vs movement",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 2.10"
+   },
+   "prompt": "b. What would cause a movement from point A to point C?",
+   "explanation": "C is on SRAS₂, to the right of SRAS₁ at the same price level: **SRAS shifted right**, caused by more labour or capital, technological change, a lower expected price level or an unexpected fall in an important input price.",
+   "group": "ch9-2.10",
+   "scenario": "ch9-2.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Something that shifts SRAS right, e.g. more labour"
+    },
+    {
+     "id": "b",
+     "text": "A rise in the price level along SRAS₁"
+    },
+    {
+     "id": "c",
+     "text": "A fall in the price level along SRAS₁"
+    },
+    {
+     "id": "d",
+     "text": "An increase in government purchases (AD)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r3.1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run equilibrium",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Review Q 3.1"
+   },
+   "prompt": "When the economy is in long-run macroeconomic equilibrium, what is the relationship among AD, SRAS and LRAS?",
+   "explanation": "Long-run equilibrium: the AD–SRAS intersection lies **on the vertical LRAS** — real GDP equals potential.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD and SRAS intersect at a point on LRAS"
+    },
+    {
+     "id": "b",
+     "text": "AD and LRAS intersect to the left of SRAS"
+    },
+    {
+     "id": "c",
+     "text": "SRAS lies to the right of both AD and LRAS"
+    },
+    {
+     "id": "d",
+     "text": "All three curves are parallel"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r3.2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Short vs long run",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Review Q 3.2"
+   },
+   "prompt": "Why are the long-run effects of an increase in aggregate demand on price and output different from the short-run effects?",
+   "explanation": "Sticky wages let output rise above potential temporarily. As contracts are renegotiated, wages and input prices rise → **SRAS shifts left** until the economy is back on LRAS: the long-run effect of more AD is **only a higher price level**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wages adjust, SRAS shifts back, so only P stays higher"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts back to the left by itself"
+    },
+    {
+     "id": "c",
+     "text": "LRAS shifts right to meet the new AD curve"
+    },
+    {
+     "id": "d",
+     "text": "There is no difference between the two"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r3.3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Recession without policy",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Review Q 3.3"
+   },
+   "prompt": "The economy enters a recession and policymakers take no action. Which is the likely result?",
+   "explanation": "The AD–AS model has an **automatic adjustment mechanism**: falling wages and prices shift SRAS right until real GDP is back at potential and unemployment back at its natural rate. Output and unemployment move together, so options that split them can't be right.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Short run: u up, GDP below potential; long run: both back to normal"
+    },
+    {
+     "id": "b",
+     "text": "u stays higher and GDP stays below potential in the long run"
+    },
+    {
+     "id": "c",
+     "text": "u stays higher in the long run while GDP returns to potential"
+    },
+    {
+     "id": "d",
+     "text": "u returns to normal while GDP stays below potential"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.4a1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD increase",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(a)"
+   },
+   "prompt": "In the new short-run equilibrium, is the unemployment rate higher or lower than before?",
+   "explanation": "Higher NX shifts **AD right**: real GDP rises above potential and **unemployment falls below the natural rate**. Then, as wages rise, SRAS shifts left back to LRAS.",
+   "group": "ch9-3.4a",
+   "scenario": "ch9-3.4a",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower — AD rises and GDP goes above potential"
+    },
+    {
+     "id": "b",
+     "text": "Higher — the price level rises"
+    },
+    {
+     "id": "c",
+     "text": "Unchanged — only the price level changes"
+    },
+    {
+     "id": "d",
+     "text": "Higher — LRAS shifts left"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.4a2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run outcome",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(a)"
+   },
+   "prompt": "Once the economy is back in long-run equilibrium, how does **real GDP** compare with its value before the export boom?",
+   "explanation": "Back on the unchanged LRAS: real GDP is **the same** (potential GDP).",
+   "group": "ch9-3.4a",
+   "scenario": "ch9-3.4a",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-3.4a3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run outcome",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(a)"
+   },
+   "prompt": "…and the **price level**?",
+   "explanation": "AD is permanently higher and SRAS shifted left: the price level is **higher**.",
+   "group": "ch9-3.4a",
+   "scenario": "ch9-3.4a",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-3.4a4",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run outcome",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(a)"
+   },
+   "prompt": "…and the **unemployment rate**?",
+   "explanation": "Real GDP is back at potential, so unemployment is back at the natural rate — **the same**.",
+   "group": "ch9-3.4a",
+   "scenario": "ch9-3.4a",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-3.4b1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Supply shock",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(b)"
+   },
+   "prompt": "In the new short-run equilibrium, is unemployment higher or lower than before?",
+   "explanation": "SRAS shifts left: real GDP falls (so **unemployment rises**) while the price level rises. Over time, with output below potential, wages and input prices fall and SRAS shifts back to the right.",
+   "group": "ch9-3.4b",
+   "scenario": "ch9-3.4b",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher — SRAS shifts left and GDP falls"
+    },
+    {
+     "id": "b",
+     "text": "Lower — the price level rises"
+    },
+    {
+     "id": "c",
+     "text": "Unchanged — only prices change"
+    },
+    {
+     "id": "d",
+     "text": "Lower — AD shifts right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.4b2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run outcome",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(b)"
+   },
+   "prompt": "After the economy has adjusted back to long-run equilibrium, how does **real GDP** compare with before the shock?",
+   "explanation": "SRAS returns to its original position on the unchanged LRAS → real GDP is **the same**.",
+   "group": "ch9-3.4b",
+   "scenario": "ch9-3.4b",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-3.4b3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run outcome",
+   "tags": [
+    "ch9",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(b)"
+   },
+   "prompt": "…and the **price level**?",
+   "explanation": "With AD unchanged and SRAS back where it started, the price level returns to its original value — **the same**. (The adjustment can be slow — slide 30.)",
+   "group": "ch9-3.4b",
+   "scenario": "ch9-3.4b",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-3.4b4",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run outcome",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.4(b)"
+   },
+   "prompt": "…and the **unemployment rate**?",
+   "explanation": "Back at potential GDP, unemployment is back at the natural rate — **the same**.",
+   "group": "ch9-3.4b",
+   "scenario": "ch9-3.4b",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-3.5a",
+   "type": "multi",
+   "unit": 9,
+   "topic": "Recession causes",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.5"
+   },
+   "prompt": "Select every change that would **lower real GDP** in the short run.",
+   "explanation": "Higher interest rates, higher taxes and a stronger dollar **decrease AD**; an oil-price shock **decreases SRAS**. Both lower real GDP. More G and more optimism raise AD.",
+   "group": "ch9-3.5",
+   "scenario": "ch9-3.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher interest rates"
+    },
+    {
+     "id": "b",
+     "text": "Higher personal income taxes"
+    },
+    {
+     "id": "c",
+     "text": "An unexpected rise in oil prices"
+    },
+    {
+     "id": "d",
+     "text": "An appreciation of the Canadian dollar"
+    },
+    {
+     "id": "e",
+     "text": "An increase in government purchases"
+    },
+    {
+     "id": "f",
+     "text": "Firms become more optimistic"
+    }
+   ],
+   "answer": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.5b",
+   "type": "multi",
+   "unit": 9,
+   "topic": "Inflation causes",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.5"
+   },
+   "prompt": "Select every change that would **raise the price level** in the short run.",
+   "explanation": "More G and a weaker dollar **increase AD** (P up, Y up); an oil shock and higher price expectations **decrease SRAS** (P up, Y down). Higher interest rates (AD left) and technological progress (SRAS right) lower the price level.",
+   "group": "ch9-3.5",
+   "scenario": "ch9-3.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "An increase in government purchases"
+    },
+    {
+     "id": "b",
+     "text": "A depreciation of the Canadian dollar"
+    },
+    {
+     "id": "c",
+     "text": "An unexpected rise in oil prices"
+    },
+    {
+     "id": "d",
+     "text": "A higher expected future price level"
+    },
+    {
+     "id": "e",
+     "text": "Higher interest rates"
+    },
+    {
+     "id": "f",
+     "text": "Technological progress"
+    }
+   ],
+   "answer": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.6",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Foreign growth",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.6"
+   },
+   "prompt": "Why would strong employment and rising wages in the United States be good news for the Canadian economy?",
+   "explanation": "The US is Canada's largest export market: higher US income → more **Canadian exports** → NX up → **AD shifts right**, raising Canadian real GDP and employment.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher US income raises demand for Canadian exports: AD right"
+    },
+    {
+     "id": "b",
+     "text": "It lowers Canadian interest rates directly: AD right"
+    },
+    {
+     "id": "c",
+     "text": "It shifts Canada's LRAS to the left as workers move south"
+    },
+    {
+     "id": "d",
+     "text": "It lowers Canada's price level directly: SRAS right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.7a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Long-run equilibrium",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.7"
+   },
+   "prompt": "a. Which of the points can represent a long-run equilibrium?",
+   "explanation": "A long-run equilibrium must lie **on LRAS**. A and D are on LRAS; B is left of it (below potential) and C is right of it (above potential).",
+   "group": "ch9-3.7",
+   "scenario": "ch9-3.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "A and D"
+    },
+    {
+     "id": "b",
+     "text": "B and C"
+    },
+    {
+     "id": "c",
+     "text": "Only A"
+    },
+    {
+     "id": "d",
+     "text": "Only C"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.7b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Adjustment",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.7"
+   },
+   "prompt": "b. The economy starts at A and AD increases from AD₁ to AD₂. Which points are the short-run and the eventual long-run equilibria?",
+   "explanation": "AD₂ meets the unchanged SRAS₁ at **C** (above potential). Rising wages and input costs shift SRAS **left** to SRAS₂, and the economy ends at **D**: back at potential GDP with a higher price level.",
+   "group": "ch9-3.7",
+   "scenario": "ch9-3.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Short run C; long run D"
+    },
+    {
+     "id": "b",
+     "text": "Short run B; long run D"
+    },
+    {
+     "id": "c",
+     "text": "Short run D; long run C"
+    },
+    {
+     "id": "d",
+     "text": "Short run C; long run A"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.8",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Quirky indicators",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.8"
+   },
+   "prompt": "Why can goods such as lipstick, neckties and hemlines work as economic indicators?",
+   "explanation": "The textbook explains the Lipstick Index as **substitution toward a relatively cheap luxury** when incomes fall. Other similar indicators: restaurant reservations, sales of big-ticket durables, housing starts, trucking volumes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their sales track incomes and confidence (cheap luxuries in bad times)"
+    },
+    {
+     "id": "b",
+     "text": "The government sets their prices each year"
+    },
+    {
+     "id": "c",
+     "text": "They are included in the calculation of potential GDP"
+    },
+    {
+     "id": "d",
+     "text": "Their prices never change over the business cycle"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.9a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Above potential",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.9"
+   },
+   "prompt": "a. In 2000 actual real GDP was greater than potential GDP. How is this possible?",
+   "explanation": "Potential GDP is the output produced at **normal capacity** with unemployment at the natural rate. Temporarily, firms can produce more (overtime, extra shifts) and unemployment can dip below the natural rate.",
+   "group": "ch9-3.9",
+   "scenario": "ch9-3.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Firms can produce above normal capacity for a while"
+    },
+    {
+     "id": "b",
+     "text": "It is impossible; the data must be wrong"
+    },
+    {
+     "id": "c",
+     "text": "Because the price level fell in 2000"
+    },
+    {
+     "id": "d",
+     "text": "Because LRAS shifted left in 2000"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.9b",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Output gap",
+   "tags": [
+    "ch9",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.9"
+   },
+   "prompt": "By what percentage did actual real GDP exceed potential GDP in 2000? (two decimals)",
+   "explanation": "(1,319,435 − 1,304,921) ÷ 1,304,921 × 100 = 14,514 ÷ 1,304,921 × 100 = **1.11%**.",
+   "group": "ch9-3.9",
+   "scenario": "ch9-3.9",
+   "answer": {
+    "value": 1.11,
+    "tolerance": 0.01,
+    "display": "1.11%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t9-3.9c",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Growth vs unemployment",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.9"
+   },
+   "prompt": "c. Real GDP was higher in 2001 than in 2000, yet unemployment rose. Why?",
+   "explanation": "Real GDP growth = 22,277 ÷ 1,319,435 = **1.69%**; potential growth = 36,791 ÷ 1,304,921 = **2.82%**. Output grew slower than capacity, the positive output gap closed, and unemployment rose from 6.8% to 7.2%.",
+   "group": "ch9-3.9",
+   "scenario": "ch9-3.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Real GDP grew more slowly than potential GDP"
+    },
+    {
+     "id": "b",
+     "text": "The price level fell between 2000 and 2001"
+    },
+    {
+     "id": "c",
+     "text": "Potential GDP fell between 2000 and 2001"
+    },
+    {
+     "id": "d",
+     "text": "Real GDP actually fell between 2000 and 2001"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.9d",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Inflation",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.9"
+   },
+   "prompt": "d. Was inflation in 2001 likely higher or lower than in 2000, and does that depend on the cause of the slowdown?",
+   "explanation": "Slower **AD growth** relative to potential lowers inflation. A **supply shock** (SRAS shifting left) slows growth **and** raises inflation. The answer depends on which caused the slowdown.",
+   "group": "ch9-3.9",
+   "scenario": "ch9-3.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lower if AD growth slowed, but a supply shock could raise it"
+    },
+    {
+     "id": "b",
+     "text": "Always higher, whatever caused the slowdown"
+    },
+    {
+     "id": "c",
+     "text": "Always lower, whatever caused the slowdown"
+    },
+    {
+     "id": "d",
+     "text": "Unchanged, because real GDP still rose"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-3.10a",
+   "type": "graph",
+   "unit": 9,
+   "topic": "Draw the shock",
+   "tags": [
+    "ch9",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 3.10"
+   },
+   "prompt": "a. Starting from long-run equilibrium E₁, draw the AD curve after the fall in G and NX (AD₂) and mark the short-run equilibrium E₂.",
+   "explanation": "Lower G and lower NX shift **AD left**; Greece moves down SRAS to E₂ — real GDP below potential and a lower price level.",
+   "group": "ch9-3.10",
+   "scenario": "ch9-3.10",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        50,
+        4
+       ],
+       [
+        50,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "left"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "-",
+        "y": "-"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "t9-3.10b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Adjustment",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 3.10"
+   },
+   "prompt": "b. Without further policy, how does Greece return to long-run equilibrium?",
+   "explanation": "Below potential, wages and input prices fall → **SRAS shifts right** → back on LRAS at potential GDP with a **lower price level** than before.",
+   "group": "ch9-3.10",
+   "scenario": "ch9-3.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Wages fall, SRAS shifts right, Y returns to potential at a lower P"
+    },
+    {
+     "id": "b",
+     "text": "Wages rise, SRAS shifts left, Y returns to potential at a higher P"
+    },
+    {
+     "id": "c",
+     "text": "LRAS shifts left to meet the new short-run equilibrium"
+    },
+    {
+     "id": "d",
+     "text": "AD shifts back to the right by itself, restoring the old P"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r4.1",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Review Q 4.1"
+   },
+   "prompt": "What are the key differences between the basic and the dynamic AD–AS models?",
+   "explanation": "The textbook's three facts: (1) **LRAS shifts right** continually; (2) **AD shifts right** most years; (3) **SRAS shifts right** except when workers and firms expect high inflation. The basic model holds LRAS fixed and starts from a stable price level.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ongoing shifts: LRAS right, AD usually right, SRAS usually right"
+    },
+    {
+     "id": "b",
+     "text": "It assumes prices never change, so only output moves"
+    },
+    {
+     "id": "c",
+     "text": "It drops the SRAS curve and uses only AD and LRAS"
+    },
+    {
+     "id": "d",
+     "text": "It assumes AD never shifts, so only supply moves"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-r4.2",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Review Q 4.2"
+   },
+   "prompt": "In the dynamic model, what happens if AD increases more quickly than potential GDP? More slowly?",
+   "explanation": "Inflation in the dynamic model = **AD growing faster than LRAS** (spending outpacing capacity). AD growing more slowly than potential leaves output below potential: higher unemployment and lower inflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faster → higher inflation; slower → GDP below potential"
+    },
+    {
+     "id": "b",
+     "text": "Faster → deflation; slower → higher inflation"
+    },
+    {
+     "id": "c",
+     "text": "Nothing happens either way, because LRAS adjusts"
+    },
+    {
+     "id": "d",
+     "text": "Faster → recession; slower → an inflationary boom"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-4.3",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Growth without inflation",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.3"
+   },
+   "prompt": "For the economy to grow from potential GDP in 2025 to potential GDP in 2026 with **no inflation**, what must happen?",
+   "explanation": "If all three curves shift right by the same distance, the new intersection is on LRAS₂ at the **same price level**: growth with zero inflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD, SRAS and LRAS all shift right by the same amount"
+    },
+    {
+     "id": "b",
+     "text": "Only LRAS shifts right"
+    },
+    {
+     "id": "c",
+     "text": "AD shifts right by more than LRAS"
+    },
+    {
+     "id": "d",
+     "text": "SRAS shifts left while LRAS shifts right"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-4.4",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Harmful deflation",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.4"
+   },
+   "prompt": "Why is deflation caused by a protracted, sharp contraction in spending (as in the 1930s) so harmful?",
+   "explanation": "Demand-driven deflation comes with **falling output and jobs** (AD left). Expected falling prices make people **delay spending**, shifting AD left again — a vicious circle. Debts fixed in dollars also become heavier in real terms.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD keeps falling and people delay purchases, cutting AD further"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts right, so output rises while prices fall"
+    },
+    {
+     "id": "c",
+     "text": "Falling prices always raise potential GDP over time"
+    },
+    {
+     "id": "d",
+     "text": "It isn't harmful — lower prices raise everyone's real income"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-4.5a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Index numbers",
+   "tags": [
+    "ch9",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 4.5"
+   },
+   "prompt": "a. The values are just below 100. What does this indicate?",
+   "explanation": "An index below 100 just means prices were **lower than in the base year**. Inflation depends on the **change** between years, and 95.4 → 97.8 is a rise.",
+   "group": "ch9-4.5",
+   "scenario": "ch9-4.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only that both years precede the base year; prices still rose"
+    },
+    {
+     "id": "b",
+     "text": "That there was deflation in both 2000 and 2001"
+    },
+    {
+     "id": "c",
+     "text": "That there was no inflation in either year"
+    },
+    {
+     "id": "d",
+     "text": "That real GDP fell between the two years"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-4.5b",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Inflation",
+   "tags": [
+    "ch9",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 4.5"
+   },
+   "prompt": "b. What was the inflation rate in 2001? (percent, two decimals)",
+   "explanation": "(97.8 − 95.4) ÷ 95.4 × 100 = 2.4 ÷ 95.4 × 100 = **2.52%**.",
+   "group": "ch9-4.5",
+   "scenario": "ch9-4.5",
+   "answer": {
+    "value": 2.52,
+    "tolerance": 0.01,
+    "display": "2.52%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t9-4.6a",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Potential growth",
+   "tags": [
+    "ch9",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.6"
+   },
+   "prompt": "a. What is the growth rate of potential GDP from year 1 to year 2? (percent, two decimals)",
+   "explanation": "(1.80 − 1.75) ÷ 1.75 × 100 = 0.05 ÷ 1.75 × 100 = **2.86%**.",
+   "group": "ch9-4.6",
+   "scenario": "ch9-4.6",
+   "answer": {
+    "value": 2.86,
+    "tolerance": 0.01,
+    "display": "2.86%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t9-4.6b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Unemployment",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.6"
+   },
+   "prompt": "b. Is the unemployment rate in year 2 higher or lower than in year 1?",
+   "explanation": "In year 1 the economy is at potential (A on LRAS₁). In year 2, B (1.77) is **left of LRAS₂ (1.80)**: output is below potential, so cyclical unemployment appears and **unemployment is higher**.",
+   "group": "ch9-4.6",
+   "scenario": "ch9-4.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher — B is left of LRAS₂"
+    },
+    {
+     "id": "b",
+     "text": "Lower — real GDP rose"
+    },
+    {
+     "id": "c",
+     "text": "The same — both points are equilibria"
+    },
+    {
+     "id": "d",
+     "text": "Lower — the price level rose"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-4.6c",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Inflation",
+   "tags": [
+    "ch9",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.6"
+   },
+   "prompt": "c. What is the inflation rate in year 2? (percent, one decimal)",
+   "explanation": "(127 − 125) ÷ 125 × 100 = **1.6%**.",
+   "group": "ch9-4.6",
+   "scenario": "ch9-4.6",
+   "answer": {
+    "value": 1.6,
+    "tolerance": 0.01,
+    "display": "1.6%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t9-4.6d",
+   "type": "numeric",
+   "unit": 9,
+   "topic": "Real GDP growth",
+   "tags": [
+    "ch9",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.6"
+   },
+   "prompt": "d. What is the growth rate of real GDP in year 2? (percent, two decimals)",
+   "explanation": "(1.77 − 1.75) ÷ 1.75 × 100 = 0.02 ÷ 1.75 × 100 = **1.14%** — less than potential growth (2.86%), which is why unemployment rose.",
+   "group": "ch9-4.6",
+   "scenario": "ch9-4.6",
+   "answer": {
+    "value": 1.14,
+    "tolerance": 0.01,
+    "display": "1.14%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t9-4.7",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Labour-market slack",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.7"
+   },
+   "prompt": "Between 2009 and 2015 the demand for new workers grew but starting salaries did not. How is this consistent with a recovering economy?",
+   "explanation": "Growth in hiring = recovery. Because the economy was still **below potential**, the pool of unemployed kept wage pressure low; wages would rise only as the slack disappeared.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hiring shows growth; flat wages show slack remained"
+    },
+    {
+     "id": "b",
+     "text": "It shows the economy was above potential"
+    },
+    {
+     "id": "c",
+     "text": "It shows potential GDP was falling"
+    },
+    {
+     "id": "d",
+     "text": "It shows prices were rising rapidly"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-4.8a",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Bellwether",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 4.8"
+   },
+   "prompt": "a. What is an economic bellwether?",
+   "explanation": "A **bellwether** leads or mirrors the economy: CN hauls goods for most industries, so its freight volumes track overall activity.",
+   "group": "ch9-4.8",
+   "scenario": "ch9-4.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "A firm whose performance signals the economy's direction"
+    },
+    {
+     "id": "b",
+     "text": "A government agency that sets interest rates"
+    },
+    {
+     "id": "c",
+     "text": "A firm that never changes its prices"
+    },
+    {
+     "id": "d",
+     "text": "The largest firm listed on the stock market"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t9-4.8b",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Cyclical sensitivity",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.8"
+   },
+   "prompt": "b(i). Compared with Tim Hortons (coffee and baked goods)…",
+   "explanation": "Inexpensive everyday food purchases change little over the cycle, while shipments of industrial goods and commodities swing widely: **CN fluctuates more**.",
+   "group": "ch9-4.8",
+   "scenario": "ch9-4.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "CN's sales fluctuate more"
+    },
+    {
+     "id": "b",
+     "text": "CN's sales fluctuate less"
+    },
+    {
+     "id": "c",
+     "text": "About the same"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-4.8c",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Cyclical sensitivity",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.8"
+   },
+   "prompt": "b(ii). Compared with Kent Homes (a home builder)…",
+   "explanation": "Residential construction is among the most cyclical activities (new houses are big, postponable, interest-sensitive purchases): the home builder fluctuates more, so **CN fluctuates less**.",
+   "group": "ch9-4.8",
+   "scenario": "ch9-4.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "CN's sales fluctuate more"
+    },
+    {
+     "id": "b",
+     "text": "CN's sales fluctuate less"
+    },
+    {
+     "id": "c",
+     "text": "About the same"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t9-4.8d",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Cyclical sensitivity",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 9 · Problem 4.8"
+   },
+   "prompt": "b(iii). Compared with Harlequin (a publisher of romance novels)…",
+   "explanation": "Cheap paperbacks are a low-cost pleasure people keep buying in recessions (perhaps even more), so **CN fluctuates more**.",
+   "group": "ch9-4.8",
+   "scenario": "ch9-4.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "CN's sales fluctuate more"
+    },
+    {
+     "id": "b",
+     "text": "CN's sales fluctuate less"
+    },
+    {
+     "id": "c",
+     "text": "About the same"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  }
+ ]
+}

@@ -1,0 +1,3073 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-text-ch10",
+ "course": "ECON 1BB3",
+ "title": "Textbook Problems — Ch 10",
+ "description": "Auto-gradable versions of the Chapter 10 (Money, Banks, and the Bank of Canada) review questions and problems from the 5th Canadian edition. No official key: answers were worked out independently.",
+ "defaultSource": {
+  "label": "Textbook Problems",
+  "kind": "textbook"
+ },
+ "defaultUnit": 10,
+ "groups": {
+  "ch10-1.6": {
+   "ref": "Ch 10 · Problem 1.6",
+   "title": "Kublai Khan's paper money"
+  },
+  "ch10-1.7": {
+   "ref": "Ch 10 · Problem 1.7",
+   "title": "Eggs as money in Venezuela"
+  },
+  "ch10-1.8": {
+   "ref": "Ch 10 · Problem 1.8",
+   "title": "Roman coins in Germania"
+  },
+  "ch10-1.9": {
+   "ref": "Ch 10 · Problem 1.9",
+   "title": "Zimbabwe's shortage of change (2023)"
+  },
+  "ch10-2.3": {
+   "ref": "Ch 10 · Problem 2.3",
+   "title": "What counts in M1+?"
+  },
+  "ch10-2.9": {
+   "ref": "Ch 10 · Problem 2.9",
+   "title": "Is bitcoin money?"
+  },
+  "ch10-3.8": {
+   "ref": "Ch 10 · Problem 3.8",
+   "title": "Deposits and lending"
+  },
+  "ch10-3.9": {
+   "ref": "Ch 10 · Problem 3.9",
+   "title": "Bank branch closings"
+  },
+  "ch10-3.15": {
+   "ref": "Ch 10 · Problem 3.15",
+   "title": "A $2,000 deposit at BMO"
+  },
+  "ch10-3.16": {
+   "ref": "Ch 10 · Problem 3.16",
+   "title": "A $100,000 cash deposit at TD"
+  },
+  "ch10-4.10": {
+   "ref": "Ch 10 · Problem 4.10",
+   "title": "An open market sale"
+  },
+  "ch10-4.11": {
+   "ref": "Ch 10 · Problem 4.11",
+   "title": "The 'parallel' financial system"
+  },
+  "ch10-5.4": {
+   "ref": "Ch 10 · Problem 5.4",
+   "title": "Quantity theory arithmetic"
+  },
+  "ch10-5.6": {
+   "ref": "Ch 10 · Problem 5.6",
+   "title": "US money growth and inflation, 2010–2022"
+  },
+  "ch10-5.7": {
+   "ref": "Ch 10 · Problem 5.7",
+   "title": "Gesell's stamped money"
+  },
+  "ch10-5.8": {
+   "ref": "Ch 10 · Problem 5.8",
+   "title": "Zimbabwe's hyperinflation (2023)"
+  },
+  "ch10-5.10": {
+   "ref": "Ch 10 · Problem 5.10",
+   "title": "Velocity in a hyperinflation"
+  }
+ },
+ "scenarios": {
+  "ch10-1.6": {
+   "title": "Kublai Khan's paper money",
+   "body": "Marco Polo reported that in the Yuan dynasty Kublai Khan issued the first fiat currency, made of mulberry-tree bark, and executed anyone who refused to accept it."
+  },
+  "ch10-1.7": {
+   "title": "Eggs as money in Venezuela",
+   "body": "As Venezuela's paper currency lost nearly all its value, people at a Caracas university began paying in eggs: two eggs to park a car, cartons of eggs to pay programmers. Fruits and vegetables 'didn't work well', but 'the egg is perfect'."
+  },
+  "ch10-1.8": {
+   "title": "Roman coins in Germania",
+   "body": "The German tribes east of the Rhine minted no coins but used good-quality Roman silver coins as a medium of exchange."
+  },
+  "ch10-1.9": {
+   "title": "Zimbabwe's shortage of change (2023)",
+   "body": "Short of small change, Zimbabwean businesses printed their own scraps of paper (sometimes handwritten) good for future purchases, or gave change in juice boxes, pens or slices of cheese. Most businesses demanded US dollars, though the Zimbabwe dollar was the official currency."
+  },
+  "ch10-2.3": {
+   "title": "What counts in M1+?",
+   "body": "Briefly explain whether each of the following is counted in M1+."
+  },
+  "ch10-2.9": {
+   "title": "Is bitcoin money?",
+   "body": "A 2023 article noted crypto's 'extreme price swings' and that some investors' enthusiasm 'stems in part from a sense that traditional routes to wealth are blocked off'."
+  },
+  "ch10-3.8": {
+   "title": "Deposits and lending",
+   "body": "After the 2023 failure of Silicon Valley Bank, an article observed that 'banks need deposits to make loans; if deposits fall, lending is almost sure to follow,' and that when a local bank disappears, credit often goes away too."
+  },
+  "ch10-3.9": {
+   "title": "Bank branch closings",
+   "body": "Research found that branch closings led to a persistent decline in local small-business lending, because they 'disrupt lender-specific relationships that are difficult to replace'."
+  },
+  "ch10-3.15": {
+   "title": "A $2,000 deposit at BMO",
+   "body": "You deposit **$2,000 in currency** in your chequing account at BMO. BMO lends out **80%** of any increase in reserves. The borrower writes a cheque for the full loan, which is deposited at **CIBC**."
+  },
+  "ch10-3.16": {
+   "title": "A $100,000 cash deposit at TD",
+   "body": "Deja's dealership receives **$100,000 in cash** for a car and deposits it at **TD**. TD lends out **75%** of any increase in reserves; the borrower's cheque is deposited at **Royal Bank**."
+  },
+  "ch10-4.10": {
+   "title": "An open market sale",
+   "body": "The Bank of Canada sells **$25 million** of Treasury bills to banks. Fill in the missing T-account entries."
+  },
+  "ch10-4.11": {
+   "title": "The 'parallel' financial system",
+   "body": "In June 2008 Timothy Geithner said the non-bank financial system had grown very large and its institutions were 'vulnerable to a classic type of run, but without the protections such as deposit insurance that the banking system has'."
+  },
+  "ch10-5.4": {
+   "title": "Quantity theory arithmetic",
+   "body": "The money supply grows 6% a year and real GDP grows 3% a year."
+  },
+  "ch10-5.6": {
+   "title": "US money growth and inflation, 2010–2022",
+   "body": "From 2010 to 2022 in the United States, M2 grew an average of **7.3%** a year while inflation (GDP deflator) averaged **2.2%**. *Dr. Letendre worked this problem in the Week 11 lecture.*"
+  },
+  "ch10-5.7": {
+   "title": "Gesell's stamped money",
+   "body": "Silvio Gesell experienced a deflation in 1880s Austria that 'made debts more burdensome, worsening the downturn'. He proposed that currency lose 5% of its face value each year unless the holder pasted a 5% stamp on it, to 'increase the movement of money'."
+  },
+  "ch10-5.8": {
+   "title": "Zimbabwe's hyperinflation (2023)",
+   "body": "Zimbabwe's inflation exceeded 200% **per month** in 2023, and most businesses demanded payment in US dollars."
+  },
+  "ch10-5.10": {
+   "title": "Velocity in a hyperinflation",
+   "body": "During hyperinflations money loses value rapidly, so people spend it as soon as they receive it. *Dr. Letendre worked this problem in the Week 11 lecture.*"
+  }
+ },
+ "questions": [
+  {
+   "id": "t10-r1.1",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Barter",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 1.1"
+   },
+   "prompt": "A fan with one star player's trading card wants another star's card, but everyone who has that card doesn't want theirs. What do economists call this problem?",
+   "explanation": "Barter needs **each side to want what the other has** — the double coincidence of wants. Money solves it: sell your card for money, buy the other card with money.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No double coincidence of wants"
+    },
+    {
+     "id": "b",
+     "text": "A problem of asymmetric information"
+    },
+    {
+     "id": "c",
+     "text": "A problem of moral hazard"
+    },
+    {
+     "id": "d",
+     "text": "A liquidity trap in the card market"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r1.2",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Commodity vs fiat",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 1.2"
+   },
+   "prompt": "What is the difference between commodity money and fiat money?",
+   "explanation": "Gold coins are valuable as metal → **commodity money**. Canadian dollars are valuable only because people accept them → **fiat money**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Commodity money has value of its own; fiat money doesn't"
+    },
+    {
+     "id": "b",
+     "text": "Commodity money is paper; fiat money is gold"
+    },
+    {
+     "id": "c",
+     "text": "Fiat money is backed by gold; commodity money isn't"
+    },
+    {
+     "id": "d",
+     "text": "There is no difference between the two"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r1.3",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Functions of money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Review Q 1.3"
+   },
+   "prompt": "Can something be considered money if it does not fulfill all four functions of money (medium of exchange, unit of account, store of value, standard of deferred payment) perfectly?",
+   "explanation": "What makes something money is that it is **generally accepted** in exchange. Money can do some functions poorly — inflation erodes its store of value and its usefulness as a standard of deferred payment — and still be money.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — e.g. in high inflation it's a poor store of value but still used"
+    },
+    {
+     "id": "b",
+     "text": "No — it must perform all four functions perfectly to be money"
+    },
+    {
+     "id": "c",
+     "text": "Only if it is backed by gold or another valuable commodity"
+    },
+    {
+     "id": "d",
+     "text": "Only if it serves as the unit of account in which prices are set"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r1.4",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Why accept fiat money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 1.4"
+   },
+   "prompt": "Why do businesses accept paper currency when the paper itself is worth very little?",
+   "explanation": "The eText: you value something as money only if you **believe others will accept it** from you. That self-fulfilling expectation (backed by legal-tender status) makes paper currency work.",
+   "options": [
+    {
+     "id": "a",
+     "text": "They expect others to accept it from them in turn"
+    },
+    {
+     "id": "b",
+     "text": "They can exchange it for gold at the Bank of Canada"
+    },
+    {
+     "id": "c",
+     "text": "The paper itself is a valuable commodity"
+    },
+    {
+     "id": "d",
+     "text": "Businesses are paid interest on the currency they hold"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.5",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Commodity money?",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 1.5"
+   },
+   "prompt": "A touring singer is paid 3 pigs, 23 turkeys, 44 chickens, 5,000 coconuts and lots of fruit, and has to feed the fruit to the animals. Did these goods fulfill the functions of money?",
+   "explanation": "The goods weren't **durable** (fruit rots, animals must be fed), weren't **standardized** or easily **transported**, and she couldn't easily spend them: they failed as a store of value and a medium of exchange.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — they were perishable and hard to carry, store or spend"
+    },
+    {
+     "id": "b",
+     "text": "Yes — they performed all four functions well"
+    },
+    {
+     "id": "c",
+     "text": "Yes — because they were worth 4,000 francs in France"
+    },
+    {
+     "id": "d",
+     "text": "No — because only gold can ever be money"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.6a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Fiat money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 1.6"
+   },
+   "prompt": "a–b. Why is this bark currency considered fiat money?",
+   "explanation": "Bark has almost no intrinsic value, and the notes weren't redeemable for a commodity — the definition of **fiat money**.",
+   "group": "ch10-1.6",
+   "scenario": "ch10-1.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "It had no value of its own and wasn't convertible into a commodity"
+    },
+    {
+     "id": "b",
+     "text": "It was made from a valuable commodity that people could use"
+    },
+    {
+     "id": "c",
+     "text": "It was backed one-for-one by the emperor's gold reserves"
+    },
+    {
+     "id": "d",
+     "text": "It paid interest to whoever held it at the end of each year"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.6b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Making fiat money circulate",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 1.6"
+   },
+   "prompt": "c. How do modern governments ensure their fiat currencies circulate (without threats of execution)?",
+   "explanation": "People accept money they expect others to accept. **Legal-tender laws**, the need to **pay taxes** in it and a **low, stable inflation rate** sustain that confidence — no threats needed once acceptance is self-fulfilling.",
+   "group": "ch10-1.6",
+   "scenario": "ch10-1.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Legal-tender status, taxes payable in it, and stable value"
+    },
+    {
+     "id": "b",
+     "text": "Promising to convert the currency into gold on demand"
+    },
+    {
+     "id": "c",
+     "text": "Paying interest to everyone who holds currency"
+    },
+    {
+     "id": "d",
+     "text": "Banning every other asset people might use instead"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.7a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Medium of exchange",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 1.7"
+   },
+   "prompt": "a. Were eggs serving as money at this university?",
+   "explanation": "Eggs were **generally accepted** in exchange within that community, so they served as money. Against the five criteria: fairly acceptable, standardized and divisible, but not very durable and fragile.",
+   "group": "ch10-1.7",
+   "scenario": "ch10-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — they were generally accepted in payment there"
+    },
+    {
+     "id": "b",
+     "text": "No — only government currency can serve as money"
+    },
+    {
+     "id": "c",
+     "text": "No — eggs have value as food, so they can't be money"
+    },
+    {
+     "id": "d",
+     "text": "Yes — eggs meet all five criteria perfectly"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.7b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Medium of exchange",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 1.7"
+   },
+   "prompt": "b. What advantage do eggs have over fruits and vegetables as a medium of exchange?",
+   "explanation": "Onions or bananas vary in size and spoil quickly. Eggs are **uniform** and last longer — but they still break and eventually spoil.",
+   "group": "ch10-1.7",
+   "scenario": "ch10-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "More uniform and longer-lasting (though fragile)"
+    },
+    {
+     "id": "b",
+     "text": "More valuable relative to weight than gold"
+    },
+    {
+     "id": "c",
+     "text": "They never spoil or break"
+    },
+    {
+     "id": "d",
+     "text": "They are legal tender in Venezuela"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.7c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Barter",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 1.7"
+   },
+   "prompt": "c. Why use eggs rather than trading goods and services directly?",
+   "explanation": "Without a generally accepted medium, the professor would have to find a parking attendant who wants economics lectures — the **double coincidence of wants**.",
+   "group": "ch10-1.7",
+   "scenario": "ch10-1.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "To avoid needing a double coincidence of wants"
+    },
+    {
+     "id": "b",
+     "text": "Because barter is illegal in Venezuela"
+    },
+    {
+     "id": "c",
+     "text": "Because eggs earn interest"
+    },
+    {
+     "id": "d",
+     "text": "Because eggs are fiat money"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.8a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Medium of exchange",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 1.8"
+   },
+   "prompt": "a–b. What is a medium of exchange, and what does it mean that Roman coins 'could easily have provided' one?",
+   "explanation": "A **medium of exchange** is what sellers accept for goods and services. Plentiful, standardized silver coins were easy to use that way.",
+   "group": "ch10-1.8",
+   "scenario": "ch10-1.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Something generally accepted in payment; the coins could be used so"
+    },
+    {
+     "id": "b",
+     "text": "A unit used only to measure value, never to pay for goods"
+    },
+    {
+     "id": "c",
+     "text": "An asset that pays interest to whoever holds it"
+    },
+    {
+     "id": "d",
+     "text": "A loan made between two tribes and repaid in goods"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.8b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Acceptance",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 1.8"
+   },
+   "prompt": "c. Why would a tribe member accept a Roman coin when the tribes weren't governed by Roman law?",
+   "explanation": "The coins were **commodity money** (silver) and widely accepted — no legal-tender law was needed, only the expectation that others would take them.",
+   "group": "ch10-1.8",
+   "scenario": "ch10-1.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "The silver was valuable and others would accept the coins too"
+    },
+    {
+     "id": "b",
+     "text": "Roman law forced every tribe member to accept the coins"
+    },
+    {
+     "id": "c",
+     "text": "The coins paid interest to whoever held them for a year"
+    },
+    {
+     "id": "d",
+     "text": "Barter was banned among the tribes, so coins were required"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.9a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "What is money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 1.9"
+   },
+   "prompt": "a. Are the scraps of paper, juice boxes, pens and cheese serving as money?",
+   "explanation": "A store's paper scrip is accepted mainly at **that store**; goods given as change are an awkward stand-in. Neither is **generally** accepted, so they are at best very limited money.",
+   "group": "ch10-1.9",
+   "scenario": "ch10-1.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only in a limited way — they aren't generally accepted"
+    },
+    {
+     "id": "b",
+     "text": "Yes — they are accepted everywhere in Zimbabwe"
+    },
+    {
+     "id": "c",
+     "text": "No — only government currency can be money"
+    },
+    {
+     "id": "d",
+     "text": "Yes — they are a form of fiat money"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.9b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "What is money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 1.9"
+   },
+   "prompt": "b. Do Zimbabweans consider the US dollar money? The Zimbabwe dollar?",
+   "explanation": "Money is what people **accept**. The US dollar is widely accepted in Zimbabwe; the official currency is losing that acceptance despite its legal status.",
+   "group": "ch10-1.9",
+   "scenario": "ch10-1.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "US dollar yes; the Zimbabwe dollar is losing acceptance"
+    },
+    {
+     "id": "b",
+     "text": "Neither one is money"
+    },
+    {
+     "id": "c",
+     "text": "Only the Zimbabwe dollar, since it is legal tender"
+    },
+    {
+     "id": "d",
+     "text": "Both are money to the same degree"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.10",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Cash-acceptance laws",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 1.10"
+   },
+   "prompt": "Suppose a law required all firms to accept paper currency. Who would gain and who would lose?",
+   "explanation": "Cash-dependent consumers (often lower-income or unbanked) gain access to stores; firms that chose to go cashless bear extra costs of handling and securing cash.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cash users gain; cashless businesses lose"
+    },
+    {
+     "id": "b",
+     "text": "Everyone gains from the law"
+    },
+    {
+     "id": "c",
+     "text": "Banks gain and all consumers lose"
+    },
+    {
+     "id": "d",
+     "text": "No one is affected by the law"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-1.11",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Ditching cash",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 1.11"
+   },
+   "prompt": "What does it mean for a business to 'ditch cash', and what makes it possible?",
+   "explanation": "Going cashless relies on card networks and mobile-payment technology. It saves the costs of counting, storing and moving cash, but excludes customers who use cash and adds processing fees.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Taking only electronic payments, made possible by cards and apps"
+    },
+    {
+     "id": "b",
+     "text": "Refusing to accept any form of payment from customers"
+    },
+    {
+     "id": "c",
+     "text": "Accepting payment only in gold coins rather than banknotes"
+    },
+    {
+     "id": "d",
+     "text": "Paying employees in goods instead of wages, to save cash"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r2.1",
+   "type": "mc",
+   "unit": 10,
+   "topic": "M1+ vs M1++",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 2.1"
+   },
+   "prompt": "What is the main difference between M1+ and M1++?",
+   "explanation": "M1+ = currency + chequable deposits. **M1++ = M1+ + non-chequable deposits** at banks, TMLs and CUCPs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "M1++ adds non-chequable deposits"
+    },
+    {
+     "id": "b",
+     "text": "M1++ leaves out currency"
+    },
+    {
+     "id": "c",
+     "text": "M1++ adds credit-card balances"
+    },
+    {
+     "id": "d",
+     "text": "M1+ is broader than M1++"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r2.2",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Money, income, wealth",
+   "tags": [
+    "ch10",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 2.2"
+   },
+   "prompt": "Distinguish money, income and wealth. Which does the central bank control?",
+   "explanation": "Money is one part of wealth; income is a flow. Of the three, only the **money supply** is something the central bank influences.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Money: an asset; income: a flow; wealth: a stock — it controls money"
+    },
+    {
+     "id": "b",
+     "text": "All three are the same thing, and it controls all of them"
+    },
+    {
+     "id": "c",
+     "text": "Money: a flow; income: an asset; wealth: a stock — it controls income"
+    },
+    {
+     "id": "d",
+     "text": "Money: a stock; income: a flow; wealth: a flow — it controls wealth"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.3a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "M1+",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.3"
+   },
+   "prompt": "a. The coins in your pocket",
+   "explanation": "Coins are part of **currency outside banks** → in M1+.",
+   "group": "ch10-2.3",
+   "scenario": "ch10-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Counted in M1+"
+    },
+    {
+     "id": "b",
+     "text": "Not counted in M1+"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t10-2.3b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "M1+",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.3"
+   },
+   "prompt": "b. The funds in your chequing account",
+   "explanation": "**Chequable deposits** are in M1+.",
+   "group": "ch10-2.3",
+   "scenario": "ch10-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Counted in M1+"
+    },
+    {
+     "id": "b",
+     "text": "Not counted in M1+"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t10-2.3c",
+   "type": "mc",
+   "unit": 10,
+   "topic": "M1+",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.3"
+   },
+   "prompt": "c. The funds in your savings account",
+   "explanation": "A non-chequable savings deposit is in **M1++**, not M1+.",
+   "group": "ch10-2.3",
+   "scenario": "ch10-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Counted in M1+"
+    },
+    {
+     "id": "b",
+     "text": "Not counted in M1+"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t10-2.3d",
+   "type": "mc",
+   "unit": 10,
+   "topic": "M1+",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.3"
+   },
+   "prompt": "d. Bitcoin in your mobile wallet",
+   "explanation": "Bitcoin isn't currency or a bank deposit and isn't widely used as a medium of exchange — **not** in any official money measure.",
+   "group": "ch10-2.3",
+   "scenario": "ch10-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Counted in M1+"
+    },
+    {
+     "id": "b",
+     "text": "Not counted in M1+"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t10-2.3e",
+   "type": "mc",
+   "unit": 10,
+   "topic": "M1+",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.3"
+   },
+   "prompt": "e. Your BMO Platinum MasterCard",
+   "explanation": "A credit card is a way to **borrow**, not money; the money is the deposit you later use to pay the bill.",
+   "group": "ch10-2.3",
+   "scenario": "ch10-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Counted in M1+"
+    },
+    {
+     "id": "b",
+     "text": "Not counted in M1+"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t10-2.4",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Payment apps",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 2.4"
+   },
+   "prompt": "A payment app linked to your chequing account lets you send funds to other users. Is the app itself money?",
+   "explanation": "The app is a **payment method** for transferring deposits. Balances parked in such apps act much like deposits; whether to count them in M1 is a measurement question (and data can be hard to collect). *eText problem refers to the US measures.*",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — like a debit card it moves existing deposits"
+    },
+    {
+     "id": "b",
+     "text": "Yes — the app itself is currency"
+    },
+    {
+     "id": "c",
+     "text": "Yes — it is fiat money issued by the central bank"
+    },
+    {
+     "id": "d",
+     "text": "No — because it cannot be used in any store"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.5",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Money vs wealth",
+   "tags": [
+    "ch10",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.5"
+   },
+   "prompt": "'More than half of the currency the government prints is held abroad, so Canada is less than half as wealthy as statistics say.' Do you agree?",
+   "explanation": "The statement confuses **money with wealth**. Canadian wealth is mostly real and financial assets; the currency stock is a small fraction of it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — currency is a tiny part of total wealth"
+    },
+    {
+     "id": "b",
+     "text": "Yes — a country's wealth equals its currency"
+    },
+    {
+     "id": "c",
+     "text": "Yes — currency held abroad is subtracted from wealth"
+    },
+    {
+     "id": "d",
+     "text": "No — currency is not part of wealth at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.6",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Income vs wealth",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.6"
+   },
+   "prompt": "'Income is only one way of measuring wealth.' Is income a way of measuring wealth?",
+   "explanation": "Income (a flow) and wealth (a stock) are related — high earners tend to accumulate wealth — but income doesn't **measure** wealth.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — income is a flow, wealth is a stock"
+    },
+    {
+     "id": "b",
+     "text": "Yes — income and wealth are the same"
+    },
+    {
+     "id": "c",
+     "text": "Yes — wealth is ten times annual income"
+    },
+    {
+     "id": "d",
+     "text": "No — wealth is money only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.7",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Withdrawals and M1+",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.7"
+   },
+   "prompt": "You withdraw $100 in currency from your chequing account. What is the effect on M1+ (ignoring any action by the bank)?",
+   "explanation": "Both currency and chequable deposits are in M1+, so the withdrawal just changes its **composition**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No change"
+    },
+    {
+     "id": "b",
+     "text": "M1+ rises by $100"
+    },
+    {
+     "id": "c",
+     "text": "M1+ falls by $100"
+    },
+    {
+     "id": "d",
+     "text": "M1+ falls by $1,000"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.8",
+   "type": "mc",
+   "unit": 10,
+   "topic": "MMMF to chequing",
+   "tags": [
+    "ch10",
+    "trap"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 10 · Problem 2.8"
+   },
+   "prompt": "You move $1,000 from a money market mutual fund into your bank chequing account. How do M1+ and M1++ change?",
+   "explanation": "Money-market mutual funds aren't in M1+ **or** M1++ (they enter at M2+). The new chequable deposit is in both, so **both rise by $1,000**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Both rise by $1,000"
+    },
+    {
+     "id": "b",
+     "text": "M1+ rises by $1,000; M1++ is unchanged"
+    },
+    {
+     "id": "c",
+     "text": "Neither changes"
+    },
+    {
+     "id": "d",
+     "text": "Both fall by $1,000"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.9a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Cryptocurrency",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 2.9"
+   },
+   "prompt": "a. Is bitcoin's limited use as a medium of exchange related to its price swings?",
+   "explanation": "Volatility and limited use reinforce each other: few people price goods in bitcoin, and its swings make it risky to accept.",
+   "group": "ch10-2.9",
+   "scenario": "ch10-2.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — its value is mostly speculative, so it swings widely"
+    },
+    {
+     "id": "b",
+     "text": "No — the two are completely unrelated"
+    },
+    {
+     "id": "c",
+     "text": "Yes — because the Bank of Canada sets its price"
+    },
+    {
+     "id": "d",
+     "text": "No — because bitcoin is already part of M1+"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.9b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Routes to wealth",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 2.9"
+   },
+   "prompt": "b–c. What is a 'traditional route to wealth', and is crypto a risky substitute?",
+   "explanation": "Traditional routes: saving and investing over time in stocks, bonds, housing or human capital. Crypto's extreme volatility makes it a risky route.",
+   "group": "ch10-2.9",
+   "scenario": "ch10-2.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Steady saving and investing; yes — crypto is very volatile"
+    },
+    {
+     "id": "b",
+     "text": "Buying lottery tickets; no — crypto is safe"
+    },
+    {
+     "id": "c",
+     "text": "Holding currency; no — crypto carries no risk"
+    },
+    {
+     "id": "d",
+     "text": "Borrowing on credit cards; no — crypto is guaranteed"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-2.10",
+   "type": "mc",
+   "unit": 10,
+   "topic": "A five-cent penny",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 2.10"
+   },
+   "prompt": "Several billion pennies were in circulation before the penny was scrapped. If instead each penny had been made worth five cents, what would have happened to M1+?",
+   "explanation": "Each penny gains 4¢; several billion pennies × $0.04 is on the order of **$100–$300 million**, negligible compared with M1+ (over a trillion dollars).",
+   "options": [
+    {
+     "id": "a",
+     "text": "It would rise slightly — a tiny change"
+    },
+    {
+     "id": "b",
+     "text": "It would rise fivefold"
+    },
+    {
+     "id": "c",
+     "text": "It would fall slightly"
+    },
+    {
+     "id": "d",
+     "text": "It would roughly double"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r3.1",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Bank balance sheet",
+   "tags": [
+    "ch10",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 3.1"
+   },
+   "prompt": "What are the largest asset and the largest liability of a typical bank?",
+   "explanation": "Loans are what the bank **owns** (claims on borrowers); deposits are what it **owes**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Asset: loans; liability: deposits"
+    },
+    {
+     "id": "b",
+     "text": "Asset: deposits; liability: loans"
+    },
+    {
+     "id": "c",
+     "text": "Asset: reserves; liability: securities"
+    },
+    {
+     "id": "d",
+     "text": "Asset: currency; liability: equity"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r3.2",
+   "type": "mc",
+   "unit": 10,
+   "topic": "T-accounts",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 3.2"
+   },
+   "prompt": "You withdraw $100 in cash from your chequing account. What is the effect on your bank's T-account?",
+   "explanation": "The cash leaves the vault (**reserves fall**) and the bank owes you $100 less (**deposits fall**).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reserves −$100 | Deposits −$100"
+    },
+    {
+     "id": "b",
+     "text": "Loans −$100 | Deposits −$100"
+    },
+    {
+     "id": "c",
+     "text": "Reserves +$100 | Deposits −$100"
+    },
+    {
+     "id": "d",
+     "text": "Deposits −$100 only"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r3.3",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Why banks",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Review Q 3.3"
+   },
+   "prompt": "How do banks help funds flow from savers to borrowers?",
+   "explanation": "Making a loan involves **transactions costs** (finding, evaluating, writing contracts) and **asymmetric information** (borrowers know more about their risk). Banks reduce both.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Economies of scale and relationship banking cut both problems"
+    },
+    {
+     "id": "b",
+     "text": "They print money for borrowers who need it"
+    },
+    {
+     "id": "c",
+     "text": "They guarantee borrowers' businesses will succeed"
+    },
+    {
+     "id": "d",
+     "text": "They set the overnight rate for borrowers"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r3.4",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Fractional reserves",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 3.4"
+   },
+   "prompt": "What is a fractional reserve banking system, and what does it mean that banks 'create money'?",
+   "explanation": "Because loans become **new deposits** elsewhere in the system, an initial deposit supports a multiple of itself in total deposits.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Banks keep a fraction as reserves; loans become new deposits"
+    },
+    {
+     "id": "b",
+     "text": "Banks hold 100% reserves and print currency"
+    },
+    {
+     "id": "c",
+     "text": "The central bank lends a fraction of its own reserves"
+    },
+    {
+     "id": "d",
+     "text": "Banks create money by issuing new shares"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r3.5",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Money multiplier",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Review Q 3.5"
+   },
+   "prompt": "What is the formula for the money multiplier, and why has the Bank of Canada become less concerned with controlling the money supply?",
+   "explanation": "Multiplier = **M ÷ B**. Today the Bank manages **interest rates** (the overnight rate) rather than monetary quantities.",
+   "options": [
+    {
+     "id": "a",
+     "text": "M ÷ B; the Bank targets the overnight rate instead"
+    },
+    {
+     "id": "b",
+     "text": "B ÷ M; inflation no longer exists"
+    },
+    {
+     "id": "c",
+     "text": "1 ÷ the interest rate; banks hold no reserves"
+    },
+    {
+     "id": "d",
+     "text": "Reserves × deposits; the government controls money"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r3.6",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Scarce vs abundant reserves",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Review Q 3.6"
+   },
+   "prompt": "What is the difference between a scarce-reserves and an abundant (ample)-reserves regime, and what role does the Deposit Rate play?",
+   "explanation": "In an **ample** regime reserve supply is on the flat part of demand, so the Bank steers the overnight rate with its **administered Deposit Rate** (the floor). In a **scarce** regime it must manage the quantity of reserves.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Scarce: reserve changes move the rate; ample: it sits at the floor"
+    },
+    {
+     "id": "b",
+     "text": "Scarce: the Deposit Rate is the ceiling; ample: there's no floor"
+    },
+    {
+     "id": "c",
+     "text": "There is no real difference — the rate behaves the same way"
+    },
+    {
+     "id": "d",
+     "text": "Ample: the overnight rate always equals the Bank Rate ceiling"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.7",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Why banks matter",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.7"
+   },
+   "prompt": "A bank CEO said that 'banks that know their communities' are the backbone of the economy. What is special about banks compared with, say, restaurants?",
+   "explanation": "Banks' local knowledge reduces **asymmetric information**, unlocking credit for borrowers with no access to stock or bond markets — a role restaurants don't play.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Their local knowledge unlocks credit for small borrowers"
+    },
+    {
+     "id": "b",
+     "text": "Nothing — banks are like any other business"
+    },
+    {
+     "id": "c",
+     "text": "Banks set interest rates for the whole economy"
+    },
+    {
+     "id": "d",
+     "text": "Banks produce most of the economy's GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.8a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Deposits fund loans",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.8"
+   },
+   "prompt": "a. Why do banks need deposits to make loans?",
+   "explanation": "Deposits (liabilities) fund the bank's assets (loans and securities). Fewer deposits → fewer funds to lend.",
+   "group": "ch10-3.8",
+   "scenario": "ch10-3.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deposits are the main source of the funds banks lend"
+    },
+    {
+     "id": "b",
+     "text": "The law requires banks to hold 100% reserves"
+    },
+    {
+     "id": "c",
+     "text": "Loans appear as liabilities on a bank's balance sheet"
+    },
+    {
+     "id": "d",
+     "text": "They don't — banks print the money they lend"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.8b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Small business credit",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.8"
+   },
+   "prompt": "b–c. Why do small businesses rely more on banks — especially local ones — than large corporations do?",
+   "explanation": "Large firms can tap financial markets; small firms face severe **asymmetric information**, which local relationship lenders reduce.",
+   "group": "ch10-3.8",
+   "scenario": "ch10-3.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Small firms can't easily issue stocks or bonds; local banks know them"
+    },
+    {
+     "id": "b",
+     "text": "Small firms are legally barred from issuing bonds in Canada"
+    },
+    {
+     "id": "c",
+     "text": "Large firms are not allowed to borrow from banks at all"
+    },
+    {
+     "id": "d",
+     "text": "Local banks are required to charge small firms zero interest"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.9a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Relationship banking",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.9"
+   },
+   "prompt": "a. What are 'lender-specific relationships'?",
+   "explanation": "Through repeated dealings a bank learns about a firm's reliability and prospects — **relationship banking**.",
+   "group": "ch10-3.9",
+   "scenario": "ch10-3.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Private information a lender builds up about a borrower"
+    },
+    {
+     "id": "b",
+     "text": "Family ties between local bankers and their borrowers"
+    },
+    {
+     "id": "c",
+     "text": "Government guarantees attached to small-business loans"
+    },
+    {
+     "id": "d",
+     "text": "Legal caps on the interest rates local banks may charge"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.9b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Relationship banking",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.9"
+   },
+   "prompt": "b. Why can't a small business simply borrow from another bank after its branch closes?",
+   "explanation": "The information is **lender-specific**: it doesn't transfer, so the firm faces asymmetric information all over again.",
+   "group": "ch10-3.9",
+   "scenario": "ch10-3.9",
+   "options": [
+    {
+     "id": "a",
+     "text": "A new lender lacks that information, so credit costs more or is refused"
+    },
+    {
+     "id": "b",
+     "text": "Other banks are forbidden by law to lend to its customers"
+    },
+    {
+     "id": "c",
+     "text": "It can — branch closings have no measurable effect on credit"
+    },
+    {
+     "id": "d",
+     "text": "Its deposits disappear with the branch, so it has no collateral"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.10",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Why use banks",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.10"
+   },
+   "prompt": "Why don't more people lend their savings to friends (e.g. at 0.5%) instead of keeping them in low-interest bank accounts?",
+   "explanation": "A bank deposit is **safe, liquid and diversified**. A private loan concentrates default risk on one borrower and is hard to get back early.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Banks are safer, more liquid and diversified than one private loan"
+    },
+    {
+     "id": "b",
+     "text": "Lending money to friends at interest is illegal in Canada"
+    },
+    {
+     "id": "c",
+     "text": "Bank accounts pay higher rates than credit cards charge"
+    },
+    {
+     "id": "d",
+     "text": "There is no difference in risk between the two choices"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.11",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Credit-card rates",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.11"
+   },
+   "prompt": "Why do banks charge much higher interest on credit-card balances than on car loans or mortgages?",
+   "explanation": "A mortgage or car loan has **collateral**; a card balance does not. Higher expected losses mean higher rates.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Card debt is unsecured and risky; users value the convenience"
+    },
+    {
+     "id": "b",
+     "text": "The Bank of Canada sets credit-card rates"
+    },
+    {
+     "id": "c",
+     "text": "Card balances are part of M1+, so they pay more"
+    },
+    {
+     "id": "d",
+     "text": "Credit cards carry no default risk at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.12",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Interest-rate caps",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.12"
+   },
+   "prompt": "A proposal would cap credit-card interest rates at 15%. Why did critics say 'good luck getting a card unless your credit score is stellar'?",
+   "explanation": "A binding price ceiling on credit: at 15% the expected losses on risky borrowers exceed the return, so **credit is rationed** to the safest borrowers.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lenders would refuse cards to riskier borrowers"
+    },
+    {
+     "id": "b",
+     "text": "Card companies would simply raise the legal cap"
+    },
+    {
+     "id": "c",
+     "text": "Everyone would be offered more credit at 15%"
+    },
+    {
+     "id": "d",
+     "text": "Everyone's credit score would rise automatically"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.13",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Lending and the money supply",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.13"
+   },
+   "prompt": "A small bank lent out 42% of its deposits; a large bank lent 69%. Does the fraction banks lend out affect the money supply?",
+   "explanation": "Lending creates new deposits. A lower reserve ratio raises the simple deposit multiplier (1 ÷ rd) and the **money supply**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — lending more of each deposit raises the money supply"
+    },
+    {
+     "id": "b",
+     "text": "No — only the central bank affects the money supply"
+    },
+    {
+     "id": "c",
+     "text": "Yes — lending more shrinks the money supply"
+    },
+    {
+     "id": "d",
+     "text": "No — loans have nothing to do with deposits"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.14",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Assets vs liabilities",
+   "tags": [
+    "ch10",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.14"
+   },
+   "prompt": "'A bank will always consider a chequing account deposit to be an asset and a car loan to be a liability.' Do you agree?",
+   "explanation": "For **you**, your deposit is an asset and your car loan a liability. For the **bank**, the positions are reversed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — for a bank, the deposit is a liability and the loan an asset"
+    },
+    {
+     "id": "b",
+     "text": "Yes — that is exactly how a bank records the two items"
+    },
+    {
+     "id": "c",
+     "text": "No — a bank records both the deposit and the loan as assets"
+    },
+    {
+     "id": "d",
+     "text": "No — a bank records both the deposit and the loan as liabilities"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.15a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "T-accounts",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.15"
+   },
+   "prompt": "a–b. After the deposit and after BMO grants the loan (credited to the borrower's chequing account), BMO's T-account shows…",
+   "explanation": "The deposit adds $2,000 to reserves and deposits. The loan (80% × 2,000 = **$1,600**) is an asset, and it is first credited to the borrower's chequing account — a new $1,600 deposit.",
+   "group": "ch10-3.15",
+   "scenario": "ch10-3.15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reserves +2,000, Loans +1,600 | Deposits +3,600"
+    },
+    {
+     "id": "b",
+     "text": "Reserves +400, Loans +1,600 | Deposits +2,000"
+    },
+    {
+     "id": "c",
+     "text": "Reserves +2,000, Loans +2,000 | Deposits +4,000"
+    },
+    {
+     "id": "d",
+     "text": "Reserves +2,000 | Deposits +2,000, Loans +1,600"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-3.15b",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "T-accounts",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.15"
+   },
+   "prompt": "c. After the cheque clears, what is the change in BMO's **reserves**?",
+   "explanation": "BMO pays CIBC $1,600 of reserves: 2,000 − 1,600 = **+$400**. Its T-account: Reserves +400, Loans +1,600 | Deposits +2,000.",
+   "group": "ch10-3.15",
+   "scenario": "ch10-3.15",
+   "answer": {
+    "value": 400,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$400"
+   }
+  },
+  {
+   "id": "t10-3.15c",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "T-accounts",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.15"
+   },
+   "prompt": "c. …and the change in CIBC's reserves (and deposits)?",
+   "explanation": "CIBC receives the $1,600 cheque: **Reserves +$1,600 | Deposits +$1,600**.",
+   "group": "ch10-3.15",
+   "scenario": "ch10-3.15",
+   "answer": {
+    "value": 1600,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$1,600"
+   }
+  },
+  {
+   "id": "t10-3.15d",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money supply",
+   "tags": [
+    "ch10",
+    "calculation",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.15"
+   },
+   "prompt": "d. Considering only parts (a)–(c), what is the change in the money supply?",
+   "explanation": "Currency outside banks −2,000; your deposit +2,000; CIBC deposit +1,600 → net **+$1,600** (the loan's new deposit).",
+   "group": "ch10-3.15",
+   "scenario": "ch10-3.15",
+   "answer": {
+    "value": 1600,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$1,600"
+   }
+  },
+  {
+   "id": "t10-3.16a",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money creation",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 3.16"
+   },
+   "prompt": "b. How much does TD lend?",
+   "explanation": "0.75 × 100,000 = **$75,000**.",
+   "group": "ch10-3.16",
+   "scenario": "ch10-3.16",
+   "answer": {
+    "value": 75000,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$75,000"
+   }
+  },
+  {
+   "id": "t10-3.16b",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money creation",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.16"
+   },
+   "prompt": "c. After the cheque clears, what is the change in TD's reserves?",
+   "explanation": "TD's reserves rose $100,000 from the deposit and fall $75,000 when the cheque clears: **+$25,000**. (TD: Reserves +25,000, Loans +75,000 | Deposits +100,000; Royal: Reserves +75,000 | Deposits +75,000.)",
+   "group": "ch10-3.16",
+   "scenario": "ch10-3.16",
+   "answer": {
+    "value": 25000,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$25,000"
+   }
+  },
+  {
+   "id": "t10-3.16c",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Money supply",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 3.16"
+   },
+   "prompt": "d. Considering only these steps, what is the change in the money supply?",
+   "explanation": "Currency −100,000, Deja's deposit +100,000, Royal Bank deposit +75,000 → **+$75,000**.",
+   "group": "ch10-3.16",
+   "scenario": "ch10-3.16",
+   "answer": {
+    "value": 75000,
+    "tolerance": 0.5,
+    "prefix": "$",
+    "display": "$75,000"
+   }
+  },
+  {
+   "id": "t10-r4.1",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Founding the Bank of Canada",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 4.1"
+   },
+   "prompt": "Why did the government set up the Bank of Canada in 1934?",
+   "explanation": "After the 1933 Royal Commission on Banking and Currency, Parliament passed the **Bank of Canada Act (1934)**; its main responsibility is monetary policy 'in the best interests of the economic life of the nation'.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Depression was blamed on the financial system; to run monetary policy"
+    },
+    {
+     "id": "b",
+     "text": "To collect income taxes on behalf of the federal government"
+    },
+    {
+     "id": "c",
+     "text": "To replace the chartered banks as the country's main lenders"
+    },
+    {
+     "id": "d",
+     "text": "To fix the Canadian dollar's value to gold permanently"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r4.2",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Monetary policy",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 4.2"
+   },
+   "prompt": "What is monetary policy?",
+   "explanation": "Monetary policy = the Bank's management of **interest rates** (and with them money and credit). Changes in taxes and spending are **fiscal** policy (Ch 12).",
+   "options": [
+    {
+     "id": "a",
+     "text": "The Bank of Canada's management of interest rates for macro goals"
+    },
+    {
+     "id": "b",
+     "text": "Parliament's changes in federal taxes and federal spending"
+    },
+    {
+     "id": "c",
+     "text": "The government's regulation of the fees banks charge"
+    },
+    {
+     "id": "d",
+     "text": "Printing currency to pay off the government's debts"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r4.3",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Policy tools",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Review Q 4.3"
+   },
+   "prompt": "What are the Bank of Canada's main tools for managing interest rates today, and which is most important?",
+   "explanation": "The eText: the Bank mainly uses (1) the **operating band** (IORB) and (2) overnight repo/reverse-repo operations; the **IORB is its most important tool**. Dr. Letendre's slides describe the same band with OMOs in T-bills.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The operating band (above all the IORB) plus overnight repos"
+    },
+    {
+     "id": "b",
+     "text": "Reserve requirements, which it changes monthly"
+    },
+    {
+     "id": "c",
+     "text": "Direct control of chartered banks' lending rates"
+    },
+    {
+     "id": "d",
+     "text": "Buying and selling gold"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r4.4",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Moral hazard",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Review Q 4.4"
+   },
+   "prompt": "What is moral hazard, and what problem does it pose for bank regulators?",
+   "explanation": "Deposit insurance and lender-of-last-resort support reduce depositors' incentive to watch banks — banks may take **excessive risks**, so regulators impose capital rules and supervision.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Taking more risk because someone else bears the losses"
+    },
+    {
+     "id": "b",
+     "text": "Lending to borrowers with bad credit by mistake"
+    },
+    {
+     "id": "c",
+     "text": "A run on a single bank by its own depositors"
+    },
+    {
+     "id": "d",
+     "text": "The risk that inflation will rise unexpectedly"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r4.5",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Shadow banking",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Review Q 4.5"
+   },
+   "prompt": "What is the 'shadow banking system', and why were its firms more vulnerable to runs?",
+   "explanation": "Shadow banks perform bank-like maturity transformation **without deposit insurance or regular access to the lender of last resort**, so lenders flee at the first sign of trouble.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Non-bank lenders funded short-term, with no deposit insurance"
+    },
+    {
+     "id": "b",
+     "text": "Banks that operate only at night, outside normal hours"
+    },
+    {
+     "id": "c",
+     "text": "Credit unions and caisses populaires in each province"
+    },
+    {
+     "id": "d",
+     "text": "The Bank of Canada's branches in foreign countries"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.6",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Fast bank runs",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 4.6"
+   },
+   "prompt": "After Silicon Valley Bank failed in 2023, the US Fed chair said bank runs 'could now be nearly instantaneous'. Why can runs happen faster today?",
+   "explanation": "Withdrawals no longer require lining up at a branch: a run can be **coordinated online** in hours. (Parts b–c of the eText problem concern US regulators' response and are not reproduced here.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "Online banking and social media let withdrawals happen in hours"
+    },
+    {
+     "id": "b",
+     "text": "Banks now hold 100% reserves, so deposits leave faster"
+    },
+    {
+     "id": "c",
+     "text": "Deposit insurance now encourages depositors to run sooner"
+    },
+    {
+     "id": "d",
+     "text": "Currency is no longer used, so runs are all electronic"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.7",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Central-bank advance",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 4.7"
+   },
+   "prompt": "The Bank of Canada makes a $10 million advance to First National Bank by crediting FNB's account at the Bank. FNB's T-account shows…",
+   "explanation": "FNB's deposit at the Bank of Canada counts as **reserves** (asset); it now owes the Bank $10 million (liability).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reserves +$10M | Advances from the Bank +$10M"
+    },
+    {
+     "id": "b",
+     "text": "Loans +$10M | Deposits +$10M"
+    },
+    {
+     "id": "c",
+     "text": "Reserves −$10M | Advances from the Bank −$10M"
+    },
+    {
+     "id": "d",
+     "text": "Securities +$10M | Reserves +$10M"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.8",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Interest rates vs money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 4.8"
+   },
+   "prompt": "Why does the Bank of Canada now focus on interest rates rather than monetary quantities?",
+   "explanation": "From the 1980s, financial innovation made money demand and velocity unpredictable. Steering the **overnight rate** gives the Bank more reliable control of AD.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The money–spending link became unstable; rates act on spending"
+    },
+    {
+     "id": "b",
+     "text": "The money supply can no longer be measured with any accuracy"
+    },
+    {
+     "id": "c",
+     "text": "Parliament now sets interest rates, so money is irrelevant"
+    },
+    {
+     "id": "d",
+     "text": "Banks stopped creating deposits, so money stopped changing"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.9",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Interest rates vs money",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 10 · Problem 4.9"
+   },
+   "prompt": "'Tracking the money supply is deeply unfashionable.' Which reason best explains central banks' focus on interest rates?",
+   "explanation": "With unstable money demand, a money target transmits money-demand shocks into **interest-rate volatility**; an interest-rate target absorbs them. (The money–inflation link still holds in the long run.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "A money target lets money-demand shocks move interest rates"
+    },
+    {
+     "id": "b",
+     "text": "Interest rates have no effect on spending"
+    },
+    {
+     "id": "c",
+     "text": "Money has no effect on prices even in the long run"
+    },
+    {
+     "id": "d",
+     "text": "Banks no longer create any money"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.10a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "OMO T-accounts",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 4.10"
+   },
+   "prompt": "a. The Bank of Canada's T-account: Liabilities show Reserves −$25 million. What is the missing **asset** entry?",
+   "explanation": "The Bank gave up T-bills (asset ↓) and took payment out of banks' deposits with it (reserves, its liability ↓).",
+   "group": "ch10-4.10",
+   "scenario": "ch10-4.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Treasury bills −$25 million"
+    },
+    {
+     "id": "b",
+     "text": "Treasury bills +$25 million"
+    },
+    {
+     "id": "c",
+     "text": "Loans +$25 million"
+    },
+    {
+     "id": "d",
+     "text": "Currency +$25 million"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.10b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "OMO T-accounts",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 4.10"
+   },
+   "prompt": "b. The banking system's T-account shows Treasury bills +$25 million. What is the other asset entry?",
+   "explanation": "Banks pay for the T-bills with their reserves: one asset (**T-bills ↑**) replaces another (**reserves ↓**). An open market **sale** drains reserves and puts upward pressure on the overnight rate.",
+   "group": "ch10-4.10",
+   "scenario": "ch10-4.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Reserves −$25 million"
+    },
+    {
+     "id": "b",
+     "text": "Reserves +$25 million"
+    },
+    {
+     "id": "c",
+     "text": "Deposits −$25 million"
+    },
+    {
+     "id": "d",
+     "text": "Loans +$25 million"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.11a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Shadow banking",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 4.11"
+   },
+   "prompt": "a. What is the 'non-bank financial system'?",
+   "explanation": "The **shadow banking system**: intermediaries outside regular bank regulation.",
+   "group": "ch10-4.11",
+   "scenario": "ch10-4.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Investment banks, money market funds, hedge funds and the like"
+    },
+    {
+     "id": "b",
+     "text": "Credit unions and caisses populaires in each province"
+    },
+    {
+     "id": "c",
+     "text": "The Bank of Canada and other central banks"
+    },
+    {
+     "id": "d",
+     "text": "Insurance that protects ordinary bank deposits"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.11b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Runs and insurance",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 4.11"
+   },
+   "prompt": "b–c. What is a 'classic run', and why does deposit insurance protect banks against it?",
+   "explanation": "A run is self-fulfilling: if others withdraw, the institution may fail, so everyone withdraws. **Insurance removes the incentive** to be first in line.",
+   "group": "ch10-4.11",
+   "scenario": "ch10-4.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "A rush to withdraw; insurance removes the reason to rush"
+    },
+    {
+     "id": "b",
+     "text": "A rise in rates; insurance caps them"
+    },
+    {
+     "id": "c",
+     "text": "A stock-market crash; insurance buys stocks"
+    },
+    {
+     "id": "d",
+     "text": "A rush to deposit; insurance makes runs more likely"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.12",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Shadow-bank runs",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 4.12"
+   },
+   "prompt": "Why might investors in a money market mutual fund be more likely to 'rush to the exits' on bad news than bank depositors?",
+   "explanation": "Insured bank depositors are protected; fund investors are not — the first to redeem get full value.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fund investments aren't covered by deposit insurance"
+    },
+    {
+     "id": "b",
+     "text": "Money market funds pay no interest"
+    },
+    {
+     "id": "c",
+     "text": "Bank deposits can't be withdrawn quickly"
+    },
+    {
+     "id": "d",
+     "text": "Funds are regulated more strictly than banks"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.13",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Shadow banks and risk",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 4.13"
+   },
+   "prompt": "Banks often lend to nonbank intermediaries that invest in assets banks can't hold directly. How could such 'riskier activities pushed out of the banking system' come back to haunt banks?",
+   "explanation": "Example of a nonbank intermediary: a hedge fund or private-credit fund. Lending to it gives banks **indirect exposure** to the very risks regulation kept off their own books.",
+   "options": [
+    {
+     "id": "a",
+     "text": "If the nonbank's risky bets fail, it can't repay its bank loans"
+    },
+    {
+     "id": "b",
+     "text": "Nonbanks are fully guaranteed by the government, so banks pay"
+    },
+    {
+     "id": "c",
+     "text": "Banks are never allowed to lend to nonbank intermediaries"
+    },
+    {
+     "id": "d",
+     "text": "The risk disappears once it leaves the regulated banking system"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-4.14",
+   "type": "mc",
+   "unit": 10,
+   "topic": "SVB's 'death warrant'",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 4.14"
+   },
+   "prompt": "Why did Silicon Valley Bank's sale of a portfolio of 'safe' securities in a single day 'sign its own death warrant'?",
+   "explanation": "Long-term bonds lose value when rates rise. Realizing those losses exposed SVB's weak capital, and its mostly **uninsured** depositors withdrew at once. Most banks sell assets routinely without trouble.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Selling exposed big losses and uninsured depositors ran"
+    },
+    {
+     "id": "b",
+     "text": "Selling any asset always causes a bank to fail"
+    },
+    {
+     "id": "c",
+     "text": "The sale broke Canada's reserve requirements"
+    },
+    {
+     "id": "d",
+     "text": "The sale raised its capital by too much"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r5.1",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity theory",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 5.1"
+   },
+   "prompt": "What is the quantity theory of money, and what explanation does it give for inflation?",
+   "explanation": "Irving Fisher's quantity theory: with V constant, **%ΔP = %ΔM − %ΔY**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "With V constant, inflation = money growth − real GDP growth"
+    },
+    {
+     "id": "b",
+     "text": "With V constant, inflation = money growth + real GDP growth"
+    },
+    {
+     "id": "c",
+     "text": "Inflation is caused mainly by long-term wage contracts"
+    },
+    {
+     "id": "d",
+     "text": "The money supply has no lasting effect on the price level"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r5.2",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity theory",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 5.2"
+   },
+   "prompt": "Is the quantity theory better at explaining inflation in the long run or the short run?",
+   "explanation": "Year-to-year velocity changes break the short-run link; over decades and across countries the relationship is strong (Fig 10.10).",
+   "options": [
+    {
+     "id": "a",
+     "text": "The long run — velocity varies year to year"
+    },
+    {
+     "id": "b",
+     "text": "The short run — velocity is constant month to month"
+    },
+    {
+     "id": "c",
+     "text": "Neither the short run nor the long run"
+    },
+    {
+     "id": "d",
+     "text": "Both equally well"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-r5.3",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Hyperinflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Review Q 5.3"
+   },
+   "prompt": "What is hyperinflation, and why do governments sometimes allow it?",
+   "explanation": "Printing money to finance deficits is a tempting short-term revenue source — at the cost of runaway inflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Inflation over 50% a month; money-financed deficits"
+    },
+    {
+     "id": "b",
+     "text": "Inflation over 5% a year; strong productivity growth"
+    },
+    {
+     "id": "c",
+     "text": "Falling prices; tight money"
+    },
+    {
+     "id": "d",
+     "text": "Rising prices caused only by oil shocks"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.4a",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Quantity theory",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 5.4"
+   },
+   "prompt": "a. With velocity constant, what is the inflation rate? (percent)",
+   "explanation": "%ΔP = %ΔM + %ΔV − %ΔY = 6 + 0 − 3 = **3%**.",
+   "group": "ch10-5.4",
+   "scenario": "ch10-5.4",
+   "answer": {
+    "value": 3,
+    "tolerance": 0.01,
+    "display": "3%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t10-5.4b",
+   "type": "numeric",
+   "unit": 10,
+   "topic": "Quantity theory",
+   "tags": [
+    "ch10",
+    "calculation"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 5.4"
+   },
+   "prompt": "b. If velocity instead **rises** 1% a year, what is the inflation rate? (percent)",
+   "explanation": "%ΔP = 6 + 1 − 3 = **4%**.",
+   "group": "ch10-5.4",
+   "scenario": "ch10-5.4",
+   "answer": {
+    "value": 4,
+    "tolerance": 0.01,
+    "display": "4%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t10-5.5",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity equation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 5.5"
+   },
+   "prompt": "If velocity does not change when a country's money supply increases, will nominal GDP definitely increase? Will real GDP?",
+   "explanation": "With V fixed, a higher M raises **P × Y** (nominal GDP). How it splits between P and Y depends on the economy — in the long run mostly P.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nominal GDP definitely rises; real GDP need not"
+    },
+    {
+     "id": "b",
+     "text": "Both definitely rise"
+    },
+    {
+     "id": "c",
+     "text": "Neither one changes"
+    },
+    {
+     "id": "d",
+     "text": "Real GDP definitely rises; nominal GDP need not"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.6a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity equation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 5.6"
+   },
+   "prompt": "a. Are these values consistent with the quantity **equation**?",
+   "explanation": "M × V = P × Y holds by definition (V is defined to make it hold). In growth rates: %ΔM + %ΔV = %ΔP + %ΔY. You need **real GDP growth** (and velocity growth) to fill it in.",
+   "group": "ch10-5.6",
+   "scenario": "ch10-5.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "It always holds; you'd need real GDP and velocity growth"
+    },
+    {
+     "id": "b",
+     "text": "No — money grew faster than prices, so it is violated"
+    },
+    {
+     "id": "c",
+     "text": "Yes — because 7.3% minus 2.2% equals real GDP growth"
+    },
+    {
+     "id": "d",
+     "text": "It cannot be applied to the United States' M2 data"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.6b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Quantity theory",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 10 · Problem 5.6"
+   },
+   "prompt": "b. Are they consistent with the quantity **theory**?",
+   "explanation": "The theory assumes V is constant: predicted inflation ≈ 7.3% − (real growth ≈ 2%) ≈ 5%. Actual 2.2% means **velocity fell** — the theory fails over this period.",
+   "group": "ch10-5.6",
+   "scenario": "ch10-5.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — it predicts ~5% inflation, so velocity must have fallen"
+    },
+    {
+     "id": "b",
+     "text": "Yes — the theory predicts exactly 2.2%"
+    },
+    {
+     "id": "c",
+     "text": "Yes — the theory says inflation equals money growth"
+    },
+    {
+     "id": "d",
+     "text": "The theory doesn't apply to M2 at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.7a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Deflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 5.7"
+   },
+   "prompt": "a–b. What is deflation, and why does it make debts — and recessions — worse?",
+   "explanation": "With deflation each dollar of debt buys more goods: the **real burden of debt rises**, borrowers cut spending and default more, and AD falls further.",
+   "group": "ch10-5.7",
+   "scenario": "ch10-5.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Falling prices make fixed debts heavier, so spending falls"
+    },
+    {
+     "id": "b",
+     "text": "Falling prices cancel debts, so spending rises"
+    },
+    {
+     "id": "c",
+     "text": "Rising prices shrink debts, so borrowers spend more"
+    },
+    {
+     "id": "d",
+     "text": "Falling prices lower real GDP but leave debts unchanged"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.7b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Velocity",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 5.7"
+   },
+   "prompt": "c. Use the quantity equation to explain Gesell's proposal.",
+   "explanation": "Stamped money is a **tax on holding cash**, so people spend it sooner: **V rises → P × Y rises**, which can end the deflation.",
+   "group": "ch10-5.7",
+   "scenario": "ch10-5.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Taxing idle cash raises velocity, so M × V and P × Y rise"
+    },
+    {
+     "id": "b",
+     "text": "It shrinks M, which lowers P × Y and prices further"
+    },
+    {
+     "id": "c",
+     "text": "It lowers velocity, which raises the price level"
+    },
+    {
+     "id": "d",
+     "text": "It has no effect, because the quantity equation is an identity"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.8a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Hyperinflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 5.8"
+   },
+   "prompt": "a. How can a country experience inflation rates that high?",
+   "explanation": "Quantity theory: inflation ≈ money growth − real growth. Only enormous money growth can produce triple-digit **monthly** inflation.",
+   "group": "ch10-5.8",
+   "scenario": "ch10-5.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Money growth far above real GDP growth"
+    },
+    {
+     "id": "b",
+     "text": "Very fast growth in real GDP"
+    },
+    {
+     "id": "c",
+     "text": "Velocity falling close to zero"
+    },
+    {
+     "id": "d",
+     "text": "A sudden boom in exports"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.8b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Hyperinflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 5.8"
+   },
+   "prompt": "b. Was inflation as high measured in US dollars?",
+   "explanation": "The hyperinflation is a collapse of the **Zimbabwe dollar's** value. Measured in a stable currency, prices were much steadier — which is why businesses wanted US dollars.",
+   "group": "ch10-5.8",
+   "scenario": "ch10-5.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — the Zimbabwe dollar was collapsing; USD prices rose far less"
+    },
+    {
+     "id": "b",
+     "text": "Yes — prices rose 200% a month whatever currency was used"
+    },
+    {
+     "id": "c",
+     "text": "No — prices measured in US dollars actually fell by 200%"
+    },
+    {
+     "id": "d",
+     "text": "It is impossible to compare inflation across two currencies"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.9",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Winners from hyperinflation",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 10 · Problem 5.9"
+   },
+   "prompt": "During the German hyperinflation of the 1920s, did any groups benefit?",
+   "explanation": "Unexpected inflation **redistributes from lenders and savers to borrowers**. The German government and indebted businesses saw their debts wiped out.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — debtors, who repaid with nearly worthless marks"
+    },
+    {
+     "id": "b",
+     "text": "No — every group in Germany lost about equally"
+    },
+    {
+     "id": "c",
+     "text": "Yes — savers, whose bank balances in marks grew"
+    },
+    {
+     "id": "d",
+     "text": "Yes — lenders, whose borrowers repaid them early"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.10a",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Velocity",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 5.10"
+   },
+   "prompt": "a. What happens to velocity, and how does that affect inflation?",
+   "explanation": "Each mark changes hands faster: **V rises**, so inflation exceeds even the rapid money growth.",
+   "group": "ch10-5.10",
+   "scenario": "ch10-5.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "V rises, adding to inflation"
+    },
+    {
+     "id": "b",
+     "text": "V falls, lowering inflation"
+    },
+    {
+     "id": "c",
+     "text": "V is unchanged"
+    },
+    {
+     "id": "d",
+     "text": "V rises, lowering inflation"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t10-5.10b",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Velocity",
+   "tags": [
+    "ch10"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 10 · Problem 5.10"
+   },
+   "prompt": "b. Does that make hyperinflation easier or harder to bring under control?",
+   "explanation": "Rising velocity is a self-reinforcing flight from money; stopping it requires restoring confidence (credible end to money-financed deficits, often a new currency).",
+   "group": "ch10-5.10",
+   "scenario": "ch10-5.10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Harder — rising V keeps prices climbing"
+    },
+    {
+     "id": "b",
+     "text": "Easier — V falls on its own"
+    },
+    {
+     "id": "c",
+     "text": "It has no effect either way"
+    },
+    {
+     "id": "d",
+     "text": "Easier — higher V raises real GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  }
+ ]
+}

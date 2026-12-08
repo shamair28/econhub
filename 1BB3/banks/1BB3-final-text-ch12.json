@@ -1,0 +1,3123 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-text-ch12",
+ "course": "ECON 1BB3",
+ "title": "Textbook Problems — Ch 12",
+ "description": "Auto-gradable versions of the Chapter 12 (Fiscal Policy) review questions and problems from the 5th Canadian edition. No official key: answers were worked out independently.",
+ "defaultSource": {
+  "label": "Textbook Problems",
+  "kind": "textbook"
+ },
+ "defaultUnit": 12,
+ "groups": {
+  "ch12-2.3": {
+   "ref": "Ch 12 · Review Q 2.3",
+   "title": "Effects of expansionary policy"
+  },
+  "ch12-2.5": {
+   "ref": "Ch 12 · Problem 2.5",
+   "title": "Classify each action"
+  },
+  "ch12-2.6": {
+   "ref": "Ch 12 · Problem 2.6",
+   "title": "A housing slump"
+  },
+  "ch12-2.8": {
+   "ref": "Ch 12 · Problem 2.8",
+   "title": "Japan's 2016 stimulus"
+  },
+  "ch12-3.3": {
+   "ref": "Ch 12 · Problem 3.3",
+   "title": "Year 1 to year 2 with and without policy"
+  },
+  "ch12-3.4": {
+   "ref": "Ch 12 · Problem 3.4",
+   "title": "A 2027 forecast"
+  },
+  "ch12-4.5": {
+   "ref": "Ch 12 · Problem 4.5",
+   "title": "Closing a gap with multipliers"
+  },
+  "ch12-4.6": {
+   "ref": "Ch 12 · Problem 4.6",
+   "title": "A politician's multiplier"
+  },
+  "ch12-4.11": {
+   "ref": "Ch 12 · Problem 4.11",
+   "title": "What determines the multiplier"
+  },
+  "ch12-5.7": {
+   "ref": "Ch 12 · Problem 5.7",
+   "title": "Crowding out and growth"
+  },
+  "ch12-6.5": {
+   "ref": "Ch 12 · Problem 6.5",
+   "title": "A surprise surplus, 2003–04"
+  },
+  "ch12-6.12": {
+   "ref": "Ch 12 · Problem 6.12",
+   "title": "Debt-to-GDP in emerging economies"
+  }
+ },
+ "scenarios": {
+  "ch12-2.3": {
+   "title": "Effects of expansionary policy",
+   "body": "How does an expansionary fiscal policy affect each variable (short run)?"
+  },
+  "ch12-2.5": {
+   "title": "Classify each action",
+   "body": "Identify each as part of an expansionary fiscal policy, a contractionary fiscal policy, or not fiscal policy."
+  },
+  "ch12-2.6": {
+   "title": "A housing slump",
+   "body": "The economy starts in equilibrium at potential GDP; then the demand for housing sharply declines."
+  },
+  "ch12-2.8": {
+   "title": "Japan's 2016 stimulus",
+   "body": "Japan's cabinet approved a ¥7.5 trillion ($73 billion) stimulus package in new spending to jump-start a sluggish economy."
+  },
+  "ch12-3.3": {
+   "title": "Year 1 to year 2 with and without policy",
+   "body": "Year 1's equilibrium is at real GDP **$1.49 trillion** and price level **110** (on LRAS₁); potential GDP in year 2 is **$1.52 trillion** (LRAS₂). The figure shows SRAS₂ and the year-2 AD curve with and without fiscal policy. *The eText figure gives only axis ticks; the point values here are our reading of it.*",
+   "figure": {
+    "type": "graph",
+    "spec": {
+     "x": {
+      "label": "Real GDP (trillions of 2012 dollars)",
+      "min": 1.47,
+      "max": 1.56,
+      "ticks": [
+       {
+        "at": 1.49,
+        "label": "1.49"
+       },
+       {
+        "at": 1.51,
+        "label": "1.51"
+       },
+       {
+        "at": 1.52,
+        "label": "1.52"
+       }
+      ]
+     },
+     "y": {
+      "label": "Price level (CPI)",
+      "min": 108.5,
+      "max": 113.5,
+      "ticks": [
+       {
+        "at": 110,
+        "label": "110"
+       },
+       {
+        "at": 111,
+        "label": "111"
+       },
+       {
+        "at": 112,
+        "label": "112"
+       }
+      ]
+     },
+     "curves": [
+      {
+       "id": "L1",
+       "label": "LRAS₁",
+       "color": "gray",
+       "points": [
+        [
+         1.49,
+         108.7
+        ],
+        [
+         1.49,
+         113.3
+        ]
+       ]
+      },
+      {
+       "id": "L2",
+       "label": "LRAS₂",
+       "color": "gray",
+       "points": [
+        [
+         1.52,
+         108.7
+        ],
+        [
+         1.52,
+         113.3
+        ]
+       ]
+      },
+      {
+       "id": "S1",
+       "label": "SRAS₁",
+       "color": "red",
+       "points": [
+        [
+         1.476,
+         108.6
+        ],
+        [
+         1.52,
+         113.0
+        ]
+       ],
+       "labelPos": "start"
+      },
+      {
+       "id": "S2",
+       "label": "SRAS₂",
+       "color": "red",
+       "points": [
+        [
+         1.497,
+         109.7
+        ],
+        [
+         1.53,
+         113.0
+        ]
+       ],
+       "labelPos": "start"
+      },
+      {
+       "id": "AD1",
+       "label": "AD₁",
+       "color": "blue",
+       "points": [
+        [
+         1.475,
+         110.75
+        ],
+        [
+         1.51,
+         109.0
+        ]
+       ]
+      },
+      {
+       "id": "AD2n",
+       "label": "AD₂",
+       "color": "blue",
+       "points": [
+        [
+         1.485,
+         112.25
+        ],
+        [
+         1.535,
+         109.75
+        ]
+       ]
+      },
+      {
+       "id": "AD2p",
+       "label": "AD₂ + policy",
+       "color": "purple",
+       "points": [
+        [
+         1.49,
+         113.5
+        ],
+        [
+         1.535,
+         111.25
+        ]
+       ]
+      }
+     ],
+     "points": [
+      {
+       "id": "A",
+       "label": "year 1",
+       "x": 1.49,
+       "y": 110,
+       "drop": "both"
+      },
+      {
+       "id": "B",
+       "label": "no policy",
+       "x": 1.51,
+       "y": 111,
+       "drop": "both"
+      },
+      {
+       "id": "C",
+       "label": "with policy",
+       "x": 1.52,
+       "y": 112,
+       "drop": "both"
+      }
+     ]
+    },
+    "caption": "Problem 3.3 (redrawn): year 1 at (1.49, 110); year 2 without policy (1.51, 111); with policy (1.52, 112)"
+   }
+  },
+  "ch12-3.4": {
+   "title": "A 2027 forecast",
+   "body": "Hypothetical data if the government does **not** use fiscal policy:",
+   "table": {
+    "headers": [
+     "Year",
+     "Potential GDP",
+     "Real GDP",
+     "Price level"
+    ],
+    "rows": [
+     [
+      "2026",
+      "$1.50 trillion",
+      "$1.50 trillion",
+      "110.0"
+     ],
+     [
+      "2027",
+      "$1.54 trillion",
+      "$1.50 trillion",
+      "111.5"
+     ]
+    ],
+    "rowHeaders": true
+   }
+  },
+  "ch12-4.5": {
+   "title": "Closing a gap with multipliers",
+   "body": "Real GDP is **$1.31 trillion**; potential GDP is **$1.35 trillion**. The government purchases multiplier is **2** and the tax multiplier is **−1.6**."
+  },
+  "ch12-4.6": {
+   "title": "A politician's multiplier",
+   "body": "A local politician claims that each dollar spent on a project will generate **$2.50** of economic activity."
+  },
+  "ch12-4.11": {
+   "title": "What determines the multiplier",
+   "body": "The size of the multiplier 'depends on the type of fiscal policy changes in question and the environment in which they are implemented.'"
+  },
+  "ch12-5.7": {
+   "title": "Crowding out and growth",
+   "body": "Some economists argue that because government spending crowds out private spending, more government spending reduces the long-run growth rate of real GDP."
+  },
+  "ch12-6.5": {
+   "title": "A surprise surplus, 2003–04",
+   "body": "The Department of Finance forecast a **$4.0 billion** surplus for 2003–04; the actual surplus was **$9.1 billion**. Expenditures were $1.7 billion below forecast and revenue $1.5 billion above; the rest came from lower-than-forecast debt charges."
+  },
+  "ch12-6.12": {
+   "title": "Debt-to-GDP in emerging economies",
+   "body": "The World Bank reported that more than half of emerging economies saw debt-to-GDP ratios rise 10 points, and in a third 'budget balances worsened by more than five percentage points'."
+  }
+ },
+ "questions": [
+  {
+   "id": "t12-r1.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Fiscal policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 1.1"
+   },
+   "prompt": "What is fiscal policy, and who is responsible for it?",
+   "explanation": "Fiscal policy is set by the **federal government** through its budget; monetary policy belongs to the Bank of Canada.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Federal taxes and purchases for macro goals; the federal government"
+    },
+    {
+     "id": "b",
+     "text": "Interest rates for macro goals; the Bank of Canada"
+    },
+    {
+     "id": "c",
+     "text": "Provincial taxes and purchases; the provincial governments"
+    },
+    {
+     "id": "d",
+     "text": "The money supply for macro goals; the chartered banks"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r1.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Fiscal vs monetary",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 1.2"
+   },
+   "prompt": "What is the difference between fiscal policy and monetary policy?",
+   "explanation": "Different tools, different institutions — but both aim to shift AD.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fiscal: taxes and purchases; monetary: the Bank's interest rates"
+    },
+    {
+     "id": "b",
+     "text": "Fiscal: interest rates; monetary: taxes and purchases"
+    },
+    {
+     "id": "c",
+     "text": "There is no difference — both are run by the Bank of Canada"
+    },
+    {
+     "id": "d",
+     "text": "Both are set by Parliament in the annual federal budget"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r1.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Purchases vs expenditures",
+   "tags": [
+    "ch12",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Review Q 1.3"
+   },
+   "prompt": "What is the difference between federal purchases and federal expenditures?",
+   "explanation": "Transfer payments don't buy current production, so they're in **expenditures** but not in **G** (purchases).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expenditures add transfers and interest to purchases"
+    },
+    {
+     "id": "b",
+     "text": "They are identical"
+    },
+    {
+     "id": "c",
+     "text": "Purchases include transfers; expenditures don't"
+    },
+    {
+     "id": "d",
+     "text": "Expenditures are provincial; purchases federal"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-1.4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Is it fiscal policy?",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.4"
+   },
+   "prompt": "BC's Scrap-It Program pays $750–$2,250 toward a new car if people trade in old, fuel-inefficient vehicles. Is it fiscal policy?",
+   "explanation": "Fiscal policy = **federal** taxes/purchases with **macroeconomic** goals. The goal matters: a federal 'cash for clunkers' plan designed to boost AD in a recession would count.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — it's provincial and aimed at emissions, not macro goals"
+    },
+    {
+     "id": "b",
+     "text": "Yes — any government spending counts as fiscal policy"
+    },
+    {
+     "id": "c",
+     "text": "Yes — because it raises car sales and so raises AD"
+    },
+    {
+     "id": "d",
+     "text": "No — because it involves cars rather than taxes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-1.5",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Is it fiscal policy?",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.5"
+   },
+   "prompt": "In 2020 the federal government spent $237 million on 10,000 ventilators. Is this a fiscal policy action?",
+   "explanation": "Fiscal policy is defined by **intent**: spending or tax changes made to affect output, employment or inflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — its purpose was public health, not macroeconomic goals"
+    },
+    {
+     "id": "b",
+     "text": "Yes — every federal purchase is part of fiscal policy"
+    },
+    {
+     "id": "c",
+     "text": "Yes — because it happened during the 2020 recession"
+    },
+    {
+     "id": "d",
+     "text": "No — because the ventilators were imported, not made here"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-1.6",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Is it fiscal policy?",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 1.6"
+   },
+   "prompt": "Are interest payments on debt from past deficits (e.g. ~$500 billion borrowed during COVID) fiscal policy?",
+   "explanation": "Interest payments are **expenditures** but not purchases, and they aren't chosen to stabilize the economy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — they're obligations, not policy choices for macro goals"
+    },
+    {
+     "id": "b",
+     "text": "Yes — interest payments count as government purchases"
+    },
+    {
+     "id": "c",
+     "text": "Yes — interest payments are automatic stabilizers"
+    },
+    {
+     "id": "d",
+     "text": "No — interest payments are part of monetary policy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r2.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Expansionary vs contractionary",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.1"
+   },
+   "prompt": "What are expansionary and contractionary fiscal policies?",
+   "explanation": "The textbook definitions (Table 12.1).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expansionary: G up or T down; contractionary: G down or T up"
+    },
+    {
+     "id": "b",
+     "text": "Expansionary: T up; contractionary: T down"
+    },
+    {
+     "id": "c",
+     "text": "Expansionary: raise interest rates; contractionary: cut them"
+    },
+    {
+     "id": "d",
+     "text": "Both raise aggregate demand"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r2.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy choice",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.2"
+   },
+   "prompt": "If Parliament decides contractionary fiscal policy is needed, what should it do?",
+   "explanation": "Contractionary = **G down, T up** → AD left (or growing less).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cut purchases or raise taxes"
+    },
+    {
+     "id": "b",
+     "text": "Raise purchases or cut taxes"
+    },
+    {
+     "id": "c",
+     "text": "Lower the policy rate"
+    },
+    {
+     "id": "d",
+     "text": "Print money"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-2.3a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.3"
+   },
+   "prompt": "a. Real GDP",
+   "explanation": "AD shifts right → real GDP **increases**.",
+   "group": "ch12-2.3",
+   "scenario": "ch12-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Increases"
+    },
+    {
+     "id": "b",
+     "text": "Decreases"
+    },
+    {
+     "id": "c",
+     "text": "No change"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-2.3b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.3"
+   },
+   "prompt": "b. The unemployment rate",
+   "explanation": "More output → more hiring → unemployment **decreases**.",
+   "group": "ch12-2.3",
+   "scenario": "ch12-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Increases"
+    },
+    {
+     "id": "b",
+     "text": "Decreases"
+    },
+    {
+     "id": "c",
+     "text": "No change"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-2.3c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 2.3"
+   },
+   "prompt": "c. The price level",
+   "explanation": "Moving up along SRAS → price level **increases** (or rises more than it otherwise would).",
+   "group": "ch12-2.3",
+   "scenario": "ch12-2.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Increases"
+    },
+    {
+     "id": "b",
+     "text": "Decreases"
+    },
+    {
+     "id": "c",
+     "text": "No change"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-2.4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Definitions",
+   "tags": [
+    "ch12",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.4"
+   },
+   "prompt": "'Expansionary fiscal policy is an increase in purchases or an increase in taxes; contractionary is a decrease in purchases or a decrease in taxes.' Do you agree?",
+   "explanation": "Higher taxes reduce disposable income and AD — they are **contractionary**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — the tax parts are reversed"
+    },
+    {
+     "id": "b",
+     "text": "Yes — the statement is correct"
+    },
+    {
+     "id": "c",
+     "text": "No — purchases and taxes always move together"
+    },
+    {
+     "id": "d",
+     "text": "No — fiscal policy only involves taxes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-2.5a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.5"
+   },
+   "prompt": "i. The corporate income tax rate is increased.",
+   "explanation": "Higher federal taxes → lower investment → AD left: **contractionary**.",
+   "group": "ch12-2.5",
+   "scenario": "ch12-2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expansionary fiscal policy"
+    },
+    {
+     "id": "b",
+     "text": "Contractionary fiscal policy"
+    },
+    {
+     "id": "c",
+     "text": "Not fiscal policy"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-2.5b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.5"
+   },
+   "prompt": "ii. The Bank of Canada lowers its target for the overnight interest rate.",
+   "explanation": "That is **monetary** policy, not fiscal.",
+   "group": "ch12-2.5",
+   "scenario": "ch12-2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expansionary fiscal policy"
+    },
+    {
+     "id": "b",
+     "text": "Contractionary fiscal policy"
+    },
+    {
+     "id": "c",
+     "text": "Not fiscal policy"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-2.5c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.5"
+   },
+   "prompt": "iii. The individual income tax rate is decreased.",
+   "explanation": "Lower taxes → more consumption → AD right: **expansionary**.",
+   "group": "ch12-2.5",
+   "scenario": "ch12-2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expansionary fiscal policy"
+    },
+    {
+     "id": "b",
+     "text": "Contractionary fiscal policy"
+    },
+    {
+     "id": "c",
+     "text": "Not fiscal policy"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-2.5d",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Classify",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.5"
+   },
+   "prompt": "iv. The Quebec government builds a new highway to expand employment in the province.",
+   "explanation": "Fiscal policy is defined for the **federal** government; provincial spending isn't counted as fiscal policy in the textbook (slide 3).",
+   "group": "ch12-2.5",
+   "scenario": "ch12-2.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expansionary fiscal policy"
+    },
+    {
+     "id": "b",
+     "text": "Contractionary fiscal policy"
+    },
+    {
+     "id": "c",
+     "text": "Not fiscal policy"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-2.6a",
+   "type": "graph",
+   "unit": 12,
+   "topic": "Draw the shock",
+   "tags": [
+    "ch12",
+    "graph"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.6"
+   },
+   "prompt": "a. Draw the new AD curve AD₂ after the housing slump and mark the short-run equilibrium E₂.",
+   "explanation": "Residential investment falls → **AD shifts left** → real GDP falls below potential and the price level falls.",
+   "group": "ch12-2.6",
+   "scenario": "ch12-2.6",
+   "graph": {
+    "x": {
+     "label": "Real GDP",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "y": {
+     "label": "Price level",
+     "min": 0,
+     "max": 100,
+     "hideTicks": true
+    },
+    "curves": [
+     {
+      "id": "AD",
+      "label": "AD₁",
+      "points": [
+       [
+        8,
+        92
+       ],
+       [
+        92,
+        8
+       ]
+      ],
+      "color": "blue"
+     },
+     {
+      "id": "SRAS",
+      "label": "SRAS₁",
+      "points": [
+       [
+        8,
+        16.4
+       ],
+       [
+        92,
+        83.6
+       ]
+      ],
+      "color": "red"
+     },
+     {
+      "id": "LRAS",
+      "label": "LRAS",
+      "points": [
+       [
+        50,
+        4
+       ],
+       [
+        50,
+        96
+       ]
+      ],
+      "color": "gray"
+     }
+    ],
+    "points": [
+     {
+      "id": "E",
+      "label": "E₁",
+      "x": 50,
+      "y": 50,
+      "drop": "both",
+      "dropLabels": {
+       "x": "Y₁",
+       "y": "P₁"
+      }
+     }
+    ],
+    "tasks": [
+     {
+      "id": "AD2",
+      "kind": "line",
+      "label": "AD₂",
+      "prompt": "Draw AD₂",
+      "expect": {
+       "slope": "negative",
+       "shiftOf": "AD",
+       "direction": "left"
+      }
+     },
+     {
+      "id": "E2",
+      "kind": "point",
+      "label": "E₂",
+      "prompt": "Mark E₂",
+      "expect": {
+       "atIntersection": [
+        "user:AD2",
+        "SRAS"
+       ],
+       "relativeTo": {
+        "ref": "E",
+        "x": "-",
+        "y": "-"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "t12-2.6b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy response",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.6"
+   },
+   "prompt": "b. What can the federal government do to move the economy back to potential GDP?",
+   "explanation": "Expansionary fiscal policy returns AD to its original position: real GDP back at potential, price level back up.",
+   "group": "ch12-2.6",
+   "scenario": "ch12-2.6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Increase purchases and/or cut taxes"
+    },
+    {
+     "id": "b",
+     "text": "Raise taxes"
+    },
+    {
+     "id": "c",
+     "text": "Cut government purchases"
+    },
+    {
+     "id": "d",
+     "text": "Ask the provinces to raise taxes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-2.7",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Political bias",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.7"
+   },
+   "prompt": "'Parliament is more likely to enact expansionary than contractionary fiscal policy because expansionary policies are popular.' Do you agree?",
+   "explanation": "The political asymmetry is one reason governments have run deficits in most years since the 1970s (Fig 12.15).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Largely yes — tax cuts and spending are popular, so deficits persist"
+    },
+    {
+     "id": "b",
+     "text": "No — contractionary policies are usually more popular with voters"
+    },
+    {
+     "id": "c",
+     "text": "No — Parliament has no power to change fiscal policy"
+    },
+    {
+     "id": "d",
+     "text": "Yes — because contractionary fiscal policy is illegal"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-2.8a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Without stimulus",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.8"
+   },
+   "prompt": "a. Where does the government expect the economy to be **without** the stimulus?",
+   "explanation": "A 'sluggish economy' = short-run equilibrium to the left of LRAS.",
+   "group": "ch12-2.8",
+   "scenario": "ch12-2.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Below potential GDP"
+    },
+    {
+     "id": "b",
+     "text": "Above potential GDP"
+    },
+    {
+     "id": "c",
+     "text": "Exactly at potential GDP"
+    },
+    {
+     "id": "d",
+     "text": "On a vertical SRAS curve"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-2.8b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "With stimulus",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 2.8"
+   },
+   "prompt": "b. What does the stimulus do?",
+   "explanation": "New government spending → **AD right**.",
+   "group": "ch12-2.8",
+   "scenario": "ch12-2.8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Shifts AD right, raising real GDP and the price level"
+    },
+    {
+     "id": "b",
+     "text": "Shifts SRAS left, raising the price level"
+    },
+    {
+     "id": "c",
+     "text": "Shifts LRAS left, lowering potential GDP"
+    },
+    {
+     "id": "d",
+     "text": "Shifts AD left, lowering real GDP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-2.9",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Fiscal vs money supply",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 2.9"
+   },
+   "prompt": "Can Parliament carry out expansionary fiscal policy if the Bank of Canada does not increase the money supply?",
+   "explanation": "Fiscal policy works through spending, not money; a non-accommodating Bank means higher rates and more crowding out (see 5.5).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — but rates rise more, so crowding out is larger"
+    },
+    {
+     "id": "b",
+     "text": "No — fiscal policy requires money creation"
+    },
+    {
+     "id": "c",
+     "text": "No — AD can't shift without more money"
+    },
+    {
+     "id": "d",
+     "text": "Yes — and interest rates are unaffected"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r3.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Review Q 3.1"
+   },
+   "prompt": "How is an **expansionary** fiscal policy shown differently in the dynamic AD–AS model?",
+   "explanation": "Dynamic model: policy is about how far AD shifts relative to the growing LRAS (Fig 12.8).",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts right by more, reaching the new potential at a higher P"
+    },
+    {
+     "id": "b",
+     "text": "It looks exactly the same as in the basic AD–AS model"
+    },
+    {
+     "id": "c",
+     "text": "AD shifts left instead of right, lowering the price level"
+    },
+    {
+     "id": "d",
+     "text": "LRAS shifts left, so potential GDP falls"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r3.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Review Q 3.2"
+   },
+   "prompt": "How is a **contractionary** fiscal policy shown in the dynamic model?",
+   "explanation": "Fig 12.9: contractionary policy lowers inflation from 5.45% to 1.82% rather than producing deflation.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts right by less, so inflation is lower — P needn't fall"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts left, so the price level must fall"
+    },
+    {
+     "id": "c",
+     "text": "LRAS shifts right faster, lowering the price level"
+    },
+    {
+     "id": "d",
+     "text": "SRAS shifts right, lowering the price level"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-3.3a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Dynamic model",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 3.3"
+   },
+   "prompt": "a. With no policy action, what are real GDP and the price level in year 2?",
+   "explanation": "Where AD₂ (without policy) crosses SRAS₂: **$1.51 trillion, 111** — below potential ($1.52 trillion).",
+   "group": "ch12-3.3",
+   "scenario": "ch12-3.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "$1.51 trillion and 111"
+    },
+    {
+     "id": "b",
+     "text": "$1.52 trillion and 112"
+    },
+    {
+     "id": "c",
+     "text": "$1.49 trillion and 110"
+    },
+    {
+     "id": "d",
+     "text": "$1.52 trillion and 111"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-3.3b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy choice",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 3.3"
+   },
+   "prompt": "b. What can the government do to bring real GDP to potential in year 2?",
+   "explanation": "Real GDP is short of potential → shift AD further right.",
+   "group": "ch12-3.3",
+   "scenario": "ch12-3.3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Increase purchases and/or cut taxes"
+    },
+    {
+     "id": "b",
+     "text": "Raise taxes"
+    },
+    {
+     "id": "c",
+     "text": "Cut government purchases"
+    },
+    {
+     "id": "d",
+     "text": "Nothing — the gap closes instantly"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-3.3c",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Inflation",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 3.3"
+   },
+   "prompt": "c(i). Inflation in year 2 with no policy? (percent, two decimals)",
+   "explanation": "(111 − 110) ÷ 110 × 100 = **0.91%**.",
+   "group": "ch12-3.3",
+   "scenario": "ch12-3.3",
+   "answer": {
+    "value": 0.91,
+    "tolerance": 0.02,
+    "display": "0.91%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t12-3.3d",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Inflation",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 3.3"
+   },
+   "prompt": "c(ii). Inflation in year 2 if fiscal policy keeps real GDP at potential? (percent, two decimals)",
+   "explanation": "(112 − 110) ÷ 110 × 100 = **1.82%** — higher than without policy.",
+   "group": "ch12-3.3",
+   "scenario": "ch12-3.3",
+   "answer": {
+    "value": 1.82,
+    "tolerance": 0.02,
+    "display": "1.82%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t12-3.4a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy choice",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 3.4"
+   },
+   "prompt": "a. To keep real GDP at potential in 2027, what should Parliament do?",
+   "explanation": "Without policy, real GDP ($1.50T) stays below potential ($1.54T): a **$40 billion** gap to close with more G or lower taxes.",
+   "group": "ch12-3.4",
+   "scenario": "ch12-3.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expansionary policy — increase government purchases and/or decrease taxes"
+    },
+    {
+     "id": "b",
+     "text": "Contractionary policy — cut purchases and raise taxes"
+    },
+    {
+     "id": "c",
+     "text": "Expansionary policy — raise taxes"
+    },
+    {
+     "id": "d",
+     "text": "Nothing"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-3.4b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 3.4"
+   },
+   "prompt": "b. If Parliament succeeds, compared with no action, what happens to **real GDP**?",
+   "explanation": "$1.54T instead of $1.50T — **higher**.",
+   "group": "ch12-3.4",
+   "scenario": "ch12-3.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-3.4c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 3.4"
+   },
+   "prompt": "b. If Parliament succeeds, compared with no action, what happens to **potential GDP**?",
+   "explanation": "Demand-side policy doesn't move LRAS — **the same**.",
+   "group": "ch12-3.4",
+   "scenario": "ch12-3.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-3.4d",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 3.4"
+   },
+   "prompt": "b. If Parliament succeeds, compared with no action, what happens to **the inflation rate**?",
+   "explanation": "AD shifts further right → the price level rises more — inflation **higher**.",
+   "group": "ch12-3.4",
+   "scenario": "ch12-3.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-3.4e",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy effects",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 3.4"
+   },
+   "prompt": "b. If Parliament succeeds, compared with no action, what happens to **the unemployment rate**?",
+   "explanation": "Output at potential instead of below it → unemployment **lower** (back to the natural rate).",
+   "group": "ch12-3.4",
+   "scenario": "ch12-3.4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher"
+    },
+    {
+     "id": "b",
+     "text": "Lower"
+    },
+    {
+     "id": "c",
+     "text": "The same"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "t12-3.4f",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Inflation",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 3.4"
+   },
+   "prompt": "What is the inflation rate in 2027 **without** policy? (percent, two decimals)",
+   "explanation": "(111.5 − 110.0) ÷ 110.0 × 100 = **1.36%**.",
+   "group": "ch12-3.4",
+   "scenario": "ch12-3.4",
+   "answer": {
+    "value": 1.36,
+    "tolerance": 0.02,
+    "display": "1.36%",
+    "hint": "percent"
+   }
+  },
+  {
+   "id": "t12-3.5",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Deflation without recession?",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Problem 3.5"
+   },
+   "prompt": "For deflation to occur in 2027 in the dynamic model, does the economy have to be in a recession?",
+   "explanation": "Deflation means AD grew **less** than supply. With rapid productivity growth that can happen at potential GDP (as in slide 34 of Ch 9). Demand-driven deflation, by contrast, comes with a recession.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — if supply grows faster than AD, prices can fall at potential"
+    },
+    {
+     "id": "b",
+     "text": "Yes — deflation can only happen when real GDP is below potential"
+    },
+    {
+     "id": "c",
+     "text": "Yes — because LRAS must shift left for prices to fall"
+    },
+    {
+     "id": "d",
+     "text": "No — deflation only happens when AD shifts right faster than supply"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r4.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Multiplier",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 4.1"
+   },
+   "prompt": "Why does a $1 increase in government purchases raise income and spending by more than $1?",
+   "explanation": "The **multiplier effect**: initial spending + successive rounds of induced consumption.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Income is re-spent in rounds of induced consumption"
+    },
+    {
+     "id": "b",
+     "text": "Prices fall, which raises real spending"
+    },
+    {
+     "id": "c",
+     "text": "Taxes rise, which raises government revenue"
+    },
+    {
+     "id": "d",
+     "text": "The government spends the same dollar twice"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r4.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Multipliers",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 4.2"
+   },
+   "prompt": "Define the government purchases multiplier and the tax multiplier.",
+   "explanation": "Change in equilibrium real GDP divided by the change in G (or T).",
+   "options": [
+    {
+     "id": "a",
+     "text": "ΔY ÷ ΔG and ΔY ÷ ΔT (negative)"
+    },
+    {
+     "id": "b",
+     "text": "ΔG ÷ ΔY and ΔT ÷ ΔY (positive)"
+    },
+    {
+     "id": "c",
+     "text": "ΔC ÷ ΔY for both (the MPC)"
+    },
+    {
+     "id": "d",
+     "text": "ΔY ÷ ΔM and ΔY ÷ ΔP"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r4.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tax rates",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Review Q 4.3"
+   },
+   "prompt": "Why does a higher income-tax rate reduce the size of the multiplier?",
+   "explanation": "Multiplier = 1 ÷ [1 − MPC(1 − t)]: a bigger t means a bigger leak (e.g. 5 → 2.78 when t goes from 0 to 0.2 with MPC 0.8).",
+   "options": [
+    {
+     "id": "a",
+     "text": "More of each round's income goes to taxes, so less is spent"
+    },
+    {
+     "id": "b",
+     "text": "It raises the MPC, so each round is larger"
+    },
+    {
+     "id": "c",
+     "text": "Higher taxes raise exports, which offsets spending"
+    },
+    {
+     "id": "d",
+     "text": "It doesn't; tax rates don't affect the multiplier"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Infrastructure",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 4.4"
+   },
+   "prompt": "Why would a new bridge to the United States help the economy in the short run, and what is the 'ripple effect'?",
+   "explanation": "The ripple effect is the **multiplier**: induced spending spreads the initial boost through the economy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It raises G, and the extra income is re-spent (multiplier)"
+    },
+    {
+     "id": "b",
+     "text": "It raises the price level but not real GDP"
+    },
+    {
+     "id": "c",
+     "text": "It lowers taxes for residents near the bridge"
+    },
+    {
+     "id": "d",
+     "text": "It has no effect until the bridge is finished"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.5a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Closing a gap",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.5"
+   },
+   "prompt": "a. By how much must government purchases rise to bring the economy to potential? (billions)",
+   "explanation": "Gap = 1.35 − 1.31 = $0.04 trillion = $40 billion. ΔG = 40 ÷ 2 = **$20 billion**.",
+   "group": "ch12-4.5",
+   "scenario": "ch12-4.5",
+   "answer": {
+    "value": 20,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$20 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "t12-4.5b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Closing a gap",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.5"
+   },
+   "prompt": "b. Alternatively, by how much must taxes be **cut**? (billions)",
+   "explanation": "40 ÷ 1.6 = **$25 billion** of tax cuts (the tax multiplier is smaller in absolute value, so a bigger cut is needed).",
+   "group": "ch12-4.5",
+   "scenario": "ch12-4.5",
+   "answer": {
+    "value": 25,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$25 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "t12-4.5c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Closing a gap",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.5"
+   },
+   "prompt": "c. Which combination of higher spending and tax cuts would also close the gap?",
+   "explanation": "2 × 10 + 1.6 × 12.5 = 20 + 20 = **40** ✓. The others give 36, 80 and 38.",
+   "group": "ch12-4.5",
+   "scenario": "ch12-4.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "G +$10 billion and a $12.5 billion tax cut"
+    },
+    {
+     "id": "b",
+     "text": "G +$10 billion and a $10 billion tax cut"
+    },
+    {
+     "id": "c",
+     "text": "G +$20 billion and a $25 billion tax cut"
+    },
+    {
+     "id": "d",
+     "text": "G +$15 billion and a $5 billion tax cut"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.6a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Implied MPC",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.6"
+   },
+   "prompt": "a. Using the simple multiplier formula 1 ÷ (1 − MPC), what MPC does that imply? (two decimals)",
+   "explanation": "2.5 = 1 ÷ (1 − MPC) → 1 − MPC = 0.4 → **MPC = 0.60** — plausible on its own.",
+   "group": "ch12-4.6",
+   "scenario": "ch12-4.6",
+   "answer": {
+    "value": 0.6,
+    "tolerance": 0.005
+   }
+  },
+  {
+   "id": "t12-4.6b",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Implied MPC",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Problem 4.6"
+   },
+   "prompt": "b. Now allow a marginal tax rate of 0.25 and an MPI of 0.15, so the multiplier is 1 ÷ [1 − MPC(1 − t) + MPI]. What MPC would a multiplier of 2.5 require? (two decimals)",
+   "explanation": "1 − 0.75·MPC + 0.15 = 0.4 → 0.75·MPC = 0.75 → **MPC = 1.00**: households would have to spend every extra dollar of disposable income — **not reasonable**, so the $2.50 claim is too high.",
+   "group": "ch12-4.6",
+   "scenario": "ch12-4.6",
+   "answer": {
+    "value": 1.0,
+    "tolerance": 0.005
+   }
+  },
+  {
+   "id": "t12-4.7",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Multipliers over time",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 4.7"
+   },
+   "prompt": "Why might a multiplier, such as the tax multiplier, be larger after two years than after one?",
+   "explanation": "Each round of the multiplier process takes time; the cumulative effect builds up.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Induced rounds of spending take time to occur"
+    },
+    {
+     "id": "b",
+     "text": "Taxes double in the second year"
+    },
+    {
+     "id": "c",
+     "text": "The MPC falls over time"
+    },
+    {
+     "id": "d",
+     "text": "Prices fall over time"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.8",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Infrastructure",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 4.8"
+   },
+   "prompt": "Why was infrastructure spending such a popular way to stimulate economies in 2007–2009?",
+   "explanation": "The drawback (slide 14): projects can take months or years to start.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Full multiplier, visible jobs and useful public capital"
+    },
+    {
+     "id": "b",
+     "text": "It has no implementation lags at all"
+    },
+    {
+     "id": "c",
+     "text": "It lowers interest rates and crowds in investment"
+    },
+    {
+     "id": "d",
+     "text": "It reduces the deficit in the short run"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.9",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Solved Problem 12.1",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.9"
+   },
+   "prompt": "'Real GDP is $1.65 trillion and potential GDP is $1.64 trillion. Cutting purchases by $30 billion or raising taxes by $30 billion would bring the economy to potential.' Do you agree?",
+   "explanation": "1.65 − 1.64 = $10 billion above potential. ΔG needed = 10 ÷ (multiplier > 1) < $10 billion.",
+   "options": [
+    {
+     "id": "a",
+     "text": "No — the gap is only $10B, and the two multipliers differ"
+    },
+    {
+     "id": "b",
+     "text": "Yes — either change closes the gap exactly"
+    },
+    {
+     "id": "c",
+     "text": "No — the economy is below potential, so G should rise"
+    },
+    {
+     "id": "d",
+     "text": "Yes — because both multipliers equal 1/3"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.10",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Keynes's bottles",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.10"
+   },
+   "prompt": "Keynes wrote that burying banknotes in old mines for private firms to dig up would reduce unemployment, 'with the help of the repercussions'. What is he describing?",
+   "explanation": "With massive unemployment, what matters for AD is that spending happens; the multiplier spreads it.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The multiplier; 'repercussions' are induced spending rounds"
+    },
+    {
+     "id": "b",
+     "text": "Crowding out; 'repercussions' are higher interest rates"
+    },
+    {
+     "id": "c",
+     "text": "The quantity theory; 'repercussions' are rising prices"
+    },
+    {
+     "id": "d",
+     "text": "Supply-side effects; 'repercussions' are lower taxes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.11a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Type of policy",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.11"
+   },
+   "prompt": "a. Why does the type of policy matter?",
+   "explanation": "E.g. G vs a tax cut (part saved); transfers to low-income households (high MPC) vs high-income ones.",
+   "group": "ch12-4.11",
+   "scenario": "ch12-4.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Different policies change first-round spending by different amounts"
+    },
+    {
+     "id": "b",
+     "text": "It doesn't matter — every policy has the same multiplier"
+    },
+    {
+     "id": "c",
+     "text": "Only government purchases have a multiplier; taxes don't"
+    },
+    {
+     "id": "d",
+     "text": "Tax cuts always have larger multipliers than purchases"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-4.11b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Environment",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 4.11"
+   },
+   "prompt": "b. Would the multiplier be affected by how close real GDP is to potential?",
+   "explanation": "SRAS is steeper near capacity, and crowding out grows when the economy is strong.",
+   "group": "ch12-4.11",
+   "scenario": "ch12-4.11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — near potential, prices and rates rise more, so it's smaller"
+    },
+    {
+     "id": "b",
+     "text": "No — the multiplier is the same in every environment"
+    },
+    {
+     "id": "c",
+     "text": "Yes — it is larger near potential, because firms are busy"
+    },
+    {
+     "id": "d",
+     "text": "Only the tax multiplier depends on the environment"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r5.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy speed",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 5.1"
+   },
+   "prompt": "Which can be changed more quickly: monetary policy or fiscal policy?",
+   "explanation": "Legislative and implementation lags slow fiscal policy (slide 14).",
+   "options": [
+    {
+     "id": "a",
+     "text": "Monetary policy — fiscal needs Parliament and time to implement"
+    },
+    {
+     "id": "b",
+     "text": "Fiscal policy — the Cabinet can change taxes overnight"
+    },
+    {
+     "id": "c",
+     "text": "They take exactly the same time"
+    },
+    {
+     "id": "d",
+     "text": "Neither one can be changed"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r5.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Crowding out",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 5.2"
+   },
+   "prompt": "What is crowding out, and how does it differ between the short and long run?",
+   "explanation": "Slides 15–18.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Private spending falls when G rises; partial SR, complete LR"
+    },
+    {
+     "id": "b",
+     "text": "Private spending rises when G rises; complete SR"
+    },
+    {
+     "id": "c",
+     "text": "Prices rise; only in the short run"
+    },
+    {
+     "id": "d",
+     "text": "Taxes fall; only in the long run"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-5.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Timing",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 5.3"
+   },
+   "prompt": "In April 2008 forecasters said Canada would skirt a recession; by December 2008 the Bank said it was entering one. What does this say about fiscal policy?",
+   "explanation": "Recognition lag + legislative lag + implementation lag = a real risk of procyclical policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recessions are recognized late, so policy risks arriving too late"
+    },
+    {
+     "id": "b",
+     "text": "Fiscal policy is always well timed, whatever the data"
+    },
+    {
+     "id": "c",
+     "text": "Recessions are easy to forecast a year ahead"
+    },
+    {
+     "id": "d",
+     "text": "It tells us nothing about how fiscal policy is timed"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-5.4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Heavy public debt",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 5.4"
+   },
+   "prompt": "'Heavy public debt risks more than crowding out private investment. It can, in the extreme, bring on insolvency.' What does this mean?",
+   "explanation": "Rising interest costs + loss of lender confidence can spiral into a debt crisis.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Debt large relative to GDP; lenders may refuse to roll it over"
+    },
+    {
+     "id": "b",
+     "text": "Any positive debt at all leads to insolvency"
+    },
+    {
+     "id": "c",
+     "text": "Heavy debt lowers interest rates, which causes insolvency"
+    },
+    {
+     "id": "d",
+     "text": "Debt only matters for provincial governments"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-5.5",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Policy mix",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 5.5"
+   },
+   "prompt": "If the Bank of Canada runs an expansionary monetary policy at the same time as Parliament's expansionary fiscal policy, what happens to short-run crowding out?",
+   "explanation": "Crowding out works through higher interest rates; accommodating monetary policy dampens that rise.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Smaller — interest rates rise less"
+    },
+    {
+     "id": "b",
+     "text": "Larger — interest rates rise more"
+    },
+    {
+     "id": "c",
+     "text": "Unchanged"
+    },
+    {
+     "id": "d",
+     "text": "It becomes complete"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-5.6",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Health spending",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 5.6"
+   },
+   "prompt": "Why might a recession be a reasonable time to reduce spending on health care (per the eText's 'Job Loss and Health')?",
+   "explanation": "The eText notes the evidence is mixed (mental-health problems rose in 2020). And cutting spending in a recession is contractionary — a macro cost.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Some evidence finds health improves in recessions"
+    },
+    {
+     "id": "b",
+     "text": "Recessions always improve mental health"
+    },
+    {
+     "id": "c",
+     "text": "Cutting G in a recession raises AD"
+    },
+    {
+     "id": "d",
+     "text": "Health care is not part of government purchases"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-5.7a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Which spending",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 5.7"
+   },
+   "prompt": "a. Is that most likely if the private spending crowded out is consumption, investment or net exports?",
+   "explanation": "Long-run growth depends on capital accumulation; crowding out **investment** hurts it most.",
+   "group": "ch12-5.7",
+   "scenario": "ch12-5.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Investment"
+    },
+    {
+     "id": "b",
+     "text": "Consumption"
+    },
+    {
+     "id": "c",
+     "text": "Net exports"
+    },
+    {
+     "id": "d",
+     "text": "All three equally"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-5.7b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Which spending",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 5.7"
+   },
+   "prompt": "b. Does it matter whether the extra government spending is on highways and bridges or on national parks?",
+   "explanation": "Productive public investment can raise potential GDP.",
+   "group": "ch12-5.7",
+   "scenario": "ch12-5.7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — highways are productive capital that can raise growth"
+    },
+    {
+     "id": "b",
+     "text": "No — all government spending has the same growth effect"
+    },
+    {
+     "id": "c",
+     "text": "Yes — parks raise long-run growth more than highways"
+    },
+    {
+     "id": "d",
+     "text": "No — government spending never affects long-run growth"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r6.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Automatic stabilizers",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 6.1"
+   },
+   "prompt": "In what ways does the federal budget act as an automatic stabilizer?",
+   "explanation": "No new legislation needed — the budget balance moves with the cycle.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Revenue falls and transfers rise in recessions, and vice versa"
+    },
+    {
+     "id": "b",
+     "text": "Parliament votes new stimulus in every recession"
+    },
+    {
+     "id": "c",
+     "text": "The Bank of Canada cuts rates automatically"
+    },
+    {
+     "id": "d",
+     "text": "Taxes rise automatically in recessions"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r6.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Cyclically adjusted balance",
+   "tags": [
+    "ch12",
+    "trap"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Review Q 6.2"
+   },
+   "prompt": "The economy is at potential and the budget is balanced. If the economy enters a recession (no policy change), what happens to the budget?",
+   "explanation": "The deficit comes from automatic stabilizers; the cyclically adjusted balance (at potential GDP) hasn't changed.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Actual budget: deficit; cyclically adjusted budget: balanced"
+    },
+    {
+     "id": "b",
+     "text": "Actual budget: surplus; cyclically adjusted budget: balanced"
+    },
+    {
+     "id": "c",
+     "text": "Actual budget: balanced; cyclically adjusted budget: balanced"
+    },
+    {
+     "id": "d",
+     "text": "Actual budget: deficit; cyclically adjusted budget: deficit"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r6.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Balanced budgets",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Review Q 6.3"
+   },
+   "prompt": "Why do few economists favour balancing the federal budget every year?",
+   "explanation": "An annually balanced budget is **procyclical**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "It would force procyclical tax hikes or cuts in recessions"
+    },
+    {
+     "id": "b",
+     "text": "Deficits never matter, so balancing is pointless"
+    },
+    {
+     "id": "c",
+     "text": "Balancing the budget would cause high inflation"
+    },
+    {
+     "id": "d",
+     "text": "Balancing every year is forbidden by the Constitution"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r6.4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Deficit vs debt",
+   "tags": [
+    "ch12",
+    "trap"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 6.4"
+   },
+   "prompt": "What is the difference between the federal budget deficit and the federal government debt?",
+   "explanation": "Flow vs stock.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The deficit is a yearly shortfall; the debt is the accumulated total"
+    },
+    {
+     "id": "b",
+     "text": "They are the same thing measured in different units"
+    },
+    {
+     "id": "c",
+     "text": "The debt is the yearly shortfall; the deficit is the accumulated total"
+    },
+    {
+     "id": "d",
+     "text": "The deficit includes provincial budgets; the debt doesn't"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.5a",
+   "type": "numeric",
+   "unit": 12,
+   "topic": "Arithmetic",
+   "tags": [
+    "ch12",
+    "calculation"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 6.5"
+   },
+   "prompt": "How much lower than forecast were debt charges? (billions)",
+   "explanation": "Surprise = 9.1 − 4.0 = 5.1; explained by spending (1.7) + revenue (1.5) = 3.2; debt charges = 5.1 − 3.2 = **$1.9 billion**.",
+   "group": "ch12-6.5",
+   "scenario": "ch12-6.5",
+   "answer": {
+    "value": 1.9,
+    "tolerance": 0.01,
+    "prefix": "$",
+    "display": "$1.9 billion",
+    "hint": "billions"
+   }
+  },
+  {
+   "id": "t12-6.5b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Growth vs forecast",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 6.5"
+   },
+   "prompt": "a. Did the economy likely grow faster or more slowly than expected?",
+   "explanation": "Unexpectedly strong growth raises tax receipts and lowers transfers.",
+   "group": "ch12-6.5",
+   "scenario": "ch12-6.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faster — revenue was higher and spending lower than forecast"
+    },
+    {
+     "id": "b",
+     "text": "More slowly — the surplus came from spending cuts"
+    },
+    {
+     "id": "c",
+     "text": "Exactly as expected — only debt charges changed"
+    },
+    {
+     "id": "d",
+     "text": "It can't be determined from budget figures at all"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.5c",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Annual balance",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 6.5"
+   },
+   "prompt": "b. What does the surprise suggest about trying to balance the budget every year?",
+   "explanation": "Forecast errors of billions are normal.",
+   "group": "ch12-6.5",
+   "scenario": "ch12-6.5",
+   "options": [
+    {
+     "id": "a",
+     "text": "The balance depends on a hard-to-forecast economy"
+    },
+    {
+     "id": "b",
+     "text": "It is easy to balance the budget every year"
+    },
+    {
+     "id": "c",
+     "text": "Surpluses are impossible to achieve"
+    },
+    {
+     "id": "d",
+     "text": "Budget forecasts are always exact"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.6",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Balanced-budget laws",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 6.6"
+   },
+   "prompt": "BC passed a balanced-budget law in 2001 and amended it in 2009 to allow deficits when revenue collapsed. From an AD–AS perspective, which argument supports the amendment?",
+   "explanation": "Fiscal flexibility lets automatic stabilizers work.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Forced balance in a recession would shift AD left"
+    },
+    {
+     "id": "b",
+     "text": "Deficits always cause inflation"
+    },
+    {
+     "id": "c",
+     "text": "Balanced budgets raise potential GDP immediately"
+    },
+    {
+     "id": "d",
+     "text": "Recessions raise tax revenue"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.7",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Large deficits",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 6.7"
+   },
+   "prompt": "How might the economy suffer from large, persistent deficits, and how can provinces rein theirs in?",
+   "explanation": "Crowding out and debt service are the main costs.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Higher debt and interest costs; rein in by raising taxes or cutting spending"
+    },
+    {
+     "id": "b",
+     "text": "Deficits always raise growth; provinces should borrow even more"
+    },
+    {
+     "id": "c",
+     "text": "Deficits lower interest rates; provinces should cut taxes further"
+    },
+    {
+     "id": "d",
+     "text": "Deficits have no effects; provinces need not do anything"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.8",
+   "type": "mc",
+   "unit": 12,
+   "topic": "US spending cuts",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 6.8"
+   },
+   "prompt": "What impact would a major reduction in US government spending have on the Canadian economy?",
+   "explanation": "The US buys most Canadian exports.",
+   "options": [
+    {
+     "id": "a",
+     "text": "US demand for Canadian exports falls: Canada's AD shifts left"
+    },
+    {
+     "id": "b",
+     "text": "Canadian imports from the US fall: Canada's AD shifts right"
+    },
+    {
+     "id": "c",
+     "text": "Canada's LRAS shifts right as US workers move north"
+    },
+    {
+     "id": "d",
+     "text": "No impact, because US spending doesn't affect Canada"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.9",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Surpluses 1999–2000",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 6.9"
+   },
+   "prompt": "The federal surplus was $14.2 billion in 1999 and $19.9 billion in 2000. What does this tell us about fiscal policy actions?",
+   "explanation": "Actual balances mix automatic stabilizers and policy; only the cyclically adjusted balance isolates policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Not much — a strong economy raises surpluses automatically"
+    },
+    {
+     "id": "b",
+     "text": "That the government ran contractionary policy"
+    },
+    {
+     "id": "c",
+     "text": "That the government cut taxes"
+    },
+    {
+     "id": "d",
+     "text": "That there was a recession"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.10",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Excessive deficits",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 6.10"
+   },
+   "prompt": "What is an 'excessive' deficit, and does judging it depend on whether the country is in recession?",
+   "explanation": "Budgetary policy can reduce deficits by raising taxes or cutting spending — best done outside recessions.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Too large to be explained by the cycle; yes, the cycle matters"
+    },
+    {
+     "id": "b",
+     "text": "Any deficit at all; no, the cycle doesn't matter"
+    },
+    {
+     "id": "c",
+     "text": "A deficit above 1% of GDP; no, the cycle is irrelevant"
+    },
+    {
+     "id": "d",
+     "text": "Only deficits run during expansions; no, recessions don't count"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.11",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Recession deficits",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 6.11"
+   },
+   "prompt": "What typically happens to a government's deficit in a recession, and do governments usually respond with budget cuts as Greece did in 2015?",
+   "explanation": "Austerity in a recession is contractionary.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deficits grow; governments usually avoid recession cuts"
+    },
+    {
+     "id": "b",
+     "text": "Deficits shrink; governments always cut"
+    },
+    {
+     "id": "c",
+     "text": "Deficits are unaffected by recessions"
+    },
+    {
+     "id": "d",
+     "text": "Governments raise taxes to create surpluses"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.12a",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Budget balance",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 6.12"
+   },
+   "prompt": "a. What is a 'budget balance'?",
+   "explanation": "Worsening balance = a bigger deficit or smaller surplus.",
+   "group": "ch12-6.12",
+   "scenario": "ch12-6.12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Government revenue minus expenditure"
+    },
+    {
+     "id": "b",
+     "text": "The total stock of government debt"
+    },
+    {
+     "id": "c",
+     "text": "Exports minus imports"
+    },
+    {
+     "id": "d",
+     "text": "The growth rate of the money supply"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-6.12b",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Deficits and debt",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 6.12"
+   },
+   "prompt": "b. Is there a connection between worsening budget balances and rising debt-to-GDP ratios?",
+   "explanation": "Debt = accumulated deficits.",
+   "group": "ch12-6.12",
+   "scenario": "ch12-6.12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Yes — deficits are financed by borrowing, adding to debt"
+    },
+    {
+     "id": "b",
+     "text": "No — budget balances and debt are unrelated"
+    },
+    {
+     "id": "c",
+     "text": "Yes — larger surpluses are what raise the debt"
+    },
+    {
+     "id": "d",
+     "text": "Only if GDP rises faster than the debt"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r7.1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Supply-side economics",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 7.1"
+   },
+   "prompt": "What is meant by supply-side economics?",
+   "explanation": "Slide 24: long-run, AS-side fiscal policy.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Using tax changes to raise incentives and shift aggregate supply"
+    },
+    {
+     "id": "b",
+     "text": "Using government purchases to shift aggregate demand"
+    },
+    {
+     "id": "c",
+     "text": "Using interest rates to control inflation and output"
+    },
+    {
+     "id": "d",
+     "text": "Controlling the supply of money to fix the price level"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-r7.2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tax wedge",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Review Q 7.2"
+   },
+   "prompt": "What is the tax wedge?",
+   "explanation": "E.g. what a firm pays for an hour of work vs what the worker keeps.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The gap between pre-tax and post-tax returns"
+    },
+    {
+     "id": "b",
+     "text": "Total tax revenue collected in a year"
+    },
+    {
+     "id": "c",
+     "text": "The gap between spending and revenue"
+    },
+    {
+     "id": "d",
+     "text": "The gap between two tax brackets"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-7.3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tax complexity",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 12 · Problem 7.3"
+   },
+   "prompt": "If simpler taxes would benefit households and firms, why have tax laws become more complicated?",
+   "explanation": "Slide 27: compliance costs Canadians $5.84–$6.96 billion a year (Sean Speer); over 50% pay someone to do their taxes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "The tax code is used for many goals and interest groups"
+    },
+    {
+     "id": "b",
+     "text": "Simple tax laws are not allowed under the Constitution"
+    },
+    {
+     "id": "c",
+     "text": "Complexity raises potential GDP by creating jobs"
+    },
+    {
+     "id": "d",
+     "text": "The Bank of Canada requires a complex tax code"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-7.4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Taxes on AD and AS",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Ch 12 · Problem 7.4"
+   },
+   "prompt": "An increase in marginal income-tax rates affects both AD and AS. Compared with a tax increase that affects only AD…",
+   "explanation": "AD left lowers Y and P; AS left lowers Y but raises P. Together: a bigger fall in Y, an ambiguous (smaller) change in P.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Y falls by more; the change in P is smaller"
+    },
+    {
+     "id": "b",
+     "text": "Y falls by less; P falls by more"
+    },
+    {
+     "id": "c",
+     "text": "Both changes are exactly the same"
+    },
+    {
+     "id": "d",
+     "text": "Real GDP rises and P falls"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-7.5",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Self-financing tax cuts",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 7.5"
+   },
+   "prompt": "How could supply-side tax cuts be 'self-financing', and why is an economist sceptical except for corporate taxes?",
+   "explanation": "Revenue = rate × base; cutting the rate raises revenue only if the base grows proportionally more.",
+   "options": [
+    {
+     "id": "a",
+     "text": "Only with a very large response — most plausible for corporate taxes"
+    },
+    {
+     "id": "b",
+     "text": "Tax cuts always raise revenue, for every type of tax"
+    },
+    {
+     "id": "c",
+     "text": "Tax cuts never change behaviour, so revenue always falls"
+    },
+    {
+     "id": "d",
+     "text": "The Bank of Canada finances tax cuts, so revenue is irrelevant"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-7.6",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Flat taxes",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 7.6"
+   },
+   "prompt": "Why might Eastern European countries with Soviet ties be more likely than Canada to adopt a flat income tax?",
+   "explanation": "Starting from scratch makes radical simplification easier.",
+   "options": [
+    {
+     "id": "a",
+     "text": "New tax systems, weak compliance and few entrenched interests"
+    },
+    {
+     "id": "b",
+     "text": "Flat taxes raise more revenue in every country"
+    },
+    {
+     "id": "c",
+     "text": "Canada's Constitution bans flat taxes"
+    },
+    {
+     "id": "d",
+     "text": "They have almost no income to tax"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "t12-7.7",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Behavioural responses",
+   "tags": [
+    "ch12"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Ch 12 · Problem 7.7"
+   },
+   "prompt": "How could the 1986 US cuts in marginal tax rates have increased taxes paid, especially by those whose rates fell most?",
+   "explanation": "High earners respond most to marginal rates (more effort, less avoidance), so their reported income rose.",
+   "options": [
+    {
+     "id": "a",
+     "text": "People earned and reported more income, so the tax base grew"
+    },
+    {
+     "id": "b",
+     "text": "Tax rates on high earners actually rose in 1986"
+    },
+    {
+     "id": "c",
+     "text": "Inflation fell, which raised real tax revenue"
+    },
+    {
+     "id": "d",
+     "text": "The money supply grew, which raised nominal incomes"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  }
+ ]
+}

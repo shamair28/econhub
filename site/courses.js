@@ -109,6 +109,12 @@ window.HUB_SITE = {
           title: 'Term Test 2 Practice',
           desc: 'Chapters 4–8 · every end-of-chapter textbook problem (auto-graded, worked answers) + Dr. Letendre’s slide questions · 40-question exam mode with the real 6/6/8/9/11 chapter split',
           chapters: [4, 5, 6, 7, 8]
+        },
+        {
+          href: '/1BB3/final', icon: '✎', kind: 'Practice test',
+          title: 'Final Exam Practice',
+          desc: 'Chapters 4–12 · the Term Test 2 banks + new Ch. 9–12 textbook problems and Dr. Letendre’s slide and lecture questions (auto-graded, worked answers) · 67-question exam mode with the announced 4/4/5/3/4/14/12/9/12 chapter split',
+          chapters: [4, 5, 6, 7, 8, 9, 10, 11, 12]
         }
       ]
     },
