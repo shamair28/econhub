@@ -75,7 +75,8 @@ svg circle.gl-dot { stroke: var(--surface); }
 .c-neutral { stroke: var(--text-2); color: var(--text-2); }
 text.c-d, text.c-mr, text.c-mc, text.c-atc, text.c-atc2, text.c-avc, text.c-afc, text.c-p, text.c-s, text.c-tc, text.c-vc, text.c-fc,
 text.c-lrac, text.c-ink, text.c-neutral { fill: currentColor; }
-circle.c-d, circle.c-mr, circle.c-mc, circle.c-atc, circle.c-avc, circle.c-p, circle.c-ink, circle.c-s, circle.c-neutral, circle.c-lrac, circle.c-atc2 { fill: currentColor; }
+circle.c-d, circle.c-mr, circle.c-mc, circle.c-atc, circle.c-avc, circle.c-p, circle.c-ink, circle.c-s, circle.c-neutral, circle.c-lrac, circle.c-atc2,
+circle.c-afc, circle.c-tc, circle.c-vc, circle.c-fc { fill: currentColor; }
 .f-profit { fill: var(--gl-profit); } .f-loss { fill: var(--gl-loss); } .f-cs { fill: var(--gl-cs); } .f-ps { fill: var(--gl-ps); }
 .f-dwl { fill: var(--gl-dwl); } .f-fee { fill: var(--gl-fee); } .f-tax { fill: var(--gl-tax); } .f-hi { fill: var(--gl-hi); }
 .f-area { stroke: var(--surface); stroke-width: 1; }
@@ -219,3 +220,32 @@ circle.c-d, circle.c-mr, circle.c-mc, circle.c-atc, circle.c-avc, circle.c-p, ci
 @media print { .gl-drill, .gl-ctrl { display: none; } }
 
 .gl-side > .gl-btn { align-self: flex-start; }
+
+/* ── "Build from a table" lab ── */
+.gl-select { width: 100%; padding: 7px 9px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: 600 13.5px var(--font); }
+.gl-ctrl-sub { margin: 4px 0 6px; font-size: 12.5px; color: var(--text-2); }
+.gl-ctrl > .gl-inrow { display: flex; margin-top: 10px; }
+.gl-inrow { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 13.5px; color: var(--text-2); }
+.gl-num { width: 88px; padding: 4px 6px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  font: 600 13px var(--mono); text-align: right; }
+.gl-num:focus { outline: 2px solid var(--acc); outline-offset: 0; border-color: var(--acc); }
+.gl-tbelow { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+.gl-tbar { display: flex; align-items: center; gap: 10px 18px; flex-wrap: wrap; }
+.gl-paste textarea { width: 100%; box-sizing: border-box; padding: 8px 10px; border-radius: 9px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font: 13px var(--mono); resize: vertical; }
+.gl-pmsg { font-size: 13px; font-weight: 650; }
+.gl-pmsg.ok { color: var(--gl-ok); } .gl-pmsg.bad { color: var(--gl-bad); }
+.gl-twrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+.gl-ttab { border-collapse: collapse; width: 100%; font-size: 13px; }
+.gl-ttab th { padding: 7px 6px; text-align: right; font-weight: 750; color: var(--text); border-bottom: 1px solid var(--border); white-space: nowrap; vertical-align: bottom; }
+.gl-ttab th small { display: block; font-weight: 500; color: var(--text-2); font-size: 11px; }
+.gl-ttab td { padding: 4px 6px; text-align: right; border-bottom: 1px solid var(--border); font: 600 13px var(--mono); color: var(--text); white-space: nowrap; }
+.gl-ttab tr:last-child td { border-bottom: 0; }
+.gl-ttab th.calc, .gl-ttab td.calc { background: color-mix(in srgb, var(--acc) 7%, transparent); }
+.gl-ttab td.rn { color: var(--text-2); font-weight: 500; text-align: center; }
+.gl-ttab tr.origin td { color: var(--text-2); font-style: italic; }
+.gl-ttab tr.best td, .gl-ttab tr.best td.calc { background: var(--gl-hi); }
+.gl-ttab td.ok input { border-color: var(--gl-ok); box-shadow: 0 0 0 1px var(--gl-ok); }
+.gl-ttab td.bad input { border-color: var(--gl-bad); box-shadow: 0 0 0 1px var(--gl-bad); }
+.gl-ttab td .gl-num { width: 76px; }
+.gl-tnote { margin: 4px 0 0; font-size: 12.5px; color: var(--text-2); line-height: 1.45; }

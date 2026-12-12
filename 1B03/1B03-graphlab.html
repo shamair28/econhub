@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site/site.css?v=23">
 <link rel="stylesheet" href="/site/lesson.css?v=23">
-<link rel="stylesheet" href="/1B03/graphlab/lab.css?v=8">
+<link rel="stylesheet" href="/1B03/graphlab/lab.css?v=9">
 </head>
 <body class="lesson graphlab theme-sky">
 <a class="skip-link" href="#main">Skip to the lab</a>
@@ -97,6 +97,9 @@
       </ul>
       Self-test: in the lab above, which three minimums occur at q = 40, 60 and about 70? (MC, AVC, ATC.)
     </div>
+    <h3 id="table-lab">Your own cost table → the curves</h3>
+    <p>Got a cost table from a problem set, the slides or a spreadsheet? Type it in, or copy the cells from Google Sheets or Excel and use <strong>Paste a table…</strong>. The lab fills in MPL, APL, TC, MC, AVC, AFC and ATC and draws the curves from your rows. Add a market price to find the profit-maximizing row and the profit (or loss) box (Unit 8), or turn on <strong>Practice</strong> to fill the computed columns yourself and have them checked.</p>
+    <div id="lab-table"></div>
     <div id="lab-longrun"></div>
     <div id="drill-u7"></div>
   </section>
@@ -229,10 +232,11 @@
 <script src="/1B03/graphlab/games.js?v=8"></script>
 <script src="/1B03/graphlab/drills.js?v=7"></script>
 <script src="/1B03/graphlab/public.js?v=4"></script>
+<script src="/1B03/graphlab/table.js?v=1"></script>
 <script>
 (function () {
   var L = GL.labs, $ = function (id) { return document.getElementById(id); };
-  var mounts = [['lab-recipe', L.recipe], ['lab-production', L.production], ['lab-costs', L.costs], ['lab-longrun', L.longrun],
+  var mounts = [['lab-recipe', L.recipe], ['lab-production', L.production], ['lab-costs', L.costs], ['lab-table', L.table], ['lab-longrun', L.longrun],
     ['lab-competition', L.competition], ['lab-moncomp', L.moncomp], ['lab-matrix', L.matrix], ['lab-repeated', L.repeated],
     ['lab-sequential', L.sequential], ['lab-monopoly', L.monopoly], ['lab-externality', L.externality], ['lab-publicgood', L.publicgood],
     ['lab-taxburden', L.taxburden], ['lab-lorenz', L.lorenz], ['lab-compare', L.compare]];
