@@ -11,11 +11,11 @@
  *                           modes: [[mode, label], …]       — follow-up buttons (worker modes: explain, simpler,
  *                                                             example, quiz, why, feedback)
  *                           start: [mode, label] | null     — asked immediately on open
- *   attachSelection({ root, resolve })  "✦ Explain" chip on highlighted text; resolve({ text, node }) returns
+ *   attachSelection({ root, resolve })  "✦ Ask" chip on highlighted text; resolve({ text, node }) returns
  *                         open() options (without start/quote) or null to ignore that selection
  *   textOf(el)            readable plain text of an element (figures → alt text, tables → cells)
  *
- * Lesson adapter (body.lesson): an Explain button per section (not Practice Problems) + the chip.
+ * Lesson adapter (body.lesson): an Ask button per section (not Practice Problems; opens the panel, sends nothing until you ask) + the chip.
  * The SME Prep hub has its own adapter: 1BA3/sme/sme-explain.js.
  * Backend: worker/index.js → Google Gemini (free tier).
  */
@@ -121,7 +121,7 @@
 
   function open(opts) {
     buildPanel();
-    cur = { modes: DEFAULT_MODES, kicker: '✦ Explain with AI', ...opts };
+    cur = { modes: DEFAULT_MODES, kicker: '✦ Ask AI', ...opts };
     history = [];
     if (ctrl) ctrl.abort();
     $('.xp-kicker', panel).textContent = cur.kicker;
@@ -133,8 +133,10 @@
     panel.hidden = false;
     document.body.classList.add('xp-open');
     requestAnimationFrame(() => panel.classList.add('on'));
-    $('#xpTitle', panel).focus({ preventScroll: true });
-    if (cur.start) ask(cur.start[0], cur.start[1]);
+    const ta = $('textarea', panel);
+    ta.placeholder = cur.start ? 'Ask a follow-up about this…' : (cur.quote ? 'Ask about the highlighted passage…' : 'Ask about this section…');
+    if (cur.start) { $('#xpTitle', panel).focus({ preventScroll: true }); ask(cur.start[0], cur.start[1]); }
+    else ta.focus({ preventScroll: true }); // nothing is sent until you ask
   }
   function close() {
     if (!panel) return;
@@ -190,11 +192,11 @@
     send.onclick = busy ? () => { if (ctrl) ctrl.abort(); } : null;
   }
 
-  /* ── "✦ Explain" chip on highlighted text ── */
+  /* ── "✦ Ask" chip on highlighted text ── */
   function attachSelection({ root, resolve }) {
     const chip = document.createElement('button');
     chip.type = 'button'; chip.className = 'xp-chip'; chip.hidden = true;
-    chip.innerHTML = '<span aria-hidden="true">✦</span> Explain';
+    chip.innerHTML = '<span aria-hidden="true">✦</span> Ask';
     document.body.appendChild(chip);
     let pending = null;
     const current = () => {
@@ -230,7 +232,7 @@
       const { text, opts } = pending;
       pending = null; chip.hidden = true;
       getSelection().removeAllRanges(); // the passage is quoted in the panel; stops the chip re-appearing
-      open({ ...opts, quote: text, start: ['explain', 'Explain the highlighted passage'] });
+      open({ ...opts, quote: text });
     });
   }
 
@@ -259,9 +261,9 @@
       if (SKIP.has(sec.id) || !$('h2', sec)) return;
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'xp-sec';
-      b.innerHTML = '<span aria-hidden="true">✦</span> Explain';
-      b.setAttribute('aria-label', 'Explain this section with AI: ' + sectionLabel(sec));
-      b.addEventListener('click', () => open({ ...forSection(sec), start: ['explain', 'Explain this section'] }));
+      b.innerHTML = '<span aria-hidden="true">✦</span> Ask';
+      b.setAttribute('aria-label', 'Ask AI about this section: ' + sectionLabel(sec));
+      b.addEventListener('click', () => open(forSection(sec)));
       sec.prepend(b);
     });
     attachSelection({

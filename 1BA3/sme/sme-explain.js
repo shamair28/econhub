@@ -56,9 +56,9 @@
       if (!head) return;
       const b = document.createElement('button');
       b.type = 'button'; b.className = 'xp-item'; b.dataset.xpBtn = '';
-      b.innerHTML = '<span aria-hidden="true">✦</span><span class="xp-lbl">Explain</span>';
-      b.setAttribute('aria-label', 'Explain with AI: ' + itemTitle(item));
-      b.addEventListener('click', () => X.open({ ...forItem(item), modes: STUDY_MODES, start: ['explain', 'Explain this concept'] }));
+      b.innerHTML = '<span aria-hidden="true">✦</span><span class="xp-lbl">Ask</span>';
+      b.setAttribute('aria-label', 'Ask AI about: ' + itemTitle(item));
+      b.addEventListener('click', () => X.open({ ...forItem(item), modes: STUDY_MODES }));
       head.insertBefore(b, $('.check', head));
     });
 
