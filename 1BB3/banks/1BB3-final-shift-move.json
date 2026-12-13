@@ -1,0 +1,682 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BB3-final-shift-move",
+ "course": "ECON 1BB3",
+ "title": "Shift vs Move Drill",
+ "description": "Mixed drill on the most-tested vocabulary in Ch 8–9: does an event shift the AE line, AD, SRAS or LRAS, or slide the economy along a curve? Built on the 'Axis = Along' rule (see the Graph Lab, Section 3B) and the lesson pages' I WIPE, P-R-T, P-E-G, W-I-T, FIRE-G and CREPT.",
+ "defaultSource": {
+  "label": "Shift vs Move Drill",
+  "kind": "generated"
+ },
+ "defaultUnit": 9,
+ "questions": [
+  {
+   "id": "sm-01",
+   "type": "mc",
+   "unit": 8,
+   "topic": "AE: shift or move?",
+   "tags": [
+    "ch8"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Real GDP rises from $1.9 trillion to $2.0 trillion. On the 45° diagram, what happens to the aggregate expenditure (AE) line?",
+   "explanation": "Real GDP (current income) is on the AE graph's horizontal axis, so you **slide along** the line — consumption rises with income (induced spending). Axis = Along.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE shifts up"
+    },
+    {
+     "id": "b",
+     "text": "AE shifts down"
+    },
+    {
+     "id": "c",
+     "text": "Movement along AE (no shift)"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-02",
+   "type": "mc",
+   "unit": 8,
+   "topic": "AE: shift or move?",
+   "tags": [
+    "ch8"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Households come to expect much higher incomes over the next few years. On the 45° diagram, what happens to the aggregate expenditure (AE) line?",
+   "explanation": "**Expected future** income is the E in I WIPE and is not on the axes, so it **shifts** AE up. Only **current** income slides you along the line.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE shifts up"
+    },
+    {
+     "id": "b",
+     "text": "AE shifts down"
+    },
+    {
+     "id": "c",
+     "text": "Movement along AE (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-03",
+   "type": "mc",
+   "unit": 8,
+   "topic": "AE: shift or move?",
+   "tags": [
+    "ch8"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "The price level rises. On the 45° diagram, what happens to the aggregate expenditure (AE) line?",
+   "explanation": "The price level is **not** on the AE graph's axes, so it **shifts** the line down: real wealth falls, interest rates rise, and net exports fall (the P in I WIPE). On the AD graph the same event is a movement along the curve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE shifts up"
+    },
+    {
+     "id": "b",
+     "text": "AE shifts down"
+    },
+    {
+     "id": "c",
+     "text": "Movement along AE (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-04",
+   "type": "mc",
+   "unit": 8,
+   "topic": "AE: shift or move?",
+   "tags": [
+    "ch8"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Firms become more pessimistic about future profits. On the 45° diagram, what happens to the aggregate expenditure (AE) line?",
+   "explanation": "Profit expectations are the P in P-R-T: planned investment falls at every income level, so AE **shifts down**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE shifts up"
+    },
+    {
+     "id": "b",
+     "text": "AE shifts down"
+    },
+    {
+     "id": "c",
+     "text": "Movement along AE (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-05",
+   "type": "mc",
+   "unit": 8,
+   "topic": "AE: shift or move?",
+   "tags": [
+    "ch8"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "The Canadian dollar depreciates against the US dollar. On the 45° diagram, what happens to the aggregate expenditure (AE) line?",
+   "explanation": "The exchange rate is the E in P-E-G: a weaker dollar raises exports and cuts imports, NX rises at every income level, so AE **shifts up**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE shifts up"
+    },
+    {
+     "id": "b",
+     "text": "AE shifts down"
+    },
+    {
+     "id": "c",
+     "text": "Movement along AE (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-06",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Building AD from AE",
+   "tags": [
+    "ch8"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Why does a rise in the price level **shift** the AE line but cause only a **movement along** the AD curve?",
+   "explanation": "**Visible slides, hidden shifts.** The AD curve is built by tracking where the AE line crosses the 45° line as P changes: each price level gives a different AE line and one point on AD. So a change in P **shifts AE** but **moves you along AD**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "P isn't on the AE graph's axes but is on the AD graph's vertical axis"
+    },
+    {
+     "id": "b",
+     "text": "The AE line uses nominal spending, while the AD curve uses real GDP"
+    },
+    {
+     "id": "c",
+     "text": "The AE line holds income constant, while the AD curve holds P constant"
+    },
+    {
+     "id": "d",
+     "text": "Only the AD curve depends on the price level; the AE line never does"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "sm-07",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD: shift or move?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "An adverse supply shock raises the price level. What happens to the aggregate demand (AD) curve?",
+   "explanation": "The price level is on AD's vertical axis: the economy **slides up along** the unchanged AD curve (W-I-T effects cut the quantity demanded). Saying 'AD shifts left because prices rose' is the textbook's 'Don't let this happen to you' error.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts left"
+    },
+    {
+     "id": "c",
+     "text": "Movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "Movement down along AD (no shift)"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-08",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD: shift or move?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Canada's real GDP grows faster than its trading partners' real GDP. What happens to the aggregate demand (AD) curve?",
+   "explanation": "Growth at home vs abroad is the G in FIRE-G: Canadian imports rise faster than exports, NX falls at every price level, so AD **shifts left**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts left"
+    },
+    {
+     "id": "c",
+     "text": "Movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "Movement down along AD (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-09",
+   "type": "mc",
+   "unit": 9,
+   "topic": "AD: shift or move?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "The federal government cuts personal income taxes. What happens to the aggregate demand (AD) curve?",
+   "explanation": "Fiscal policy (F in FIRE-G): higher disposable income raises consumption at every price level, so AD **shifts right**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AD shifts right"
+    },
+    {
+     "id": "b",
+     "text": "AD shifts left"
+    },
+    {
+     "id": "c",
+     "text": "Movement up along AD (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "Movement down along AD (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-10",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS: shift or move?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Workers and firms come to expect a 3% higher price level next year. What happens to the short-run aggregate supply (SRAS) curve?",
+   "explanation": "The **expected** price level is the E in CREPT and is not on the axes: wages and input prices are renegotiated upward, so SRAS **shifts left (up)**. Expected shifts, actual slides.",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts left"
+    },
+    {
+     "id": "c",
+     "text": "Movement up along SRAS (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "Movement down along SRAS (no shift)"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-11",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS: shift or move?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "A rise in aggregate demand pushes the actual price level up. What happens to the short-run aggregate supply (SRAS) curve?",
+   "explanation": "The **actual** price level is on the vertical axis: firms supply more as output prices rise faster than sticky input costs — a **slide up along** SRAS.",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts left"
+    },
+    {
+     "id": "c",
+     "text": "Movement up along SRAS (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "Movement down along SRAS (no shift)"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-12",
+   "type": "mc",
+   "unit": 9,
+   "topic": "SRAS: shift or move?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "The price of a key imported input falls unexpectedly. What happens to the short-run aggregate supply (SRAS) curve?",
+   "explanation": "A resource-price change is the R in CREPT: lower costs raise the quantity supplied at every price level, so SRAS **shifts right**.",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS shifts right"
+    },
+    {
+     "id": "b",
+     "text": "SRAS shifts left"
+    },
+    {
+     "id": "c",
+     "text": "Movement up along SRAS (no shift)"
+    },
+    {
+     "id": "d",
+     "text": "Movement down along SRAS (no shift)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-13",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS: does it shift?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Workers and firms expect a higher price level next year. What happens to the long-run aggregate supply (LRAS) curve?",
+   "explanation": "Expectations shift **SRAS**, not potential GDP. Only capital, labour and technology (the C and T of CREPT) move LRAS.",
+   "options": [
+    {
+     "id": "a",
+     "text": "LRAS shifts right"
+    },
+    {
+     "id": "b",
+     "text": "LRAS shifts left"
+    },
+    {
+     "id": "c",
+     "text": "LRAS does not shift"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-14",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS: does it shift?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "An unexpected spike in the world price of oil. What happens to the long-run aggregate supply (LRAS) curve?",
+   "explanation": "A supply shock shifts **SRAS left**; the economy's labour, capital and technology are unchanged, so potential GDP (LRAS) stays put.",
+   "options": [
+    {
+     "id": "a",
+     "text": "LRAS shifts right"
+    },
+    {
+     "id": "b",
+     "text": "LRAS shifts left"
+    },
+    {
+     "id": "c",
+     "text": "LRAS does not shift"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-15",
+   "type": "mc",
+   "unit": 9,
+   "topic": "LRAS: does it shift?",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Widespread adoption of artificial intelligence permanently raises productivity. What happens to the long-run aggregate supply (LRAS) curve?",
+   "explanation": "Better technology raises potential GDP — the kind of **structural change** the Bank of Canada's Dec 2026 explainer describes. LRAS (and SRAS) shift right.",
+   "options": [
+    {
+     "id": "a",
+     "text": "LRAS shifts right"
+    },
+    {
+     "id": "b",
+     "text": "LRAS shifts left"
+    },
+    {
+     "id": "c",
+     "text": "LRAS does not shift"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false
+  },
+  {
+   "id": "sm-16",
+   "type": "mc",
+   "unit": 9,
+   "topic": "One event, four graphs",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "The price level rises and nothing else changes. What happens on each graph?",
+   "explanation": "Axis = Along: P is **on** the AD and SRAS axes (slide along both), **hidden** in the AE graph (AE shifts down), and potential GDP doesn't depend on P (LRAS unchanged).",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE down · slide up along AD · slide up along SRAS · LRAS unchanged"
+    },
+    {
+     "id": "b",
+     "text": "AE down · AD shifts left · SRAS shifts left · LRAS unchanged"
+    },
+    {
+     "id": "c",
+     "text": "AE unchanged · slide up along AD · SRAS shifts left · LRAS unchanged"
+    },
+    {
+     "id": "d",
+     "text": "AE down · AD shifts left · SRAS unchanged · LRAS shifts left"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "sm-17",
+   "type": "mc",
+   "unit": 9,
+   "topic": "One event, four graphs",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "The Bank of Canada raises its policy interest rate. What happens on each graph?",
+   "explanation": "Interest rates are not on any axis: higher rates cut C and I at every income level (AE down) and at every price level (AD left — the I in FIRE-G). Supply curves don't depend on the interest rate in this model.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE down · AD shifts left · SRAS unchanged · LRAS unchanged"
+    },
+    {
+     "id": "b",
+     "text": "AE unchanged · slide up along AD · SRAS unchanged · LRAS unchanged"
+    },
+    {
+     "id": "c",
+     "text": "AE down · AD shifts left · SRAS shifts left · LRAS shifts left"
+    },
+    {
+     "id": "d",
+     "text": "AE up · AD shifts right · SRAS unchanged · LRAS unchanged"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "sm-18",
+   "type": "mc",
+   "unit": 9,
+   "topic": "One event, four graphs",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Workers and firms come to expect a higher price level next year. What happens on each graph?",
+   "explanation": "Only SRAS has the **expected** price level among its shifters (E in CREPT). The actual price level hasn't changed yet, so there's no slide along AD; potential GDP is unchanged.",
+   "options": [
+    {
+     "id": "a",
+     "text": "AE unchanged · AD unchanged · SRAS shifts left · LRAS unchanged"
+    },
+    {
+     "id": "b",
+     "text": "AE down · slide up along AD · SRAS shifts left · LRAS unchanged"
+    },
+    {
+     "id": "c",
+     "text": "AE unchanged · AD unchanged · SRAS shifts left · LRAS shifts left"
+    },
+    {
+     "id": "d",
+     "text": "AE unchanged · AD unchanged · slide up along SRAS · LRAS unchanged"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "sm-19",
+   "type": "mc",
+   "unit": 9,
+   "topic": "One event, four graphs",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "A wave of immigration enlarges the labour force (consider only the supply side). What happens to SRAS and LRAS?",
+   "explanation": "Labour is part of the C in CREPT and one of the three determinants of potential GDP, so **both** supply curves shift right. (Over time the newcomers' spending also shifts AD right.)",
+   "options": [
+    {
+     "id": "a",
+     "text": "SRAS and LRAS both shift right"
+    },
+    {
+     "id": "b",
+     "text": "Only SRAS shifts right"
+    },
+    {
+     "id": "c",
+     "text": "Only LRAS shifts right"
+    },
+    {
+     "id": "d",
+     "text": "Slide down along SRAS; LRAS unchanged"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  },
+  {
+   "id": "sm-20",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Name the curve",
+   "tags": [
+    "ch9"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Axis = Along"
+   },
+   "prompt": "Which list contains **only** events that cause a movement **along** a curve rather than a shift of it?",
+   "explanation": "Axis = Along: real GDP is the AE graph's horizontal axis, and the price level is the vertical axis of the AD and SRAS graphs. Everything in the other options is off the axes, so it shifts a curve.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A change in real GDP (on AE); a change in the price level (on AD and SRAS)"
+    },
+    {
+     "id": "b",
+     "text": "A change in the price level (on AE); a change in real GDP (on AD and SRAS)"
+    },
+    {
+     "id": "c",
+     "text": "A change in expected income (on AE); a change in expected prices (on SRAS)"
+    },
+    {
+     "id": "d",
+     "text": "A change in interest rates (on AD); a change in oil prices (on SRAS)"
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": true
+  }
+ ]
+}

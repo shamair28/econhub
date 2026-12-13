@@ -116,6 +116,66 @@
     return mc(`Dynamic AD–AS: <b>${e[0]}</b>. Result?`, e[1], ['Inflation (P rises)', 'Growth with a stable price level', 'Real GDP below potential and lower inflation than expected', 'Real GDP falls and the price level falls absolutely'], 'Inflation in the dynamic model = spending (AD) growing faster than production (LRAS).');
   } });
 
+  /* ───────── Ch 8–9 · shift or move along? (Axis = Along) ───────── */
+  const AE_EV = [
+    ['Real GDP (income) rises', 'Movement along AE (no shift)', 'Real GDP is on the horizontal axis, so a change in it slides you along the AE line (induced consumption). Axis = Along.'],
+    ['Real GDP (income) falls', 'Movement along AE (no shift)', 'Current income is the axis variable: you slide down along AE. Only a change in spending at EVERY income level shifts the line.'],
+    ['Household wealth rises after a stock-market boom', 'AE shifts up', 'Wealth is the W in I WIPE: consumption rises at every income level, so AE shifts up.'],
+    ['Households expect higher future incomes', 'AE shifts up', 'EXPECTED income (the E in I WIPE) is not on the axis, so it shifts AE up. Only current income slides you along.'],
+    ['Interest rates rise', 'AE shifts down', 'Interest rates cut C (I WIPE) and planned investment (P-R-T), so AE shifts down.'],
+    ['The price level rises', 'AE shifts down', 'The price level is NOT on the AE graph’s axes, so it shifts AE (down, via W-T-I: wealth, trade, interest). On the AD graph the same event is a movement along the curve.'],
+    ['The price level falls', 'AE shifts up', 'P is hidden in the AE graph, so it shifts the line — up, as real wealth rises, rates fall and NX rises. On AD this is a slide down along the curve.'],
+    ['Firms expect higher future profits', 'AE shifts up', 'Expected profitability is the P in P-R-T: planned investment rises at every income level, so AE shifts up.'],
+    ['The Canadian dollar appreciates', 'AE shifts down', 'A stronger dollar is the E in P-E-G: exports fall and imports rise, NX falls, so AE shifts down.'],
+    ['Federal government purchases rise', 'AE shifts up', 'G is autonomous spending: AE shifts up by the increase (and GDP rises by the multiplier).'],
+    ['Personal income taxes rise', 'AE shifts down', 'Lower disposable income at every level of GDP cuts consumption, so AE shifts down.'],
+    ['Incomes in the United States rise', 'AE shifts up', 'Foreign growth raises Canadian exports (G in P-E-G), NX rises, so AE shifts up.']
+  ];
+  add({ id: 'sm_ae', unit: 'c8', skill: 'sm-ae', label: 'AE: shift or move along?', make() {
+    const e = pick(AE_EV);
+    return mc(`<b>${e[0]}.</b> On the 45° (aggregate expenditure) diagram, what happens?`, e[1], ['AE shifts up', 'AE shifts down', 'Movement along AE (no shift)'], e[2]);
+  } });
+  const XG = [
+    ['The price level rises', 'AE shifts down · slide up along AD · slide up along SRAS · LRAS unchanged',
+      'Axis = Along: P is on the AD and SRAS axes, so you slide along both; P is hidden in the AE graph, so it shifts AE down. LRAS is vertical, so output at potential doesn’t change.'],
+    ['The price level falls', 'AE shifts up · slide down along AD · slide down along SRAS · LRAS unchanged',
+      'P is visible on AD and SRAS (slide), hidden in AE (shift). Visible slides, hidden shifts.'],
+    ['Government purchases rise', 'AE shifts up · AD shifts right · SRAS and LRAS unchanged',
+      'G is autonomous spending: AE shifts up at the old price level, which is why AD shifts right (FIRE-G). Supply curves don’t depend on G.'],
+    ['The Bank of Canada raises interest rates', 'AE shifts down · AD shifts left · SRAS and LRAS unchanged',
+      'Higher rates cut C and I at every income level (AE down) and so at every price level (AD left).'],
+    ['Workers and firms expect a higher price level next year', 'AE and AD unchanged · SRAS shifts left · LRAS unchanged',
+      'The EXPECTED price level is off the axes, so it shifts SRAS (up/left). The ACTUAL price level would only slide you along. Expected shifts, actual slides.'],
+    ['An unexpected jump in the world price of oil', 'AE and AD unchanged · SRAS shifts left · LRAS unchanged',
+      'A resource-price shock (R in CREPT) raises costs: SRAS shifts left. Potential GDP depends on labour, capital and technology, so LRAS stays.'],
+    ['A new technology raises productivity', 'AE and AD unchanged · SRAS and LRAS shift right',
+      'Technology is the T in CREPT and one of the three things that set potential GDP: SRAS and LRAS both shift right.'],
+    ['The labour force grows through immigration', 'AE and AD unchanged · SRAS and LRAS shift right',
+      'More labour (the C in CREPT covers capital and labour) raises output at every price level and potential GDP. (Over time the newcomers’ spending raises AD too.)']
+  ];
+  const XG_TRAPS = ['AE shifts down · AD shifts left · SRAS and LRAS unchanged', 'AE unchanged · slide up along AD · SRAS shifts left · LRAS unchanged',
+    'AE and AD unchanged · SRAS shifts left · LRAS shifts left', 'AE shifts up · AD shifts right · SRAS and LRAS shift right'];
+  add({ id: 'sm_cross', unit: 'c9', skill: 'sm-cross', label: 'One event, four graphs', make() {
+    const e = pick(XG);
+    const wrong = shuffle(XG.map(x => x[1]).concat(XG_TRAPS).filter(x => x !== e[1]));
+    if (e[0].startsWith('The price level rises')) wrong.unshift('AE shifts down · AD shifts left · SRAS and LRAS unchanged');
+    return mc(`<b>${e[0]}.</b> What happens on each graph — the AE line, AD, SRAS and LRAS?`, e[1], [...new Set(wrong)].slice(0, 3), e[2]);
+  } });
+  const LR_EV = [
+    ['The price level rises', 'LRAS does not shift', 'LRAS is vertical at potential GDP: a different price level leaves potential output unchanged.'],
+    ['Workers and firms expect a higher price level next year', 'LRAS does not shift', 'Expectations move SRAS, not potential GDP. Only Capital & labour and Technology (the C and T of CREPT) move LRAS.'],
+    ['An unexpected rise in the world price of oil', 'LRAS does not shift', 'A supply shock shifts SRAS left; it doesn’t change the economy’s labour, capital or technology.'],
+    ['Government purchases rise', 'LRAS does not shift', 'G shifts AD. In the long run real GDP returns to potential, which G doesn’t change (in this model).'],
+    ['A flood destroys factories and machinery', 'LRAS shifts left', 'Less capital means less potential output: LRAS (and SRAS) shift left.'],
+    ['Widespread adoption of AI raises productivity', 'LRAS shifts right', 'Better technology raises potential GDP — a structural change, as in the Bank of Canada’s Dec 2026 explainer.'],
+    ['The labour force grows through immigration', 'LRAS shifts right', 'More workers raise potential GDP.'],
+    ['Firms build new factories (the capital stock grows)', 'LRAS shifts right', 'More capital raises potential GDP.']
+  ];
+  add({ id: 'sm_lras', unit: 'c9', skill: 'sm-lras', label: 'Does LRAS shift?', make() {
+    const e = pick(LR_EV);
+    return mc(`<b>${e[0]}.</b> What happens to the long-run aggregate supply (LRAS) curve?`, e[1], ['LRAS shifts right', 'LRAS shifts left', 'LRAS does not shift'], e[2]);
+  } });
+
   /* ───────── Ch 10 · money ───────── */
   add({ id: 'mc_create', unit: 'c10', skill: 'money-create', label: 'Money creation: divide, then subtract', make() {
     const dep = rint(2, 20) * 500, rd = pick([0.05, 0.1, 0.2, 0.25]), m = M.money(dep, rd);
