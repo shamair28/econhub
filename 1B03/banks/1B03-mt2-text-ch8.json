@@ -1358,7 +1358,7 @@
       "source": {
         "ref": "Ch 8 · Problem 4.12"
       },
-      "prompt": "Marvin would not pay $350 for a Maple Leafs ticket, but after buying a $250 ticket he declines a friend’s offer of $350 for it. How can his refusal be explained?",
+      "prompt": "Marvin won’t pay $350 for a Maple Leafs ticket right behind the visitors’ bench, so he buys a $50 ticket in the upper bowl. On game day a friend offers him $350 for it, and he declines. How can his refusal be explained?",
       "options": [
         {
           "id": "a",
@@ -1370,16 +1370,16 @@
         },
         {
           "id": "c",
-          "text": "Sunk cost: he has already paid $250 and would lose that money if he sold the ticket."
+          "text": "Sunk cost: he has already paid $50 and would lose that money if he sold the ticket."
         },
         {
           "id": "d",
-          "text": "The endowment effect: people value something more once they own it, so Marvin now values his ticket above $350 even though he would not have paid $350 for it."
+          "text": "The endowment effect: owning the ticket raised the value he puts on it above $350."
         }
       ],
       "answer": "d",
       "shuffleOptions": false,
-      "explanation": "Marvin’s behaviour is inconsistent with a simple rational model: he would not pay $350 to *get* a ticket, but he will not *sell* his for $350. This is the **endowment effect**, where ownership raises the value people place on a good. Anchoring is about a reference number, not ownership; diminishing MU does not apply since he holds only one ticket; and the $250 he paid is a sunk cost, which a rational consumer ignores (selling at $350 would actually give him $100 more than he paid).",
+      "explanation": "Marvin’s behaviour is inconsistent with a simple rational model: he valued even a seat right behind the visitors’ bench at less than $350, yet once he owns a $50 upper-bowl seat he won’t sell it for $350. This is the **endowment effect**: ownership raises the value people place on a good. Anchoring is about a reference number, not ownership; diminishing MU doesn’t apply since he holds only one ticket; and the $50 he paid is a sunk cost, which a rational consumer ignores (selling at $350 would give him $300 more than he paid).",
       "group": "ch8-4.12"
     },
     {
@@ -1397,7 +1397,7 @@
       },
       "prompt": "Marvin’s refusal to sell shows that he is acting like a standard rational consumer, because the ticket’s value to him must have been above $350 all along.",
       "answer": false,
-      "explanation": "False. He decided he would *not pay* $350 for a comparable ticket, so if his valuation had been stable he would sell his for $350. The jump in valuation after buying is the endowment effect, a departure from the standard model.",
+      "explanation": "False. He wouldn’t pay $350 even for a better seat behind the visitors’ bench, so if his valuation had been stable he would happily sell his $50 upper-bowl seat for $350. The jump in valuation after buying is the endowment effect, a departure from the standard model.",
       "group": "ch8-4.12"
     },
     {

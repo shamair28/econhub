@@ -2625,7 +2625,7 @@
    ],
    "difficulty": 2,
    "source": {
-    "ref": "Ch 9 · Problem 5.7(c)"
+    "ref": "Ch 9 · Problem 5.7(b)"
    },
    "type": "mc",
    "scenario": "ch9-p5.7",
@@ -3224,7 +3224,7 @@
     "week-7"
    ],
    "source": {
-    "ref": "Ch 9 · Problem 9A.14"
+    "ref": "Ch 9 · Problem 9A.14(a)"
    },
    "shuffleOptions": false,
    "scenario": "ch9-p9A.14",
@@ -3408,7 +3408,7 @@
     "week-7"
    ],
    "source": {
-    "ref": "Ch 9 · Problem 9A.14"
+    "ref": "Ch 9 · Problem 9A.14(c)"
    },
    "shuffleOptions": false,
    "scenario": "ch9-p9A.14",

@@ -631,7 +631,7 @@
    ],
    "difficulty": 2,
    "source": {
-    "ref": "Ch 5 · Problem 3.8(a)"
+    "ref": "Ch 5 · Problem 3.8"
    },
    "prompt": "On a graph of the pop market, where is the marginal social benefit curve, and where is the deadweight loss?",
    "explanation": "A negative consumption externality makes the **social** benefit of each can **lower** than the private benefit, so **MSB lies below D**. The market produces where D = S; the efficient quantity is where MSB = S, which is **less**. The DWL is the triangle between S (above) and MSB (below) from the efficient quantity to the market quantity.",
@@ -670,7 +670,7 @@
    ],
    "difficulty": 2,
    "source": {
-    "ref": "Ch 5 · Problem 3.8(b)"
+    "ref": "Ch 5 · Problem 3.8(a)"
    },
    "prompt": "Should the government prohibit pop consumption?",
    "explanation": "The efficient quantity is where MSB = MC, which is **positive**: people value pop more than its full social cost up to that point. A ban would destroy that surplus and create a new deadweight loss.",
@@ -709,7 +709,7 @@
    ],
    "difficulty": 1,
    "source": {
-    "ref": "Ch 5 · Problem 3.8(c)"
+    "ref": "Ch 5 · Problem 3.8(b)"
    },
    "prompt": "How could the government make pop drinkers account for the medical costs they impose?",
    "explanation": "A **Pigovian tax** equal to the external (medical) cost per unit makes buyers face the full social cost, so they **internalize** the externality and the quantity falls to the efficient level. A subsidy or price ceiling would *increase* consumption.",
