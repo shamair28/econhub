@@ -279,7 +279,7 @@
   },
   "ch9-p9A.6": {
    "title": "Problem 9A.6 — Ebba Kantzen's restaurant (Appendix)",
-   "body": "[Related to Solved Problem 9A.2] Consider the information in the following table for Ebba Kantzen’s restaurant.\n\n*Note: in the supplied screenshot the visible text ends after this table, with no further instruction shown. The questions below apply the appendix's cost-minimization rule, MP<sub>L</sub>/w versus MP<sub>K</sub>/r, to these four figures.*",
+   "body": "[Related to Solved Problem 9A.2] Consider the information in the following table for Ebba Kantzen’s restaurant.\n\n*The eText’s problem gives only this table. The questions below ask whether Ebba is minimizing cost, using the appendix’s rule: compare MP<sub>L</sub>/w with MP<sub>K</sub>/r.*",
    "table": {
     "caption": "Ebba Kantzen's restaurant",
     "headers": [

@@ -99,7 +99,7 @@
   },
   "ch13-p3.5": {
    "title": "Problem 3.5 — Solved Problem 13.2 revisited",
-   "body": "Shaw has a cable monopoly with the demand and costs below. With no tax it maximizes profit at **6 subscriptions, $24, profit $34**. (Solved Problem 13.2 uses a $25 monthly tax; this problem’s wording mentions $2.50, a leftover from another edition.)",
+   "body": "Shaw has a cable monopoly with the demand and costs below. With no tax it maximizes profit at **6 subscriptions, $24, profit $34**. (The eText asks about a $6.00 flat monthly tax “instead of $2.50”; the $2.50 doesn’t match Solved Problem 13.2, so only the $6.00 matters here.)",
    "table": {
     "caption": "Shaw’s demand and total cost (per month)",
     "headers": [
@@ -143,7 +143,7 @@
   },
   "ch13-p4.8": {
    "title": "Problem 4.8 — Fernando’s caps",
-   "body": "Fernando has a city-granted monopoly on team caps at the local rink. His graph: **MR = MC (= AVC) at 15 caps, $10**. At 15 caps, demand is at **$20** and ATC is **$16**. MC crosses demand at **20 caps, $16**. Demand also passes (25, $14). Assume MC is a straight line between the relevant points."
+   "body": "Fernando has a city-granted monopoly on team caps at the local rink. His graph: **MR = MC (= AVC) at 15 caps, $10**. At 15 caps, demand is at **$20** and ATC is **$16**. MC crosses demand at **20 caps, $16**. Demand also passes (25, $14). Treat demand and MC as straight lines between 15 and 20 caps."
   },
   "ch13-r5.2": {
    "title": "Review Q 5.2 — Royal Canadian Mint tours (2024)",
