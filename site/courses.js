@@ -49,7 +49,7 @@ window.HUB_SITE = {
         {
           href: '/1B03/final', icon: '✎', kind: 'Practice test',
           title: 'Final Exam Practice',
-          desc: 'All 12 units (cumulative) · new Units 9–12 banks: every Week 9–12 assigned textbook question (Ch. 11, 12, 13, 5, 15) + lecture-slide questions · plus the Midterm 1 &amp; 2 banks · 60-question exam mode, 5 per unit',
+          desc: 'All 12 units (cumulative) · new Units 9–12 banks: every Week 9–12 assigned textbook question (Ch. 11, 12, 13, 5, 15) + lecture-slide questions · plus the Midterm 1 &amp; 2 banks · 60-question exam mode, 40% Units 1–5 / 60% Units 6–12 (before / after reading week)',
           chapters: [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 5, 15]
         },
         {

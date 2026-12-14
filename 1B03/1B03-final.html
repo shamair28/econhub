@@ -55,7 +55,7 @@ PracticeEngine.mount(document.getElementById('app'), {
     id: 'f26-final',
     label: 'Fall 2026 Final Exam',
     units: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    note: 'The final is **cumulative**: it covers material from all weeks (Units 1–12). Units 1–8 reuse the Midterm 1 and 2 question banks; Units 9–12 add questions from Dr. Mang’s slides and every textbook question he assigned for Weeks 9–12. **Textbook Homework** questions have no official key (answers worked out from the textbook); a multi-part problem is one question whose parts appear one at a time. The exam’s length and format haven’t been announced, so exam mode draws 60 questions, 5 from each unit.'
+    note: 'The final is **cumulative**: it covers material from all weeks (Units 1–12). Units 1–8 reuse the Midterm 1 and 2 question banks; Units 9–12 add questions from Dr. Mang’s slides and every textbook question he assigned for Weeks 9–12. **Textbook Homework** questions have no official key (answers worked out from the textbook); a multi-part problem is one question whose parts appear one at a time. The exam’s length and format haven’t been announced, so exam mode draws 60 questions weighted **40% before reading week** (Units 1–5, 24 questions) and **60% after it** (Units 6–12, 36 questions).'
   },
   unitNames: {
     1: 'Introduction to Economics',
@@ -73,25 +73,25 @@ PracticeEngine.mount(document.getElementById('app'), {
   },
   exam: {
     questions: 60, minutes: 120,
-    blueprintTitle: 'By unit',
+    blueprintTitle: 'By unit (40% pre / 60% post reading week)',
     realTitle: 'Simulate a full final',
-    realNote: 'multiple choice only · 5 questions from each of the 12 units · the real exam’s format is not announced yet',
+    realNote: 'multiple choice only · 40% Units 1–5 (before reading week) · 60% Units 6–12 (after) · the real exam’s format is not announced yet',
     realTypes: ['mc'],
-    mixLabel: 'Equal share per unit',
+    mixLabel: '40 / 60 around reading week',
     groupWord: 'unit',
     blueprint: [
-      { label: 'Unit 1 · Introduction', n: 5, units: [1] },
-      { label: 'Unit 2 · Trade-offs', n: 5, units: [2] },
-      { label: 'Unit 3 · Supply & demand', n: 5, units: [3] },
-      { label: 'Unit 4 · Market efficiency', n: 5, units: [4] },
-      { label: 'Unit 5 · Elasticity', n: 5, units: [5] },
-      { label: 'Unit 6 · Consumer choice', n: 5, units: [6] },
-      { label: 'Unit 7 · Production & costs', n: 5, units: [7] },
-      { label: 'Unit 8 · Perfect competition', n: 5, units: [8] },
-      { label: 'Unit 9 · Monopolistic competition', n: 5, units: [9] },
-      { label: 'Unit 10 · Oligopoly', n: 5, units: [10] },
-      { label: 'Unit 11 · Monopoly', n: 5, units: [11] },
-      { label: 'Unit 12 · Public economics', n: 5, units: [12] }
+      { label: 'Unit 1 · Introduction (pre-reading week)', n: 4, units: [1] },
+      { label: 'Unit 2 · Trade-offs (pre)', n: 5, units: [2] },
+      { label: 'Unit 3 · Supply & demand (pre)', n: 5, units: [3] },
+      { label: 'Unit 4 · Market efficiency (pre)', n: 5, units: [4] },
+      { label: 'Unit 5 · Elasticity (pre)', n: 5, units: [5] },
+      { label: 'Unit 6 · Consumer choice (post-reading week)', n: 5, units: [6] },
+      { label: 'Unit 7 · Production & costs (post)', n: 5, units: [7] },
+      { label: 'Unit 8 · Perfect competition (post)', n: 5, units: [8] },
+      { label: 'Unit 9 · Monopolistic competition (post)', n: 5, units: [9] },
+      { label: 'Unit 10 · Oligopoly (post)', n: 5, units: [10] },
+      { label: 'Unit 11 · Monopoly (post)', n: 5, units: [11] },
+      { label: 'Unit 12 · Public economics, Ch. 5 + 15 (post)', n: 6, units: [12] }
     ]
   }
 });
