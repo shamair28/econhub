@@ -3,11 +3,11 @@
  "id": "1B03-final-text-ch15",
  "course": "ECON 1B03",
  "title": "Textbook · Ch 15 Public Choice & Taxes",
- "description": "Chapter 15 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 12 assigned textbook question, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key).",
+ "description": "Chapter 15 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 12 assigned textbook question, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook, then checked against the publisher’s answer key (Dec 2026).",
  "defaultSource": {
   "label": "Textbook Homework",
   "kind": "textbook",
-  "note": "Week 12 homework (Hubbard Ch 15). No official answer key; answers worked out from the textbook."
+  "note": "Week 12 homework (Hubbard Ch 15). Answers checked against the publisher’s answer key for the 5th Canadian edition."
  },
  "defaultUnit": 12,
  "groups": {

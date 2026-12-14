@@ -3,10 +3,11 @@
   "id": "1B03-mt2-text-ch8",
   "course": "ECON 1B03",
   "title": "Textbook Homework · Ch 8",
-  "description": "Auto-gradable versions of the assigned Chapter 8 (Consumer Choice and Behavioural Economics) review questions and problems from Hubbard et al., Microeconomics (5th Canadian ed.), Week 6.",
+  "description": "Auto-gradable versions of the assigned Chapter 8 (Consumer Choice and Behavioural Economics) review questions and problems from Hubbard et al., Microeconomics (5th Canadian ed.), Week 6. Answers checked against the publisher’s answer key (Dec 2026).",
   "defaultSource": {
     "label": "Textbook Homework",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "Week 6 homework (Hubbard Ch 8). Answers checked against the publisher’s answer key for the 5th Canadian edition."
   },
   "defaultUnit": 6,
   "scenarios": {
@@ -100,7 +101,7 @@
     },
     "ch8-p1.12": {
       "title": "Problem 1.12 — Maya’s tuna and ginger ale",
-      "body": "Maya spends her $50 budget on two goods, cans of tuna and bottles of ginger ale. Initially, the marginal utility per dollar she spends on tuna is equal to the marginal utility per dollar she spends on ginger ale. Then the price of ginger ale decreases, while her income and the price of tuna do not change. Determine whether each of the following statements about what happens as a result of the decrease in the price of ginger ale is true or false and briefly explain why.\n\na. Her marginal utility from consuming ginger ale increases.\n\nb. The marginal utility per dollar she spends on ginger ale increases.\n\nc. Because of the substitution effect, Maya will buy more ginger ale. Therefore, we can conclude that ginger ale is a normal good.\n\nd. As Maya adjusts to the change in the price of ginger ale, her marginal utility per dollar spent on tuna will increase.\n\n*Part (d) isn’t auto-graded here: whether Maya buys less tuna (raising its MU per dollar) depends on how the income and substitution effects net out — think it through, then compare with your tutorial notes.*"
+      "body": "Maya spends her $50 budget on two goods, cans of tuna and bottles of ginger ale. Initially, the marginal utility per dollar she spends on tuna is equal to the marginal utility per dollar she spends on ginger ale. Then the price of ginger ale decreases, while her income and the price of tuna do not change. Determine whether each of the following statements about what happens as a result of the decrease in the price of ginger ale is true or false and briefly explain why.\n\na. Her marginal utility from consuming ginger ale increases.\n\nb. The marginal utility per dollar she spends on ginger ale increases.\n\nc. Because of the substitution effect, Maya will buy more ginger ale. Therefore, we can conclude that ginger ale is a normal good.\n\nd. As Maya adjusts to the change in the price of ginger ale, her marginal utility per dollar spent on tuna will increase."
     },
     "ch8-p2.5": {
       "title": "Problem 2.5 — Market for ice-cream cones",
@@ -991,7 +992,26 @@
       "scenario": "ch8-p1.12",
       "prompt": "(c) Because of the substitution effect, Maya will buy more ginger ale. Therefore, we can conclude that ginger ale is a normal good.",
       "answer": false,
-      "explanation": "False. The substitution effect makes her buy more of a good that has become cheaper, whether the good is normal *or inferior*. Whether ginger ale is normal depends on the **income effect** (whether she buys more when real income rises), which the substitution effect says nothing about.",
+      "explanation": "False. The substitution effect makes her buy more of a good that has become cheaper, whether the good is normal *or inferior*. Whether ginger ale is normal depends on the **income effect** (whether she buys more when real income rises), which the substitution effect says nothing about. (The publisher’s key calls it “true and false”: the first sentence is true, but the conclusion doesn’t follow, so the statement as a whole is false.)",
+      "group": "ch8-1.12"
+    },
+    {
+      "id": "ch8-p1.12d",
+      "type": "tf",
+      "unit": 6,
+      "topic": "Price change & MU per dollar",
+      "tags": [
+        "problem",
+        "week-6"
+      ],
+      "difficulty": 3,
+      "source": {
+        "ref": "Ch 8 · Problem 1.12(d)"
+      },
+      "scenario": "ch8-p1.12",
+      "prompt": "(d) As Maya adjusts to the change in the price of ginger ale, her marginal utility per dollar spent on tuna will increase.",
+      "answer": true,
+      "explanation": "**True** (the publisher’s answer key agrees). Ginger ale now gives more utility per dollar, so Maya shifts spending toward it and buys **less tuna**. With less tuna, diminishing marginal utility works in reverse: the MU of her last can of tuna **rises**, and since the price of tuna hasn’t changed, MU<sub>tuna</sub>/P<sub>tuna</sub> rises too, until it matches the falling ratio for ginger ale. This assumes she cuts back on tuna, the usual case; if a strong income effect made her buy more tuna, its MU per dollar would fall instead.",
       "group": "ch8-1.12"
     },
     {
@@ -1158,24 +1178,24 @@
       "options": [
         {
           "id": "a",
-          "text": "No. When the price of pizza falls the ratio MU<sub>pizza</sub>/P<sub>pizza</sub> stays above MU<sub>Coke</sub>/P<sub>Coke</sub> at every point on the new demand curve."
+          "text": "No: once the price of pizza falls, MU<sub>pizza</sub>/P<sub>pizza</sub> stays above MU<sub>Coke</sub>/P<sub>Coke</sub> at every later point"
         },
         {
           "id": "b",
-          "text": "Yes. Each point on the demand curve is a utility-maximizing choice at that price, so MU<sub>pizza</sub>/P<sub>pizza</sub> = MU<sub>Coke</sub>/P<sub>Coke</sub> holds there. When P falls, she buys more pizza, which lowers MU<sub>pizza</sub> until the ratio equals the Coke ratio again."
+          "text": "Not at first: pizza’s ratio jumps above Coke’s, then buying more pizza lowers MU<sub>pizza</sub> until they’re equal again"
         },
         {
           "id": "c",
-          "text": "Yes, but only because MU<sub>pizza</sub> stays constant as the price falls, so the ratio is unchanged."
+          "text": "Yes, at every moment: MU<sub>pizza</sub> doesn’t depend on price, so a price cut leaves the two ratios equal"
         },
         {
           "id": "d",
-          "text": "No. The rule applies to one fixed price only, so it cannot describe a whole demand curve."
+          "text": "No: the rule describes the choice at one fixed price only, so it says nothing about the other points along a demand curve"
         }
       ],
       "answer": "b",
       "shuffleOptions": false,
-      "explanation": "Right after the price falls, MU<sub>pizza</sub>/P<sub>pizza</sub> is temporarily *higher* than the Coke ratio, so she buys more pizza. Diminishing marginal utility makes MU<sub>pizza</sub> fall as she consumes more, until the ratios are equal again. Each point on the demand curve is such a re-optimized choice (that is what “quantity demanded at that price” means), so the rule holds at every point; the change in quantity is what lets the ratio re-equalize. MU<sub>pizza</sub> is not constant, and the rule holds at each price, not just one."
+      "explanation": "**Not right away, but yes once she adjusts.** (The publisher’s key answers “No” for the moment of the price cut, then adds that the ratios become equal again as consumption changes.) Right after the price falls, MU<sub>pizza</sub>/P<sub>pizza</sub> jumps above MU<sub>Coke</sub>/P<sub>Coke</sub>, because the price is in the denominator. She buys more pizza (income and substitution effects), and diminishing marginal utility lowers MU<sub>pizza</sub> until the two ratios are equal again, or as close as whole units allow. So each point she ends up at on her demand curve satisfies the rule; the change in quantity is what restores it. MU doesn’t depend on price, so the ratio can’t stay equal by itself, and the rule applies at every price, not just one."
     },
     {
       "id": "ch8-p3.10a",
@@ -1257,37 +1277,37 @@
       "id": "ch8-p4.8",
       "type": "mc",
       "unit": 6,
-      "topic": "Elasticity estimation",
+      "topic": "Sunk costs",
       "tags": [
         "problem",
         "week-6"
       ],
-      "difficulty": 3,
+      "difficulty": 2,
       "source": {
         "ref": "Ch 8 · Problem 4.8"
       },
-      "prompt": "The alcoholic-beverage elasticities in the Apply the Concept were calculated using data for many brands of beer. Why might price elasticity estimates be less reliable if they use data for only one brand of beer?",
+      "prompt": "After two years your used car needs $4000 of repairs. In deciding whether to fix it or junk it and buy another car, should the price you paid for the car be one of the factors?",
       "options": [
         {
           "id": "a",
-          "text": "A single brand has many close substitutes (other beers), so its demand responds far more to its own price, and brand-specific promotions or rival price changes confound the data; it would not represent demand for beer as a whole."
+          "text": "Yes: the more you paid for the car, the more it is worth spending on repairs to protect that investment"
         },
         {
           "id": "b",
-          "text": "A single brand has fewer substitutes than beer as a whole, so its demand is far more inelastic than the market’s."
+          "text": "No: it’s a sunk cost; compare what the $4000 repair gets you with the best other use of $4000"
         },
         {
           "id": "c",
-          "text": "Data for one brand cannot show a price change, so elasticity cannot be calculated at all."
+          "text": "Yes: you should repair it only if the $4000 is less than half of what you originally paid for it"
         },
         {
           "id": "d",
-          "text": "A single brand’s data would always give exactly the same elasticity as the market, so the estimate would be redundant."
+          "text": "No: only the car’s age matters, so a two-year-old car should always be repaired whatever the cost"
         }
       ],
-      "answer": "a",
+      "answer": "b",
       "shuffleOptions": false,
-      "explanation": "Elasticity depends on the availability of close substitutes and on how narrowly the market is defined. One brand has many close substitutes (other brands), so its price elasticity is much larger than for beer overall. In addition, brand-specific advertising, promotions and rivals’ price moves shift that brand’s demand, so the estimated elasticity mixes shifts with movements along the demand curve. The estimate therefore would not be a good measure for the whole beer market."
+      "explanation": "The price you paid is a **sunk cost**: it has already been paid and can’t be recovered whatever you decide, so a rational decision ignores it. Compare the **marginal benefit** of spending $4000 on the repair (a working car for a few more years) with what the same $4000 could do instead, such as a down payment on another car. Letting the original price sway you (“I paid a lot, so I have to keep it running”) is the sunk-cost mistake Section 8.4 warns about. The publisher’s answer key gives the same reasoning."
     },
     {
       "id": "ch8-p4.11",

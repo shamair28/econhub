@@ -3,11 +3,11 @@
  "id": "1B03-final-text-ch5",
  "course": "ECON 1B03",
  "title": "Textbook · Ch 5 Externalities & Public Goods",
- "description": "Chapter 5 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 12 assigned textbook question, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Hubbard spells it “Pigovian”; Dr. Mang writes “Pigouvian”.",
+ "description": "Chapter 5 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 12 assigned textbook question, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook, then checked against the publisher’s answer key (Dec 2026). Hubbard spells it “Pigovian”; Dr. Mang writes “Pigouvian”.",
  "defaultSource": {
   "label": "Textbook Homework",
   "kind": "textbook",
-  "note": "Week 12 homework (Hubbard Ch 5). No official answer key; answers worked out from the textbook."
+  "note": "Week 12 homework (Hubbard Ch 5). Answers checked against the publisher’s answer key for the 5th Canadian edition."
  },
  "defaultUnit": 12,
  "groups": {
@@ -1009,7 +1009,7 @@
     "ref": "Ch 5 · Problem 4.6"
    },
    "prompt": "**Hiking in a park with no fence around it** is a…",
-   "explanation": "Without a fence, hikers can’t be kept out (**non-excludable**), but trails get crowded and worn as more people use them (**rival**): a **common resource**, which is why busy parks face overuse. (If the park were never crowded it would behave like a public good.)",
+   "explanation": "Without a fence nobody can be kept out (**non-excludable**), and one more hiker doesn’t stop anyone else from hiking (**non-rival**): a **public good**, the answer the publisher’s key gives. (If the trails got so crowded that each extra hiker spoiled the hike for others, use would become rival and the park would act like a common resource.)",
    "scenario": "ch5-p4.6",
    "group": "ch5-4.6",
    "options": [
@@ -1031,7 +1031,7 @@
     }
    ],
    "shuffleOptions": true,
-   "answer": "a"
+   "answer": "c"
   },
   {
    "id": "ch5-p4.6d",

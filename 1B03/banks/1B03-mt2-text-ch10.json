@@ -3,10 +3,11 @@
   "id": "1B03-mt2-text-ch10",
   "course": "ECON 1B03",
   "title": "Textbook Homework · Ch 10",
-  "description": "Assigned Week 8 textbook questions (Hubbard et al., Microeconomics, 5th Canadian ed.), Chapter 10 Perfect Competition.",
+  "description": "Assigned Week 8 textbook questions (Hubbard et al., Microeconomics, 5th Canadian ed.), Chapter 10 Perfect Competition. Answers checked against the publisher’s answer key (Dec 2026).",
   "defaultSource": {
     "label": "Textbook Homework",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "Week 8 homework (Hubbard Ch 10). Answers checked against the publisher’s answer key for the 5th Canadian edition."
   },
   "defaultUnit": 8,
   "scenarios": {

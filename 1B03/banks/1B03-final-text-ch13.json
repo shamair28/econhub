@@ -3,11 +3,11 @@
  "id": "1B03-final-text-ch13",
  "course": "ECON 1B03",
  "title": "Textbook · Ch 13 Monopoly",
- "description": "Chapter 13 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): the Week 11 assigned textbook questions, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Not included: Problems 2.10 and 5.14 (the eText prints the wrong table under each — an HHI table and a university-tuition table — so they can’t be answered from this edition) and Problem 6.12 (this edition’s problems stop at 6.11).",
+ "description": "Chapter 13 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): the Week 11 assigned textbook questions, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook, then checked against the publisher’s answer key (Dec 2026). Not included: Problems 2.10 and 5.14 (the eText prints the wrong table under each — an HHI table and a university-tuition table — so they can’t be answered from this edition; the publisher’s key works them from tables this eText doesn’t print) and Problem 6.12 (this edition’s problems stop at 6.11).",
  "defaultSource": {
   "label": "Textbook Homework",
   "kind": "textbook",
-  "note": "Week 11 homework (Hubbard Ch 13). No official answer key; answers worked out from the textbook."
+  "note": "Week 11 homework (Hubbard Ch 13). Answers checked against the publisher’s answer key for the 5th Canadian edition."
  },
  "defaultUnit": 11,
  "groups": {

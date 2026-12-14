@@ -3,10 +3,11 @@
   "id": "1B03-mt2-text-ch6",
   "course": "ECON 1B03",
   "title": "Textbook Homework · Ch 6",
-  "description": "Dr. Mang's assigned Chapter 6 (Elasticity) review questions and problems, Week 5, made auto-gradable. Problems 1.11, 4.5 and 6.8 (which need figures) are added separately.",
+  "description": "Dr. Mang's assigned Chapter 6 (Elasticity) review questions and problems, Week 5, made auto-gradable. Problems 1.11, 4.5 and 6.8 (which need figures) are added separately. Answers checked against the publisher’s answer key (Dec 2026).",
   "defaultSource": {
     "label": "Textbook Homework",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "Week 5 homework (Hubbard Ch 6). Answers checked against the publisher’s answer key for the 5th Canadian edition."
   },
   "defaultUnit": 5,
   "scenarios": {
@@ -1852,10 +1853,11 @@
         "tolerance": 1,
         "display": "≈ 124.8 billion gallons",
         "accept": [
-          122.0
+          122.0,
+          125.4
         ]
       },
-      "explanation": "With %ΔQ = −11.49%: (Q₂ − 140) ÷ [(Q₂ + 140)/2] = −0.1149. Solving: 2(Q₂ − 140) = −0.1149(Q₂ + 140) → 2.1149 Q₂ = 280 − 16.09 = 263.9 → **Q₂ ≈ 124.8 billion gallons**. (Applying −0.55 × 23.3% = −12.8% to 140 with the simple percentage method gives about 122 billion; both are close and tell the same story.)",
+      "explanation": "With %ΔQ = −11.49%: (Q₂ − 140) ÷ [(Q₂ + 140)/2] = −0.1149. Solving: 2(Q₂ − 140) = −0.1149(Q₂ + 140) → 2.1149 Q₂ = 280 − 16.09 = 263.9 → **Q₂ ≈ 124.8 billion gallons**. (Applying −0.55 × 23.3% = −12.8% to 140 with the simple percentage method gives about 122 billion; both are close and tell the same story.) The publisher’s answer key rounds %ΔQ to −11% before solving and gets **125.4** billion gallons; that is accepted too.",
       "group": "ch6-5.3"
     },
     {
@@ -1921,11 +1923,12 @@
         "display": "≈ $124.8 billion",
         "prefix": "$",
         "accept": [
-          122.0
+          122.0,
+          125.4
         ],
         "hint": "Billions of dollars"
       },
-      "explanation": "Revenue = tax per gallon × quantity sold after the tax = $1.00 × 124.8 billion gallons ≈ **$124.8 billion** per year. (Using Q = 122 billion gives about $122 billion.) Note it is the *new* quantity that counts, not the old 140 billion.",
+      "explanation": "Revenue = tax per gallon × quantity sold after the tax = $1.00 × 124.8 billion gallons ≈ **$124.8 billion** per year. (Using Q = 122 billion gives about $122 billion.) Note it is the *new* quantity that counts, not the old 140 billion. (The publisher’s key, using its 125.4 billion gallons, gets $125.4 billion; also accepted.)",
       "group": "ch6-5.3"
     },
     {

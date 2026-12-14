@@ -3,10 +3,11 @@
  "id": "1B03-mt2-text-ch9",
  "course": "ECON 1B03",
  "title": "Textbook Homework · Ch 9",
- "description": "Assigned Chapter 9 (and Appendix 9A) review questions and problems, Hubbard et al., Microeconomics, 5th Canadian ed. (Week 7 schedule). Problem 5.6 (scrolls vs codices) is left out: the 5th Cdn eText prints the copy-shop table under it, and the hub uses only the current edition.",
+ "description": "Assigned Chapter 9 (and Appendix 9A) review questions and problems, Hubbard et al., Microeconomics, 5th Canadian ed. (Week 7 schedule). Problem 5.6 (scrolls vs codices) is left out: the 5th Cdn eText prints the copy-shop table under it (the publisher’s key works it from a table this eText doesn’t print), and the hub uses only the current edition. Answers checked against the publisher’s answer key (Dec 2026).",
  "defaultSource": {
   "label": "Textbook Homework",
-  "kind": "textbook"
+  "kind": "textbook",
+  "note": "Week 7 homework (Hubbard Ch 9). Answers checked against the publisher’s answer key for the 5th Canadian edition."
  },
  "defaultUnit": 7,
  "scenarios": {
@@ -308,7 +309,7 @@
   },
   "ch9-p3.9": {
    "title": "Problem 3.9 — workers and output",
-   "body": "The table below shows the quantity of workers and total output for a local pizza restaurant. Answer the following questions based on the table.\n\na. When the owner hires 4 workers, what is the average product of labour?\n\nb. What is the marginal product of the fifth worker?\n\nc. If the marginal product of the second worker is 6, what is the total number of pizzas produced when 2 workers are hired?\n\nd. Assuming that the marginal product of the second worker is 6, with which worker hired does the law of diminishing returns set in?\n\n*Note: the eText prints the copy-shop output column here (headed “copies per day”, with empty cost columns), which does not fit parts (c)–(d). Parts (a) and (b) are answered from the printed table; (d) is asked about the printed table instead.*",
+   "body": "The table below shows the quantity of workers and total output for a local pizza restaurant. Answer the following questions based on the table.\n\na. When the owner hires 4 workers, what is the average product of labour?\n\nb. What is the marginal product of the fifth worker?\n\nc. If the marginal product of the second worker is 6, what is the total number of pizzas produced when 2 workers are hired?\n\nd. Assuming that the marginal product of the second worker is 6, with which worker hired does the law of diminishing returns set in?\n\n*Note: the eText prints the copy-shop output column here (headed “copies per day”, with empty cost columns), which does not fit parts (c)–(d). Parts (a) and (b) are answered from the printed table; (d) is asked about the printed table instead. The publisher’s answer key confirms the misprint: its answers use a different pizza table, so they don’t apply to the printed numbers.*",
    "table": {
     "headers": [
      "Quantity of workers",
@@ -1271,6 +1272,26 @@
    "prompt": "Statement (b): a training program that makes a firm’s workers more productive is an example of positive technological change.",
    "answer": true,
    "explanation": "**True.** More productive workers mean the same inputs now produce more output, which is exactly positive technological change (higher productivity).",
+   "group": "ch9-1.4"
+  },
+  {
+   "id": "ch9-p1.4c",
+   "unit": 7,
+   "topic": "Technological change",
+   "tags": [
+    "problem",
+    "week-7",
+    "starred"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Ch 9 · Problem 1.4(c) ★"
+   },
+   "type": "tf",
+   "scenario": "ch9-p1.4",
+   "prompt": "Statement (c): an exercise program that makes a firm’s workers healthier and reduces the number of days the typical worker is absent is an example of positive technological change.",
+   "answer": true,
+   "explanation": "**True** (the publisher’s key lists (b), (c) and (d) as positive technological change). Healthier workers who miss fewer days let the firm get more output from the same workforce, so the same inputs produce more.",
    "group": "ch9-1.4"
   },
   {
@@ -2275,7 +2296,7 @@
    "options": [
     {
      "id": "a",
-     "text": "Yes: MC eventually rises because of diminishing returns, ATC is U-shaped (spreading the $40 fixed cost at first, then rising MC), and MC crosses ATC near ATC's minimum."
+     "text": "Mostly: ATC is U-shaped with MC crossing near its minimum, but MC rises from the start"
     },
     {
      "id": "b",
@@ -2292,7 +2313,7 @@
    ],
    "answer": "a",
    "shuffleOptions": false,
-   "explanation": "Because each worker costs the same $40 but adds fewer and fewer copies (600, 500, 400, 300, 200, 100), MC = 40 ÷ (extra copies) rises after the first worker: 0.067, 0.080, 0.100, 0.133, 0.200, 0.400. ATC first falls as the $40 fixed cost is spread over more copies, then rises when MC exceeds it, giving the usual U-shape with the crossing at ATC's minimum (about $0.107 at 1500 copies).",
+   "explanation": "Each worker costs the same $40 but adds fewer copies than the one before (600, 500, 400, 300, 200, 100), so MC = $40 ÷ (extra copies) rises from the very first worker: 0.067, 0.080, 0.100, 0.133, 0.200, 0.400. Marginal product never rises here (no gains from specialization), so MC has no falling stretch and isn’t the usual U-shape; the publisher’s key makes the same point. ATC does have the expected U-shape: it falls while MC is below it and the $40 fixed cost is spread over more copies, then rises once MC exceeds it, so MC crosses ATC near ATC’s minimum (about $0.107 at 1500 copies). The key adds that the U only shows at three decimals: rounded to cents, ATC is $0.11 at 1100, 1500 and 1800 copies.",
    "group": "ch9-4.9"
   },
   {
@@ -3391,7 +3412,7 @@
    },
    "shuffleOptions": false,
    "scenario": "ch9-p9A.14",
-   "topic": "Cost minimization with equal price changes",
+   "topic": "Input use after both prices double",
    "figure": {
     "type": "graph",
     "caption": "Problem 9A.14 figure (redrawn)",
@@ -3550,15 +3571,15 @@
      ]
     }
    },
-   "prompt": "If Swift Ellis still wants to produce **5000 pairs**, which input combination minimizes its cost after both prices double?",
+   "prompt": "Part (c): B is where the new isocost (same total spending, both prices doubled) touches the highest isoquant it can reach. Compared with A, can we be sure whether B uses more or less labour, and more or less capital?",
    "options": [
-    "More labour and less capital than at A",
-    "Less labour and more capital than at A",
-    "The same combination A (40 workers, 40 machines) — relative prices haven’t changed — but total cost doubles",
-    "Half the labour and half the capital at A"
+    "More labour and less capital than at A, since labour is now the relatively cheap input",
+    "Less labour and more capital than at A, since capital is now the relatively cheap input",
+    "Less of both: B sits on the new isocost, inside A’s 40 workers and 40 machines",
+    "We can’t be sure about either input without knowing the shape of the new isoquant"
    ],
    "answer": "c",
-   "explanation": "Cost is minimized where the isocost is tangent to the isoquant, i.e. MP_L/MP_K = w/r. With w/r unchanged and the same isoquant, the tangency is still at **A**; producing there now costs twice as much. Firms substitute between inputs only when **relative** input prices change. Halving both inputs would produce less than 5000 pairs.",
+   "explanation": "With both prices doubled and spending unchanged, the new isocost runs from 40 machines to 40 workers. A (40 workers, 40 machines) sits on the old line; B, where the new isocost touches the highest isoquant it can reach, lies between the new intercepts, so it uses **fewer workers and fewer machines** than A. The publisher’s answer key gives the same answer. Relative prices haven’t changed (w/r is the same), so neither input became the cheap one; the firm simply buys less of both. (If it insisted on still making 5000 pairs, it would stay at A and pay twice as much.)",
    "group": "ch9-9A.14"
   }
  ]

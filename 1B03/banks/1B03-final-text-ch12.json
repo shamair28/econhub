@@ -3,11 +3,11 @@
  "id": "1B03-final-text-ch12",
  "course": "ECON 1B03",
  "title": "Textbook · Ch 12 Oligopoly",
- "description": "Chapter 12 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 10 assigned textbook question, the other game-theory problems in LO 12.2–12.3, and the chapter’s worked figures, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook (no official key). Written for the final-exam practice page (not built yet).",
+ "description": "Chapter 12 (Hubbard et al., Microeconomics, 5th Canadian ed. eText): every Week 10 assigned textbook question, the other game-theory problems in LO 12.2–12.3, and the chapter’s worked figures, converted to auto-graded parts. Stems are restated in short; answers worked out from the textbook, then checked against the publisher’s answer key (Dec 2026). Written for the final-exam practice page (not built yet).",
  "defaultSource": {
   "label": "Textbook Homework",
   "kind": "textbook",
-  "note": "Week 10 homework (Hubbard Ch 12). No official answer key; answers worked out from the textbook."
+  "note": "Week 10 homework (Hubbard Ch 12). Answers checked against the publisher’s answer key for the 5th Canadian edition."
  },
  "defaultUnit": 10,
  "groups": {
@@ -1614,24 +1614,24 @@
     "ref": "Problem 2.17(b)",
     "kind": "textbook"
    },
-   "prompt": "Ghana and Ivory Coast (about 65% of world cocoa output) form a cartel to raise cocoa prices. If Ghana cuts its production to raise the price, what is **Ivory Coast’s** individual best move?",
-   "explanation": "**Increase its output.** Ivory Coast sells more at the higher price Ghana’s cut created: free-riding, like Nigeria in Figure 12.6. That incentive to cheat is why cartels are unstable. (A cartel is a group that *agrees* to restrict output; an oligopoly is just a market with a few interdependent firms.)",
+   "prompt": "Ghana and Ivory Coast (about 65% of world cocoa output) form a cartel to raise cocoa prices. If Ghana cuts its production to raise the price, would Ivory Coast gain more by raising or by cutting its own production?",
+   "explanation": "**It depends on how Ghana reacts.** On its own, Ivory Coast gains by producing more and selling at the higher price Ghana’s cut created: the free-riding incentive that makes cartels unstable (like Nigeria in Figure 12.6). But the two countries deal with each other year after year: if Ivory Coast cheats, Ghana can raise its output too, setting off a price war that cuts both countries’ revenue. So, as the publisher’s key notes, Ivory Coast may do better by **cutting its output as well** and sharing the higher price; with inelastic demand for cocoa, a smaller crop at a higher price brings in more revenue. (A cartel is a group that *agrees* to restrict output; an oligopoly is just a market with a few interdependent firms.)",
    "options": [
     {
      "id": "a",
-     "text": "Increase its output to sell more at the higher price"
+     "text": "It depends on Ghana’s reaction: raising output pays at first, but a price war hurts both"
     },
     {
      "id": "b",
-     "text": "Cut its output by the same amount"
+     "text": "Raise output, always: Ghana can’t respond, so free-riding on its cut carries no risk at all"
     },
     {
      "id": "c",
-     "text": "Keep output unchanged, since its decision doesn’t affect profit"
+     "text": "Keep output unchanged, since one country’s production can’t change the world price of cocoa"
     },
     {
      "id": "d",
-     "text": "Leave the cocoa market"
+     "text": "Leave the cocoa market, since a cartel’s members aren’t allowed to sell at the higher price"
     }
    ],
    "shuffleOptions": true,
@@ -1651,7 +1651,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Figure 12.3 · Don’t Let This Happen to You",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "Netflix’s managers somehow learn for certain that Max will charge $19.99. What price should Netflix charge?",
    "explanation": "**$15.99**: $150m beats $100m. Charging $15.99 is Netflix’s **dominant strategy**: it’s also best if Max charges $15.99 ($75m vs $50m). The firms don’t end up at $15.99 out of fear of being undercut; it’s simply the most profitable choice whatever the rival does.",
@@ -1692,7 +1693,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Figure 12.3",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "Which describes the equilibrium of this game?",
    "explanation": "Both charge $15.99 and earn $75m: a **noncooperative** Nash equilibrium. Both charging $19.99 would be the **cooperative** equilibrium ($100m each), but each has an incentive to undercut. Both dominant, both worse off: a **prisoner’s dilemma**.",
@@ -1733,7 +1735,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Figure 12.4(a)",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "Without the price-matching offer, how much less profit **per day** does each store earn in equilibrium than if both charged $12?",
    "explanation": "Without matching, $10 is each store’s dominant strategy (750 > 500 and 350 > 250), so each earns $350 instead of $500: **$150 a day** less, over $50,000 a year. Big losses give a big incentive to find a (legal) way to cooperate.",
@@ -1760,7 +1763,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Figure 12.4(b)",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "After both advertise that they’ll match any competitor’s price, what happens?",
    "explanation": "A $10 price is now matched automatically, so any cell with a $10 pays $350 each. Charging $12 earns $500 (if the rival also charges $12) and is never worse than $10, so the equilibrium shifts to **both charging $12**. The ad is a signal and an enforcement mechanism: it can **hurt consumers** through implicit collusion.",
@@ -1801,7 +1805,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Figure 12.6",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "What is the equilibrium of this game?",
    "explanation": "Saudi Arabia: Low is dominant (100 > 80 and 75 > 60): it’s big enough that restricting output raises the world price by itself. Nigeria: High is dominant (15 > 10 and 10 > 7): it can’t move the price, so it free-rides. Equilibrium: **Saudi Low, Nigeria High** ($75m, $15m). Both have dominant strategies, but it isn’t a prisoner’s dilemma.",
@@ -1923,7 +1928,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Figure 12.7",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "Solve by backward induction. What rate of return (%) does Samsung earn in equilibrium?",
    "explanation": "Apple (last mover): after $1,800 it enters (16% > 15%); after $1,500 it stays out (5% < 15%). Samsung compares $1,800 → 16% with $1,500 → 20% and **charges $1,500 to deter entry: 20%**. The 30% outcome isn’t reachable: Apple would never stay out at $1,800.",
@@ -1948,7 +1954,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Solved Problem 12.3",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "What does Samsung do?",
    "explanation": "Apple: after $1,800 it stays out (10% < 15%); after $1,500 it enters (24% > 15%). Samsung compares $1,800 → 20% with $1,500 → 24%, so it **charges $1,500 and lets Apple enter**. The low price grows the market so much that sharing it beats having it alone at a high price. Deterrence pays only when it beats the alternatives.",
@@ -2111,7 +2118,8 @@
    "source": {
     "label": "Textbook Chapter 12",
     "ref": "Figure 12.8",
-    "kind": "textbook"
+    "kind": "textbook",
+    "note": "A worked example from the chapter, not an end-of-chapter question, so the publisher’s answer key doesn’t cover it."
    },
    "prompt": "TruImage announces that it will reject a $20 offer. What should Dell do?",
    "explanation": "The threat isn’t **credible**: once $20 is on the table, rejecting cuts TruImage’s profit from $3m to $2m, so a rational TruImage accepts. Dell ignores the threat and offers **$20** (gaining $15m instead of $10m). This is the **subgame-perfect equilibrium**; ($30, “reject $20”) is a Nash equilibrium only if Dell believes the threat.",
