@@ -1076,7 +1076,7 @@
    ],
    "difficulty": 1,
    "source": {
-    "ref": "Ch 12 · Problem 2.8(b) ★"
+    "ref": "Ch 12 · Problem 2.8(a) ★"
    },
    "prompt": "If Coca-Cola wants to maximize profit, will it advertise?",
    "explanation": "If Pepsi advertises: advertise $500m vs don’t $400m. If Pepsi doesn’t: advertise $900m vs don’t $750m. **Advertising is Coke’s dominant strategy.** It doesn’t depend on what Pepsi does, and fear has nothing to do with it.",
@@ -1117,7 +1117,7 @@
    ],
    "difficulty": 1,
    "source": {
-    "ref": "Ch 12 · Problem 2.8(c) ★"
+    "ref": "Ch 12 · Problem 2.8(b) ★"
    },
    "prompt": "**True or false:** PepsiCo will also advertise.",
    "explanation": "**True**, by symmetry: $500m > $400m and $900m > $750m.",
@@ -1139,7 +1139,7 @@
    ],
    "difficulty": 1,
    "source": {
-    "ref": "Ch 12 · Problem 2.8(d) ★"
+    "ref": "Ch 12 · Problem 2.8(c) ★"
    },
    "prompt": "There is a Nash equilibrium. What profit (in $ millions) does **each** firm earn in it?",
    "explanation": "Both advertise (both play their dominant strategy) → **$500m each**. It’s a prisoner’s dilemma: neither advertising would pay $750m each, but each firm would then gain by secretly advertising.",

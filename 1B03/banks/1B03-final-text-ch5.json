@@ -260,7 +260,7 @@
    ],
    "difficulty": 2,
    "source": {
-    "ref": "Ch 5 · Review Q 3.6"
+    "ref": "Ch 5 · Problem 3.6 (schedule: Review Q 3.6)"
    },
    "prompt": "How does a Pigovian tax remove the deadweight loss from a negative production externality, and a Pigovian subsidy the one from a positive consumption externality?",
    "explanation": "Tax = external cost per unit → the supply curve (private cost) shifts **up to the social-cost curve**, so the market produces Q<sub>E</sub>. Subsidy to consumers = external benefit per unit → demand (private benefit) shifts **up to the social-benefit curve**, raising output to Q<sub>E</sub>. Either way, buyers and sellers now face the full social cost or benefit, so the DWL triangle disappears.",

@@ -658,10 +658,10 @@
       ],
       "difficulty": 2,
       "source": {
-        "ref": "Ch 6 · Review Q 2.3"
+        "ref": "Ch 6 · Review Q 2.2 (schedule: 2.3)"
       },
       "type": "mc",
-      "prompt": "Review Q 2.3: Is the demand for most agricultural products elastic or inelastic?",
+      "prompt": "Review Q 2.2: Is the demand for most agricultural products elastic or inelastic?",
       "options": [
         {
           "id": "a",
