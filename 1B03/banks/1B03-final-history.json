@@ -1,0 +1,1063 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1B03-final-history",
+ "course": "ECON 1B03",
+ "title": "Economic History · Lesson Videos",
+ "description": "Who-said-what questions on the economists, books, dates and episodes in Dr. Mang’s lesson videos. Written by the hub; not official questions.",
+ "defaultSource": {
+  "label": "Economic History",
+  "kind": "custom"
+ },
+ "questions": [
+  {
+   "id": "h-u1-1",
+   "type": "mc",
+   "unit": 1,
+   "topic": "Father of economics",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 1.2 · 2:46"
+   },
+   "prompt": "Which thinker is considered by many to be the “father of economics”?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Adam Smith"
+    },
+    {
+     "id": "b",
+     "text": "David Hume"
+    },
+    {
+     "id": "c",
+     "text": "Alfred Marshall"
+    },
+    {
+     "id": "d",
+     "text": "Karl Marx"
+    }
+   ],
+   "answer": "a",
+   "explanation": "**Adam Smith** (1723–1790). Marshall formalized supply and demand more than a century later.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u1-2",
+   "type": "mc",
+   "unit": 1,
+   "topic": "The Wealth of Nations",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 1.2 · 2:51"
+   },
+   "prompt": "*An Inquiry into the Nature and Causes of the Wealth of Nations* was published in:",
+   "options": [
+    {
+     "id": "a",
+     "text": "1723"
+    },
+    {
+     "id": "b",
+     "text": "1776"
+    },
+    {
+     "id": "c",
+     "text": "1848"
+    },
+    {
+     "id": "d",
+     "text": "1890"
+    }
+   ],
+   "answer": "b",
+   "explanation": "Smith’s book came out in **1776**. 1723 is the year he was born, and 1890 is Marshall’s *Principles of Economics*.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u1-3",
+   "type": "mc",
+   "unit": 1,
+   "topic": "Classical liberals",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 1.2 · 2:31"
+   },
+   "prompt": "Which of these people was **not** one of the classical liberal philosophers who explained and promoted the market economy?",
+   "options": [
+    {
+     "id": "a",
+     "text": "David Ricardo"
+    },
+    {
+     "id": "b",
+     "text": "Jeremy Bentham"
+    },
+    {
+     "id": "c",
+     "text": "Robert Owen"
+    },
+    {
+     "id": "d",
+     "text": "David Hume"
+    }
+   ],
+   "answer": "c",
+   "explanation": "**Robert Owen** was an early socialist. Hume, Smith, Ricardo, Bentham and the two Mills are the classical liberals.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u1-4",
+   "type": "mc",
+   "unit": 1,
+   "topic": "Early socialists",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 1.2 · 6:06"
+   },
+   "prompt": "Henri de Saint-Simon, Pierre-Joseph Proudhon and Friedrich Engels are all associated with:",
+   "options": [
+    {
+     "id": "a",
+     "text": "utilitarianism"
+    },
+    {
+     "id": "b",
+     "text": "game theory"
+    },
+    {
+     "id": "c",
+     "text": "classical liberalism"
+    },
+    {
+     "id": "d",
+     "text": "socialism"
+    }
+   ],
+   "answer": "d",
+   "explanation": "All three are **socialist** philosophers of the 19th century, along with Robert Owen and Karl Marx.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u1-5",
+   "type": "mc",
+   "unit": 1,
+   "topic": "Central planning",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 1.2 · 7:54"
+   },
+   "prompt": "Which statement about the early 19th-century socialists is correct?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Many favoured co-operatives that still traded in markets"
+    },
+    {
+     "id": "b",
+     "text": "They invented central planning and production quotas"
+    },
+    {
+     "id": "c",
+     "text": "They wanted businesses to be owned by private investors"
+    },
+    {
+     "id": "d",
+     "text": "They argued that market economies reduce inequality"
+    }
+   ],
+   "answer": "a",
+   "explanation": "Early socialists wanted **community ownership**, often small communes or worker co-operatives that still traded goods in markets. Central planning was a **20th-century** addition.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u1-6",
+   "type": "mc",
+   "unit": 1,
+   "topic": "Planning in wartime",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 1.2 · 8:11"
+   },
+   "prompt": "Canada’s economy during the two world wars is an example of:",
+   "options": [
+    {
+     "id": "a",
+     "text": "a pure market economy"
+    },
+    {
+     "id": "b",
+     "text": "central planning without communism"
+    },
+    {
+     "id": "c",
+     "text": "a communist economic system"
+    },
+    {
+     "id": "d",
+     "text": "the privatization of Crown corporations"
+    }
+   ],
+   "answer": "b",
+   "explanation": "The federal government set production targets and used rationing. Every communist economy was centrally planned, but **not every centrally planned economy was communist**.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u1-7",
+   "type": "mc",
+   "unit": 1,
+   "topic": "Privatization",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 1.2 · 13:47"
+   },
+   "prompt": "Which list puts these Canadian privatizations in order, earliest first?",
+   "options": [
+    {
+     "id": "a",
+     "text": "CN Rail, Air Canada, Hydro One"
+    },
+    {
+     "id": "b",
+     "text": "Hydro One, Air Canada, CN Rail"
+    },
+    {
+     "id": "c",
+     "text": "Air Canada, CN Rail, Hydro One"
+    },
+    {
+     "id": "d",
+     "text": "Air Canada, Hydro One, CN Rail"
+    }
+   ],
+   "answer": "c",
+   "explanation": "**Air Canada 1989, CN Rail 1995, Hydro One 2015–2017** (60% sold; Ontario kept 40%).",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u1-8",
+   "type": "mc",
+   "unit": 1,
+   "topic": "Neo-liberal economists",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 1.2 · 13:29"
+   },
+   "prompt": "Since the 1980s, neo-liberal economists have successfully argued for governments in Western Europe and North America to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "set production quotas for private businesses"
+    },
+    {
+     "id": "b",
+     "text": "ration goods to reduce inequality"
+    },
+    {
+     "id": "c",
+     "text": "replace private firms with Crown corporations"
+    },
+    {
+     "id": "d",
+     "text": "deregulate and sell some state-owned enterprises"
+    }
+   ],
+   "answer": "d",
+   "explanation": "They won the argument for **deregulation** and for selling some state-owned enterprises, such as Air Canada and CN Rail.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u2-1",
+   "type": "mc",
+   "unit": 2,
+   "topic": "Comparative advantage",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 2.2 · 3:37"
+   },
+   "prompt": "The theory of comparative advantage was described by:",
+   "options": [
+    {
+     "id": "a",
+     "text": "David Ricardo"
+    },
+    {
+     "id": "b",
+     "text": "Adam Smith"
+    },
+    {
+     "id": "c",
+     "text": "Alfred Marshall"
+    },
+    {
+     "id": "d",
+     "text": "Jeremy Bentham"
+    }
+   ],
+   "answer": "a",
+   "explanation": "**David Ricardo** (1772–1823) described it; John Stuart Mill and others later expanded it.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u2-2",
+   "type": "mc",
+   "unit": 2,
+   "topic": "Comparative advantage",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 2.2 · 3:37"
+   },
+   "prompt": "Who further expanded Ricardo’s theory of comparative advantage in the mid-19th century?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Arthur Cecil Pigou"
+    },
+    {
+     "id": "b",
+     "text": "John Stuart Mill"
+    },
+    {
+     "id": "c",
+     "text": "David Hume"
+    },
+    {
+     "id": "d",
+     "text": "Joseph Schumpeter"
+    }
+   ],
+   "answer": "b",
+   "explanation": "**John Stuart Mill** (1806–1873). Hume died in 1776, and Pigou and Schumpeter worked in the 20th century.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u3-1",
+   "type": "mc",
+   "unit": 3,
+   "topic": "The invisible hand",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 3.1 · 1:38"
+   },
+   "prompt": "The idea of an “invisible hand” guiding the behaviour of producers and consumers comes from:",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alfred Marshall"
+    },
+    {
+     "id": "b",
+     "text": "John Stuart Mill"
+    },
+    {
+     "id": "c",
+     "text": "Adam Smith"
+    },
+    {
+     "id": "d",
+     "text": "Karl Marx"
+    }
+   ],
+   "answer": "c",
+   "explanation": "**Adam Smith**, 1776. Individual decisions set the market price, and the market works without a government dictating prices or quantities.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u3-2",
+   "type": "mc",
+   "unit": 3,
+   "topic": "Supply and demand",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 3.1 · 2:06"
+   },
+   "prompt": "Who formalized the supply and demand framework with a mathematical description of how prices are determined?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Adam Smith"
+    },
+    {
+     "id": "b",
+     "text": "David Ricardo"
+    },
+    {
+     "id": "c",
+     "text": "John Nash"
+    },
+    {
+     "id": "d",
+     "text": "Alfred Marshall"
+    }
+   ],
+   "answer": "d",
+   "explanation": "**Alfred Marshall**, in *Principles of Economics* (1890). Smith proposed the basic idea in 1776 but did not formalize it.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u3-3",
+   "type": "mc",
+   "unit": 3,
+   "topic": "Drawing the curves",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 3.1 · 5:20"
+   },
+   "prompt": "Why do economists draw demand and supply curves with price on the vertical axis?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alfred Marshall drew them that way in 1890"
+    },
+    {
+     "id": "b",
+     "text": "Adam Smith drew them that way in 1776"
+    },
+    {
+     "id": "c",
+     "text": "Price is always the dependent variable"
+    },
+    {
+     "id": "d",
+     "text": "It makes the demand curve slope downward"
+    }
+   ],
+   "answer": "a",
+   "explanation": "It is a convention from **Marshall’s 1890** book that also makes later analysis easier. The demand curve would slope downward with the axes either way around.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u6-1",
+   "type": "mc",
+   "unit": 6,
+   "topic": "Utilitarianism",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 6.1 · 4:54"
+   },
+   "prompt": "Which pair were the two most important utilitarian philosophers?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Adam Smith and David Hume"
+    },
+    {
+     "id": "b",
+     "text": "Jeremy Bentham and John Stuart Mill"
+    },
+    {
+     "id": "c",
+     "text": "Karl Marx and Friedrich Engels"
+    },
+    {
+     "id": "d",
+     "text": "David Ricardo and Alfred Marshall"
+    }
+   ],
+   "answer": "b",
+   "explanation": "**Jeremy Bentham and John Stuart Mill.** The term *utility* goes back to their early 19th-century philosophy.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u6-2",
+   "type": "mc",
+   "unit": 6,
+   "topic": "Defining utility",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 6.1 · 4:59"
+   },
+   "prompt": "Who described utility as the property in any object that tends to produce “benefit, advantage, pleasure, good, or happiness”?",
+   "options": [
+    {
+     "id": "a",
+     "text": "John Stuart Mill"
+    },
+    {
+     "id": "b",
+     "text": "Adam Smith"
+    },
+    {
+     "id": "c",
+     "text": "Jeremy Bentham"
+    },
+    {
+     "id": "d",
+     "text": "Arthur Cecil Pigou"
+    }
+   ],
+   "answer": "c",
+   "explanation": "**Jeremy Bentham.** Mill is the other major utilitarian, but this definition is Bentham’s.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u6-3",
+   "type": "mc",
+   "unit": 6,
+   "topic": "Origin of utility",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 6.1 · 4:48"
+   },
+   "prompt": "The economic term “utility” originates in:",
+   "options": [
+    {
+     "id": "a",
+     "text": "20th-century game theory"
+    },
+    {
+     "id": "b",
+     "text": "Adam Smith’s 1776 book"
+    },
+    {
+     "id": "c",
+     "text": "Marshall’s 1890 book"
+    },
+    {
+     "id": "d",
+     "text": "early 19th-century philosophy"
+    }
+   ],
+   "answer": "d",
+   "explanation": "It comes from **utilitarianism**, the early 19th-century philosophy of Bentham and John Stuart Mill.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-1",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Schumpeter on oligopoly",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.4 · 6:25"
+   },
+   "prompt": "Which economist argued that oligopoly is the most beneficial market structure?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Joseph Schumpeter"
+    },
+    {
+     "id": "b",
+     "text": "Alfred Marshall"
+    },
+    {
+     "id": "c",
+     "text": "Arthur Cecil Pigou"
+    },
+    {
+     "id": "d",
+     "text": "John von Neumann"
+    }
+   ],
+   "answer": "a",
+   "explanation": "**Joseph Schumpeter** (1883–1950), an Austrian economist, because oligopolies can fund innovation.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-2",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Schumpeter’s condition",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.4 · 6:30"
+   },
+   "prompt": "Schumpeter’s argument in favour of oligopoly holds only if the firms:",
+   "options": [
+    {
+     "id": "a",
+     "text": "set price equal to marginal cost"
+    },
+    {
+     "id": "b",
+     "text": "compete rather than collude"
+    },
+    {
+     "id": "c",
+     "text": "agree to share their patents"
+    },
+    {
+     "id": "d",
+     "text": "earn zero economic profit"
+    }
+   ],
+   "answer": "b",
+   "explanation": "His condition is that oligopolists **compete rather than collude**. Zero economic profit would leave nothing to invest in R&D.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-3",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Schumpeter’s reasoning",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.4 · 6:46"
+   },
+   "prompt": "According to Schumpeter, why is perfect competition less favourable to innovation than oligopoly?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Its firms are too large to change quickly"
+    },
+    {
+     "id": "b",
+     "text": "Its firms are not allowed to hold patents"
+    },
+    {
+     "id": "c",
+     "text": "It leaves no excess profit to invest in R&D"
+    },
+    {
+     "id": "d",
+     "text": "It has too few firms to create rivalry"
+    }
+   ],
+   "answer": "c",
+   "explanation": "Economic profit is zero in the long run under perfect **and** monopolistic competition, so there is nothing to fund R&D.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-4",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Creative destruction",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 10.4 · 8:07"
+   },
+   "prompt": "Who originally **coined** the term “creative destruction”?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Joseph Schumpeter"
+    },
+    {
+     "id": "b",
+     "text": "Karl Marx"
+    },
+    {
+     "id": "c",
+     "text": "Oskar Morgenstern"
+    },
+    {
+     "id": "d",
+     "text": "Werner Sombart"
+    }
+   ],
+   "answer": "d",
+   "explanation": "The German economist **Werner Sombart** coined it. **Schumpeter** made it famous and is the economist most associated with it.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-5",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Creative destruction",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 10.4 · 7:55"
+   },
+   "prompt": "“Creative destruction” refers to the process in which:",
+   "options": [
+    {
+     "id": "a",
+     "text": "innovative firms replace older ones"
+    },
+    {
+     "id": "b",
+     "text": "cartels collapse when members cheat"
+    },
+    {
+     "id": "c",
+     "text": "governments break up large monopolies"
+    },
+    {
+     "id": "d",
+     "text": "price wars drive profit down to zero"
+    }
+   ],
+   "answer": "a",
+   "explanation": "Firms that fail to innovate are overtaken and **replaced by more innovative rivals**.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-6",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game theory pioneers",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.2 · 3:11"
+   },
+   "prompt": "Which of these people was **not** an early pioneer of game theory?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oskar Morgenstern"
+    },
+    {
+     "id": "b",
+     "text": "Werner Sombart"
+    },
+    {
+     "id": "c",
+     "text": "Merrill Flood"
+    },
+    {
+     "id": "d",
+     "text": "Melvin Dresher"
+    }
+   ],
+   "answer": "b",
+   "explanation": "**Werner Sombart** coined “creative destruction”. The pioneers are von Neumann, Morgenstern, Flood, Dresher, Tucker and Nash.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-7",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Game theory pioneers",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 10.2 · 3:18"
+   },
+   "prompt": "Which pioneer of game theory was from Oshawa, Ontario?",
+   "options": [
+    {
+     "id": "a",
+     "text": "John Nash"
+    },
+    {
+     "id": "b",
+     "text": "John von Neumann"
+    },
+    {
+     "id": "c",
+     "text": "Albert W. Tucker"
+    },
+    {
+     "id": "d",
+     "text": "Melvin Dresher"
+    }
+   ],
+   "answer": "c",
+   "explanation": "**Albert W. Tucker** (1905–1995). He was also John Nash’s PhD supervisor.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-8",
+   "type": "mc",
+   "unit": 10,
+   "topic": "John Nash",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.2 · 3:21"
+   },
+   "prompt": "John Nash, the subject of the film *A Beautiful Mind*, was the PhD student of:",
+   "options": [
+    {
+     "id": "a",
+     "text": "John von Neumann"
+    },
+    {
+     "id": "b",
+     "text": "Oskar Morgenstern"
+    },
+    {
+     "id": "c",
+     "text": "Joseph Schumpeter"
+    },
+    {
+     "id": "d",
+     "text": "Albert W. Tucker"
+    }
+   ],
+   "answer": "d",
+   "explanation": "Nash was **Albert W. Tucker’s** PhD student.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-9",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Antitrust law",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 10.3 · 0:46"
+   },
+   "prompt": "Which statement about the first antitrust laws is correct?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Canada’s came in 1889, one year before the US"
+    },
+    {
+     "id": "b",
+     "text": "The US law came in 1889, one year before Canada’s"
+    },
+    {
+     "id": "c",
+     "text": "Both countries passed their first law in 1776"
+    },
+    {
+     "id": "d",
+     "text": "Neither country had a law until the 20th century"
+    }
+   ],
+   "answer": "a",
+   "explanation": "**Canada 1889, United States 1890.** Collusion was outlawed in the late 19th century, and Canada was first.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u10-10",
+   "type": "mc",
+   "unit": 10,
+   "topic": "Real-world collusion",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 10.3 · 1:20"
+   },
+   "prompt": "Between 2001 and 2015, large bakeries and grocery stores in Canada colluded to fix the price of:",
+   "options": [
+    {
+     "id": "a",
+     "text": "milk"
+    },
+    {
+     "id": "b",
+     "text": "bread"
+    },
+    {
+     "id": "c",
+     "text": "eggs"
+    },
+    {
+     "id": "d",
+     "text": "beer"
+    }
+   ],
+   "answer": "b",
+   "explanation": "**Bread.** The other example from the lesson is airlines fixing air cargo prices in the early 2000s.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u12-1",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Externalities",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 1,
+   "source": {
+    "ref": "Lesson 12.1 · 3:52"
+   },
+   "prompt": "Who was the first economist to study the problem of externalities?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Joseph Schumpeter"
+    },
+    {
+     "id": "b",
+     "text": "Alfred Marshall"
+    },
+    {
+     "id": "c",
+     "text": "Arthur Cecil Pigou"
+    },
+    {
+     "id": "d",
+     "text": "Jeremy Bentham"
+    }
+   ],
+   "answer": "c",
+   "explanation": "**Arthur Cecil Pigou** (1877–1959). The Pigouvian tax is named after him.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u12-2",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Pigouvian tax",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.1 · 7:30"
+   },
+   "prompt": "A tax named after Arthur Cecil Pigou is used to:",
+   "options": [
+    {
+     "id": "a",
+     "text": "redistribute income to seniors"
+    },
+    {
+     "id": "b",
+     "text": "fund a natural monopoly"
+    },
+    {
+     "id": "c",
+     "text": "punish firms for collusion"
+    },
+    {
+     "id": "d",
+     "text": "correct a negative externality"
+    }
+   ],
+   "answer": "d",
+   "explanation": "A **Pigouvian tax** raises the price to the socially optimal level when production or consumption harms others.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u12-3",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Tragedy of the commons",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 3,
+   "source": {
+    "ref": "Lesson 12.2 · 7:25"
+   },
+   "prompt": "Economists have known about the “tragedy of the commons” since:",
+   "options": [
+    {
+     "id": "a",
+     "text": "the 19th century"
+    },
+    {
+     "id": "b",
+     "text": "the 1980s"
+    },
+    {
+     "id": "c",
+     "text": "the Second World War"
+    },
+    {
+     "id": "d",
+     "text": "the early 2000s"
+    }
+   ],
+   "answer": "a",
+   "explanation": "The overuse of common property has been a known problem **since the 19th century**.",
+   "shuffleOptions": true
+  },
+  {
+   "id": "h-u12-4",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Schools of thought",
+   "tags": [
+    "history"
+   ],
+   "difficulty": 2,
+   "source": {
+    "ref": "Lesson 12.3 · 19:15"
+   },
+   "prompt": "On income redistribution, which pairing is correct?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Neo-classicals want more; socialists want less"
+    },
+    {
+     "id": "b",
+     "text": "Socialists want more; neo-classicals want less"
+    },
+    {
+     "id": "c",
+     "text": "Both schools want more redistribution"
+    },
+    {
+     "id": "d",
+     "text": "Both schools want less redistribution"
+    }
+   ],
+   "answer": "b",
+   "explanation": "**Socialist** economists advocate more redistribution and **neo-classical** economists less. It is a normative issue with real trade-offs.",
+   "shuffleOptions": true
+  }
+ ]
+}
