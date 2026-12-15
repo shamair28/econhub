@@ -25,7 +25,7 @@ import pathlib
 import re
 import sys
 
-ASSET_VERSION = "25"
+ASSET_VERSION = "26"
 
 WEB = pathlib.Path(__file__).resolve().parents[2]
 PAGE_RE = re.compile(r"^(?P<code>[0-9A-Z]{4})-ch(?P<n>\d+)\.html$")
@@ -174,6 +174,10 @@ def main(argv):
             sync_versions(WEB / extra)
     sync_versions(WEB / "1BA3" / "1BA3-sme.html", icons=False)  # loads /site/explain.js; its own UI is untouched
     check_registration([p for p in pages if PAGE_RE.match(p.name)])
+    # Keep the Spotlight search index in sync with all live shell pages
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import build_search_index
+    build_search_index.build_index()
 
 
 if __name__ == "__main__":

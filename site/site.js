@@ -134,6 +134,10 @@
     const bar = $('#topbar'); if (!bar) return;
     const menu = `<button class="icon-btn menu-btn" id="menuBtn" type="button" aria-controls="sidenav" aria-expanded="false">
         <span class="glyph" aria-hidden="true">☰</span><span class="lbl">${ctx ? 'Chapters' : 'Courses'}</span></button>`;
+    const isMac = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent || '');
+    const searchBtn = `<button class="icon-btn search-btn" id="searchBtn" type="button" aria-label="Search Study Hub" title="Search Study Hub (${isMac ? '⌘K' : 'Ctrl+K'})">
+        <svg class="search-ico" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><path d="m20 20-3.8-3.8"></path></svg>
+        <span class="lbl">Search</span><kbd class="search-kbd" aria-hidden="true">${isMac ? '⌘K' : 'Ctrl K'}</kbd></button>`;
     const themeBtn = '<button class="icon-btn theme-btn" id="themeBtn" type="button"></button>';
     if (ctx) {
       const { course, n, ch, prev, next } = ctx;
@@ -144,6 +148,7 @@
         <a class="brand" href="/#c-${course.code}" title="${courseName(course)} — all chapters">${badge(course)}<span class="brand-name">Chapter ${n}</span></a>
         <nav class="crumbs" aria-label="Current position"><span class="crumb-ch">${esc(ch.title)}</span><span class="sep sep-sec" aria-hidden="true">›</span><span class="crumb-sec" id="crumbSec"></span></nav>
         <span class="spacer"></span>
+        ${searchBtn}
         ${arrow(prev, '‹')}${arrow(next, '›')}
         <a class="icon-btn hub-btn" href="/" title="Study Hub home"><span class="glyph" aria-hidden="true">⌂</span><span class="lbl">Hub</span></a>
         ${themeBtn}
@@ -151,11 +156,16 @@
     } else {
       bar.innerHTML = `${menu}
         <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">◆</span><span class="brand-name">Study Hub</span></a>
-        <span class="spacer"></span>${themeBtn}`;
+        <span class="spacer"></span>${searchBtn}${themeBtn}`;
     }
     paintThemeBtn();
     $('#themeBtn').addEventListener('click', toggleTheme);
     $('#menuBtn').addEventListener('click', toggleNav);
+    const sb = $('#searchBtn');
+    if (sb) {
+      if (window.HubSearch) window.HubSearch.mountTrigger(sb);
+      else sb.addEventListener('click', () => { if (!window.HubSearch) window.__hubSearchQueued = true; });
+    }
   }
 
   /* ════════════ side menu ════════════ */
@@ -505,6 +515,10 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && navOpen) setNavOpen(false); });
   if (isLesson && ctx) initLesson();
   if (page === 'home') renderHome();
+  /* Modular Spotlight search — lazy-loaded on every shell page */
+  const sp = document.createElement('script');
+  sp.src = '/site/search.js' + (SELF_V ? SELF_V[0] : ''); sp.defer = true;
+  document.body.appendChild(sp);
   /* keep the homepage fresh when returning via the back button (bfcache) */
   addEventListener('pageshow', e => { if (e.persisted && page === 'home') { renderHome(); renderNav(); } });
 })();
