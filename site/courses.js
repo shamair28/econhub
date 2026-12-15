@@ -121,6 +121,18 @@ window.HUB_SITE = {
           title: 'Final Exam Practice',
           desc: 'Chapters 4–12 · the Term Test 2 banks + new Ch. 9–12 textbook problems and Dr. Letendre’s slide and lecture questions (auto-graded, worked answers) · 67-question exam mode with the announced 4/4/5/3/4/14/12/9/12 chapter split',
           chapters: [4, 5, 6, 7, 8, 9, 10, 11, 12]
+        },
+        {
+          href: '/1BB3/cram', icon: '✓', kind: 'Exam review',
+          title: 'Final Exam Cram: Ch. 9–12',
+          short: 'Final cram',
+          desc: 'One-hour review of the 47 final-exam questions from Ch. 9–12 (Ch. 10 in the most depth) · every formula, memory aid and exam trap · rapid-fire self-checks · top 15 traps for the last 5 minutes',
+          chapters: {
+            9: [['#ch9', 'Final cram · Ch. 9']],
+            10: [['#ch10', 'Final cram · Ch. 10']],
+            11: [['#ch11', 'Final cram · Ch. 11']],
+            12: [['#ch12', 'Final cram · Ch. 12']]
+          }
         }
       ]
     },
