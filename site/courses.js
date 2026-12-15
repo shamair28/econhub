@@ -124,10 +124,15 @@ window.HUB_SITE = {
         },
         {
           href: '/1BB3/cram', icon: '✓', kind: 'Exam review',
-          title: 'Final Exam Cram: Ch. 9–12',
+          title: 'Final Exam Cram: Ch. 4–12',
           short: 'Final cram',
-          desc: 'One-hour review of the 47 final-exam questions from Ch. 9–12 (Ch. 10 in the most depth) · every formula, memory aid and exam trap · rapid-fire self-checks · top 15 traps for the last 5 minutes',
+          desc: 'Part 1: one-hour review of Ch. 9–12 (47 of the 67 questions, Ch. 10 in the most depth) · Part 2: 25-minute crash course on Ch. 4–8 · every formula, memory aid and exam trap · rapid-fire self-checks · top traps for the last 5 minutes',
           chapters: {
+            4: [['#ch4', 'Final cram · Ch. 4']],
+            5: [['#ch5', 'Final cram · Ch. 5']],
+            6: [['#ch6', 'Final cram · Ch. 6']],
+            7: [['#ch7', 'Final cram · Ch. 7']],
+            8: [['#ch8', 'Final cram · Ch. 8']],
             9: [['#ch9', 'Final cram · Ch. 9']],
             10: [['#ch10', 'Final cram · Ch. 10']],
             11: [['#ch11', 'Final cram · Ch. 11']],
