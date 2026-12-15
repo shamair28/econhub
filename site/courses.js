@@ -53,6 +53,20 @@ window.HUB_SITE = {
           chapters: [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 5, 15]
         },
         {
+          href: '/1B03/history', icon: '✓', kind: 'Exam review',
+          title: 'Economic History: Who Said What',
+          short: 'Economic history',
+          desc: 'Every economist, book, date and historical episode in Dr. Mang’s 44 lesson videos, including the names the posted PDFs leave out · ranked by likelihood · easy-to-confuse pairs, timeline and self-check',
+          chapters: {
+            1: [['#u1', 'History · Unit 1']],
+            2: [['#u2', 'History · Units 2–3']],
+            3: [['#u2', 'History · Units 2–3']],
+            8: [['#u6', 'History · Unit 6']],
+            12: [['#u10', 'History · Unit 10']],
+            5: [['#u12', 'History · Unit 12']]
+          }
+        },
+        {
           href: '/1B03/cram', icon: '✓', kind: 'Exam review',
           title: 'Final Exam Cram: Units 1–12',
           short: 'Final cram',
