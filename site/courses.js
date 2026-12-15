@@ -53,6 +53,27 @@ window.HUB_SITE = {
           chapters: [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 5, 15]
         },
         {
+          href: '/1B03/cram', icon: '✓', kind: 'Exam review',
+          title: 'Final Exam Cram: Units 1–12',
+          short: 'Final cram',
+          desc: 'A three-hour ordered review for the cumulative final · blind spots first (Units 7, 8, 9 and 12), then monopoly and oligopoly, a four-structure comparison, elasticity and consumer choice, and a Units 1–4 refresher · Dr. Mang’s worked numbers, memory aids, rapid-fire checks and the top 20 traps',
+          chapters: {
+            1: [['#u1-4', 'Final cram · Units 1–4']],
+            2: [['#u1-4', 'Final cram · Units 1–4']],
+            3: [['#u1-4', 'Final cram · Units 1–4']],
+            4: [['#u1-4', 'Final cram · Units 1–4']],
+            6: [['#u5', 'Final cram · Unit 5']],
+            8: [['#u6', 'Final cram · Unit 6']],
+            9: [['#u7', 'Final cram · Unit 7']],
+            10: [['#u8', 'Final cram · Unit 8']],
+            11: [['#u9', 'Final cram · Unit 9']],
+            12: [['#u10', 'Final cram · Unit 10']],
+            13: [['#u11', 'Final cram · Unit 11']],
+            5: [['#u12', 'Final cram · Unit 12']],
+            15: [['#u12', 'Final cram · Unit 12']]
+          }
+        },
+        {
           href: '/1B03/graphs', icon: '↗', kind: 'Graph lab',
           title: 'Graph Lab: Costs to Public Economics',
           short: 'Graph Lab',
