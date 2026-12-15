@@ -434,7 +434,11 @@
         (!form.scopeOnly || q.inScope) &&
         form.sources.has(q.source.label) &&
         form.units.has(String(q.unit != null ? q.unit : 'none')) &&
-        form.types.has(q.kind || q.type));
+        form.types.has(q.kind || q.type) &&
+        // a multi-part question also needs every type its parts use (Numeric off hides problems with numeric
+        // parts) — unless Multi-part is the only type selected, which means "every multi-part problem"
+        (q.kind !== 'multipart' || ![...form.types].some(t => t !== 'multipart') ||
+          q.parts.every(p => form.types.has(p.kind || p.type))));
     }
 
     // exam.blueprint: [{ label, n, tags: [...] }] — the real test's topic weights. A question belongs to the

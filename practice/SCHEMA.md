@@ -85,7 +85,7 @@ Several questions can share one stem (like "The next four questions refer to…"
 
 Scenarios keep related questions *adjacent*; a `group` makes them **one question**. Give every part the same `"group": "<id>"` (parts are ordinary questions of any type, listed in the order they should be asked, normally adjacent and sharing one `scenario`). The engine merges them into a single multi-part question that:
 
-* counts once everywhere — bank totals, source/unit chips, “How many”, exam draws and blueprints, the palette and the score (type filter: “Multi-part”);
+* counts once everywhere — bank totals, source/unit chips, “How many”, exam draws and blueprints, the palette and the score (type filter: “Multi-part”, and every type its parts use must also be selected — with Numeric off, a problem with any numeric part is hidden; “Multi-part” on its own selects every multi-part problem);
 * shows its parts in one card, **one at a time**: in practice mode the next part appears when the current one is checked; in exam mode “Next part →” hands the current part in (it locks, still ungraded) and reveals the next. Earlier parts stay visible above, with their feedback in practice;
 * scores each part as an equal share of 1 point (e.g. 2 of 3 parts right = 0.67), shown as such on the results screen.
 
