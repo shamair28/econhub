@@ -1,0 +1,627 @@
+{
+ "schema": "practice-bank/v1",
+ "id": "1BA3-final-prof-sample",
+ "course": "COMM 1BA3",
+ "title": "Prof’s Sample Final Review Questions",
+ "description": "The 15 sample final-exam review questions posted for Fall 2026 (Dr. McAteer’s sheet; her section of 1BA3 mirrors Dr. Kassaye’s). No key was given. Five match publisher test-bank items (three word for word, two with small changes), so their keys and explanations come from the bank vetted against the 13th edition; the rest were keyed from the 13th-edition text and Dr. Kassaye’s lecture slides. The sheet numbers two questions 4), so from the sixth question on its numbers run one behind the Q numbers here.",
+ "defaultSource": {
+  "label": "Prof’s Sample Questions",
+  "kind": "past-test"
+ },
+ "scenarios": {},
+ "questions": [
+  {
+   "id": "prof-final-q01",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Stages of Development",
+   "difficulty": 1,
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "source": {
+    "ref": "Q1",
+    "note": "Also in the publisher test bank (Ch 7 · Q5)."
+   },
+   "prompt": "During which stage of group development is conflict likely to develop?",
+   "options": [
+    {
+     "id": "a",
+     "text": "forming"
+    },
+    {
+     "id": "b",
+     "text": "storming"
+    },
+    {
+     "id": "c",
+     "text": "norming"
+    },
+    {
+     "id": "d",
+     "text": "performing"
+    },
+    {
+     "id": "e",
+     "text": "adjourning"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "Conflict and criticism typically surface in the **storming** stage, when members sort out roles and decide whether to accept the way the group is developing. Norming is where those issues get resolved and consensus forms."
+  },
+  {
+   "id": "prof-final-q02",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Formal Groups",
+   "difficulty": 1,
+   "tags": [
+    "§7.1",
+    "wk7"
+   ],
+   "source": {
+    "ref": "Q2"
+   },
+   "prompt": "Which characteristic defines a formal group in an organization?",
+   "options": [
+    {
+     "id": "a",
+     "text": "It forms naturally around shared interests."
+    },
+    {
+     "id": "b",
+     "text": "Its members come together primarily for social interaction."
+    },
+    {
+     "id": "c",
+     "text": "It develops through friendships among coworkers."
+    },
+    {
+     "id": "d",
+     "text": "The organization officially establishes it to help achieve its goals."
+    },
+    {
+     "id": "e",
+     "text": "Employees create it independently to pursue a shared hobby."
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "**Formal groups** are established by the organization to help achieve its goals (work groups, task forces, project teams, committees). Forming naturally around shared interests, socializing, friendships and hobbies all describe **informal** groups, which emerge on their own. Week 7 slide 3: working on a project together (formal) versus playing on the company softball team (informal)."
+  },
+  {
+   "id": "prof-final-q03",
+   "type": "mc",
+   "unit": 7,
+   "topic": "Group Diversity",
+   "difficulty": 2,
+   "tags": [
+    "§7.2",
+    "wk7"
+   ],
+   "source": {
+    "ref": "Q3"
+   },
+   "prompt": "Which of the following type of group can enhance team creativity and innovation?",
+   "options": [
+    {
+     "id": "a",
+     "text": "self-managed"
+    },
+    {
+     "id": "b",
+     "text": "informal"
+    },
+    {
+     "id": "c",
+     "text": "diverse"
+    },
+    {
+     "id": "d",
+     "text": "modular"
+    },
+    {
+     "id": "e",
+     "text": "networked"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false,
+   "explanation": "Diversity in knowledge, education, functional specialty and culture **enhances creativity and innovation** because a wider range of ideas is considered; Week 7 slide 11 says **diverse groups** do better on cognitive, creativity-demanding and problem-solving tasks than on routine work. Modular and networked are organizational structures (Ch 14), not group types."
+  },
+  {
+   "id": "prof-final-q04",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Subcultures",
+   "difficulty": 2,
+   "tags": [
+    "§8.5",
+    "wk8"
+   ],
+   "source": {
+    "ref": "Q4",
+    "note": "Close to the publisher test bank’s Ch 8 · Q32 (there the hardware and software divisions)."
+   },
+   "prompt": "The commercial real estate division and the residential real estate division had rather different beliefs, values, and assumptions. This illustrates the operation of",
+   "options": [
+    {
+     "id": "a",
+     "text": "ritual cultures"
+    },
+    {
+     "id": "b",
+     "text": "pathological cultures"
+    },
+    {
+     "id": "c",
+     "text": "subcultures"
+    },
+    {
+     "id": "d",
+     "text": "strong cultures"
+    },
+    {
+     "id": "e",
+     "text": "symbolic cultures"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false,
+   "explanation": "Different beliefs, values and assumptions by division or occupation illustrate **subcultures**: smaller cultures that develop within a larger organizational culture based on differences in training, occupation or departmental goals (Week 8 slide 20). A strong culture is one whose beliefs are intense and pervasive across the organization."
+  },
+  {
+   "id": "prof-final-q05",
+   "type": "mc",
+   "unit": 8,
+   "topic": "Socialization Tactics",
+   "difficulty": 2,
+   "tags": [
+    "§8.4",
+    "wk8"
+   ],
+   "source": {
+    "ref": "Q5",
+    "note": "Numbered 4) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "Socialization involves all of the following tactics except:",
+   "options": [
+    {
+     "id": "a",
+     "text": "random"
+    },
+    {
+     "id": "b",
+     "text": "variable"
+    },
+    {
+     "id": "c",
+     "text": "disjunctive"
+    },
+    {
+     "id": "d",
+     "text": "additive"
+    },
+    {
+     "id": "e",
+     "text": "informal"
+    }
+   ],
+   "answer": "d",
+   "shuffleOptions": false,
+   "explanation": "The six socialization tactics are continua: collective–individual, formal–informal, sequential–random, fixed–variable, serial–disjunctive and investiture–divestiture (Exhibit 8.4; Week 8 slide 15). Random, variable, disjunctive and informal are all individualized ends. **Additive** is not a socialization tactic; it is a type of group task (Ch 7)."
+  },
+  {
+   "id": "prof-final-q06",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Legitimate Power",
+   "difficulty": 1,
+   "tags": [
+    "§12.1",
+    "wk9-power"
+   ],
+   "source": {
+    "ref": "Q6",
+    "note": "Numbered 5) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "Susan Summerville is a department manager at P&G Inc. Her title and position give Susan which of these power bases:",
+   "options": [
+    {
+     "id": "a",
+     "text": "expert"
+    },
+    {
+     "id": "b",
+     "text": "reward"
+    },
+    {
+     "id": "c",
+     "text": "coercive"
+    },
+    {
+     "id": "d",
+     "text": "referent"
+    },
+    {
+     "id": "e",
+     "text": "legitimate"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "**Legitimate power** comes from a person’s formal position or job in the organization, which is why it is often called authority (Week 9B slide 3). Her title and position give her that base; expert, reward, coercive and referent power come from expertise, control of rewards or punishments, and being liked or admired."
+  },
+  {
+   "id": "prof-final-q07",
+   "type": "mc",
+   "unit": 12,
+   "topic": "Exchange",
+   "difficulty": 1,
+   "tags": [
+    "§12.3",
+    "wk9-power"
+   ],
+   "source": {
+    "ref": "Q7",
+    "note": "Numbered 6) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "“You scratch my back and I’ll scratch yours” refers to which of the following influence tactics:",
+   "options": [
+    {
+     "id": "a",
+     "text": "apprising"
+    },
+    {
+     "id": "b",
+     "text": "ingratiation"
+    },
+    {
+     "id": "c",
+     "text": "coalitions"
+    },
+    {
+     "id": "d",
+     "text": "personal appeals"
+    },
+    {
+     "id": "e",
+     "text": "exchange"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "**Exchange** means doing favours or offering to trade favours in return for cooperation, which is exactly “you scratch my back and I’ll scratch yours”. Ingratiation is flattery and acting friendly; coalition formation is seeking united support from others. The text’s tactics are assertiveness, ingratiation, rationality, exchange, upward appeal and coalition formation (Week 9B slide 12 mentions personal and inspirational appeals only as forms of upward appeal); apprising is not one of them."
+  },
+  {
+   "id": "prof-final-q08",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Trait Theory",
+   "difficulty": 1,
+   "tags": [
+    "§9.2",
+    "wk9-lead"
+   ],
+   "source": {
+    "ref": "Q8",
+    "note": "Numbered 7) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "Which theories of Leadership suggested that leaders are born, not made?:",
+   "options": [
+    {
+     "id": "a",
+     "text": "leader-member exchange theories"
+    },
+    {
+     "id": "b",
+     "text": "Ohio State Studies of Leadership"
+    },
+    {
+     "id": "c",
+     "text": "Vroom-Jago theories of Leadership"
+    },
+    {
+     "id": "d",
+     "text": "Path-Goal theories of Leadership"
+    },
+    {
+     "id": "e",
+     "text": "Trait theories of Leadership"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "The **trait approach** assumed leaders have innate characteristics that set them apart: Week 9A slide 8 labels traits “innate” (behaviours “can be trained”), and slide 9 describes the belief that certain individuals are destined to be leaders regardless of the situation. The Ohio State studies looked at behaviours; LMX, Vroom–Jago and path–goal are relationship or situational theories."
+  },
+  {
+   "id": "prof-final-q09",
+   "type": "mc",
+   "unit": 9,
+   "topic": "Transformational Leadership",
+   "difficulty": 2,
+   "tags": [
+    "§9.6",
+    "wk9-lead"
+   ],
+   "source": {
+    "ref": "Q9",
+    "note": "Numbered 8) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "You are so excited about joining your new company because you have just viewed a video made by the company’s young CEO in which they talk about the company’s new vision of the future. Which aspect of transformational leadership are they using?:",
+   "options": [
+    {
+     "id": "a",
+     "text": "laissez-faire"
+    },
+    {
+     "id": "b",
+     "text": "inspirational leadership (also called inspirational motivation)"
+    },
+    {
+     "id": "c",
+     "text": "idealized influence"
+    },
+    {
+     "id": "d",
+     "text": "intellectual stimulation"
+    },
+    {
+     "id": "e",
+     "text": "individualized consideration"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "**Inspirational motivation** is communicating an appealing, inspiring vision of the future, as the CEO’s video does. Idealized influence (charisma) is followers’ loyalty and devotion to the leader; intellectual stimulation challenges assumptions; individualized consideration is one-on-one coaching. Laissez-faire is the absence of leadership, not a transformational dimension."
+  },
+  {
+   "id": "prof-final-q10",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Collaborating",
+   "difficulty": 1,
+   "tags": [
+    "§13.3",
+    "wk10"
+   ],
+   "source": {
+    "ref": "Q10",
+    "note": "Numbered 9) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "A conflict management style characterized by high assertiveness of one's own interests and high cooperation with the other party is called:",
+   "options": [
+    {
+     "id": "a",
+     "text": "collaborating."
+    },
+    {
+     "id": "b",
+     "text": "avoiding."
+    },
+    {
+     "id": "c",
+     "text": "competing."
+    },
+    {
+     "id": "d",
+     "text": "accommodating."
+    },
+    {
+     "id": "e",
+     "text": "compromise."
+    }
+   ],
+   "answer": "a",
+   "shuffleOptions": false,
+   "explanation": "High assertiveness (satisfying your own concerns) plus high cooperativeness (satisfying the other party’s) is **collaborating**, which aims for a win–win, integrative solution (Week 10 slide 9). Competing is high assertiveness and low cooperation, accommodating the reverse, avoiding low on both, and compromise intermediate on both."
+  },
+  {
+   "id": "prof-final-q11",
+   "type": "mc",
+   "unit": 13,
+   "topic": "Stress Episode",
+   "difficulty": 1,
+   "tags": [
+    "§13.5",
+    "wk10"
+   ],
+   "source": {
+    "ref": "Q11",
+    "note": "Numbered 10) on the posted sheet, which uses 4) twice. Also in the publisher test bank (Ch 13 · Q10)."
+   },
+   "prompt": "By definition, which event occurs first?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Burnout"
+    },
+    {
+     "id": "b",
+     "text": "Stress reaction"
+    },
+    {
+     "id": "c",
+     "text": "Anxiety"
+    },
+    {
+     "id": "d",
+     "text": "Stress"
+    },
+    {
+     "id": "e",
+     "text": "Stressor"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "A stress episode starts with the **stressor**, which leads to stress and then to stress reactions. Anxiety and burnout are reactions that come later."
+  },
+  {
+   "id": "prof-final-q12",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Organic Structure",
+   "difficulty": 1,
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "source": {
+    "ref": "Q12",
+    "note": "Numbered 11) on the posted sheet, which uses 4) twice. Also in the publisher test bank (Ch 14 · Structure Q30)."
+   },
+   "prompt": "An organic organization would NOT tend to be",
+   "options": [
+    {
+     "id": "a",
+     "text": "informal"
+    },
+    {
+     "id": "b",
+     "text": "bureaucratic"
+    },
+    {
+     "id": "c",
+     "text": "decentralized"
+    },
+    {
+     "id": "d",
+     "text": "flexible"
+    },
+    {
+     "id": "e",
+     "text": "flat"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "Organic structures are flexible, flat, informal and decentralized, so they would **not** be bureaucratic. Bureaucracy belongs to the mechanistic end: tall, specialized, centralized and formalized."
+  },
+  {
+   "id": "prof-final-q13",
+   "type": "mc",
+   "unit": 14,
+   "topic": "Mechanistic Structure",
+   "difficulty": 1,
+   "tags": [
+    "§14.6",
+    "wk11"
+   ],
+   "source": {
+    "ref": "Q13",
+    "note": "Numbered 12) on the posted sheet, which uses 4) twice. Close to the publisher test bank’s Ch 14 · Structure Q36 (which says “classical” theorists)."
+   },
+   "prompt": "The traditional organizational theorists tended to favor __________________ organizational structures.",
+   "options": [
+    {
+     "id": "a",
+     "text": "networked"
+    },
+    {
+     "id": "b",
+     "text": "organic"
+    },
+    {
+     "id": "c",
+     "text": "modular"
+    },
+    {
+     "id": "d",
+     "text": "holacracy"
+    },
+    {
+     "id": "e",
+     "text": "mechanistic"
+    }
+   ],
+   "answer": "e",
+   "shuffleOptions": false,
+   "explanation": "The classical (traditional) theorists favoured **mechanistic** structures: tall, narrow spans, specialized, centralized and formalized. Networked, modular and holacracy designs are contemporary structures, which Week 11 slide 30 calls “mainly organic”."
+  },
+  {
+   "id": "prof-final-q14",
+   "type": "mc",
+   "unit": 15,
+   "topic": "Change Problems",
+   "difficulty": 2,
+   "tags": [
+    "§15.3",
+    "wk12"
+   ],
+   "source": {
+    "ref": "Q14",
+    "note": "Numbered 13) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "Embedded within Lewin’s Change Process, are all of the following issues except:",
+   "options": [
+    {
+     "id": "a",
+     "text": "diagnosis"
+    },
+    {
+     "id": "b",
+     "text": "team synergy"
+    },
+    {
+     "id": "c",
+     "text": "resistance"
+    },
+    {
+     "id": "d",
+     "text": "evaluation"
+    },
+    {
+     "id": "e",
+     "text": "institutionalization"
+    }
+   ],
+   "answer": "b",
+   "shuffleOptions": false,
+   "explanation": "Exhibit 15.2 (Week 12 slide 16, “Issues in Change Process”) maps four problems onto Lewin’s unfreezing, changing and refreezing: **diagnosis** and **resistance** (unfreezing), resistance (changing), and **evaluation** and **institutionalization** (refreezing). **Team synergy** is not one of them."
+  },
+  {
+   "id": "prof-final-q15",
+   "type": "mc",
+   "unit": 15,
+   "topic": "OD Strategies",
+   "difficulty": 2,
+   "tags": [
+    "§15.5",
+    "wk12"
+   ],
+   "source": {
+    "ref": "Q15",
+    "note": "Numbered 14) on the posted sheet, which uses 4) twice."
+   },
+   "prompt": "Organizational Development (OD) can include all of the following except:",
+   "options": [
+    {
+     "id": "a",
+     "text": "reengineering"
+    },
+    {
+     "id": "b",
+     "text": "survey feedback"
+    },
+    {
+     "id": "c",
+     "text": "stress management"
+    },
+    {
+     "id": "d",
+     "text": "total quality management (TQM)"
+    },
+    {
+     "id": "e",
+     "text": "team building"
+    }
+   ],
+   "answer": "c",
+   "shuffleOptions": false,
+   "explanation": "The OD strategies the text discusses are **team building, survey feedback, total quality management and reengineering** (Week 12 slide 19 lists the same four). **Stress management** programs are a Ch 13 way of reducing or coping with stress (Week 10’s list: job redesign, social support, HR policies, stress management and work–life balance programs), not an OD strategy in this course."
+  }
+ ]
+}

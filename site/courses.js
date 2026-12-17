@@ -201,6 +201,18 @@ window.HUB_SITE = {
           chapters: [7, 8, 9, 11, 12, 13, 14, 15]
         },
         {
+          href: '/1BA3/cram', icon: '✓', kind: 'Exam review',
+          title: 'Final Exam Cram',
+          short: 'Final cram',
+          desc: 'About 2½ hours on Ch. 7–9, 11.6–11.7, 12–15 in exam-weight order · what the test bank asks most · slide-only lists and slide-vs-text traps · rapid-fire checks',
+          chapters: {
+            7: [['#groups', 'Final cram · Groups & teams']],
+            8: [['#culture', 'Final cram · Culture & socialization']],
+            9: [['#leadership', 'Final cram · Leadership']],
+            11: [['#groups', 'Final cram · §11.6–11.7']]
+          }
+        },
+        {
           href: '/1BA3/midterm', icon: '✎', kind: 'Practice test',
           title: 'Midterm Practice',
           desc: 'Ch. 1–6, 10, 11.1–11.5 · Dr. Kassaye’s sample questions + the chapter test bank (re-checked against the 12th ed.) + SME self-quiz · 100-question exam mode weighted like the real midterm',
