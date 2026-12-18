@@ -185,6 +185,19 @@
 .pe-flag { position: absolute; top: 18px; right: 18px; width: 36px; height: 36px; border-radius: 10px; border: 1.5px solid var(--pe-border); background: var(--pe-bg-2); color: var(--pe-muted); font-size: 1.1rem; cursor: pointer; transition: all 150ms; }
 .pe-flag:hover { border-color: var(--pe-warn); color: var(--pe-warn); }
 .pe-flag.is-on { background: var(--pe-warn-soft); border-color: var(--pe-warn); color: var(--pe-warn); }
+/* 💡 help-me button + hint card (practice mode only) */
+.pe-card-q:has(.pe-help) .pe-meta { padding-right: 150px; }
+.pe-help { position: absolute; top: 18px; right: 62px; height: 36px; display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; border-radius: 10px; border: 1.5px solid var(--pe-border); background: var(--pe-bg-2); color: var(--pe-muted); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; transition: all 150ms; }
+.pe-help:hover, .pe-help.is-on { border-color: var(--pe-accent); color: var(--pe-accent); }
+.pe-help.is-on { background: var(--pe-bg); }
+.pe-help:focus-visible { outline: 3px solid color-mix(in srgb, var(--pe-accent) 45%, transparent); outline-offset: 2px; }
+.pe-hint { margin: -6px 0 18px; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--pe-border-2); border-left: 4px solid var(--pe-accent); background: var(--pe-bg); color: var(--pe-text); font-size: 0.92rem; line-height: 1.55; }
+.pe-hint-head { font-weight: 800; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--pe-accent); margin-bottom: 6px; }
+.pe-hint-text { margin-bottom: 8px; }
+.pe-hint-terms { margin: 0; }
+.pe-hint-terms dt { font-weight: 800; margin-top: 6px; }
+.pe-hint-terms dd { margin: 2px 0 0; color: var(--pe-text-2); }
+@media (max-width: 600px) { .pe-help { top: 12px; right: 56px; padding: 0 10px; } .pe-help-label { display: none; } .pe-card-q:has(.pe-help) .pe-meta { padding-right: 90px; } }
 .pe-prompt { font-size: 1.12rem; line-height: 1.6; margin: 6px 0 20px; color: var(--pe-text); }
 .pe-prompt p { margin-bottom: 10px; }
 @media (max-width: 600px) { .pe-prompt { font-size: 1.02rem; } .pe-flag { top: 12px; right: 12px; } }

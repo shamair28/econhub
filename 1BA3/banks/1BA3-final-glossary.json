@@ -1,0 +1,1971 @@
+{
+ "schema": "practice-glossary/v1",
+ "id": "1BA3-final-glossary",
+ "course": "COMM 1BA3",
+ "description": "Definitions shown in the practice engine's 💡 hint card when a term appears in a question's stem (practice mode only). Written from the 13th-edition text, the vetted test-bank keys and the Week 7–12 slides.",
+ "terms": [
+  {
+   "term": "Formal group",
+   "match": [
+    "formal groups",
+    "formal work group"
+   ],
+   "def": "A group **established by the organization** to help it achieve its goals: command groups, task forces, committees. Informal groups emerge naturally from members’ shared interests or friendships."
+  },
+  {
+   "term": "Informal group",
+   "match": [
+    "informal groups"
+   ],
+   "def": "A group that **emerges naturally** in response to members’ common interests (friendship, a shared hobby). Formal groups are set up by the organization."
+  },
+  {
+   "term": "Task force",
+   "match": [
+    "task forces"
+   ],
+   "def": "A **temporary** formal group formed to achieve a particular goal or solve a particular problem; often used to coordinate across departments. Integrators are the permanent version of a coordinating role."
+  },
+  {
+   "term": "Stages of group development",
+   "match": [
+    "group development",
+    "stage model",
+    "stages of development",
+    "forming",
+    "storming",
+    "norming"
+   ],
+   "def": "Forming (orientation, testing) → **storming** (conflict over roles and power) → norming (cohesion, norms emerge) → performing (task focus) → adjourning (wrapping up). Not every group goes through every stage."
+  },
+  {
+   "term": "Punctuated equilibrium",
+   "match": [
+    "punctuated equilibrium model",
+    "midpoint transition",
+    "Gersick"
+   ],
+   "def": "Connie Gersick’s model: **Phase 1** of inertia, a **midpoint transition** when about **half the group’s time** to its deadline has passed, then **Phase 2** of focused activity. Two phases, not five."
+  },
+  {
+   "term": "Additive task",
+   "match": [
+    "additive tasks",
+    "additive"
+   ],
+   "def": "Group performance depends on the **sum** of members’ efforts (picking grapes, pulling a rope). A strong member can make up for a weak one."
+  },
+  {
+   "term": "Disjunctive task",
+   "match": [
+    "disjunctive tasks"
+   ],
+   "def": "Group performance depends on the **best** member (finding one program error, solving a puzzle)."
+  },
+  {
+   "term": "Conjunctive task",
+   "match": [
+    "conjunctive tasks",
+    "conjunctive"
+   ],
+   "def": "Group performance is limited by the **poorest** member (an assembly line, a TV news crew, a relay race): one weak link drags the whole group down."
+  },
+  {
+   "term": "Process losses",
+   "match": [
+    "process loss"
+   ],
+   "def": "Performance problems caused by **coordination and motivation** difficulties in groups. Actual performance = potential performance − process losses. Social loafing is a motivation-type process loss."
+  },
+  {
+   "term": "Group size",
+   "match": [
+    "larger groups",
+    "large groups",
+    "size of the group"
+   ],
+   "def": "Bigger groups have more resources but more **process losses** and **lower member satisfaction** (members identify less with group success). Whether bigger performs better depends on the task type."
+  },
+  {
+   "term": "Diverse groups",
+   "match": [
+    "diversity",
+    "diverse group",
+    "diverse"
+   ],
+   "def": "Diverse groups **develop more slowly** and take longer to become cohesive, but they can be **more creative** and perform better on complex, non-routine tasks (not routine ones)."
+  },
+  {
+   "term": "Norms",
+   "match": [
+    "norm",
+    "group norms"
+   ],
+   "def": "Collective expectations that members have about each other’s behaviour. Their most important function is **regularity and predictability** of behaviour. Roles are “packages” of norms."
+  },
+  {
+   "term": "Reward allocation norms",
+   "match": [
+    "reward allocation norm"
+   ],
+   "def": "Norms for dividing rewards: **equality** (everyone the same), **equity** (by contribution, e.g. individual piece rate), **reciprocity** (return favours), **social responsibility** (to those who truly need it)."
+  },
+  {
+   "term": "Roles",
+   "match": [
+    "designated role",
+    "emergent role",
+    "designated roles",
+    "emergent roles",
+    "roles"
+   ],
+   "def": "Positions in a group with a set of **expected behaviours** attached. **Designated** (assigned) roles vs **emergent** roles that develop naturally (the class clown)."
+  },
+  {
+   "term": "Role ambiguity",
+   "match": [],
+   "def": "**Lack of clarity** about job goals or methods. It can come from organizational factors, the role sender or the focal person. Intrasender conflict (a boss who keeps changing their mind) often provokes it."
+  },
+  {
+   "term": "Role conflict",
+   "match": [
+    "role conflicts"
+   ],
+   "def": "**Role ambiguity** = lack of clarity about job goals or methods. **Role conflict** = **incompatible** expectations, in four types: **intrasender** (one sender, contradictory demands), **intersender** (two or more senders disagree), **interrole** (two of your own roles clash), **person–role** (the role clashes with your values)."
+  },
+  {
+   "term": "Intrasender role conflict",
+   "match": [
+    "intrasender"
+   ],
+   "def": "**One** role sender gives incompatible expectations (a boss who tells you one thing today and the opposite tomorrow). Likely to provoke role ambiguity."
+  },
+  {
+   "term": "Intersender role conflict",
+   "match": [
+    "intersender"
+   ],
+   "def": "**Two or more** role senders have incompatible expectations (the production manager vs the sales manager). Common in **boundary roles** and for first-line supervisors."
+  },
+  {
+   "term": "Interrole conflict",
+   "match": [
+    "interrole",
+    "inter-role conflict"
+   ],
+   "def": "Two of the **roles a person holds** clash (physician vs manager; worker vs supervisor; a task-force member asked to abolish their own department)."
+  },
+  {
+   "term": "Person–role conflict",
+   "match": [
+    "person-role"
+   ],
+   "def": "The role’s demands clash with the person’s **values, attitudes or needs** (told to pay a bribe; a shy person as a bouncer). Whistle-blowing often signals it."
+  },
+  {
+   "term": "Status",
+   "match": [
+    "status system",
+    "status systems",
+    "formal status",
+    "informal status",
+    "status symbols",
+    "higher status",
+    "high status"
+   ],
+   "def": "The rank, social position or prestige of group members. **Formal status** comes mainly from the **assigned role** (with formal symbols: offices, cars); informal status from personal qualities. Higher-status members communicate more, and big status gaps inhibit upward communication."
+  },
+  {
+   "term": "Group cohesiveness",
+   "match": [
+    "cohesiveness",
+    "cohesive"
+   ],
+   "def": "How attractive a group is to its members. Raised by **threat and competition** (up to a point), **success**, **tough initiation**, smaller **size** and member similarity. Cohesive groups conform more and achieve **their own** goals, so they can be more or less productive."
+  },
+  {
+   "term": "Social loafing",
+   "match": [
+    "free rider",
+    "free-rider effect",
+    "sucker effect"
+   ],
+   "def": "Withholding effort when working in a group: a **motivation** problem with two forms, the **free-rider** and the **sucker** effect. Fixes: visible individual performance, interesting work, feelings of indispensability, feedback, rewarding group performance."
+  },
+  {
+   "term": "Self-managed work teams",
+   "match": [
+    "self-managed team",
+    "self-managed teams",
+    "self-managed work team",
+    "self-managed work groups",
+    "self-managed work group",
+    "self-managed"
+   ],
+   "def": "Teams that manage themselves without formal supervision. They work best with **stable membership**, a **moderate size**, a **complex, interesting task** and cross-trained members, so conventional specialized **roles disappear**."
+  },
+  {
+   "term": "Cross-functional teams",
+   "match": [
+    "cross-functional team",
+    "cross-functional"
+   ],
+   "def": "Teams that bring together people from **different functional specialties** to invent, design or deliver a product or service. Include all relevant specialties; **superordinate goals** are key to their success. They can also be self-managed."
+  },
+  {
+   "term": "Virtual teams",
+   "match": [
+    "virtual team"
+   ],
+   "def": "Work groups that use **technology** to communicate and collaborate across time, space and organizational boundaries. Key feature: **no face-to-face contact**. Pros: around-the-clock work, lower travel costs, bigger talent pool. Cons: **trust**, **miscommunication**, isolation, management issues."
+  },
+  {
+   "term": "Psychological safety",
+   "match": [
+    "team psychological safety"
+   ],
+   "def": "A shared belief that the team is safe for interpersonal risk-taking: members can admit mistakes, ask questions and voice concerns without fear."
+  },
+  {
+   "term": "Superordinate goals",
+   "match": [
+    "superordinate goal",
+    "superordinate"
+   ],
+   "def": "Attractive outcomes that can be achieved **only through collaboration** between the parties. Used to resolve conflict (an integrative tactic) and vital to cross-functional teams."
+  },
+  {
+   "term": "Groupthink",
+   "match": [],
+   "def": "Janis: group pressure damaging the mental efficiency, reality testing and judgment of a decision-making group. Symptoms: illusions of **invulnerability**, morality and **unanimity**, rationalization, stereotypes of outsiders, self-censorship, mindguards, pressure for conformity. Strongest cause: the **leader favouring a decision**. Prevention: a devil’s advocate."
+  },
+  {
+   "term": "Diffusion of responsibility",
+   "match": [],
+   "def": "In a group, no single person feels fully responsible for the outcome (a firing squad), so a group is a convenient place to share the blame for a risky or wrong decision. It helps explain the **risky shift**."
+  },
+  {
+   "term": "Risky shift",
+   "match": [],
+   "def": "A group decision that is **riskier** than members’ average individual positions; happens when members already leaned toward risk. One direction of group polarization."
+  },
+  {
+   "term": "Conservative shift",
+   "match": [],
+   "def": "A group decision that is **more cautious** than members’ average individual positions; happens when members already leaned toward caution."
+  },
+  {
+   "term": "Group polarization",
+   "match": [
+    "polarization"
+   ],
+   "def": "After discussion, groups make decisions that are **more extreme in the direction members already leaned**: a risky shift or a conservative shift."
+  },
+  {
+   "term": "Devil’s advocate",
+   "match": [
+    "devil's advocates"
+   ],
+   "def": "A person who **intentionally stimulates controversy** by challenging the group’s preferred position; a way to prevent groupthink."
+  },
+  {
+   "term": "Evidence-based management",
+   "match": [],
+   "def": "Translating principles based on the best scientific evidence into organizational practice, instead of relying on habit, imitation or intuition."
+  },
+  {
+   "term": "Crowdsourcing",
+   "match": [
+    "crowdfunding"
+   ],
+   "def": "Getting ideas, decisions or funding from a large, often external, group of people (or, internally, from employees: Siemens’ internal crowdfunding)."
+  },
+  {
+   "term": "Information dependence",
+   "match": [],
+   "def": "Relying on others for information about how to think, feel and act. High for newcomers."
+  },
+  {
+   "term": "Effect dependence",
+   "match": [],
+   "def": "Relying on others for **rewards and punishments**. It drives **compliance**."
+  },
+  {
+   "term": "Compliance",
+   "match": [
+    "mere compliance"
+   ],
+   "def": "The **weakest** motive for conformity: going along to get rewards or avoid punishment (**effect dependence**), without believing in the norm."
+  },
+  {
+   "term": "Identification",
+   "match": [],
+   "def": "Conforming because you **see yourself as similar** to the people who hold the norm and want to be like them. Stronger than compliance, weaker than internalization."
+  },
+  {
+   "term": "Internalization",
+   "match": [
+    "internalized",
+    "internalize"
+   ],
+   "def": "The **strongest, deepest** motive for conformity: you truly believe the norm is right (religious leaders; “my country, right or wrong”)."
+  },
+  {
+   "term": "Socialization",
+   "match": [
+    "organizational socialization",
+    "socialization process"
+   ],
+   "def": "The process by which people learn the **norms and roles** needed to function in a group or organization. Model: socialization methods → **proximal** outcomes (learning, task mastery, role clarity, fit) → **distal** outcomes (satisfaction, commitment, identification, turnover)."
+  },
+  {
+   "term": "Stages of socialization",
+   "match": [
+    "stages of organizational socialization",
+    "stage of socialization",
+    "socialization stages",
+    "role management"
+   ],
+   "def": "**Anticipatory socialization** (before joining) → **encounter** (the new member learns what the job is really like; most information- and effect-dependent) → **role management** (settling in, resolving conflicts). Expectations before entry are usually **unrealistically high**."
+  },
+  {
+   "term": "Anticipatory socialization",
+   "match": [],
+   "def": "Socialization **before** joining: forming expectations and copying the look and attitudes of the role (buying the briefcase). Expectations are usually **unrealistically high**."
+  },
+  {
+   "term": "Encounter stage",
+   "match": [
+    "encounter"
+   ],
+   "def": "The newcomer’s first experience inside the organization: high information and effect dependence, and the organization looks for an acceptable degree of **conformity**. Orientation happens here."
+  },
+  {
+   "term": "Psychological contract",
+   "match": [
+    "psychological contracts"
+   ],
+   "def": "An employee’s beliefs about the **reciprocal obligations** between them and their employer. **Breach** (perceived broken promises) is common; recruiters who over-promise cause it, and realistic job previews help prevent it."
+  },
+  {
+   "term": "Realistic job preview",
+   "match": [
+    "realistic job previews",
+    "RJP",
+    "RJPs"
+   ],
+   "def": "A **balanced** picture of the job, showing **both good and bad** aspects, given to applicants in the anticipatory stage. It lowers inflated expectations and **turnover** and can improve performance."
+  },
+  {
+   "term": "Self-selection",
+   "match": [],
+   "def": "Applicants **choosing to withdraw** from the selection process when they learn the job is not for them (often after a realistic job preview)."
+  },
+  {
+   "term": "Orientation programs",
+   "match": [
+    "orientation program",
+    "employee orientation"
+   ],
+   "def": "Programs introducing new employees to their job and the organization: usually **health and safety, terms and conditions of employment, and information about the organization**. ROPES adds coping skills for entry stress."
+  },
+  {
+   "term": "ROPES",
+   "match": [],
+   "def": "**Realistic Orientation Program for Entry Stress**: an orientation program that gives realistic information plus techniques for coping with the stress of starting a new job."
+  },
+  {
+   "term": "Person–job fit",
+   "match": [
+    "person-job fit"
+   ],
+   "def": "The match between an employee’s **knowledge, skills and abilities** and the job’s requirements. A **proximal** socialization outcome."
+  },
+  {
+   "term": "Person–organization fit",
+   "match": [
+    "person-organization fit"
+   ],
+   "def": "The match between an employee’s **personal values** and the organization’s values. A proximal socialization outcome."
+  },
+  {
+   "term": "Organizational identification",
+   "match": [],
+   "def": "Defining yourself in terms of the organization and what it represents. A **distal** socialization outcome."
+  },
+  {
+   "term": "Proximal and distal outcomes",
+   "match": [
+    "proximal",
+    "distal"
+   ],
+   "def": "**Proximal** (early) socialization outcomes: learning, task mastery, social integration, role clarity, person–job and person–organization fit. **Distal** (later): job satisfaction, commitment, organizational identification, performance, turnover."
+  },
+  {
+   "term": "Socialization tactics",
+   "match": [
+    "socialization tactic",
+    "socialization tactics",
+    "tactics of socialization"
+   ],
+   "def": "Six pairs. **Context**: collective–individual, formal–informal. **Content**: sequential–random, fixed–variable. **Social** (most strongly related to outcomes): serial–disjunctive, investiture–divestiture. Institutionalized = the first of each pair (with **investiture**); individualized = the second (with **divestiture**)."
+  },
+  {
+   "term": "Institutionalized socialization",
+   "match": [
+    "institutionalized tactics",
+    "institutionalized socialization tactics"
+   ],
+   "def": "Collective, formal, sequential, fixed, serial and **investiture** tactics. Produces **uniform**, custodial behaviour; used where reliable, stable behaviour matters."
+  },
+  {
+   "term": "Individualized socialization",
+   "match": [
+    "individualized tactics",
+    "individualized socialization tactics"
+   ],
+   "def": "Individual, informal, random, variable, disjunctive and **divestiture** tactics. Produces more varied, innovative behaviour."
+  },
+  {
+   "term": "Collective socialization",
+   "match": [
+    "collective socialization tactics"
+   ],
+   "def": "Newcomers are socialized **as a group**, going through the same experiences together (boot camp, the Armed Forces). Encourages uniform behaviour, not individuality."
+  },
+  {
+   "term": "Sequential socialization",
+   "match": [
+    "sequential socialization",
+    "fixed sequence"
+   ],
+   "def": "A **fixed sequence of steps** leading to the role (orientation → classroom training → on-the-job training). Its opposite is random. A content tactic."
+  },
+  {
+   "term": "Serial socialization",
+   "match": [
+    "serial"
+   ],
+   "def": "**Experienced members** who once held the role groom newcomers (role models). Its opposite is disjunctive. A social tactic."
+  },
+  {
+   "term": "Investiture vs divestiture",
+   "match": [
+    "investiture",
+    "divestiture",
+    "debasement",
+    "hazing"
+   ],
+   "def": "**Investiture** affirms the newcomer’s identity and attributes (institutionalized). **Divestiture** strips them away: also called **debasement** or **hazing** (the nonexistent tool, the striped thread). Divestiture is individualized."
+  },
+  {
+   "term": "Mentoring",
+   "match": [
+    "mentor",
+    "mentors",
+    "mentoring relationship",
+    "mentored"
+   ],
+   "def": "A relationship in which an experienced member helps a less experienced protégé. **Career functions** (sponsorship, exposure and visibility, coaching and feedback, developmental assignments) and **psychosocial functions** (role modelling, acceptance and confirmation, counselling). Mentored people get better objective and subjective career outcomes."
+  },
+  {
+   "term": "Career functions of mentoring",
+   "match": [
+    "career function",
+    "career functions"
+   ],
+   "def": "Sponsorship, exposure and visibility, coaching and feedback, developmental (challenging) assignments. Most strongly related to **compensation and advancement**."
+  },
+  {
+   "term": "Psychosocial functions of mentoring",
+   "match": [
+    "psychosocial function",
+    "psychosocial functions",
+    "psychosocial"
+   ],
+   "def": "Role modelling, acceptance and confirmation, counselling. Most strongly related to **satisfaction with the mentoring relationship**."
+  },
+  {
+   "term": "Organizational culture",
+   "match": [
+    "organizational cultures",
+    "organization's culture",
+    "beliefs, values, and assumptions",
+    "beliefs, values and assumptions"
+   ],
+   "def": "The **shared beliefs, values and assumptions** in an organization. Shaped by the founder, socialization, top management and leaders; shown through symbols, rituals and stories. An organization can have more than one culture (**subcultures**)."
+  },
+  {
+   "term": "Subcultures",
+   "match": [
+    "subculture"
+   ],
+   "def": "Smaller cultures within an organization (different divisions or departments with different beliefs, values and assumptions)."
+  },
+  {
+   "term": "Strong culture",
+   "match": [
+    "strong cultures",
+    "strong organizational culture",
+    "culture clash",
+    "pathological cultures",
+    "pathological culture"
+   ],
+   "def": "**Intense and pervasive** beliefs, values and assumptions. Assets: coordination, **conflict resolution**, financial success. Liabilities: **resistance to change**, **culture clash** in mergers, **pathology** (Enron, WorldCom, NASA). Not always good. Strong cultures use a careful step-by-step socialization process."
+  },
+  {
+   "term": "Rituals and rites",
+   "match": [
+    "ritual",
+    "rituals",
+    "rites",
+    "ceremonials"
+   ],
+   "def": "Rituals: standardized actions that recognize an event or accomplishment (Mary Kay’s pink Cadillacs, Flight Centre’s buzz nights). Rites: bigger planned events for an audience. They reveal and shape culture."
+  },
+  {
+   "term": "Organizational stories",
+   "match": [
+    "stories",
+    "story"
+   ],
+   "def": "Tales about past organizational events; they share **common themes** across organizations (**equality, security, control**) and often have a good and a bad version."
+  },
+  {
+   "term": "Pascale’s socialization steps",
+   "match": [
+    "Pascale"
+   ],
+   "def": "Strong cultures socialize in seven steps: selecting employees, **debasement**, training in the trenches, reward and promotion, exposure to core culture, organizational folklore, role models. Mentoring is not one of them."
+  },
+  {
+   "term": "Proactive socialization",
+   "match": [
+    "proactive behaviour",
+    "proactive behaviours",
+    "proactive"
+   ],
+   "def": "Newcomers taking an active role in their own socialization: feedback and information seeking, relationship building, **positive framing** (the strongest predictor in the 13th ed.) and others."
+  },
+  {
+   "term": "Emergent leadership",
+   "match": [
+    "emergent leader",
+    "emergent leaders",
+    "informal leader",
+    "informal leadership"
+   ],
+   "def": "Leadership shown by someone **without a formal title or assigned leader role** (slide 3 calls it informal). More than one leader can emerge in a group."
+  },
+  {
+   "term": "Task leader vs social-emotional leader",
+   "match": [
+    "task leader",
+    "social-emotional leader",
+    "social-emotional leadership",
+    "social-emotional"
+   ],
+   "def": "Lecture labels: the **task leader** plans and organizes the work (like initiating structure); the **social-emotional leader** reduces tension, patches up disagreements and maintains morale (like consideration)."
+  },
+  {
+   "term": "Trait theory of leadership",
+   "match": [
+    "trait theories",
+    "trait theory",
+    "trait",
+    "traits",
+    "leadership traits"
+   ],
+   "def": "Leaders have special personal characteristics (dominance, intelligence, self-confidence…): “leaders are born, not made.” Research began around **World War I**. Traits alone predict leadership only weakly."
+  },
+  {
+   "term": "Consideration",
+   "match": [],
+   "def": "Ohio State leader behaviour: being **approachable** and showing personal **concern and respect** for employees. More strongly related to satisfaction and motivation; works best when job goals and methods are **clear**."
+  },
+  {
+   "term": "Initiating structure",
+   "match": [
+    "directive behaviour"
+   ],
+   "def": "Ohio State leader behaviour: **organizing and structuring** the work (procedures, schedules, assigning tasks). Path–goal’s directive behaviour. More strongly related to leader and group **performance**. A leader can be high on both it and consideration."
+  },
+  {
+   "term": "Leader reward and punishment behaviour",
+   "match": [
+    "leader reward behaviour",
+    "leader punishment behaviour",
+    "punishment behaviour",
+    "reward behaviour"
+   ],
+   "def": "Recognizing good performance (compliments, benefits, attention) or punishing poor performance. **Contingent** reward and contingent punishment both relate positively to employee attitudes and behaviour; **non-contingent** punishment relates negatively."
+  },
+  {
+   "term": "Fiedler’s contingency theory",
+   "match": [
+    "Fiedler's contingency",
+    "Fiedler",
+    "contingency theory"
+   ],
+   "def": "A **situational** theory: leader effectiveness depends on the match between the leader’s **orientation** (LPC: task vs relationship) and **situational favourableness** (leader–member relations, task structure, position power). Task-oriented leaders do best in very favourable or very unfavourable situations; relationship-oriented in the middle."
+  },
+  {
+   "term": "LPC (least preferred co-worker)",
+   "match": [
+    "LPC",
+    "least preferred co-worker",
+    "high LPC",
+    "low LPC"
+   ],
+   "def": "Fiedler’s measure of a leader’s **orientation**: **high LPC = relationship-oriented**, low LPC = task-oriented. It is an attitude, not a measure of task structure."
+  },
+  {
+   "term": "Situational favourableness",
+   "match": [
+    "favourableness",
+    "most favourable situation",
+    "favourable situation",
+    "situations of medium favourableness"
+   ],
+   "def": "Fiedler’s contingency variable: how favourable the situation is for the leader to influence the group. Most favourable = **good leader–member relations, a structured task, strong position power**."
+  },
+  {
+   "term": "Path–goal theory",
+   "match": [
+    "path-goal",
+    "House's path-goal",
+    "House's"
+   ],
+   "def": "House: leaders boost effort by **clarifying paths to valued rewards**. Four behaviours: **directive** (= initiating structure), **supportive** (= consideration), **participative**, **achievement-oriented**. Situational factors: **employee characteristics** and **environmental factors**. Concerned with specific leader behaviours (unlike Fiedler)."
+  },
+  {
+   "term": "Participative leadership",
+   "match": [
+    "participation",
+    "participative"
+   ],
+   "def": "Involving employees in decisions. It can raise motivation, decision quality and acceptance, but it takes **time and energy**. It isn’t limited to group decisions."
+  },
+  {
+   "term": "Vroom and Jago’s model",
+   "match": [
+    "Vroom and Jago",
+    "Vroom-Jago",
+    "Vroom"
+   ],
+   "def": "A **decision-tree** model of when to use participation. **A** = autocratic (AI alone; AII asks individuals for information only), **C** = consultative (CI, CII: employees give input but the leader decides), **G** = group (GII, time-consuming). Goal: high-quality, accepted decisions without undue delay."
+  },
+  {
+   "term": "Leader–member exchange (LMX)",
+   "match": [
+    "leader-member exchange",
+    "LMX"
+   ],
+   "def": "Focuses on the quality of the **dyadic relationship** between a leader and each individual employee (high-quality social exchanges)."
+  },
+  {
+   "term": "Transactional leadership",
+   "match": [
+    "transactional"
+   ],
+   "def": "Leadership based on a fairly straightforward **exchange**: **contingent reward** (rewarding good performance) and **management by exception** (watching for problems and correcting them). Laissez-faire is not part of it."
+  },
+  {
+   "term": "Transformational leadership",
+   "match": [
+    "transformational leader",
+    "transformational leaders",
+    "transformational"
+   ],
+   "def": "Leadership that brings about **change** (vs transactional’s exchange). Bass’s four dimensions: **charisma** (idealized influence; the most important, the emotional component), **inspirational motivation** (vision), **intellectual stimulation**, **individualized consideration**. The best leaders are both transformational and transactional."
+  },
+  {
+   "term": "Charisma",
+   "match": [
+    "charismatic",
+    "charismatic leaders",
+    "idealized influence"
+   ],
+   "def": "Leaders who inspire strong admiration and loyalty; they are **dominant and self-confident**. The most important, emotional component of transformational leadership, also studied as a theory of its own."
+  },
+  {
+   "term": "Inspirational motivation",
+   "match": [
+    "inspirational leadership"
+   ],
+   "def": "The transformational dimension of communicating an appealing, compelling **vision** of the future."
+  },
+  {
+   "term": "Intellectual stimulation",
+   "match": [],
+   "def": "The transformational dimension of getting followers to question old ways and think about problems in new ways."
+  },
+  {
+   "term": "Individualized consideration",
+   "match": [],
+   "def": "The transformational dimension of treating employees as **individuals**: attention to their needs, coaching, mentoring."
+  },
+  {
+   "term": "Management by exception",
+   "match": [],
+   "def": "Transactional behaviour: monitoring performance, anticipating problems and taking corrective action before they become serious."
+  },
+  {
+   "term": "Laissez-faire leadership",
+   "match": [
+    "laissez-faire"
+   ],
+   "def": "The **avoidance or absence** of leadership."
+  },
+  {
+   "term": "Implicit leadership theory",
+   "match": [
+    "implicit leadership theories",
+    "culturally endorsed"
+   ],
+   "def": "People’s beliefs about what attributes, skills and behaviours make an outstanding leader. **Culturally endorsed** implicit theories are shared within a culture (GLOBE)."
+  },
+  {
+   "term": "GLOBE project",
+   "match": [
+    "GLOBE",
+    "culture clusters"
+   ],
+   "def": "A study of leadership across 62 societies in 10 culture clusters: some attributes are universally desirable, others culturally contingent. Canada/US score high on charismatic/value-based, participative and humane-oriented leadership, low on self-protective."
+  },
+  {
+   "term": "Global leadership",
+   "match": [
+    "global leaders",
+    "global leader"
+   ],
+   "def": "Leading across cultures. Canada is ahead of the US; most companies lack enough global leaders and lack systems to develop them. Best development: **transfers and overseas assignments**. Traits include unbridled inquisitiveness, personal character (emotional connection, integrity), **duality** (managing uncertainty, balancing global vs local) and savvy."
+  },
+  {
+   "term": "Ethical leadership",
+   "match": [
+    "ethical leader"
+   ],
+   "def": "Leadership that models and promotes ethical conduct through personal actions and relationships (for example, supporting environmentally friendly programs and policies)."
+  },
+  {
+   "term": "Leadership effectiveness equation",
+   "match": [
+    "L1",
+    "GM"
+   ],
+   "def": "Lecture: Leader effectiveness = **L1** (leader traits) + **L2** (leader behaviours) + **GM** (group member characteristics) + **S** (the situation)."
+  },
+  {
+   "term": "Power",
+   "match": [
+    "social power"
+   ],
+   "def": "The **capacity to influence** others who are in a state of **dependence**. It can exist without being used and can flow in any direction."
+  },
+  {
+   "term": "Bases of power",
+   "match": [
+    "base of power",
+    "bases of individual power",
+    "base of individual power",
+    "power base",
+    "power bases",
+    "bases of social power"
+   ],
+   "def": "French and Raven’s five: **legitimate** (position), **reward**, **coercive** (punishment; often ineffective), **referent** (being liked and admired) and **expert** (special knowledge; most consistently linked to effectiveness). Lecture continuum: coercive → resistance; legitimate and reward → compliance; expert and referent → commitment."
+  },
+  {
+   "term": "Legitimate power",
+   "match": [
+    "legitimate"
+   ],
+   "def": "Power from a person’s **position or job** in the organization (title, rank)."
+  },
+  {
+   "term": "Coercive power",
+   "match": [
+    "coercive"
+   ],
+   "def": "Power from the ability to **punish** and threaten. Often associated with workgroup **ineffectiveness**; the base most likely to be ineffective."
+  },
+  {
+   "term": "Referent power",
+   "match": [
+    "referent"
+   ],
+   "def": "Power from being **liked and admired**; especially potent because it comes from **identification** with the powerholder."
+  },
+  {
+   "term": "Expert power",
+   "match": [],
+   "def": "Power from special **information or expertise** the organization values. The base **most consistently associated with employee effectiveness**."
+  },
+  {
+   "term": "Kanter on acquiring power",
+   "match": [
+    "Kanter",
+    "Rosabeth Moss Kanter"
+   ],
+   "def": "Do the right things (activities that are **extraordinary, visible and relevant**) and cultivate the right people (outsiders, subordinates, peers, superiors)."
+  },
+  {
+   "term": "Empowerment",
+   "match": [
+    "empowered",
+    "empower"
+   ],
+   "def": "Giving people the **authority, opportunity and motivation** to take initiative and solve organizational problems. Too little or too much power is ineffective; **sufficient** power gives effective performance."
+  },
+  {
+   "term": "Influence tactics",
+   "match": [
+    "influence tactic"
+   ],
+   "def": "Tactics that **convert power into actual influence**: assertiveness, ingratiation, rationality (rational persuasion), exchange, upward appeal, coalition formation. **Rationality** is used most and mostly on superiors; **assertiveness** goes with coercive power and is used on subordinates."
+  },
+  {
+   "term": "Assertiveness",
+   "match": [
+    "assertive"
+   ],
+   "def": "As an **influence tactic**: ordering, nagging, setting deadlines. In **conflict management**: concern for satisfying your own interests, one axis of the five conflict styles (the other is cooperativeness)."
+  },
+  {
+   "term": "Ingratiation",
+   "match": [],
+   "def": "Influence tactic: flattery and acting friendly, polite or humble so the target is well disposed toward you."
+  },
+  {
+   "term": "Exchange (influence tactic)",
+   "match": [
+    "scratch my back"
+   ],
+   "def": "Doing favours or offering to trade favours: “you scratch my back, I’ll scratch yours.”"
+  },
+  {
+   "term": "Need for power (McClelland)",
+   "match": [
+    "McClelland",
+    "need for power",
+    "n Pow",
+    "institutional managers",
+    "institutional manager",
+    "affiliative managers",
+    "personal power managers",
+    "personal power"
+   ],
+   "def": "McClelland: the most effective managers are **institutional managers**: high need for power, used for **organizational goals**, a participative or coaching style, and unconcerned with how much others like them. **Personal-power** managers use power for self-interest; **affiliative** managers care more about being liked."
+  },
+  {
+   "term": "Strategic contingencies",
+   "match": [
+    "strategic contingency",
+    "subunit power"
+   ],
+   "def": "Critical activities other subunits depend on. A subunit gains power by controlling them through **scarce resources**, **coping with uncertainty**, **centrality** in the work flow and **low substitutability**."
+  },
+  {
+   "term": "Substitutability",
+   "match": [
+    "substitutable",
+    "contracted out"
+   ],
+   "def": "How easily a subunit’s work can be done elsewhere (outsourced). **Low** substitutability means more power."
+  },
+  {
+   "term": "Centrality",
+   "match": [],
+   "def": "How central a subunit is to the work flow. **More** centrality means more power."
+  },
+  {
+   "term": "Organizational politics",
+   "match": [
+    "politics",
+    "political activity",
+    "political behaviour"
+   ],
+   "def": "The **pursuit of self-interest** in an organization, whether or not it matches organizational goals. Self-conscious and intentional; most common at middle and upper levels. Using non-sanctioned means for non-sanctioned ends is the clearest (dysfunctional) politics; sanctioned means for sanctioned ends is not political."
+  },
+  {
+   "term": "Sanctioned vs non-sanctioned",
+   "match": [
+    "sanctioned",
+    "nonsanctioned",
+    "non-sanctioned"
+   ],
+   "def": "Sanctioned = approved by the organization. Politics matrix: sanctioned means + sanctioned ends = **non-political**; non-sanctioned means and/or ends = political."
+  },
+  {
+   "term": "Political skill",
+   "match": [
+    "political skills",
+    "skilled politicians"
+   ],
+   "def": "The ability to **understand others** at work and use that knowledge to **influence** them. Four facets: **social astuteness**, interpersonal influence, **apparent sincerity**, networking ability. Positively related to job performance; reduces stress from role conflict."
+  },
+  {
+   "term": "Social astuteness",
+   "match": [],
+   "def": "A facet of political skill: observing others well and being tuned in to their needs and motives (“reading” people)."
+  },
+  {
+   "term": "Networking",
+   "match": [
+    "political network",
+    "political networks",
+    "networking behaviours",
+    "networking activities"
+   ],
+   "def": "Building relationships for career and political advantage: maintaining contacts, socializing, engaging in professional activities, participating in community activities, **increasing internal visibility**. Professional activities and internal visibility are most tied to career success (for men). People high in self-esteem and extraversion network more."
+  },
+  {
+   "term": "Machiavellianism",
+   "match": [
+    "high Machs",
+    "high Mach",
+    "Machiavellian",
+    "Machiavellians"
+   ],
+   "def": "A personality trait: using manipulation and deceit for personal gain. High Machs are convincing liars, feel little guilt, form alliances and thrive in face-to-face, emotional, unstructured situations. Neutralize them by interacting **formally and in a structured way**."
+  },
+  {
+   "term": "Defensive political behaviours",
+   "match": [
+    "defensive behaviour",
+    "defensive behaviours",
+    "buffing",
+    "overconforming",
+    "scapegoating",
+    "stalling",
+    "passing the buck"
+   ],
+   "def": "Behaviours that protect yourself. Avoiding **action**: overconforming, passing the buck, stalling, playing dumb. Avoiding **blame**: **buffing** (over-documenting), scapegoating."
+  },
+  {
+   "term": "Ethics",
+   "match": [
+    "ethical",
+    "ethically",
+    "unethical",
+    "unethical behaviour"
+   ],
+   "def": "The text: **systematic thinking about the moral consequences** of decisions, which centre on **stakeholders**. Causes of unethical behaviour: gain, performance pressure, role conflict, strong organizational identification, competition (medium competition is most ethical), personality (strong economic values), organizational and industry culture."
+  },
+  {
+   "term": "Bounded ethicality",
+   "match": [],
+   "def": "The psychological process by which people behave in ways that violate their **own** ethical standards, because of blind spots that stop them noticing the ethical signals."
+  },
+  {
+   "term": "Whistle-blowing",
+   "match": [
+    "whistle-blower",
+    "whistle-blowers",
+    "Wigand"
+   ],
+   "def": "Disclosure by a current or former member of **illegitimate practices** to someone who can act on them (Dr. Jeffrey Wigand, tobacco industry). Often signals person–role conflict."
+  },
+  {
+   "term": "Sexual harassment",
+   "match": [
+    "harassment",
+    "deaf ear syndrome"
+   ],
+   "def": "The most **frequent** perpetrators are **co-workers**; the most **severe** forms come from **supervisors**. **Deaf ear syndrome** = organizational inaction on complaints."
+  },
+  {
+   "term": "Corporate social responsibility",
+   "match": [
+    "CSR"
+   ],
+   "def": "Lecture (Carroll): four components: **economic** (be profitable), **legal** (obey the law), **ethical** (avoid questionable practices), **philanthropic** (be a good corporate citizen)."
+  },
+  {
+   "term": "Conflict",
+   "match": [
+    "interpersonal conflict",
+    "intergroup conflict",
+    "conflict between"
+   ],
+   "def": "A process in which one party **frustrates the goal attainment** of another. Causes: group identification and intergroup bias, interdependence, differences in power, status and culture, ambiguity, scarce resources."
+  },
+  {
+   "term": "Intergroup bias",
+   "match": [],
+   "def": "Favouring your own group over others; a cause of conflict. **Self-esteem** is a critical factor (people boost it by favouring their group)."
+  },
+  {
+   "term": "Types of conflict",
+   "match": [
+    "relationship conflict",
+    "task conflict",
+    "task conflicts",
+    "process conflict",
+    "process conflicts"
+   ],
+   "def": "**Relationship** conflict: interpersonal tensions about the relationship itself (the *who*). **Task** conflict: disagreements about the nature of the work (the *what*). **Process** conflict: disagreements about how work is organized (who does what, authority: the *how*)."
+  },
+  {
+   "term": "Conflict dynamics",
+   "match": [
+    "conflict begins",
+    "when conflict"
+   ],
+   "def": "Within each group: more loyalty, task focus, **autocratic** leadership, rigid structure, higher cohesiveness. Between groups: information concealed, less interaction, win–lose thinking, hostility."
+  },
+  {
+   "term": "Conflict management styles",
+   "match": [
+    "conflict management style",
+    "approaches to managing conflict",
+    "managing conflict"
+   ],
+   "def": "Combinations of **assertiveness** (own concerns) and **cooperativeness** (the other’s concerns): avoiding (low/low), accommodating (low/high), competing (high/low), compromise (medium/medium), collaborating (high/high). Distributive negotiation runs competing ↔ accommodating; integrative runs avoiding ↔ collaborating."
+  },
+  {
+   "term": "Compromise",
+   "match": [],
+   "def": "Conflict style with **intermediate** assertiveness and cooperativeness: each side gives something up. Not useful for conflicts that stem from power differences."
+  },
+  {
+   "term": "Collaborating",
+   "match": [
+    "collaboration"
+   ],
+   "def": "Conflict style with **high** assertiveness and **high** cooperativeness: a win–win, integrative solution."
+  },
+  {
+   "term": "Avoiding and accommodating",
+   "match": [
+    "avoiding",
+    "accommodating",
+    "accommodation"
+   ],
+   "def": "**Avoiding**: low assertiveness, low cooperativeness. **Accommodating**: low assertiveness, high cooperativeness (giving the other party what they want)."
+  },
+  {
+   "term": "Competing",
+   "match": [],
+   "def": "Conflict style with **high** assertiveness and **low** cooperativeness: win–lose."
+  },
+  {
+   "term": "Negotiation",
+   "match": [],
+   "def": "Decision making among interdependent parties who do not share identical preferences. **Distributive** (fixed pie, win–lose) or **integrative** (enlarge the pie, win–win); both can happen at once."
+  },
+  {
+   "term": "Distributive negotiation",
+   "match": [
+    "distributive"
+   ],
+   "def": "Win–lose bargaining over a **fixed pie**, usually a single issue. Tactics: threats and promises, firmness vs concessions, persuasion. Lies on the competing ↔ accommodating axis."
+  },
+  {
+   "term": "Integrative negotiation",
+   "match": [
+    "integrative"
+   ],
+   "def": "Win–win **mutual problem solving** that enlarges the pie, usually across several issues. Tactics: copious information exchange, framing differences as opportunities, cutting costs, increasing resources, **introducing superordinate goals**."
+  },
+  {
+   "term": "Third-party involvement",
+   "match": [
+    "mediator",
+    "mediation",
+    "arbitrator",
+    "arbitration",
+    "final offer arbitration",
+    "conventional arbitration",
+    "third party"
+   ],
+   "def": "Lecture: a **mediator** helps the parties reach their own agreement; an **arbitrator** has the authority to dictate the settlement (usually after negotiation fails). **Conventional** arbitration: any outcome; **final-offer** arbitration: the arbitrator picks one side’s final offer."
+  },
+  {
+   "term": "Conflict stimulation",
+   "match": [
+    "stimulate conflict"
+   ],
+   "def": "Deliberately increasing conflict to motivate change (conflict → change → adaptation → survival), for example by making resources scarcer."
+  },
+  {
+   "term": "Bullying",
+   "match": [
+    "bully",
+    "bullies"
+   ],
+   "def": "**Repeated** negative behaviour toward someone of lower power or status that creates a hostile work environment. Its essential feature is **persistence**; it is usually subtle psychological aggression, not physical. **Mobbing** = a group, usually direct co-workers, ganging up on one employee."
+  },
+  {
+   "term": "Mobbing",
+   "match": [],
+   "def": "A group of individuals, usually **direct co-workers**, ganging up on one employee. A form of interpersonal conflict."
+  },
+  {
+   "term": "Stress episode",
+   "match": [
+    "stress episode",
+    "stress model"
+   ],
+   "def": "**Stressor** (the event or condition) → **stress** (the psychological reaction to demands that exceed your perceived capacity) → **stress reactions** (behavioural, psychological, physiological). Personality affects whether a stressor is perceived as stressful and how you react."
+  },
+  {
+   "term": "Stressor",
+   "match": [
+    "stressors"
+   ],
+   "def": "An environmental event or condition that has the **potential to induce stress** (role overload, role ambiguity, conflict). It comes **first** in the stress episode."
+  },
+  {
+   "term": "Stress reactions",
+   "match": [
+    "stress reaction",
+    "reaction to stress",
+    "reactions to stress"
+   ],
+   "def": "Consequences of stress. **Behavioural**: problem solving (the only one that attacks the stressor), performance changes, **withdrawal**, addictive substances. **Psychological**: defence mechanisms. **Physiological**: cardiovascular risk is the most studied."
+  },
+  {
+   "term": "Role overload",
+   "match": [
+    "overload"
+   ],
+   "def": "Too much work to do in the time available: a **stressor**, common for **executives and managers**."
+  },
+  {
+   "term": "Boundary roles",
+   "match": [
+    "boundary role",
+    "boundary-role",
+    "boundary roles"
+   ],
+   "def": "Positions where people deal with the public or other organizations (salespeople, PR staff, telephone installers). Organizational and outside demands conflict, so they are prone to stress and **burnout**."
+  },
+  {
+   "term": "Burnout",
+   "match": [
+    "burned out"
+   ],
+   "def": "A stress reaction with three stages: **emotional exhaustion → depersonalization** (treating clients like objects) **→ reduced personal accomplishment**. Linked to boundary roles and dealing with **distressed clients** in human services."
+  },
+  {
+   "term": "Depersonalization",
+   "match": [],
+   "def": "The second burnout stage: treating clients or others as **objects** rather than people; cynicism."
+  },
+  {
+   "term": "Type A behaviour pattern",
+   "match": [
+    "Type A",
+    "Type B",
+    "type A behaviour"
+   ],
+   "def": "Aggressive, ambitious, competitive, hostile, impatient, with time urgency. The component behind heart disease is **hostility and repressed anger**. Type B is easygoing and relaxed."
+  },
+  {
+   "term": "Negative affectivity",
+   "match": [],
+   "def": "A tendency to view the world negatively. People high in NA report **more stressors**, feel more stress, and are stressed especially by a **heavy workload**."
+  },
+  {
+   "term": "Locus of control",
+   "match": [
+    "externals",
+    "internals"
+   ],
+   "def": "**Internals** believe they control what happens to them and confront stressors directly. **Externals** feel more anxious and use short-term anxiety-reduction strategies."
+  },
+  {
+   "term": "Challenge vs hindrance stressors",
+   "match": [
+    "challenge stressors",
+    "hindrance stressors",
+    "hindrance stressor",
+    "challenge stressor",
+    "hindrance"
+   ],
+   "def": "**Challenge** stressors (heavy workload, responsibility, time pressure) can damage performance via stress but can also **stimulate** it. **Hindrance** stressors (role ambiguity, interpersonal conflict, politics) only **damage** it, and directly hurt goal attainment."
+  },
+  {
+   "term": "Defence mechanisms",
+   "match": [
+    "defence mechanism",
+    "defense mechanism",
+    "defense mechanisms"
+   ],
+   "def": "Psychological reactions that reduce **anxiety** without attacking the stressor; short-term help only. **Rationalization** (acceptable excuses), **projection** (seeing your own motives in others), **displacement** (taking it out on a safer target), **reaction formation** (acting the opposite of how you feel), **compensation** (excelling elsewhere to make up for failure)."
+  },
+  {
+   "term": "Problem solving (stress reaction)",
+   "match": [
+    "problem solving"
+   ],
+   "def": "A behavioural stress reaction aimed at the **stressor itself**, reality-oriented and flexible; the reaction with the best chance of ending the stress episode for good."
+  },
+  {
+   "term": "Withdrawal",
+   "match": [],
+   "def": "A behavioural stress reaction: getting away from the stressor through **absence or turnover** (quitting)."
+  },
+  {
+   "term": "Social support",
+   "match": [],
+   "def": "Help from others (empathy, information, practical help). Strong support networks reduce stress, but the family is not the best source for work stress."
+  },
+  {
+   "term": "Reducing stress",
+   "match": [
+    "job redesign",
+    "stress management",
+    "wellness",
+    "fitness"
+   ],
+   "def": "Job redesign (mostly enriching **operative-level** jobs; more autonomy in service jobs reduces burnout), social support, family-friendly HR policies, stress-management programs, work–life balance programs, fitness and wellness programs, mindfulness."
+  },
+  {
+   "term": "Work–family conflict",
+   "match": [
+    "work-family"
+   ],
+   "def": "Demands from work and family clash (time-based and strain-based). Men and women are equally victimized by it."
+  },
+  {
+   "term": "Job insecurity",
+   "match": [
+    "insecurity",
+    "job loss"
+   ],
+   "def": "A general stressor; professionals suffer from it partly because they are often overqualified or too specialized to find jobs easily in related industries."
+  },
+  {
+   "term": "Mindfulness",
+   "match": [],
+   "def": "Being highly aware of and attentive to the present moment. Makes people less sensitive to stressors and quicker to recover."
+  },
+  {
+   "term": "Organizational structure",
+   "match": [
+    "organizational structures",
+    "organization's structure",
+    "organizational structure"
+   ],
+   "def": "How an organization **divides its labour** into tasks and **coordinates** them. Mechanistic (tall, specialized, centralized, formalized) vs organic (flat, decentralized, informal)."
+  },
+  {
+   "term": "Division of labour",
+   "match": [
+    "vertical division of labour",
+    "horizontal division of labour",
+    "divide labour",
+    "divided labour"
+   ],
+   "def": "**Vertical**: who has authority to plan and decide (president, manager, worker); more levels shrink each person’s domain of authority. **Horizontal**: grouping basic tasks into jobs and departments; it creates **differentiation**."
+  },
+  {
+   "term": "Differentiation and integration",
+   "match": [
+    "differentiation",
+    "differentiated",
+    "integration"
+   ],
+   "def": "**Differentiation**: managers in different departments differ in goals, time frames and styles (marketing vs engineering). **Integration**: how well they coordinate. **The more differentiated, the more integration needed.**"
+  },
+  {
+   "term": "Departmentation",
+   "match": [
+    "departmentalization"
+   ],
+   "def": "Grouping jobs into departments. **Functional** (by skill; efficient, career ladders, but coordination problems), **product** (by product line; better coordination and customer focus, more complex and decentralized), **matrix** (functional and product at once; two bosses), **geographic**, **customer**, **hybrid** (a mix)."
+  },
+  {
+   "term": "Functional departmentation",
+   "match": [
+    "functional departmentation",
+    "functionally organized"
+   ],
+   "def": "Departments by skill or function (all sales reps or all chemists together). Efficient, good **career ladders** and professional development; but more **coordination problems** between functions. Less complex and more centralized than product departmentation; suits small, single-product firms."
+  },
+  {
+   "term": "Product departmentation",
+   "match": [
+    "product departmentation"
+   ],
+   "def": "Departments by product line or service. Better coordination across functions, customers like it, profit centres; but economies of scale suffer. **More complex and decentralized**; better as organizations grow."
+  },
+  {
+   "term": "Matrix departmentation",
+   "match": [
+    "matrix"
+   ],
+   "def": "Employees belong to a **functional department and a product or project team** at the same time, reporting to two bosses. Flexible, but product and functional managers **clash** and employees face role conflict."
+  },
+  {
+   "term": "Coordination methods",
+   "match": [
+    "method of coordination",
+    "methods of coordination",
+    "means by which divided labour is coordinated",
+    "coordination of labour",
+    "organizational coordination"
+   ],
+   "def": "Direct supervision; standardization of **work processes** (routine tasks), **outputs** and **skills** (professionals, allowing big spans); **mutual adjustment** (informal communication, most discretion). Integrating mechanisms: liaison roles < task forces < integrators."
+  },
+  {
+   "term": "Mutual adjustment",
+   "match": [],
+   "def": "Coordination by **informal communication**. The least formal method, giving workers the **most discretion**; used for both the simplest and the most complicated divisions of labour."
+  },
+  {
+   "term": "Standardization of skills",
+   "match": [],
+   "def": "Coordination through employees’ training: professionals with similar backgrounds know what to do, so big spans with little supervision work."
+  },
+  {
+   "term": "Standardization of work processes",
+   "match": [
+    "standardization"
+   ],
+   "def": "Coordination through rules and routines; for routine tasks it substitutes for direct supervision. Also standardization of outputs (budgets) and of skills (professionals)."
+  },
+  {
+   "term": "Integrators",
+   "match": [
+    "integrator",
+    "liaison role",
+    "liaison roles"
+   ],
+   "def": "People **permanently** installed between departments with full-time responsibility for coordination: the most elaborate integrating mechanism (more than liaison roles or temporary task forces)."
+  },
+  {
+   "term": "Span of control",
+   "match": [
+    "spans of control"
+   ],
+   "def": "The **number of employees** a superior supervises. Routine work allows large spans; upper levels have smaller spans to leave time for mutual adjustment. Holding size constant, **tall** organizations have **smaller** spans."
+  },
+  {
+   "term": "Flat vs tall",
+   "match": [
+    "flat",
+    "tall",
+    "flatter",
+    "taller"
+   ],
+   "def": "Tall structures have many levels and narrow spans; flat structures have few levels, wide spans, and push decisions down."
+  },
+  {
+   "term": "Formalization",
+   "match": [
+    "formalized",
+    "formal rules",
+    "working to rule"
+   ],
+   "def": "How far work roles are defined by **written rules, regulations and procedures**. Larger organizations are more formalized. Rigid rules can lead to minimum acceptable performance (working to rule)."
+  },
+  {
+   "term": "Centralization",
+   "match": [
+    "centralized",
+    "decentralized",
+    "decentralize",
+    "decentralization"
+   ],
+   "def": "Centralized = decision-making power concentrated at the **top**. Decentralized = spread down and across. Larger organizations tend to **decentralize**."
+  },
+  {
+   "term": "Complexity",
+   "match": [
+    "complex organization"
+   ],
+   "def": "How far an organization divides labour **vertically, horizontally and geographically**."
+  },
+  {
+   "term": "Size and structure",
+   "match": [
+    "larger organizations",
+    "smaller organizations",
+    "organizations get bigger",
+    "organizational size"
+   ],
+   "def": "As organizations grow they become more **decentralized**, more **formalized** and more complex; small organizations tend to be centralized."
+  },
+  {
+   "term": "Mechanistic vs organic structures",
+   "match": [
+    "mechanistic",
+    "organic",
+    "bureaucratic",
+    "bureaucracy",
+    "bureaucracies"
+   ],
+   "def": "**Mechanistic** (= bureaucratic): tall, narrow spans, specialized, centralized, formalized; favoured by the **classical** (traditional) theorists; fits stable environments and routine technology. **Organic**: flat, wide spans, low specialization and formalization, decentralized; favoured by the **human relations** theorists; fits uncertain environments and innovation."
+  },
+  {
+   "term": "Network organization",
+   "match": [
+    "network organizations"
+   ],
+   "def": "Functions coordinated as much by **market mechanisms** as by managers and formal authority (the video-game industry). A form of strategic alliance."
+  },
+  {
+   "term": "Virtual organization",
+   "match": [
+    "virtual organizations"
+   ],
+   "def": "An **alliance of independent companies** that share skills, costs and access to one another’s markets (book publishers). No partner has complete strategic control."
+  },
+  {
+   "term": "Modular organization",
+   "match": [
+    "modular"
+   ],
+   "def": "Performs a **few core functions** and **outsources** non-core activities to specialists and suppliers (IKEA)."
+  },
+  {
+   "term": "Holacracy",
+   "match": [],
+   "def": "A flat, decentralized structure of **self-managing teams called circles**, where employees hold several roles (Zappos)."
+  },
+  {
+   "term": "Ambidextrous organization",
+   "match": [
+    "ambidextrous",
+    "new line of business",
+    "innovative unit",
+    "innovative units"
+   ],
+   "def": "An organization that can **exploit** current competencies and **explore** new opportunities at once. A new innovative unit is **differentiated** and more **organic**; as it matures it becomes more mechanistic."
+  },
+  {
+   "term": "Open systems",
+   "match": [
+    "open system"
+   ],
+   "def": "Organizations take **inputs** from the environment, transform them, and send **outputs** back: they constantly interact with their environments."
+  },
+  {
+   "term": "External environment",
+   "match": [
+    "external environment",
+    "environmental component",
+    "environmental components",
+    "interest groups",
+    "organizational environments"
+   ],
+   "def": "Events and conditions outside the organization: the economy, customers, suppliers, competitors, social/political factors (regulators), technology. **Interest groups** are outside the organization. Much of the environment’s effect is indirect."
+  },
+  {
+   "term": "Environmental uncertainty",
+   "match": [
+    "uncertain environment",
+    "uncertain environments",
+    "dynamic environment",
+    "highly dynamic environment"
+   ],
+   "def": "Duncan: depends on **simple vs complex** and **static vs dynamic** (constant, unpredictable change). **Complex + dynamic** = most uncertain. Uncertain environments call for **organic** structures."
+  },
+  {
+   "term": "Resource dependence",
+   "match": [
+    "resource dependency"
+   ],
+   "def": "Dependence on the environment for inputs (capital, materials, people) and outputs (customers). The text: **fairly independent** of environmental uncertainty (slide 35 says otherwise). Organizations are not totally at the environment’s mercy."
+  },
+  {
+   "term": "Strategy",
+   "match": [
+    "strategy formulation",
+    "strategy implementation",
+    "strategic response",
+    "strategic responses"
+   ],
+   "def": "How top executives cope with the environment’s constraints and opportunities. Objective environment → (managers’ experience and personality) → **perceived environment** → **strategy formulation** → **strategy implementation** (structure, vertical integration, board composition, mergers)."
+  },
+  {
+   "term": "Vertical integration",
+   "match": [
+    "vertically integrated"
+   ],
+   "def": "Owning the **suppliers** of your inputs or the **distributors** of your outputs (a jewellery company buys a gold mine; a newsprint maker owns a forestry company)."
+  },
+  {
+   "term": "Strategic alliances",
+   "match": [
+    "strategic alliance",
+    "alliance",
+    "alliances",
+    "joint venture",
+    "consortium"
+   ],
+   "def": "Independent organizations **cooperating without merging** (R&D consortia, joint ventures, network organizations). A merger or acquisition is not one, and neither are two departments of one company."
+  },
+  {
+   "term": "Mergers and acquisitions",
+   "match": [
+    "merger",
+    "mergers",
+    "mergers and acquisitions",
+    "acquire a firm",
+    "acquisition of one firm"
+   ],
+   "def": "A strategic response that **reduces resource dependence** (even buying a firm in a different industry). An acquisition can be vertical integration but is not a strategic alliance."
+  },
+  {
+   "term": "Interlocking directorates",
+   "match": [
+    "interlocking directorate",
+    "interlock",
+    "director interlock",
+    "board of directors",
+    "boards of directors"
+   ],
+   "def": "One person serving on **two or more boards** of directors, linking the firms. For two boards to interlock, the same person must sit on both."
+  },
+  {
+   "term": "Establishing legitimacy",
+   "match": [
+    "legitimacy"
+   ],
+   "def": "Gaining acceptance in the environment. Most common way: **imitating management practices** other firms have institutionalized (WestJet early on)."
+  },
+  {
+   "term": "Technology and structure",
+   "match": [
+    "routine technologies",
+    "their technologies",
+    "technology choice"
+   ],
+   "def": "Organizations **choose** their technologies. Research supports **routine technology → mechanistic structure**; non-routine → organic."
+  },
+  {
+   "term": "PETS",
+   "match": [],
+   "def": "Lecture framework for a whole-organization view: **People** (Weeks 1–11), **Environment**, **Technology**, **Strategy and Structure**."
+  },
+  {
+   "term": "Forces for change",
+   "match": [
+    "internal pressures",
+    "external pressures",
+    "external force",
+    "internal force",
+    "pressures for organizational change"
+   ],
+   "def": "**External**: global competition, deregulation, advanced technology. **Internal**: low productivity, conflict, strikes, sabotage, absenteeism, turnover."
+  },
+  {
+   "term": "Organizational change",
+   "match": [
+    "change programs",
+    "change program",
+    "change efforts",
+    "change effort"
+   ],
+   "def": "Organizations can change goals and strategies, technology, job design, structure, **processes**, culture, branding and people. A change in one area usually calls for others. The main reason change programs fail: **failing to change the culture**. Pressures: **external** (competition, deregulation, technology) and **internal** (low productivity, strikes, absenteeism). Change needs resources and new routines (otherwise inertia), plus people’s capability, opportunity and motivation."
+  },
+  {
+   "term": "Lewin’s change model",
+   "match": [
+    "Lewin",
+    "unfreezing",
+    "unfreeze",
+    "refreezing",
+    "refreeze",
+    "change process"
+   ],
+   "def": "**Unfreezing** (recognizing the current state is unsatisfactory) → **changing** (implementing the change) → **refreezing** (new behaviours become an enduring part of the organization). Issues: diagnosis (unfreezing), resistance (changing), evaluation and institutionalization (refreezing)."
+  },
+  {
+   "term": "Diagnosis",
+   "match": [],
+   "def": "The systematic collection of information relevant to an impending change, often by **change agents**. Buying a prepackaged program because competitors did is a sign of poor diagnosis."
+  },
+  {
+   "term": "Change agents",
+   "match": [
+    "change agent"
+   ],
+   "def": "Experts in applying behavioural science knowledge to organizational diagnosis and change."
+  },
+  {
+   "term": "Resistance to change",
+   "match": [
+    "resistance",
+    "resist",
+    "resistant"
+   ],
+   "def": "Causes: politics and self-interest, low individual tolerance for change, lack of trust, different assessments of the situation, strong emotions, a resistant culture, strong organizational identification, multiple incompatible changes. Over time people are **champions, converts, doubters or defectors**."
+  },
+  {
+   "term": "Reactions to change over time",
+   "match": [
+    "converts",
+    "doubters",
+    "defectors",
+    "defector"
+   ],
+   "def": "**Champions**: supportive throughout. **Converts**: resistant, then supportive. **Doubters**: resistant throughout. **Defectors**: supportive, then resistant (even less momentum than doubters)."
+  },
+  {
+   "term": "Identity gap",
+   "match": [
+    "ideal identity",
+    "current identity"
+   ],
+   "def": "The gap between an organization’s current and ideal identity. A **moderate** gap is most likely to lead to acceptance of change; too small seems unnecessary, too large seems unattainable."
+  },
+  {
+   "term": "Evaluation and institutionalization",
+   "match": [
+    "evaluation",
+    "evaluations",
+    "institutionalization",
+    "institutionalize"
+   ],
+   "def": "**Evaluation** levels: reactions, learning, behaviour, **outcomes** (productivity, absence); many never get past reactions. **Institutionalization** = making the change permanent; it fails when key supporters leave."
+  },
+  {
+   "term": "Organizational development (OD)",
+   "match": [
+    "organizational development",
+    "OD"
+   ],
+   "def": "A **planned, ongoing** effort to make organizations **more effective and more human**, using **behavioural science** knowledge. Four strategies: **team building, survey feedback, total quality management, reengineering**. Works better for managers than for blue-collar workers."
+  },
+  {
+   "term": "Team building",
+   "match": [],
+   "def": "An OD strategy: the team diagnoses its own functioning (often off-site) and plans improvements. Most effective for affective outcomes such as cohesion and trust."
+  },
+  {
+   "term": "Survey feedback",
+   "match": [],
+   "def": "An OD strategy: survey members about their attitudes, then feed results back to **natural work units in face-to-face meetings** to plan action. Works best when managers share the results **and act on them**."
+  },
+  {
+   "term": "Total quality management (TQM)",
+   "match": [
+    "TQM",
+    "total quality management",
+    "Pareto",
+    "fishbone"
+   ],
+   "def": "A systematic attempt at **continuous improvement** in quality, with small gains over time. Tools include Pareto analysis and fishbone (cause-and-effect) diagrams."
+  },
+  {
+   "term": "Reengineering",
+   "match": [
+    "reengineer"
+   ],
+   "def": "The **radical redesign** of organizational processes to achieve major improvements in time, cost, quality or service. Needs strong CEO support; removes unnecessary steps and checks."
+  },
+  {
+   "term": "Learning organization",
+   "match": [
+    "organizational learning",
+    "learning organizations",
+    "knowledge development",
+    "knowledge acquisition"
+   ],
+   "def": "An organization that acquires, develops, transfers and uses knowledge (and “unlearns” outdated routines). Organizations learn more from **failure** than from success."
+  },
+  {
+   "term": "Innovation",
+   "match": [
+    "innovations",
+    "innovative",
+    "process innovation",
+    "product innovation",
+    "managerial innovations"
+   ],
+   "def": "Developing **and implementing** new ideas (creativity alone just produces them). Types: product, **process** (customers don’t see it) and **managerial** (job enrichment, reengineering). Often political; organic structures for ideas, more mechanistic ones for implementation."
+  },
+  {
+   "term": "Creativity",
+   "match": [
+    "creative"
+   ],
+   "def": "The production of **novel but potentially useful** ideas. Needs domain knowledge, creative skills and motivation; intelligence alone is not enough."
+  },
+  {
+   "term": "Idea champions",
+   "match": [
+    "idea champion",
+    "project champions",
+    "champion"
+   ],
+   "def": "People who see the kernel of an innovative idea and help guide it through to **implementation**: an informal, emergent role of sponsorship and support. They frame the idea as an **opportunity**."
+  },
+  {
+   "term": "Gatekeepers",
+   "match": [
+    "gatekeeper"
+   ],
+   "def": "People who span the organization’s boundary, **importing** new technical information, translating it and passing it to project members."
+  },
+  {
+   "term": "Diffusion of innovation",
+   "match": [
+    "diffusion",
+    "diffuse",
+    "trialability",
+    "observability"
+   ],
+   "def": "How innovations spread through an organization (Walton: “diffuse or die”). Faster with **relative advantage, compatibility, low complexity, trialability** and **observability** (the text adds adaptability)."
+  },
+  {
+   "term": "Knowing–doing gap",
+   "match": [
+    "knowing-doing"
+   ],
+   "def": "Pfeffer and Sutton: managers know what to do but fail to act on it, because cultures reward talk over action, internal competition blocks cooperation, and techniques are adopted without their philosophy."
+  },
+  {
+   "term": "Change vs transition",
+   "match": [
+    "transition"
+   ],
+   "def": "Lecture: **change** is organizational, external and immediate. **Transition** is individual, internal and takes time; it is where resistance lives."
+  },
+  {
+   "term": "Types of group tasks",
+   "match": [],
+   "def": "**Additive**: performance = the sum of members’ efforts (picking grapes); a strong member makes up for a weak one. **Disjunctive**: depends on the **best** member (finding one error). **Conjunctive**: limited by the **poorest** member (an assembly line, a news crew)."
+  },
+  {
+   "term": "Types of work groups",
+   "match": [],
+   "def": "**Formal** groups are set up by the organization (command groups, **task forces** = temporary, committees); **informal** groups emerge naturally. A group = two or more people interacting interdependently toward a common goal. Team types: **self-managed** (no formal supervisor, stable membership), **cross-functional** (different specialties; superordinate goals key), **virtual** (technology instead of face-to-face)."
+  },
+  {
+   "term": "Group development models",
+   "match": [],
+   "def": "**Stage model**: forming → storming (conflict) → norming → performing → adjourning. **Punctuated equilibrium** (Gersick): Phase 1 inertia, a **midpoint transition** at about half the time to the deadline, then Phase 2 action."
+  },
+  {
+   "term": "Group decision making",
+   "match": [],
+   "def": "Groups usually make **higher-quality** decisions than individuals but take longer. **Diffusion of responsibility** → the **risky shift**. **Group polarization**: decisions become more extreme in the direction members already leaned (**risky** or **conservative** shift). **Groupthink**: illusions of invulnerability, morality and unanimity, self-censorship, mindguards; prevented by a devil’s advocate."
+  },
+  {
+   "term": "Contemporary decision approaches",
+   "match": [],
+   "def": "**Evidence-based management** (decide on the best scientific evidence), **crowdsourcing** (ideas or votes from a large group, internal or external), **AI, analytics and big data** (algorithms and data as decision aids; concerns include misapplication, privacy, transparency and bias)."
+  },
+  {
+   "term": "Motives for conformity",
+   "match": [],
+   "def": "**Compliance**: go along for rewards or to avoid punishment (effect dependence), without believing. **Identification**: go along because you see yourself as similar to the people involved. **Internalization**: truly believe the norm is right (the strongest motive)."
+  },
+  {
+   "term": "Pre-entry expectations",
+   "match": [],
+   "def": "Newcomers’ expectations are usually **unrealistically high** (anticipatory stage). The **psychological contract** = beliefs about reciprocal obligations; **breach** is common (e.g., a recruiter over-promised) and causes reality shock. **Realistic job previews** (good and bad aspects) lower expectations and turnover."
+  },
+  {
+   "term": "Shaping and reading culture",
+   "match": [],
+   "def": "Culture is shaped by the **founder** (Gates at Microsoft), **socialization**, **top management** (IBM’s CEO) and leaders. It shows in **symbols**, **rituals** and rites (Mary Kay’s pink Cadillacs, Flight Centre’s buzz nights, Disney) and **stories** (themes of equality, security, control). Strong cultures can turn **pathological** (Enron, WorldCom, NASA)."
+  },
+  {
+   "term": "Formal, emergent and shared leadership",
+   "match": [],
+   "def": "**Formal** (assigned) leaders hold the title. **Emergent** (informal) leaders influence without one; more than one can emerge, and anyone can lead. **Shared** leadership spreads influence across several members over time."
+  },
+  {
+   "term": "Leader behaviours",
+   "match": [],
+   "def": "**Consideration**: approachable, shows concern and respect (best when the job is already clear). **Initiating structure**: organizes the work: procedures, schedules, task assignments. **Leader reward behaviour**: compliments, benefits, attention for good performance; **punishment behaviour**: reprimands for poor performance."
+  },
+  {
+   "term": "Transactional and transformational leadership",
+   "match": [],
+   "def": "**Transactional** = exchange: **contingent reward** + **management by exception** (monitor, anticipate problems, correct). **Transformational** = change: **charisma** (the key, emotional part), **inspirational motivation** (vision), **intellectual stimulation**, **individualized consideration** (attention to each person’s needs, coaching). Kelleher, Eisner and Jobs are examples. The best leaders are both."
+  },
+  {
+   "term": "Leadership, culture and gender",
+   "match": [],
+   "def": "**Implicit leadership theories**: people’s beliefs about what makes an outstanding leader. **GLOBE**: some attributes universal, others culture-specific. **Global leadership**: Canada leads the US; Canada, Belgium and Sweden produce more global leaders; **duality** = managing uncertainty and balancing global and local. **Gender**: women lead more participatively, are more transformational and use more contingent reward. **Ethical leadership**: modelling ethical conduct (e.g., supporting environmental programs)."
+  },
+  {
+   "term": "Political skill and networking",
+   "match": [],
+   "def": "**Political skill** = understanding others and turning that into influence: social astuteness, interpersonal influence, apparent sincerity, networking ability. **Networking** behaviours: maintaining contacts, socializing, professional activities, community activities, increasing internal visibility. General managers bolster networks with face-to-face encounters, small talk, favours and stressing others’ obligations."
+  },
+  {
+   "term": "Personality and stress",
+   "match": [],
+   "def": "Personality affects whether stressors are **perceived** as stressful and which **reactions** follow. **Locus of control** (externals: anxiety reduction; internals: confront stressors). **Type A** (hostility is the heart-disease risk). **Negative affectivity** (report more stressors and more stress, especially from heavy workloads). People differ greatly in stress tolerance."
+  },
+  {
+   "term": "Stressors by job level",
+   "match": [],
+   "def": "**Executives and managers**: role overload, heavy responsibility. **Operative workers**: poor physical working conditions, poor job design. **Boundary roles** (PR, telephone installers, salespeople): conflicting demands → burnout. **General**: interpersonal conflict and bullying, job insecurity, role ambiguity, work–family conflict, techno-stress."
+  },
+  {
+   "term": "Stress equations (lecture)",
+   "match": [],
+   "def": "**S + T = R**: situation + thinking = response. **Dp > Rp = Sd**: when **perceived demands** exceed **perceived resources**, the result is **distress**. Cut demands or raise resources to reduce it."
+  },
+  {
+   "term": "Traditional structural characteristics",
+   "match": [],
+   "def": "**Span of control** (number supervised), **flat vs tall** (levels; tall = small spans), **formalization** (written rules, procedures), **centralization** (decisions at the top), **complexity** (vertical, horizontal and geographic division of labour)."
+  },
+  {
+   "term": "Contemporary structures",
+   "match": [],
+   "def": "**Network**: coordinated as much by **market mechanisms** as by managers (the video-game industry). **Virtual**: an alliance of independent firms sharing skills, costs and markets. **Modular**: does a few core functions and **outsources** the rest. **Holacracy**: self-managing circles. **Ambidextrous**: exploits and explores at once."
+  },
+  {
+   "term": "Environment concepts",
+   "match": [],
+   "def": "**Open systems** interact with their environments. Components: economy, customers, suppliers, competitors, social/political, technology. **Uncertainty**: complex + dynamic = most. **Resource dependence**: dependence on inputs and outputs (fairly independent of uncertainty). Strategy is based on the **perceived** environment (managers’ experience and personality filter the objective one). Most of the environment’s impact is indirect."
+  },
+  {
+   "term": "Strategic responses",
+   "match": [],
+   "def": "Organizational structure, **mergers and acquisitions** (reduce resource dependence), **vertical integration** (own your suppliers or distributors), **strategic alliances** (cooperate without merging), **interlocking directorates**, **establishing legitimacy** (imitating institutionalized practices)."
+  },
+  {
+   "term": "Innovation roles and ideas",
+   "match": [],
+   "def": "**Idea champions** guide an idea to implementation; **gatekeepers** import outside technical information; **creative deviance** = continuing a project management stopped (bootlegged funds); **open innovation** = taking ideas from or sharing them with outsiders (Tesla patents, LEGO Ideas); **pro-innovation bias** = assuming innovation is always good (Hertz’s EVs). R&D teams perform best at a medium tenure."
+  }
+ ],
+ "topics": {
+  "Conjunctive Tasks": "Types of group tasks",
+  "Disjunctive Tasks": "Types of group tasks",
+  "Task Types": "Types of group tasks",
+  "Additive Tasks": "Types of group tasks",
+  "Cross-Functional Teams": "Types of work groups",
+  "Task Forces": "Types of work groups",
+  "Formal Groups": "Types of work groups",
+  "Defining a Group": "Types of work groups",
+  "Punctuated Equilibrium": "Group development models",
+  "Stages of Development": "Group development models",
+  "Group Polarization": "Group decision making",
+  "Group Risk Taking": "Group decision making",
+  "Risky Shift": "Group decision making",
+  "Conservative Shift": "Group decision making",
+  "Group Decision Quality": "Group decision making",
+  "Group Decision Making": "Group decision making",
+  "Groupthink Symptoms": "Group decision making",
+  "Crowdsourcing": "Contemporary decision approaches",
+  "AI in Decision Making": "Contemporary decision approaches",
+  "Compliance": "Motives for conformity",
+  "Identification": "Motives for conformity",
+  "Internalization": "Motives for conformity",
+  "Unrealistic Expectations": "Pre-entry expectations",
+  "Psychological Contract": "Pre-entry expectations",
+  "Psychological Contract Breach": "Pre-entry expectations",
+  "Realistic Job Previews": "Pre-entry expectations",
+  "Anticipatory Socialization": "Stages of socialization",
+  "Socialization Stages": "Stages of socialization",
+  "Culture Symbols": "Shaping and reading culture",
+  "Rites and Rituals": "Shaping and reading culture",
+  "The Founder's Role": "Shaping and reading culture",
+  "Top Management and Culture": "Shaping and reading culture",
+  "Pathological Cultures": "Shaping and reading culture",
+  "Strong Cultures": "Strong culture",
+  "Subcultures": "Organizational culture",
+  "Organizational Identification": "Proximal and distal outcomes",
+  "Person–Environment Fit": "Proximal and distal outcomes",
+  "Proactive Socialization": "Proactive socialization",
+  "Serial Tactics": "Socialization tactics",
+  "Divestiture and Debasement": "Socialization tactics",
+  "Socialization Tactics": "Socialization tactics",
+  "Emergent Leadership": "Formal, emergent and shared leadership",
+  "Formal vs Informal Leadership": "Formal, emergent and shared leadership",
+  "Shared Leadership": "Formal, emergent and shared leadership",
+  "Initiating Structure": "Leader behaviours",
+  "Leader Reward Behaviour": "Leader behaviours",
+  "Individualized Consideration": "Transactional and transformational leadership",
+  "Transactional Leadership": "Transactional and transformational leadership",
+  "Transformational Leaders": "Transactional and transformational leadership",
+  "Management by Exception": "Transactional and transformational leadership",
+  "Gender and Leadership Style": "Leadership, culture and gender",
+  "Global Leadership": "Leadership, culture and gender",
+  "Global Leader Characteristics": "Leadership, culture and gender",
+  "GLOBE Project": "Leadership, culture and gender",
+  "Implicit Leadership Theory": "Leadership, culture and gender",
+  "Ethical Leadership": "Leadership, culture and gender",
+  "Intelligence and Leadership": "Trait theory of leadership",
+  "Trait Theory": "Trait theory of leadership",
+  "Path-Goal Situational Factors": "Path–goal theory",
+  "Vroom-Jago Decision Styles": "Vroom and Jago’s model",
+  "Vroom-Jago Model": "Vroom and Jago’s model",
+  "Bases of Power": "Bases of power",
+  "Influence Tactics": "Influence tactics",
+  "Ingratiation": "Influence tactics",
+  "Networking": "Political skill and networking",
+  "Political Skill": "Political skill and networking",
+  "Political Means and Ends": "Organizational politics",
+  "Causes of Unethical Behaviour": "Ethics",
+  "Process Conflict": "Types of conflict",
+  "Task Conflict": "Types of conflict",
+  "Types of Conflict": "Types of conflict",
+  "Superordinate Goals": "Integrative negotiation",
+  "Bullying": "Bullying",
+  "Mobbing": "Bullying",
+  "Stress Episode": "Stress episode",
+  "Stressors": "Stressors by job level",
+  "Role Overload": "Stressors by job level",
+  "Boundary Roles": "Stressors by job level",
+  "Stress Equation": "Stress equations (lecture)",
+  "Projection": "Defence mechanisms",
+  "Reaction Formation": "Defence mechanisms",
+  "Compensation": "Defence mechanisms",
+  "Locus of Control": "Personality and stress",
+  "Negative Affectivity": "Personality and stress",
+  "Personality and Stress": "Personality and stress",
+  "Type A Behaviour": "Personality and stress",
+  "Coping with Stress": "Reducing stress",
+  "Social Support": "Reducing stress",
+  "Group Norms": "Norms",
+  "Status": "Status",
+  "Process Loss": "Process losses",
+  "Social Loafing": "Process losses",
+  "Roles": "Role conflict",
+  "Role Ambiguity": "Role conflict",
+  "Role Conflict": "Role conflict",
+  "Coordination": "Coordination methods",
+  "Integrators": "Coordination methods",
+  "Standardization of Skills": "Coordination methods",
+  "Division of Labour": "Division of labour",
+  "Horizontal Division of Labour": "Division of labour",
+  "Vertical Division of Labour": "Division of labour",
+  "Organizational Structure": "Division of labour",
+  "Flat vs Tall": "Traditional structural characteristics",
+  "Formalization": "Traditional structural characteristics",
+  "Organic vs Mechanistic": "Mechanistic vs organic structures",
+  "Mechanistic Structure": "Mechanistic vs organic structures",
+  "Hybrid Departmentation": "Departmentation",
+  "Matrix Departmentation": "Departmentation",
+  "Product vs Functional": "Departmentation",
+  "Modular Organization": "Contemporary structures",
+  "Network Organization": "Contemporary structures",
+  "Environmental Uncertainty": "Environment concepts",
+  "Resource Dependence": "Environment concepts",
+  "Perceived Environment": "Environment concepts",
+  "Vertical Integration": "Strategic responses",
+  "Forces for Change": "Organizational change",
+  "What Organizations Can Change": "Organizational change",
+  "Threat and Inertia": "Organizational change",
+  "Change Success Rate": "Organizational change",
+  "Lewin's Change Model": "Lewin’s change model",
+  "Dealing with Resistance": "Resistance to change",
+  "Psychological Dynamics of Change": "Change vs transition",
+  "Learning Organization": "Learning organization",
+  "Knowing–Doing Gap": "Knowing–doing gap",
+  "Reengineering": "Organizational development (OD)",
+  "Total Quality Management": "Organizational development (OD)",
+  "TQM Tools": "Organizational development (OD)",
+  "Types of Innovation": "Innovation",
+  "Team Longevity": "Innovation roles and ideas",
+  "Creative Deviance": "Innovation roles and ideas",
+  "Gatekeepers": "Innovation roles and ideas",
+  "Open Innovation": "Innovation roles and ideas",
+  "Pro-Innovation Bias": "Innovation roles and ideas"
+ }
+}

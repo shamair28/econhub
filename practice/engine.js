@@ -16,6 +16,8 @@
  *                 in `units` (or that carry tag 'out-of-scope') are excluded by default
  *   unitNames     { 1:'Introduction', ... }
  *   exam          { questions: 40, minutes: 80 }      – exam-simulation defaults
+ *   glossary      'banks/x-glossary.json' (or a list)  – optional: terms defined in the 💡 hint card
+ *                 (practice mode only); a question's own `hint` is shown first (see SCHEMA.md)
  *
  * Question types: mc | multi | tf | numeric | graph   (see SCHEMA.md)
  *
@@ -118,6 +120,8 @@
       this.graphs = {};        // question/part id → EconGraph widget on the current card
       this._timer = null;
       this._scenarioCollapsed = {};
+      this.glossary = [];      // { term, def, re } for the 💡 hint card
+      this.topicHints = {};    // question topic → glossary term, used when the stem names no term
       this.root.classList.add('pe');
       this._onKey = this._onKey.bind(this);
     }
@@ -163,6 +167,74 @@
       }
       if (!n) throw new Error('The banks contain no questions.');
       this._buildGroups();
+      await this._loadGlossary();
+    }
+
+    // Optional glossary for hints. A missing or broken glossary only costs the hints, never the test.
+    async _loadGlossary() {
+      const g = this.cfg.glossary;
+      const list = !g ? [] : Array.isArray(g) ? g : [g];
+      for (const src of list) {
+        try {
+          const data = typeof src === 'object' ? src : await (await fetch(src, { cache: 'no-cache' })).json();
+          for (const t of (data.terms || [])) {
+            const names = [t.term].concat(t.match || []).filter(Boolean)
+              .sort((a, b) => b.length - a.length)
+              .map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]").replace(/[-–]/g, '[-–\\s]?').replace(/\s+/g, '\\s+'));
+            this.glossary.push({ term: t.term, def: t.def, re: new RegExp('(^|[^A-Za-z])(' + names.join('|') + ')(?![A-Za-z])', 'gi') });
+          }
+          Object.assign(this.topicHints, data.topics || {});
+        } catch (err) { console.warn('glossary not loaded:', src, err); }
+      }
+    }
+
+    // Terms whose name appears in the stem, in the order they appear; overlapping hits keep the longer one.
+    _hintTerms(text) {
+      const plain = String(text || '').replace(/<[^>]+>/g, ' ').replace(/[*_`]/g, '');
+      const hits = [];
+      for (const g of this.glossary) {
+        g.re.lastIndex = 0;
+        const m = g.re.exec(plain);
+        if (m) { const start = m.index + m[1].length; hits.push({ g, start, end: start + m[2].length }); }
+      }
+      hits.sort((a, b) => a.start - b.start || (b.end - b.start) - (a.end - a.start));
+      const out = [];
+      for (const hit of hits) {
+        if (out.some(o => hit.start < o.end && o.start < hit.end)) continue;
+        if (!out.some(o => o.g.term === hit.g.term)) out.push(hit);
+      }
+      return out.slice(0, 4).map(o => o.g);
+    }
+
+    _hintFor(q) {
+      if (!q || this.session.mode === 'exam') return null;   // never in exam simulation (or its review)
+      const scen = q.scenarioKey ? this.scenarios[q.scenarioKey] : null;
+      let terms = this._hintTerms([scen && (scen.text || scen.body), q.prompt].filter(Boolean).join(' '));
+      if (!terms.length && q.topic && this.topicHints[q.topic]) {   // a definition-style stem names no term: show its topic's family card
+        const fam = this.glossary.find(g => g.term === this.topicHints[q.topic]);
+        if (fam) terms = [fam];
+      }
+      if (!q.hint && !terms.length) return null;
+      return { text: q.hint || '', terms };
+    }
+
+    toggleHint(btn) {
+      const s = this.session, card = this.stageEl.querySelector('.pe-card');
+      const q = this.activePart();
+      const hint = this._hintFor(q);
+      if (!card || !hint) return;
+      const open = card.querySelector('.pe-hint');
+      const b = btn || card.querySelector('.pe-help');
+      if (open) { open.remove(); if (b) { b.classList.remove('is-on'); b.setAttribute('aria-expanded', 'false'); } return; }
+      const box = h('aside', { class: 'pe-hint', role: 'note', 'aria-label': 'Hint' },
+        h('div', { class: 'pe-hint-head', text: '💡 Hint' }),
+        hint.text ? h('div', { class: 'pe-hint-text', html: md(hint.text) }) : null,
+        hint.terms.length ? h('dl', { class: 'pe-hint-terms' }, ...hint.terms.flatMap(t => [h('dt', { text: t.term }), h('dd', { html: md(t.def) })])) : null);
+      const anchor = card.querySelector('.pe-part.is-active .pe-prompt') || card.querySelector('.pe-prompt');
+      if (anchor) anchor.after(box); else card.appendChild(box);
+      if (b) { b.classList.add('is-on'); b.setAttribute('aria-expanded', 'true'); }
+      s.hints = s.hints || {};
+      s.hints[q.id] = true;
     }
 
     // Questions sharing a `group` become one multi-part question: it counts once everywhere (totals,
@@ -633,6 +705,7 @@
         q.unit != null || q.topic ? h('span', { class: 'pe-badge pe-badge-unit', text: this._unitBadgeText(q, revealTopic) }) : null,
         q.parts ? h('span', { class: 'pe-badge pe-badge-parts', text: `${q.parts.length} parts` }) : null,
         !q.inScope && this.cfg.scope ? h('span', { class: 'pe-badge pe-badge-warn', title: q.scopeNote || '' }, `Not on ${this.cfg.scope.label}`) : null,
+        this._hintFor(q.parts ? this.activePart() : q) ? h('button', { type: 'button', class: 'pe-help', 'aria-expanded': 'false', title: 'Help me: a hint or definition (H)', onClick: (e) => this.toggleHint(e.currentTarget) }, h('span', { 'aria-hidden': 'true', text: '💡' }), h('span', { class: 'pe-help-label', text: 'Help me' })) : null,
         h('button', { type: 'button', class: 'pe-flag' + (s.flags[q.id] ? ' is-on' : ''), 'aria-pressed': !!s.flags[q.id], title: 'Flag for review (F)', onClick: (e) => this.toggleFlag(e.currentTarget) }, '⚑', h('span', { class: 'pe-sr', text: 'Flag' })));
     }
 
@@ -1166,6 +1239,7 @@
       if (k === 'ArrowLeft') { e.preventDefault(); this.go(-1); return; }
       if (k === 'Enter') { e.preventDefault(); this.primaryAction(); return; }
       if (k === 'f' || k === 'F') { e.preventDefault(); this.toggleFlag(); return; }
+      if ((k === 'h' || k === 'H') && this.session.mode !== 'exam') { e.preventDefault(); this.toggleHint(); return; }
       if ((q.type === 'mc' || q.type === 'multi') && q.options) {
         let idx = -1;
         if (/^[1-9]$/.test(k)) idx = Number(k) - 1;
