@@ -131,7 +131,7 @@
    "source": {
     "ref": "Ch 15 · Q4"
    },
-   "prompt": "Which statement best summarizes Exhibit 15.1 on environmental change, organizational change and effectiveness?",
+   "prompt": "Which of the following best describes the relationship between the rate of organizational change and organizational effectiveness?",
    "tags": [
     "§15.1",
     "wk12",
@@ -168,7 +168,7 @@
    "source": {
     "ref": "Ch 15 · Q5"
    },
-   "prompt": "Which of the following is NOT one of the domains the text lists as things organizations can change?",
+   "prompt": "Organizations can change all of the following except",
    "tags": [
     "§15.1",
     "wk12",
@@ -740,7 +740,7 @@
    "source": {
     "ref": "Ch 15 · Q22"
    },
-   "prompt": "In Exhibit 15.2, which problems are linked to the **refreezing** stage?",
+   "prompt": "In the change process, which problems are most likely to arise during the **refreezing** stage?",
    "tags": [
     "§15.3",
     "wk12",
@@ -997,14 +997,13 @@
    "topic": "Causes of Resistance",
    "difficulty": 3,
    "source": {
-    "ref": "Ch 15 · Q29 · slides"
+    "ref": "Ch 15 · Q29"
    },
-   "prompt": "Week 12 slide 17 lists seven causes of resistance. Which cause does the 13th-edition text add to that list?",
+   "prompt": "Employees are hit with several disconnected and contradictory change initiatives at the same time, and they become cynical about all of them. This cause of resistance to change is called",
    "tags": [
     "§15.3",
     "wk12",
-    "hub-written",
-    "lecture"
+    "hub-written"
    ],
    "options": [
     {
@@ -1026,7 +1025,7 @@
    ],
    "answer": "a",
    "shuffleOptions": true,
-   "explanation": "The text lists eight causes: politics and self-interest, low tolerance for change, lack of trust, different assessments, strong emotions, strong organizational identification, a resistant culture and **multiple incompatible changes** (disconnected or contradictory initiatives at the same time, which multiply resistance through cynicism). The slide stops at seven."
+   "explanation": "The text lists eight causes: politics and self-interest, low tolerance for change, lack of trust, different assessments, strong emotions, strong organizational identification, a resistant culture and **multiple incompatible changes** (disconnected or contradictory initiatives at the same time, which multiply resistance through cynicism). (Week 12 slide 17 lists only the first seven.)"
   },
   {
    "id": "hb15-q030",
@@ -1037,7 +1036,7 @@
    "source": {
     "ref": "Ch 15 · Q30"
    },
-   "prompt": "According to Exhibit 15.4, acceptance of change is most likely when the gap between the organization’s current and ideal identity is",
+   "prompt": "Acceptance of change is most likely when the gap between an organization’s current identity and its ideal identity is",
    "tags": [
     "§15.3",
     "wk12",
@@ -1074,7 +1073,7 @@
    "source": {
     "ref": "Ch 15 · Q31"
    },
-   "prompt": "An employee welcomes a restructuring at first but becomes resistant as it unfolds. In Exhibit 15.5, this employee is a",
+   "prompt": "Paula welcomed her company’s restructuring when it was announced, but she became more and more resistant as it unfolded. In terms of reactions to change over time, Paula is a",
    "tags": [
     "§15.3",
     "wk12",
@@ -1222,7 +1221,7 @@
    "source": {
     "ref": "Ch 15 · Q35"
    },
-   "prompt": "Which of the following is NOT one of the unfreezing practices of transformational CEOs described in the text?",
+   "prompt": "Transformational CEOs use all of the following practices to unfreeze their organizations except",
    "tags": [
     "§15.3",
     "wk12",
@@ -1481,7 +1480,7 @@
    "source": {
     "ref": "Ch 15 · Q42"
    },
-   "prompt": "Which four OD strategies does Chapter 15 discuss in detail?",
+   "prompt": "Which of the following are the four main organizational development (OD) strategies?",
    "tags": [
     "§15.5",
     "wk12",
@@ -1629,7 +1628,7 @@
    "source": {
     "ref": "Ch 15 · Q46"
    },
-   "prompt": "Data from a multinational consumer-products firm (Exhibit 15.6) show the most favourable survey responses where managers",
+   "prompt": "Survey feedback produces the most favourable employee responses when managers",
    "tags": [
     "§15.5",
     "wk12",
@@ -2017,7 +2016,7 @@
    "source": {
     "ref": "Ch 15 · Q57"
    },
-   "prompt": "Which of the following is NOT one of the methodological problems the text lists for research on OD?",
+   "prompt": "Research on the effectiveness of OD faces all of the following methodological problems except",
    "tags": [
     "§15.6",
     "wk12",
@@ -2885,7 +2884,7 @@
    "source": {
     "ref": "Ch 15 · Q82 · slides"
    },
-   "prompt": "Week 12 slide 10 contrasts **change** with **transition**. Which description fits **transition**?",
+   "prompt": "Compared with organizational change, a **transition** is",
    "tags": [
     "§15.1",
     "wk12",
@@ -2923,7 +2922,7 @@
    "source": {
     "ref": "Ch 15 · Q83 · slides"
    },
-   "prompt": "Which of the following is NOT one of the psychological dynamics of change on Week 12 slide 11?",
+   "prompt": "All of the following are psychological dynamics of change except",
    "tags": [
     "§15.1",
     "wk12",

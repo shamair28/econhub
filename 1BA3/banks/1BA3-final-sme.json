@@ -299,7 +299,7 @@
    "source": {
     "ref": "Week 7 · Q9"
    },
-   "prompt": "Which of the following is NOT one of the textbook’s ways to counteract social loafing?",
+   "prompt": "All of the following are ways to counteract social loafing except",
    "options": [
     {
      "id": "a",
@@ -474,7 +474,7 @@
    "source": {
     "ref": "Week 7 · Q14"
    },
-   "prompt": "According to the textbook, the strongest cause of groupthink appears to be:",
+   "prompt": "Which of the following appears to be the strongest cause of groupthink?",
    "options": [
     {
      "id": "a",
@@ -579,7 +579,7 @@
    "source": {
     "ref": "Week 7 · Q17"
    },
-   "prompt": "A hospital adds an AI agent to a nursing team. Which of the following is NOT one of the textbook’s factors that affect trust in AI agents?",
+   "prompt": "A hospital adds an AI agent to a nursing team. Which of the following is NOT a factor that affects trust in AI agents?",
    "options": [
     {
      "id": "a",
@@ -614,7 +614,7 @@
    "source": {
     "ref": "Week 7 · Q18"
    },
-   "prompt": "A fact checker has no authority in the newsroom hierarchy but can require reporters to change their stories. The text calls this:",
+   "prompt": "A fact checker has no authority in the newsroom hierarchy but can require reporters to change their stories. This is an example of",
    "options": [
     {
      "id": "a",
@@ -894,7 +894,7 @@
    "source": {
     "ref": "Week 8 · Q7"
    },
-   "prompt": "According to the textbook, ROPES stands for:",
+   "prompt": "What does ROPES stand for?",
    "options": [
     {
      "id": "a",
@@ -999,23 +999,23 @@
    "source": {
     "ref": "Week 8 · Q10"
    },
-   "prompt": "According to the textbook (not slide 16), which two tactics complete the institutionalized and individualized lists?",
+   "prompt": "Institutionalized socialization is collective, formal, sequential, fixed, serial and __________. Individualized socialization is individual, informal, random, variable, disjunctive and __________.",
    "options": [
     {
      "id": "a",
-     "text": "Institutionalized: divestiture; individualized: investiture"
+     "text": "divestiture; investiture"
     },
     {
      "id": "b",
-     "text": "Institutionalized: investiture; individualized: divestiture"
+     "text": "investiture; divestiture"
     },
     {
      "id": "c",
-     "text": "Both include investiture"
+     "text": "debasement; investiture"
     },
     {
      "id": "d",
-     "text": "Both include divestiture"
+     "text": "orientation; mentoring"
     }
    ],
    "answer": "b",
@@ -1174,7 +1174,7 @@
    "source": {
     "ref": "Week 8 · Q15"
    },
-   "prompt": "Which is Pascale’s Step 2, which slide 23 labels “Hazing”?",
+   "prompt": "Which of Pascale’s socialization steps humbles new members so that they become open to the organization’s norms and values?",
    "options": [
     {
      "id": "a",
@@ -1244,7 +1244,7 @@
    "source": {
     "ref": "Week 9 · Q1"
    },
-   "prompt": "Slide 3 contrasts “formal” and “informal” leaders. The textbook’s term for informal leadership is:",
+   "prompt": "Leadership shown by a group member who has no formal title or assigned leadership role is called",
    "options": [
     {
      "id": "a",
@@ -1279,7 +1279,7 @@
    "source": {
     "ref": "Week 9 · Q2"
    },
-   "prompt": "Slide 10 labels one Ohio State behaviour “initiating consideration.” The textbook’s term is:",
+   "prompt": "A leader who is approachable and shows concern and respect for employees is high on",
    "options": [
     {
      "id": "a",
@@ -1295,12 +1295,12 @@
     },
     {
      "id": "d",
-     "text": "Supportive behaviour only"
+     "text": "Laissez-faire leadership"
     }
    ],
    "answer": "c",
    "shuffleOptions": true,
-   "explanation": "The textbook behaviour is simply <b>consideration</b>. “Initiating consideration” is the slide’s slip; individualized consideration is a transformational dimension. (Supportive is path–goal’s near-identical behaviour.)",
+   "explanation": "**Consideration** (Ohio State) is the extent to which a leader is approachable and shows personal concern and respect for employees. Initiating structure is organizing and structuring the work; individualized consideration is the transformational dimension of treating each employee as an individual and coaching them. (Week 9A slide 10 mislabels consideration as “initiating consideration”.)",
    "tags": [
     "wk9-lead"
    ]
@@ -1314,7 +1314,7 @@
    "source": {
     "ref": "Week 9 · Q3"
    },
-   "prompt": "A manager promises a bonus to any rep who beats quota, and pays it out only when quota is beaten. In the text, this is best described as:",
+   "prompt": "A manager promises a bonus to any rep who beats quota, and pays it out only when quota is beaten. This is an example of",
    "options": [
     {
      "id": "a",
@@ -1524,28 +1524,28 @@
    "source": {
     "ref": "Week 9 · Q9"
    },
-   "prompt": "Which employee characteristics appear on slide 16 but not in the 13th-ed discussion of path–goal?",
+   "prompt": "In path–goal theory, which of the following are employee characteristics that affect which leader behaviour will be most effective?",
    "options": [
     {
      "id": "a",
-     "text": "Need for achievement and perceived ability"
+     "text": "Need for achievement and perceived task ability"
     },
     {
      "id": "b",
-     "text": "Authoritarianism and locus of control"
+     "text": "Task structure and position power"
     },
     {
      "id": "c",
-     "text": "Task ambiguity and frustrating jobs"
+     "text": "Leader–member relations and LPC score"
     },
     {
      "id": "d",
-     "text": "Preference for being told what to do"
+     "text": "Charisma and intellectual stimulation"
     }
    ],
-   "answer": "b",
+   "answer": "a",
    "shuffleOptions": true,
-   "explanation": "The text’s examples are need for achievement, preference for direction and perceived ability. <b>Authoritarianism and locus of control</b> (and “formal authority” as an environmental factor) are slide wording only.",
+   "explanation": "Path–goal theory’s situational factors are **employee characteristics** (such as need for achievement, preference for being told what to do, and perceived task ability) and **environmental factors** (the nature of the task, frustrating or dissatisfying jobs). Task structure, position power and leader–member relations are Fiedler’s situational factors, LPC is Fiedler’s measure of orientation, and charisma and intellectual stimulation are transformational dimensions. (Week 9A slide 16 also lists authoritarianism and locus of control, which the 13th-edition text does not.)",
    "tags": [
     "wk9-lead"
    ]
@@ -1699,7 +1699,7 @@
    "source": {
     "ref": "Week 9 · Q14"
    },
-   "prompt": "In the lecture’s Leadership Effectiveness Equation, “GM” stands for:",
+   "prompt": "In the leadership effectiveness equation (L1 + L2 + GM + S), “GM” stands for",
    "options": [
     {
      "id": "a",
@@ -1721,41 +1721,6 @@
    "answer": "c",
    "shuffleOptions": true,
    "explanation": "Leader Effectiveness = <b>L1</b> (leader traits) + <b>L2</b> (leader behaviours) + <b>GM</b> (group member characteristics) + <b>S</b> (situation). The equation is lecture-only.",
-   "tags": [
-    "wk9-lead"
-   ]
-  },
-  {
-   "id": "sme-w9-q15",
-   "type": "mc",
-   "unit": 9,
-   "topic": "Slides vs Textbook",
-   "difficulty": 2,
-   "source": {
-    "ref": "Week 9 · Q15"
-   },
-   "prompt": "Which slide 20 heading has no explanation in the 13th-ed Chapter 9?",
-   "options": [
-    {
-     "id": "a",
-     "text": "Authentic leadership"
-    },
-    {
-     "id": "b",
-     "text": "Change leadership"
-    },
-    {
-     "id": "c",
-     "text": "Servant leadership"
-    },
-    {
-     "id": "d",
-     "text": "Gender and leadership"
-    }
-   ],
-   "answer": "b",
-   "shuffleOptions": true,
-   "explanation": "<b>Change leadership</b> (like emotional intelligence and leadership, and leadership and sustainability) is a heading only. The other three are in §9.7–9.8.",
    "tags": [
     "wk9-lead"
    ]
@@ -1874,7 +1839,7 @@
    "source": {
     "ref": "Week 9B · Q4"
    },
-   "prompt": "Which relationships does the text identify as the best way of obtaining power through cultivating others?",
+   "prompt": "When cultivating the right people to obtain power, relationships with which group matter most?",
    "options": [
     {
      "id": "a",
@@ -2364,7 +2329,7 @@
    "source": {
     "ref": "Week 10 · Q1"
    },
-   "prompt": "The Week 10 deck treats stress as which level of conflict?",
+   "prompt": "Stress is an example of which level of conflict?",
    "options": [
     {
      "id": "a",
@@ -2749,7 +2714,7 @@
    "source": {
     "ref": "Week 10 · Q12"
    },
-   "prompt": "An employee says, “I can’t possibly cope with this workload.” In the textbook’s model, this feeling is:",
+   "prompt": "An employee says, “I can’t possibly cope with this workload.” In the stress episode, this feeling is",
    "options": [
     {
      "id": "a",
@@ -2959,7 +2924,7 @@
    "source": {
     "ref": "Week 10 · Q18"
    },
-   "prompt": "Which of these is NOT one of the slide’s five methods for reducing or coping with stress?",
+   "prompt": "All of the following are ways to reduce or cope with stress except",
    "options": [
     {
      "id": "a",
